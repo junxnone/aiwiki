@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-11-28 22:28&nbsp;&nbsp; [AI RoadMap](/0855_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-26 23:40&nbsp;&nbsp; [Edge](/0854_LM_Deploy_Edge)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Edge
 - 2026-11-26 23:40&nbsp;&nbsp; [MultiModal](/0853_LM_Deploy_MultiModal)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:MultiModal
 - 2026-11-26 23:40&nbsp;&nbsp; [ToolCalling](/0852_LM_Deploy_ToolCalling)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:ToolCalling
@@ -826,6 +827,7 @@
 
 #### **Updated**
 
+- 2026-11-28 22:28&nbsp;&nbsp; [AI RoadMap](/0855_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-26 23:43&nbsp;&nbsp; [微调效果评估](/0574_LM_FT_Evaluation)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:Evaluation
 - 2026-11-26 23:43&nbsp;&nbsp; [大模型微调](/0410_LM_FT)&nbsp;&nbsp; :bookmark:LM :bookmark:FT
 - 2026-11-26 23:43&nbsp;&nbsp; [LLMs Metrics](/0503_LM_LLMs_Metrics)&nbsp;&nbsp; :bookmark:LM :bookmark:LLMs :bookmark:Metrics

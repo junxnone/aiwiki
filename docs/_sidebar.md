@@ -812,6 +812,7 @@
   - [世界模型（World Model）](/0566_Hot_WorldModel)
 - [Knowledge Graph](/0329_KnowledgeGraph)
 - [资源参考](/0380_Reference)
+- [AI RoadMap](/0855_RoadMap)
 - [x](/0418_x)
   - [Diffusion Model](/0512_x_DM)
     - [BLDM](/0514_x_DM_BLDM)
@@ -828,4 +829,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2345221126</sub></kbd>
+<kbd><sub>@2229211128</sub></kbd>

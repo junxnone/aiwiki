@@ -163,6 +163,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki RoadMap",
+      "group": 1,
+      "title": "AI RoadMap",
+      "url": "https://junxnone.github.io/aiwiki/#/0855_RoadMap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks",
       "group": 2,
       "title": "ML/DL 常见任务",
@@ -7497,6 +7506,13 @@
     {
       "source": "aiwiki",
       "target": "aiwiki MO",
+      "value": 1,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki",
+      "target": "aiwiki RoadMap",
       "value": 1,
       "visible": true,
       "expand": true
