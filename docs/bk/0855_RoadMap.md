@@ -1,0 +1,1305 @@
+-----
+
+| Title     | RoadMap                                               |
+| --------- | ----------------------------------------------------- |
+| Created @ | `2026-11-28T14:28:13Z`                                |
+| Updated @ | `2026-11-28T14:28:13Z`                                |
+| Labels    | \`\`                                                  |
+| Edit @    | [here](https://github.com/junxnone/aiwiki/issues/855) |
+
+-----
+
+# AI RoadMap
+
+## 1 预备知识
+
+  - 总览
+      - [x] [机器学习/深度学习 总览](/0416_ML)
+      - [x] [ML/DL 常见任务](/0003_ML_Tasks)
+      - [x] [资源参考](/0380_Reference)
+      - [x] [数学基础](https://junxnone.github.io/math/#/0001_Math)
+  - 线性代数
+      - [x] [线性代数](https://junxnone.github.io/math/#/0025_线性代数)
+      - [x]
+        [矩阵乘积](https://junxnone.github.io/math/#/0027_线性代数_Matrix_矩阵乘积)
+      - [x]
+        [特征值与特征向量](https://junxnone.github.io/math/#/0036_线性代数_特征值与特征向量)
+      - [x] [SVD](https://junxnone.github.io/math/#/0012_线性代数_SVD)
+      - [x] [张量基础](https://junxnone.github.io/math/#/0047_线性代数_张量基础)
+      - [x] [Eigen](/0303_Tools_Eigen)
+  - 微积分与优化
+      - [x] [多元函数微分](https://junxnone.github.io/math/#/0054_微积分_多元函数微分)
+      - [x]
+        [矩阵微积分](https://junxnone.github.io/math/#/0128_线性代数_Matrix_矩阵微积分)
+      - [x]
+        [自动微分](https://junxnone.github.io/math/#/0152_数值计算_数值微分与积分_自动微分)
+      - [x] [凸集与凸函数](https://junxnone.github.io/math/#/0077_优化理论_凸集与凸函数)
+      - [x]
+        [一阶方法与随机梯度](https://junxnone.github.io/math/#/0081_优化理论_一阶方法与随机梯度)
+      - [x]
+        [拉格朗日乘数](https://junxnone.github.io/math/#/0058_微积分_极值与拉格朗日乘数)
+  - 概率统计与信息论
+      - [x]
+        [条件概率与贝叶斯](https://junxnone.github.io/math/#/0061_概率论_条件概率与贝叶斯)
+      - [x] [常见分布](https://junxnone.github.io/math/#/0063_概率论_常见分布)
+      - [x] [点估计](https://junxnone.github.io/math/#/0070_数理统计_点估计)
+      - [x] [假设检验](https://junxnone.github.io/math/#/0072_数理统计_假设检验)
+      - [x] [交叉熵](https://junxnone.github.io/math/#/0087_信息论_交叉熵与损失函数)
+      - [x] [KL 散度](https://junxnone.github.io/math/#/0086_信息论_互信息与KL散度)
+  - 编程
+      - [x]
+        [Python](https://junxnone.github.io/xwiki/#/0078_Programing_Python)
+      - [x]
+        [C++](https://junxnone.github.io/xwiki/#/0077_Programing_CPP)
+      - [x]
+        [Jupyter](https://junxnone.github.io/xwiki/#/0163_Tools_Jupyter)
+      - [x] [Numpy](/0328_Tools_Numpy)
+      - [ ] Pandas
+      - [ ] Matplotlib
+      - [ ] Conda 与虚拟环境
+      - [ ] GPU 驱动与 CUDA 环境
+
+## 2 数据
+
+  - 总览
+      - [x] [Datasets 总览](/0017_Datasets)
+      - [x] [图像数据集](/0018_Datasets_Image2D)
+  - 图像分类数据集
+      - [x] [分类数据集总览](/0028_Datasets_Image2D_Classification)
+      - [x] [MNIST](/0030_Datasets_Image2D_Classification_mnist)
+      - [x] [CIFAR](/0032_Datasets_Image2D_Classification_Cifar)
+      - [x] [ImageNet](/0031_Datasets_Image2D_Classification_ImageNet)
+      - [x] [Oxford-IIIT
+        Pets](/0029_Datasets_Image2D_Classification_Pets)
+  - 检测与通用数据集
+      - [x] [检测数据集总览](/0237_Datasets_Image2D_Detection)
+      - [x] [BBox Format](/0488_Datasets_Image2D_Detection_BBox)
+      - [x] [COCO](/0247_Datasets_Image2D_COCO)
+      - [x] [PascalVOC](/0092_Datasets_Image2D_PascalVOC)
+      - [x] [BIT-Vehicle](/0246_Datasets_Image2D_Detection_BITVehicle)
+      - [x] [CPPE-5](/0489_Datasets_Image2D_Detection_CPPE5)
+  - 分割数据集
+      - [x] [分割数据集总览](/0097_Datasets_Image2D_Segmentation)
+      - [x] [Balloon](/0090_Datasets_Image2D_Segmentation_Balloon)
+      - [x] [CHAOS](/0096_Datasets_Image2D_Segmentation_CHAOS)
+      - [x] [CamVid](/0088_Datasets_Image2D_Segmentation_CamVid)
+      - [x] [Cityscapes](/0093_Datasets_Image2D_Segmentation_Cityscapes)
+      - [x] [DAGM](/0095_Datasets_Image2D_Segmentation_DAGM)
+      - [x] [LVIS](/0094_Datasets_Image2D_Segmentation_LVIS)
+      - [x] [Mapping Challenge](/0091_Datasets_Image2D_Segmentation_MCC)
+      - [x] [TACO](/0089_Datasets_Image2D_Segmentation_TACO)
+  - 其他图像数据集
+      - [x] [图像检索数据集](/0241_Datasets_Image2D_Retrieval)
+      - [x] [DeepFashion](/0242_Datasets_Image2D_Retrieval_DeepFashion)
+      - [x] [OCR 数据集](/0240_Datasets_Image2D_OCR)
+      - [x] [人脸数据集](/0238_Datasets_Image2D_Face)
+      - [x] [关键点数据集](/0248_Datasets_Image2D_KeyPoint)
+      - [x] [缺陷与异常数据集](/0245_Datasets_Image2D_Defect)
+      - [x] [AutoML 基准数据集](/0244_Datasets_Image2D_AutoML)
+      - [x] [计数数据集](/0239_Datasets_Image2D_OC)
+      - [x] [DTD](/0481_Datasets_Image2D_DTD)
+      - [x] [DTD-Synthetic](/0482_Datasets_Image2D_DTDSynthetic)
+      - [x] [边缘检测数据集](/0098_Datasets_Image2D_EdgeDetection)
+  - 其他模态数据集
+      - [x] [3D 数据集](/0087_Datasets_3D)
+      - [x] [BOP](/0544_Datasets_BOP)
+      - [x] [Audio 数据集](/0020_Datasets_Audio)
+      - [x] [NLP 数据集](/0021_Datasets_NLP)
+      - [x] [时间序列数据集](/0623_Datasets_TS)
+      - [x] [Video 数据集](/0019_Datasets_Video)
+      - [ ] Hugging Face Datasets
+  - 标注
+      - [x] [标注工具总览](/0006_Tools_Label)
+      - [x] [CVAT](/0073_Tools_Label_CVAT)
+      - [x] [LabelImg](/0250_Tools_Label_LabelImg)
+      - [x] [Labelme](/0074_Tools_Label_Labelme)
+      - [x] [VIA](/0075_Tools_Label_VGG)
+      - [ ] Label Studio
+      - [ ] 标注规范与质检
+  - 预处理
+      - [x] [PreProcessing 总览](/0369_ML_PreP)
+      - [x] [数据标准化](/0251_ML_PreP_DataNorm)
+      - [x] [特征工程](/0206_ML_AutoML_FE)
+      - [ ] 数据清洗与缺失值处理
+      - [ ] 类别不平衡与重采样
+      - [ ] 训练/验证/测试集划分
+  - 数据增强
+      - [x] [数据增强](/0255_ML_PreP_DataAug)
+      - [x] [AutoAugment](/0256_ML_PreP_DataAug_AutoAugment)
+      - [x] [Copy-Pasting](/0269_ML_PreP_DataAug_CP)
+      - [x] [Cutout](/0257_ML_PreP_DataAug_Cutout)
+      - [ ] Mixup 与 CutMix
+      - [ ] Mosaic
+      - [ ] Albumentations
+      - [ ] 合成数据
+
+## 3 传统机器学习
+
+  - 总览
+      - [x] [传统机器学习](/0367_ML_OML)
+      - [ ] 监督 / 无监督 / 半监督的区别
+      - [ ] 偏差与方差
+      - [ ] 过拟合与欠拟合
+      - [ ] scikit-learn
+  - 回归与分类
+      - [x] [线性回归](/0722_ML_OML_LinearRegression)
+      - [x] [逻辑回归](/0723_ML_OML_LogisticRegression)
+      - [x] [KNN](/0724_ML_OML_KNN)
+      - [x] [朴素贝叶斯](/0725_ML_OML_NaiveBayes)
+      - [x] [SVM](/0115_ML_OML_SVM)
+      - [x] [SVM 原理推导](/0116_ML_OML_SVM_原理)
+      - [x] [决策树](/0113_ML_OML_DecisionTree)
+      - [ ] 核方法
+      - [ ] 正则化回归 Ridge Lasso
+  - 集成学习
+      - [x] [集成学习](/0726_ML_OML_Ensemble)
+      - [x] [随机森林](/0114_ML_OML_RandomForest)
+      - [x] [GBDT](/0727_ML_OML_Ensemble_GBDT)
+      - [x] [XGBoost](/0728_ML_OML_Ensemble_XGBoost)
+      - [ ] LightGBM
+      - [ ] CatBoost
+      - [ ] Stacking
+  - 聚类与降维
+      - [x] [K-Means](/0729_ML_OML_KMeans)
+      - [x] [DBSCAN](/0730_ML_OML_DBSCAN)
+      - [x] [PCA](/0731_ML_OML_PCA)
+      - [x] [t-SNE](/0732_ML_OML_tSNE)
+      - [ ] 层次聚类
+      - [ ] GMM 与 EM
+      - [ ] UMAP
+  - 异常检测
+      - [x] [孤立森林](/0733_ML_OML_IsolationForest)
+      - [ ] One-Class SVM
+      - [ ] LOF
+  - 最近邻搜索
+      - [x] [最近邻搜索总览](/0102_ML_NNS)
+      - [x] [近似最近邻 ANN](/0103_ML_NNS_ANN)
+      - [x] [Annoy](/0333_ML_NNS_ANN_Annoy)
+      - [x] [HNSW](/0334_ML_NNS_ANN_HNSW)
+      - [x] [二叉排序树](/0332_ML_NNS_BSTree)
+      - [x] [KDTree](/0104_ML_NNS_KDTree)
+      - [x] [nanoflann](/0123_ML_NNS_KDTree_nanoflann)
+      - [ ] Faiss
+      - [ ] 乘积量化 PQ
+      - FLANN
+          - [x] [FLANN](/0122_ML_NNS_KDTree_FLANN)
+          - [x] [安装](/0128_ML_NNS_KDTree_FLANN_Install)
+          - [x] [源码结构](/0129_ML_NNS_KDTree_FLANN_SourceCode)
+          - [x] [UseCase](/0130_ML_NNS_KDTree_FLANN_UseCase)
+
+## 4 评价指标
+
+  - 总览
+      - [x] [Metrics 总览](/0138_ML_Metrics)
+      - [x] [交叉验证](/0249_ML_Metrics_CrossValidation)
+      - [x] [统计显著性](/0720_ML_Metrics_Statistics)
+      - [x] [成对相似度与距离](/0139_ML_Metrics_Pairwise)
+      - [ ] 混淆矩阵
+      - [ ] ROC 与 PR 曲线
+  - 分类与回归
+      - [x] [分类指标](/0137_ML_Metrics_Classification)
+      - [x] [回归指标](/0710_ML_Metrics_Regression)
+      - [x] [聚类指标](/0719_ML_Metrics_Clustering)
+      - [x] [检索指标](/0712_ML_Metrics_Retrieval)
+      - [x] [异常检测指标](/0711_ML_Metrics_Anomaly)
+  - 检测
+      - [x] [检测指标](/0230_ML_Metrics_Detection)
+      - [x] [IoU](/0383_ML_Metrics_Detection_IoU)
+      - [x] [GIoU](/0232_ML_Metrics_Detection_GIoU)
+      - [x] [DIoU CIoU](/0716_ML_Metrics_Detection_DIoUCIoU)
+      - [x] [AP mAP AR](/0382_ML_Metrics_Detection_APmAPAR)
+      - [x] [COCO 检测指标](/0384_ML_Metrics_Detection_COCO)
+      - [x] [TPR FPR](/0381_ML_Metrics_Detection_TPRFPR)
+      - [x] [中心点距离](/0525_ML_Metrics_Detection_CD)
+  - 分割
+      - [x] [分割指标](/0231_ML_Metrics_Segmentation)
+      - [x] [Dice 系数](/0714_ML_Metrics_Segmentation_Dice)
+      - [x] [Boundary F1](/0526_ML_Metrics_Segmentation_BF1S)
+      - [x] [Hausdorff 距离](/0715_ML_Metrics_Segmentation_Hausdorff)
+      - [x] [Panoptic Quality](/0713_ML_Metrics_Segmentation_PQ)
+  - 其他
+      - [x] [关键点指标](/0717_ML_Metrics_Keypoint)
+      - [x] [图像生成指标](/0718_ML_Metrics_Generation)
+      - [x] [效率指标](/0721_ML_Metrics_Efficiency)
+      - [x] [后处理](/0370_ML_PostP)
+
+## 5 深度学习基础
+
+  - 神经网络
+      - [ ] 感知机
+      - [ ] MLP 多层感知机
+      - [ ] 计算图
+      - [ ] 反向传播
+      - [ ] 万能近似定理
+      - [ ] 权重初始化 Xavier Kaiming
+      - [ ] 梯度消失与梯度爆炸
+  - 基础算子
+      - [x] [Op 总览](/0366_ML_Op)
+      - [x] [Linear](/0612_ML_Op_Linear)
+      - [x] [Elementwise 与 Reduce](/0620_ML_Op_Elementwise)
+      - [x] [Shape 与数据搬运](/0621_ML_Op_Shape)
+      - [x] [Embedding](/0617_ML_Op_Embedding)
+      - [x] [Resize 与上采样](/0619_ML_Op_Resize)
+  - 激活函数
+      - [x] [激活函数总览](/0279_ML_Op_AF)
+      - [x] [ReLU 系](/0616_ML_Op_AF_ReLU)
+      - [x] [Sigmoid](/0280_ML_Op_AF_Sigmoid)
+      - [x] [Softmax](/0335_ML_Op_AF_Softmax)
+  - 损失函数
+      - [x] [ML 架构总览](/0376_ML_Arch)
+      - [x] [损失/代价/目标函数](/0378_ML_Arch_Func)
+      - [x] [代价函数](/0282_ML_Arch_Func_CostFunction)
+      - [x] [损失函数](/0281_ML_Arch_Func_LossFunction)
+      - [x] [Dice Loss](/0283_ML_Arch_Func_LossFunction_DiceLoss)
+      - [x] [Focal Loss](/0284_ML_Arch_Func_LossFunction_FocalLoss)
+      - [ ] 交叉熵损失与 Label Smoothing
+      - [ ] 对比损失 InfoNCE
+  - 优化器
+      - [x] [梯度下降与优化器](/0147_ML_Arch_GD)
+      - [x] [GD 原理推导](/0151_ML_Arch_GD_原理)
+      - [x] [BGD SGD MBGD](/0148_ML_Arch_GD_xGD)
+      - [x] [Momentum](/0150_ML_Arch_GD_Momentum)
+      - [x] [优化器发展时间线](/0149_ML_Arch_GD_History)
+      - [ ] Adam 与 AdamW
+      - [ ] 梯度裁剪
+  - 学习率与超参数
+      - [x] [超参数](/0368_ML_Arch_HP)
+      - [x] [学习率](/0265_ML_Arch_LR)
+      - [x] [学习率选择 LR Finder](/0263_ML_Arch_LR_LRFinder)
+      - [x] [退火学习率](/0372_ML_Arch_LR_AnnealingLR)
+      - [x] [周期学习率](/0266_ML_Arch_LR_CLR)
+      - [x] [One Cycle Policy](/0264_ML_Arch_LR_OCP)
+      - [ ] Warmup
+      - [ ] Batch Size 与学习率缩放
+  - 正则化与归一化
+      - [x] [正则化](/0252_ML_Op_Regularization)
+      - [x] [Dropout](/0258_ML_Op_Dropout)
+      - [x] [Multi-Sample Dropout](/0259_ML_Op_Dropout_MS)
+      - [x] [Normalization 总览](/0613_ML_Op_Norm)
+      - [x] [BatchNorm](/0614_ML_Op_Norm_BatchNorm)
+      - [x] [LayerNorm](/0615_ML_Op_Norm_LayerNorm)
+      - [ ] RMSNorm
+      - [ ] Weight Decay
+  - 表示学习
+      - [x] [AutoEncoder](/0209_ML_AE)
+      - [x] [Metric Learning](/0157_ML_Tasks_MetricLearning)
+      - [x] [Latent Space](/0455_LM_VLM_LatentSpace)
+      - [ ] 自监督学习
+      - [ ] 对比学习 SimCLR MoCo
+      - [ ] MAE
+      - [ ] 迁移学习与 Fine-tune
+
+## 6 深度学习框架
+
+  - 总览
+      - [x] [AI Tools 总览](/0415_Tools)
+      - [x] [Training & Inference Tools History](/0005_Tools_TIHistory)
+  - PyTorch 入门
+      - [x] [PyTorch](/0168_Tools_Pytorch)
+      - [x] [Pipeline](/0173_Tools_Pytorch_Pipeline)
+      - [x] [Data](/0359_Tools_Pytorch_Data)
+      - [x] [Optimizer](/0174_Tools_Pytorch_Optimizer)
+      - [x] [Early Stopping](/0172_Tools_Pytorch_ES)
+      - [x] [Tips](/0170_Tools_Pytorch_Tips)
+      - [ ] Tensor 与 autograd
+      - [ ] nn.Module
+      - [ ] 模型保存与加载
+      - [ ] 随机种子与可复现
+  - 训练可视化
+      - [x] [PyTorch 可视化](/0171_Tools_Pytorch_VIS)
+      - [ ] TensorBoard
+      - [ ] Weights & Biases
+  - 训练加速
+      - [x] [加速 Training/Inference](/0169_Tools_Pytorch_Speed)
+      - [x] [AMP 混合精度](/0596_Tools_Pytorch_Speed_AMP)
+      - [x] [channels\_last](/0602_Tools_Pytorch_Speed_ChannelsLast)
+      - [x] [torch.compile](/0518_Tools_Pytorch_Speed_compile)
+      - [ ] Gradient Checkpointing
+      - [ ] 梯度累积
+  - 分布式训练
+      - [x] [多 GPU 训练](/0338_Tools_Pytorch_mGPUs)
+      - [x] [DDP](/0597_Tools_Pytorch_mGPUs_DDP)
+      - [x] [FSDP2](/0598_Tools_Pytorch_mGPUs_FSDP)
+      - [x] [张量并行 / 流水线并行](/0599_Tools_Pytorch_mGPUs_Parallelism)
+      - [ ] DeepSpeed ZeRO
+      - [ ] Accelerate
+  - 其他框架
+      - [x] [TensorFlow](/0140_Tools_TF)
+      - [x] [TF Datasets](/0313_Tools_TF_Datasets)
+      - [x] [Darknet](/0260_Tools_Darknet)
+      - [x] [Darknet Tips](/0261_Tools_Darknet_AlexeyAB)
+      - [x] [Darknet Config](/0262_Tools_Darknet_cfgFiles)
+      - [ ] JAX
+      - [ ] Hugging Face Transformers
+      - [ ] timm
+  - 模型分析
+      - [x] [模型可视化](/0133_Tools_VIS)
+      - [x] [Netron](/0135_Tools_VIS_netron)
+      - [x] [ONNX 可视化](/0134_Tools_VIS_ONNX)
+      - [x] [Quiver](/0136_Tools_VIS_Quiver)
+      - [x] [FLOPs 与参数量](/0026_Tools_FPCalculate)
+      - [x] [卷积 FLOPs](/0396_ML_Op_Convolution_ConvFlops)
+
+## 7 网络架构
+
+  - CNN 基础
+      - [x] [Convolution](/0009_ML_Op_Convolution)
+      - [x] [卷积数学定义](/0010_ML_Op_Convolution_Math)
+      - [x] [卷积在 DL 中的应用](/0011_ML_Op_Convolution_DL)
+      - [x] [Pooling](/0268_ML_Op_Pooling)
+      - [x] [Global Average Pooling](/0267_ML_Op_Pooling_GAP)
+      - [x] [SPP](/0365_ML_Op_Pooling_SPP)
+      - [ ] 感受野
+      - [ ] 空洞卷积 / 深度可分离卷积 / 转置卷积
+  - 经典 CNN
+      - [x] [分类网络总览](/0061_ML_Tasks_Image_Classification)
+      - [x] [分类网络 History](/0166_ML_Tasks_Image_Classification_History)
+      - [x] [LeNet](/0024_ML_Tasks_Image_Classification_LeNet)
+      - [x] [AlexNet](/0027_ML_Tasks_Image_Classification_AlexNet)
+      - [x] [VGGNet](/0146_ML_Tasks_Image_Classification_VGGNet)
+      - [x] [ResNet](/0051_ML_Tasks_Image_Classification_ResNet)
+      - [x] [DenseNet](/0799_ML_Tasks_Image_Classification_DenseNet)
+      - [x] [SENet](/0800_ML_Tasks_Image_Classification_SENet)
+      - [x] [Xception](/0050_ML_Tasks_Image_Classification_Xception)
+      - [x] [CSPNet](/0385_paper_CSPNet)
+      - [x]
+        [EfficientNet](/0801_ML_Tasks_Image_Classification_EfficientNet)
+      - [ ] ConvNeXt
+      - [ ] RegNet
+  - Inception
+      - [x] [Inception](/0049_ML_Tasks_Image_Classification_Inception)
+      - [x] [Inception
+        V1](/0048_ML_Tasks_Image_Classification_Inception_V1)
+      - [x] [Inception
+        V2V3](/0046_ML_Tasks_Image_Classification_Inception_V2V3)
+      - [x] [Inception
+        V4](/0047_ML_Tasks_Image_Classification_Inception_V4)
+  - 轻量 CNN
+      - [x] [MobileNet](/0045_ML_Tasks_Image_Classification_MobileNet)
+      - [x] [MobileNet
+        V1](/0042_ML_Tasks_Image_Classification_MobileNet_V1)
+      - [x] [MobileNet
+        V2](/0043_ML_Tasks_Image_Classification_MobileNet_V2)
+      - [x] [MobileNet
+        V3](/0044_ML_Tasks_Image_Classification_MobileNet_V3)
+      - [ ] ShuffleNet
+      - [ ] GhostNet
+  - RNN
+      - [x] [RNN LSTM GRU](/0618_ML_Op_Recurrent)
+      - [ ] Seq2Seq
+      - [ ] Bi-RNN
+  - Attention
+      - [x] [Attention 总览](/0210_ML_Attention)
+      - [x] [Bahdanau Attention](/0214_ML_Attention_Bahdanau)
+      - [x] [Luong Attention](/0211_ML_Attention_Luong)
+      - [x] [Scaled Dot-Product Attention](/0499_ML_Attention_SDPA)
+      - [x] [Multi-Head Attention](/0500_ML_Attention_MHA)
+      - [x] [Position Encoding](/0213_ML_Attention_PE)
+      - [ ] RoPE
+      - [ ] MQA 与 GQA
+      - [ ] FlashAttention
+  - Transformer
+      - [x] [Attention Is All You Need](/0212_ML_Attention_S)
+      - [x] [Transformer](/0229_ML_Transformer)
+      - [x] [Transformer History](/0664_ML_Transformer_History)
+      - [x] [Efficient
+        Attention](/0225_ML_Transformer_EfficientAttention)
+      - [x] [Linformer](/0224_ML_Transformer_Linformer)
+      - [x] [Bottleneck Transformers](/0228_ML_Transformer_BT)
+      - [ ] Mixture of Experts
+      - [ ] State Space Model 与 Mamba
+  - Vision Transformer
+      - [x] [Vision Transformer 总览](/0226_ML_Transformer_Vision)
+      - [x] [ViT](/0223_ML_Transformer_ViT)
+      - [x] [DeiT](/0253_ML_Transformer_DeiT)
+      - [x] [T2T-ViT](/0227_ML_Transformer_T2TViT)
+      - [x] [Transformer in Transformer](/0360_ML_Transformer_TiT)
+      - [ ] Swin Transformer
+  - 生成模型
+      - [x] [AutoEncoder](/0209_ML_AE)
+      - [x] [Diffusion Model](/0512_x_DM)
+      - [ ] VAE
+      - [ ] GAN
+      - [ ] Normalizing Flow
+      - [ ] Flow Matching
+  - 图神经网络
+      - [x] [图神经网络基础](https://junxnone.github.io/math/#/0127_图论_图神经网络基础)
+      - [ ] GCN
+      - [ ] GAT
+
+## 8 传统视觉与 OpenCV
+
+  - 总览
+      - [x] [CV 计算机视觉](/0371_CV)
+      - [x] [CV Tools](/0063_CV_Tools)
+      - [x] [OpenCV](/0105_OpenCV)
+  - 图像处理
+      - [x] [二值化](/0099_CV_BIN)
+      - [x] [scikit-image 二值化](/0331_CV_BIN_ScikitImage)
+      - [x] [直方图均衡](/0100_CV_HE)
+      - [x] [最近邻插值](/0397_CV_NearestNeighborInterpolation)
+      - [x] [结构张量](/0070_CV_StructureTensor)
+      - [ ] 双线性 / 双三次插值
+      - [ ] 频域滤波
+  - 边缘与特征
+      - [x] [边缘](/0065_CV_Edge)
+      - [x] [Canny](/0101_CV_Edge_Canny)
+      - [x] [图像特征](/0064_CV_Feature)
+      - [x] [Harris Corner](/0067_CV_Feature_Harris)
+      - [x] [Moravec Corner](/0066_CV_Feature_Moravec)
+      - [x] [SIFT](/0069_CV_Feature_SIFT)
+      - [x] [Blob Detection](/0068_CV_Blob)
+      - [x] [霍夫变换](/0071_CV_HoughTransform)
+      - [ ] ORB
+      - [ ] HOG
+      - [ ] 特征匹配与单应性
+  - 分析
+      - [x] [光流](/0559_CV_OpticalFlow)
+      - [x] [传统图像分割](/0158_CV_TIS)
+      - [x] [传统 OCR](/0199_CV_TOCR)
+      - [x] [运动侦测](/0243_ML_Tasks_MD)
+      - [ ] 背景建模
+      - [ ] 传统目标跟踪 KCF
+  - OpenCV 读写
+      - [x] [读写总览](/0426_OpenCV_IO)
+      - [x] [Image](/0361_OpenCV_IO_Image)
+      - [x] [Mat](/0473_OpenCV_IO_Mat)
+      - [x] [数据结构](/0364_OpenCV_data)
+      - [x] [Video](/0352_OpenCV_IO_Video)
+      - [x] [RTSP Camera](/0351_OpenCV_IO_RTSPCamera)
+  - OpenCV 图像处理
+      - [x] [Image Processing 总览](/0316_OpenCV_IP)
+      - [x] [Image Filtering](/0363_OpenCV_IP_Filter)
+      - [x] [GaussianBlur](/0320_OpenCV_IP_Filter_GaussianBlur)
+      - [x] [Sobel](/0443_OpenCV_IP_Filter_Sobel)
+      - [x] [双边滤波](/0317_OpenCV_IP_Filter_bilateralFilter)
+      - [x] [双边滤波论文](/0318_OpenCV_IP_Filter_bilateralFilter_BF)
+      - [x] [blur](/0441_OpenCV_IP_Filter_blur)
+      - [x] [boxFilter](/0319_OpenCV_IP_Filter_boxFilter)
+      - [x] [medianBlur](/0442_OpenCV_IP_Filter_medianBlur)
+      - [x] [膨胀腐蚀](/0344_OpenCV_IP_Filter_morphology)
+      - [x] [二值化](/0330_OpenCV_IP_misc_BIN)
+      - [x] [distanceTransform](/0346_OpenCV_IP_misc_distanceTransform)
+      - [x] [Contours](/0343_OpenCV_IP_shape_Contours)
+      - [x] [ColorMaps](/0349_OpenCV_IP_Colormaps)
+  - OpenCV 特征与匹配
+      - [x] [霍夫线圆](/0340_OpenCV_IP_Feature_Hough)
+      - [x] [模板匹配](/0433_OpenCV_IP_MatchTemplate)
+      - [x] [BRISK 特征匹配](/0348_OpenCV_Brisk)
+      - [x] [CLAHE](/0341_OpenCV_CLAHE)
+  - OpenCV Core
+      - [x] [Core 总览](/0425_OpenCV_Core)
+      - [x] [absdiff](/0353_OpenCV_Core_absdiff)
+      - [x] [bitwise](/0444_OpenCV_Core_bitwisexxx)
+      - [x] [UseCase 总览](/0362_OpenCV_UC)
+      - [x] [平均亮度](/0350_OpenCV_UC_brightness)
+      - [x] [OpenCV.js](/0339_OpenCV_js)
+      - [x] [Debug OpenCV](/0434_OpenCV_Debug)
+      - [ ] OpenCV DNN 模块
+
+## 9 CV 深度学习
+
+  - 目标检测
+      - [x] [检测总览](/0152_ML_Tasks_Image_Detection)
+      - [x] [RCNN](/0057_ML_Tasks_Image_Detection_RCNN)
+      - [x] [Fast RCNN](/0058_ML_Tasks_Image_Detection_FastRCNN)
+      - [x] [Faster RCNN](/0059_ML_Tasks_Image_Detection_FasterRCNN)
+      - [x] [RCNN 系列对比](/0060_ML_Tasks_Image_Detection_RCNNs)
+      - [x] [FPN](/0803_ML_Tasks_Image_Detection_FPN)
+      - [x] [SSD](/0802_ML_Tasks_Image_Detection_SSD)
+      - [x] [RetinaNet](/0804_ML_Tasks_Image_Detection_RetinaNet)
+      - [x] [检测 Loss](/0805_ML_Tasks_Image_Detection_Loss)
+      - [ ] Anchor 与 NMS
+      - [ ] Anchor-Free FCOS CenterNet
+  - YOLO
+      - [x] [YOLO 系列](/0053_ML_Tasks_Image_Detection_YOLO)
+      - [x] [YOLO V1](/0054_ML_Tasks_Image_Detection_YOLO_V1)
+      - [x] [YOLO V2](/0055_ML_Tasks_Image_Detection_YOLO_V2)
+      - [x] [YOLO V3](/0056_ML_Tasks_Image_Detection_YOLO_V3)
+      - [x] [YOLO V5](/0379_ML_Tasks_Image_Detection_YOLO_V5)
+      - [x] [YOLO tiny](/0052_ML_Tasks_Image_Detection_YOLO_tiny)
+      - [ ] YOLOv8 与 Ultralytics
+      - [ ] YOLO 新版本 v9 至 v11
+  - DETR 系
+      - [x] [DETR](/0165_paper_DETR)
+      - [x] [Deformable DETR](/0484_paper_DeformableDETR)
+      - [x] [DINO](/0483_paper_DINO)
+      - [ ] RT-DETR
+  - 开放词汇检测
+      - [x] [GLIP](/0463_LM_VLM_GLIP)
+      - [x] [Grounding DINO](/0464_paper_GroundingDINO)
+      - [x] [Grounding DINO 翻译](/0485_paper_GroundingDINO_cn)
+      - [x] [YOLO-World](/0465_paper_YOLOWorld)
+      - [ ] OWL-ViT
+  - 分割
+      - [x] [分割总览](/0159_ML_Tasks_Image_Segmentation)
+      - [x] [FCN](/0160_ML_Tasks_Image_Segmentation_FCN)
+      - [x] [UNet](/0161_ML_Tasks_Image_Segmentation_UNet)
+      - [x] [Deeplab](/0162_ML_Tasks_Image_Segmentation_Deeplab)
+      - [x] [PSPNet](/0806_ML_Tasks_Image_Segmentation_PSPNet)
+      - [x] [实例分割](/0167_ML_Tasks_Image_Segmentation_Instance)
+      - [x] [MaskRCNN](/0163_ML_Tasks_Image_Segmentation_MaskRCNN)
+      - [x] [Mask Scoring
+        RCNN](/0164_ML_Tasks_Image_Segmentation_MSRCNN)
+      - [x] [IS-Net](/0734_paper_ISNet)
+      - [x] [SAM](/0414_LM_VLM_SAM)
+      - [ ] Mask2Former
+      - [ ] 全景分割
+  - 图像检索
+      - [x] [检索总览](/0278_ML_Tasks_Image_Retrieval)
+      - [x] [CBIR](/0155_ML_Tasks_Image_Retrieval_CBIR)
+      - [x] [Siamese
+        Network](/0153_ML_Tasks_Image_Retrieval_CBIR_SiameseNetwork)
+      - [x] [Triplet
+        Network](/0156_ML_Tasks_Image_Retrieval_CBIR_TripletNetwork)
+      - [x] [VLAD](/0154_ML_Tasks_Image_Retrieval_CBIR_VLAD)
+      - [x] [ArcFace](/0807_ML_Tasks_Image_Retrieval_ArcFace)
+      - [ ] 人脸识别流程
+      - [ ] 行人重识别 ReID
+  - 其他任务
+      - [x] [Image Tasks 总览](/0420_ML_Tasks_Image)
+      - [x] [高光去除](/0540_ML_Tasks_Image_SHR)
+      - [x] [SpecularityNet](/0538_paper_SpecularityNet)
+      - [x] [Uformer](/0539_paper_Uformer)
+      - [ ] 多目标跟踪 SORT ByteTrack
+      - [ ] 人体姿态估计
+      - [ ] 超分辨率
+      - [ ] 视频动作识别
+      - [ ] 单目深度估计
+  - OCR 检测
+      - [x] [OCR 总览](/0200_ML_Tasks_Image_OCR)
+      - [x] [CTPN](/0197_ML_Tasks_Image_OCR_CTPN)
+      - [x] [EAST](/0193_ML_Tasks_Image_OCR_EAST)
+      - [x] [DBNet](/0778_ML_Tasks_Image_OCR_DBNet)
+      - [x] [TextField](/0194_ML_Tasks_Image_OCR_TextField)
+      - [x] [CA-FCN](/0186_ML_Tasks_Image_OCR_CAFCN)
+      - [x] [FOTS](/0195_ML_Tasks_Image_OCR_FOTS)
+  - OCR 识别
+      - [x] [CRNN](/0196_ML_Tasks_Image_OCR_CRNN)
+      - [x] [CTC](/0189_ML_Tasks_Image_OCR_CTC)
+      - [x] [Sliding Windows CNN CTC](/0188_ML_Tasks_Image_OCR_SW)
+      - [x] [OCR Attention](/0793_ML_Tasks_Image_OCR_Attention)
+      - [x] [SCAN](/0191_ML_Tasks_Image_OCR_SCAN)
+      - [x] [TextScanner](/0192_ML_Tasks_Image_OCR_TextScanner)
+      - [x] [SVTR](/0779_ML_Tasks_Image_OCR_SVTR)
+      - [x] [TrOCR](/0780_ML_Tasks_Image_OCR_TrOCR)
+      - [x] [Donut](/0781_ML_Tasks_Image_OCR_Donut)
+      - [x] [DeepSeek-OCR](/0790_ML_Tasks_Image_OCR_DeepSeekOCR)
+      - [x] [Lexicon](/0198_ML_Tasks_Image_OCR_Lexicon)
+  - OCR 工具与工程
+      - [x] [OCR 数据增强](/0203_ML_Tasks_Image_OCR_Augmentation)
+      - [x]
+        [TextRecognitionDataGenerator](/0187_ML_Tasks_Image_OCR_Tools_TextRecognitionDataGenerator)
+      - [x] [OCR Metrics](/0190_ML_Tasks_Image_OCR_Metrics)
+      - [x] [PaddleOCR](/0791_ML_Tasks_Image_OCR_PaddleOCR)
+      - [x] [Tesseract](/0792_ML_Tasks_Image_OCR_Tesseract)
+      - [x] [Calamari](/0201_ML_Tasks_Image_OCR_Calamari)
+      - [x] [Calamari Voting](/0202_ML_Tasks_Image_OCR_Calamari_Voting)
+      - [ ] 版面分析与表格识别
+
+## 10 视觉异常检测
+
+  - 总览
+      - [x] [Image Anomaly Detection](/0277_ML_Tasks_Image_Anomaly)
+      - [x] [MVTec](/0323_ML_Tasks_Image_Anomaly_MVTec)
+      - [x] [算法落地实践](/0521_ML_Tasks_Image_Anomaly_Pipeline)
+      - [x] [anomalib](/0321_Tools_anomalib)
+      - [x] [异常检测指标](/0711_ML_Metrics_Anomaly)
+      - [ ] VisA 数据集
+  - 特征嵌入 / 记忆库
+      - [x] [PaDiM](/0322_paper_PaDiM)
+      - [x] [PatchCore](/0535_paper_PatchCore)
+      - [x] [MHPatchCore](/0759_paper_MHPatchCore)
+      - [x] [PatchCore 持续学习](/0537_ML_IL_PatchCore)
+      - [x] [DFKDE](/0741_paper_DFKDE)
+      - [x] [DFM](/0740_paper_DFM)
+      - [x] [CFA](/0750_paper_CFA)
+      - [x] [RAD](/0757_paper_RAD)
+  - 师生 / 蒸馏
+      - [x] [STFPM](/0324_paper_STFPM)
+      - [x] [Reverse Distillation](/0749_paper_ReverseDistillation)
+      - [x] [EfficientAD](/0748_paper_EfficientAD)
+      - [x] [L2BT](/0752_paper_L2BT)
+      - [x] [UniNet](/0751_paper_UniNet)
+  - 归一化流
+      - [x] [CFlow](/0735_paper_CFlow)
+      - [x] [FastFlow](/0736_paper_FastFlow)
+      - [x] [CSFlow](/0737_paper_CSFlow)
+      - [x] [UFlow](/0738_paper_UFlow)
+      - [x] [PatchFlow](/0739_paper_PatchFlow)
+  - 重构 / 合成
+      - [x] [GANomaly](/0743_paper_GANomaly)
+      - [x] [DRAEM](/0744_paper_DRAEM)
+      - [x] [DSR](/0745_paper_DSR)
+      - [x] [FRE](/0742_paper_FRE)
+      - [x] [GLASS](/0746_paper_GLASS)
+      - [x] [SuperSimpleNet](/0747_paper_SuperSimpleNet)
+      - [x] [Dinomaly](/0753_paper_Dinomaly)
+      - [x] [INPFormer](/0754_paper_INPFormer)
+  - 基础模型 / 零样本少样本
+      - [x] [WinCLIP](/0468_paper_WinCLIP)
+      - [x] [AnomalyCLIP](/0466_paper_AnomalyCLIP)
+      - [x] [SAA+](/0469_paper_SAAplus)
+      - [x] [MuSC](/0467_paper_MuSC)
+      - [x] [FiLo](/0472_paper_FiLo)
+      - [x] [AnomalyDINO](/0756_paper_AnomalyDINO)
+      - [x] [GeneralAD](/0755_paper_GeneralAD)
+      - [x] [SuperADD](/0758_paper_SuperADD)
+      - [x] [FoundAD](/0760_paper_FoundAD)
+      - [x] [AnomalyVFM](/0761_paper_AnomalyVFM)
+      - [x] [VLMAD](/0763_paper_VLMAD)
+  - 3D / 视频异常检测
+      - [x] [CFM 跨模态特征映射](/0762_paper_CFM)
+      - [x] [AIVAD](/0764_paper_AIVAD)
+      - [x] [FUVAS](/0765_paper_FUVAS)
+      - [ ] MVTec 3D-AD
+  - 异常样本生成
+      - [x] [异常缺陷生成](/0517_ML_Tasks_Image_Anomaly_Synthesis)
+      - [x] [缺陷图片生成](/0403_x_DefectGen)
+      - [x] [Anomalies Synthesis
+        Survey](/0511_paper_AnomaliesSynthesisSurvey)
+      - [x] [AnomalyDiffusion](/0513_paper_AnomalyDiffusion)
+      - [x] [AnomalyAny](/0519_paper_AnomalyAny)
+      - [x] [AnomalyAny 译文](/0520_paper_AnomalyAny_cn)
+      - [x] [DualAnoDiff](/0522_paper_DualAnoDiff)
+      - [x] [DualAnoDiff 译文](/0523_paper_DualAnoDiff_cn)
+      - [x] [BLDM](/0514_x_DM_BLDM)
+      - [x] [AdaBLDM](/0510_paper_AdaBLDM)
+      - [x] [AdaBLDM 译文](/0515_paper_AdaBLDM_cn)
+      - [x] [AdaBLDM 环境设置](/0524_paper_AdaBLDM_envs)
+      - [x] [AdaBLDM 推理代码分析](/0516_paper_AdaBLDM_InferenceCode)
+
+## 11 Media 多媒体
+
+  - 总览
+      - [x] [Media 总览](/0417_Media)
+      - [x] [Image 图像](/0325_Media_Image)
+      - [x] [2D 图像](/0035_Media_Image_2DImage)
+      - [x] [3D 图像](/0039_Media_Image_3DImage)
+  - 图像基础
+      - [x] [Image Format](/0782_Media_Image_Format)
+      - [x] [Bayer](/0784_Media_Image_Bayer)
+      - [x] [ISP](/0785_Media_Image_ISP)
+      - [x] [直方图](/0342_Media_Image_Histogram)
+      - [x] [Resize](/0347_Media_Image_Resize)
+      - [x] [Affine 仿射变换](/0786_Media_Image_Affine)
+      - [x] [透视变换](/0345_Media_Image_PT)
+      - [ ] 图像压缩 JPEG
+      - [ ] HDR
+  - 色彩
+      - [x] [Color 总览](/0126_Media_Image_Color)
+      - [x] [Gamma](/0783_Media_Image_Color_Gamma)
+      - [x] [色域](/0124_Media_Image_Color_Gamut)
+      - [x] [色彩模型](/0125_Media_Image_Color_Model)
+      - [x] [YUV](/0121_Media_Image_Color_Model_YUV)
+      - [x] [RGB 色表](/0127_Media_Image_Color_RGB)
+      - [x] [色彩空间](/0041_Media_Image_Color_Space)
+      - [x] [色彩空间转换](/0120_Media_Image_Color_Space_Transform)
+  - 相机
+      - [x] [Camera 总览](/0107_Media_Image_Camera)
+      - [x] [Sensor](/0788_Media_Image_Camera_Sensor)
+      - [x] [Exposure](/0789_Media_Image_Camera_Exposure)
+      - [x] [像素格式](/0119_Media_Image_Camera_PixelFormat)
+      - [x] [低延迟](/0037_Media_Image_Camera_LowLatency)
+      - [x] [定拍 vs 飞拍](/0038_Media_Image_Camera_定拍飞拍)
+      - [x] [GenICam](/0106_Media_Image_Camera_GenICam)
+      - [x] [Aravis](/0108_Media_Image_Camera_GenICam_Aravis)
+      - [ ] 镜头与光源选型
+  - 相机模型
+      - [x] [Calibration 标定](/0787_Media_Image_Camera_Calibration)
+      - [x] [相机内参](/0547_Media_Image_Camera_相机内参)
+      - [x] [dx dy 像素物理尺寸](/0546_Media_Image_Camera_相机内参_dxdy)
+      - [x] [相机坐标系](/0548_Media_Image_Camera_相机坐标系)
+      - [ ] 畸变模型与校正
+  - 视频
+      - [x] [Video 总览](/0036_Media_Video)
+      - [x] [Video Codec](/0770_Media_Video_Codec)
+      - [x] [Video Container](/0776_Media_Video_Container)
+      - [x] [硬件编解码](/0772_Media_Video_HWCodec)
+      - [x] [Video Streaming](/0771_Media_Video_Streaming)
+      - [ ] RTSP 与 RTP 协议
+      - [ ] WebRTC
+  - 音频
+      - [x] [Audio 总览](/0767_Media_Audio)
+      - [x] [Audio Basics](/0775_Media_Audio_Basics)
+      - [x] [Audio Codec](/0769_Media_Audio_Codec)
+      - [ ] 梅尔频谱 MFCC
+      - [ ] 语音识别 ASR Whisper
+      - [ ] 语音合成 TTS
+      - [ ] 关键词唤醒 KWS
+  - 工具
+      - [x] [多媒体工具总览](/0421_Media_Tools)
+      - [x] [FFmpeg](/0774_Media_Tools_FFmpeg)
+      - [x] [MediaInfo](/0773_Media_Tools_MediaInfo)
+      - [ ] PyAV
+  - GStreamer
+      - [x] [GStreamer](/0109_Media_Tools_GStreamer)
+      - [x] [安装](/0117_Media_Tools_GStreamer_Install)
+      - [x] [Concepts](/0144_Media_Tools_GStreamer_Concepts)
+      - [x] [Plugins](/0143_Media_Tools_GStreamer_Plugins)
+      - [x] [gst-discoverer](/0111_Media_Tools_GStreamer_gstdiscoverer)
+      - [x] [gst-inspect](/0112_Media_Tools_GStreamer_gstinspect)
+      - [x] [gst-launch](/0110_Media_Tools_GStreamer_gstlaunch)
+      - [ ] DL Streamer
+      - [ ] DeepStream
+
+## 12 3D 视觉
+
+  - 总览
+      - [x] [3D 总览](/0076_3D)
+      - [x] [3D 图像](/0039_Media_Image_3DImage)
+      - [x]
+        [刚体变换与齐次坐标](https://junxnone.github.io/math/#/0136_线性代数_线性变换_刚体变换与齐次坐标)
+      - [x] [旋转矩阵](/0234_3D_Cloud_RM)
+      - [ ] 四元数与欧拉角
+  - 3D 相机
+      - [x] [3D Camera](/0040_3D_Camera)
+      - [x] [双目](/0307_3D_Camera_双目)
+      - [x] [结构光](/0308_3D_Camera_结构光)
+      - [x] [相移法重建](/0309_3D_Camera_结构光_相移法重建)
+      - [x] [激光测量](/0354_3D_Camera_激光测量)
+      - [ ] ToF
+      - [ ] 立体匹配 SGM
+  - 点云处理
+      - [x] [点云总览](/0423_3D_Cloud)
+      - [x] [降采样](/0285_3D_Cloud_Sampling)
+      - [x] [离群点移除](/0287_3D_Cloud_SOR)
+      - [x] [点云拼接](/0286_3D_Cloud_Merge)
+      - [ ] 法向量估计
+      - [ ] 点云分割与聚类
+  - 点云特征
+      - [x] [特征描述子总览](/0424_3D_Cloud_Features)
+      - [x] [曲率](/0304_3D_Cloud_Features_Curvature)
+      - [x] [PFH](/0298_3D_Cloud_Features_PFH)
+      - [x] [FPFH](/0299_3D_Cloud_Features_FPFH)
+      - [x] [VFH](/0582_3D_Cloud_Features_VFH)
+      - [x] [CVFH](/0583_3D_Cloud_Features_CVFH)
+      - [x] [3DSC](/0587_3D_Cloud_Features_3DSC)
+      - [x] [RIFT](/0584_3D_Cloud_Features_RIFT)
+      - [x] [RSD](/0585_3D_Cloud_Features_RSD)
+      - [x] [NARF](/0586_3D_Cloud_Features_NARF)
+      - [x] [ISS KeyPoint](/0302_3D_Cloud_Features_ISS)
+      - [x] [Harris 3D](/0588_3D_Cloud_Features_Harris)
+      - [ ] SHOT
+  - 粗配准
+      - [x] [3D 算法总览](/0422_3D_Algos)
+      - [x] [配准总览](/0235_3D_Algos_Registration)
+      - [x] [RANSAC](/0595_3D_Algos_Registration_RANSAC)
+      - [x] [SAC-IA](/0300_3D_Algos_Registration_SACIA)
+      - [x] [PPF](/0085_3D_Algos_Registration_PPF)
+      - [x] [4PCS](/0589_3D_Algos_Registration_4PCS)
+      - [x] [Super4PCS](/0590_3D_Algos_Registration_Super4PCS)
+      - [x] [FGR](/0591_3D_Algos_Registration_FGR)
+      - [ ] TEASER++
+  - 精配准
+      - [x] [ICP](/0086_3D_Algos_Registration_ICP)
+      - [x] [GICP](/0296_3D_Algos_Registration_ICP_GICP)
+      - [x] [MBICP](/0592_3D_Algos_Registration_ICP_MBICP)
+      - [x] [NICP](/0594_3D_Algos_Registration_ICP_NICP)
+      - [x] [PLICP](/0593_3D_Algos_Registration_ICP_PLICP)
+      - [x] [NDT](/0295_3D_Algos_Registration_NDT)
+      - [x] [配准评价指标](/0236_3D_Algos_Registration_Metrics)
+  - 重建
+      - [x] [3D 重建](/0305_3D_Algos_Reconstruction)
+      - [x] [KinectFusion](/0306_3D_Algos_Reconstruction_KinectFusion)
+      - [x] [贪婪投影三角化](/0399_3D_Algos_triangulation)
+      - [ ] 泊松重建
+      - [ ] SfM 与 COLMAP
+      - [ ] SLAM
+      - [ ] NeRF
+      - [ ] 3D Gaussian Splatting
+  - PCL
+      - [x] [3D Tools 总览](/0419_3D_Tools)
+      - [x] [PCL](/0077_3D_Tools_PCL)
+      - [x] [安装 PCL](/0337_3D_Tools_PCL_Install)
+      - [x] [Linux 编译](/0079_3D_Tools_PCL_Install_Linux)
+      - [x] [Windows 编译](/0078_3D_Tools_PCL_Install_Windows)
+      - [x] [读写](/0080_3D_Tools_PCL_IO)
+      - [x] [PCD 格式](/0400_3D_Tools_PCL_IO_PCD)
+      - [x] [PLY 格式](/0401_3D_Tools_PCL_IO_PLY)
+      - [x] [Range Image](/0084_3D_Tools_PCL_RangeImage)
+      - [x] [Downsampling](/0082_3D_Tools_PCL_Downsampling)
+      - [x] [PCL Tools](/0081_3D_Tools_PCL_Tools)
+      - [x] [AABB OBB](/0315_3D_Tools_PCL_Bbox)
+      - [x] [PCL PPF](/0083_3D_Tools_PCL_PPF)
+      - [x] [PCL SAC](/0314_3D_Tools_PCL_SAC)
+      - [ ] Open3D
+  - 3D 深度学习
+      - [x] [3D 深度学习综述](/0233_3D_DL)
+      - [x] [PointNet++](/0541_paper_PointNet)
+      - [x] [FoundationStereo](/0542_paper_FoundationStereo)
+      - [x] [Fast-FoundationStereo](/0543_paper_FoundationStereo_FFDS)
+      - [ ] 3D 目标检测 PointPillars
+      - [ ] 点云分割网络
+  - 6D 位姿与应用
+      - [x] [BOP](/0544_Datasets_BOP)
+      - [x] [FoundationPose](/0549_paper_FoundationPose)
+      - [x] [SAM-6D](/0545_paper_sam6d)
+      - [x] [3D Pin Picking](/0550_应用_3DPinPicking)
+      - [x] [应用总览](/0428_应用)
+      - [ ] 手眼标定
+
+## 13 时间序列
+
+  - 总览
+      - [x] [时间序列模型](/0603_ML_Tasks_TimeSeries)
+      - [x] [发展时间线](/0611_ML_Tasks_TimeSeries_Timeline)
+      - [x] [评估指标](/0610_ML_Tasks_TimeSeries_Metrics)
+      - [x] [时间序列数据集](/0623_Datasets_TS)
+      - [ ] 平稳性与差分
+      - [ ] 季节性分解 STL
+  - 统计与机器学习模型
+      - [x] [经典统计模型](/0604_ML_Tasks_TimeSeries_Classical)
+      - [x] [ARIMA](/0624_ML_Tasks_TimeSeries_Classical_ARIMA)
+      - [x] [机器学习模型](/0605_ML_Tasks_TimeSeries_ML)
+      - [x] [GBDT](/0658_ML_Tasks_TimeSeries_ML_GBDT)
+      - [x] [ROCKET](/0627_ML_Tasks_TimeSeries_ML_ROCKET)
+      - [ ] 指数平滑 ETS
+      - [ ] Prophet
+  - 深度模型
+      - 总览
+          - [x] [深度时间序列模型](/0606_ML_Tasks_TimeSeries_Deep)
+      - RNN / CNN
+          - [x] [DeepAR](/0625_ML_Tasks_TimeSeries_Deep_DeepAR)
+          - [x] [SegRNN](/0666_ML_Tasks_TimeSeries_Deep_SegRNN)
+          - [x] [TCN](/0626_ML_Tasks_TimeSeries_Deep_TCN)
+          - [x] [SCINet](/0674_ML_Tasks_TimeSeries_Deep_SCINet)
+          - [x] [MICN](/0683_ML_Tasks_TimeSeries_Deep_MICN)
+          - [x] [TimesNet](/0631_ML_Tasks_TimeSeries_Deep_TimesNet)
+          - [x] [TimesNet 论文](/0622_paper_TimesNet)
+      - MLP / 线性
+          - [x] [N-BEATS](/0628_ML_Tasks_TimeSeries_Deep_NBEATS)
+          - [x] [N-HiTS](/0629_ML_Tasks_TimeSeries_Deep_NHiTS)
+          - [x] [DLinear](/0630_ML_Tasks_TimeSeries_Deep_DLinear)
+          - [x] [LightTS](/0667_ML_Tasks_TimeSeries_Deep_LightTS)
+          - [x] [TiDE](/0671_ML_Tasks_TimeSeries_Deep_TiDE)
+          - [x] [TSMixer](/0632_ML_Tasks_TimeSeries_Deep_TSMixer)
+          - [x] [TimeMixer](/0633_ML_Tasks_TimeSeries_Deep_TimeMixer)
+          - [x] [WPMixer](/0677_ML_Tasks_TimeSeries_Deep_WPMixer)
+          - [x] [FreTS](/0673_ML_Tasks_TimeSeries_Deep_FreTS)
+          - [x] [FiLM](/0676_ML_Tasks_TimeSeries_Deep_FiLM)
+          - [x] [Koopa](/0672_ML_Tasks_TimeSeries_Deep_Koopa)
+          - [x] [SOFTS](/0641_ML_Tasks_TimeSeries_Deep_SOFTS)
+      - Transformer
+          - [x] [TFT](/0634_ML_Tasks_TimeSeries_Deep_TFT)
+          - [x] [Reformer](/0670_ML_Tasks_TimeSeries_Deep_Reformer)
+          - [x] [Informer](/0635_ML_Tasks_TimeSeries_Deep_Informer)
+          - [x] [Autoformer](/0636_ML_Tasks_TimeSeries_Deep_Autoformer)
+          - [x] [Pyraformer](/0684_ML_Tasks_TimeSeries_Deep_Pyraformer)
+          - [x] [FEDformer](/0637_ML_Tasks_TimeSeries_Deep_FEDformer)
+          - [x] [ETSformer](/0668_ML_Tasks_TimeSeries_Deep_ETSformer)
+          - [x] [Non-stationary
+            Transformer](/0669_ML_Tasks_TimeSeries_Deep_NonstationaryTransformer)
+          - [x]
+            [Crossformer](/0685_ML_Tasks_TimeSeries_Deep_Crossformer)
+          - [x] [PatchTST](/0638_ML_Tasks_TimeSeries_Deep_PatchTST)
+          - [x]
+            [iTransformer](/0639_ML_Tasks_TimeSeries_Deep_iTransformer)
+          - [x] [TimeXer](/0640_ML_Tasks_TimeSeries_Deep_TimeXer)
+          - [x] [PAttn](/0679_ML_Tasks_TimeSeries_Deep_PAttn)
+          - [x]
+            [MultiPatchFormer](/0686_ML_Tasks_TimeSeries_Deep_MultiPatchFormer)
+          - [x] [TimeFilter](/0678_ML_Tasks_TimeSeries_Deep_TimeFilter)
+          - [x] [MSGNet](/0675_ML_Tasks_TimeSeries_Deep_MSGNet)
+      - SSM / Mamba
+          - [x] [S4](/0642_ML_Tasks_TimeSeries_Deep_S4)
+          - [x] [Mamba](/0643_ML_Tasks_TimeSeries_Deep_Mamba)
+          - [x] [S-Mamba](/0644_ML_Tasks_TimeSeries_Deep_SMamba)
+          - [x] [Mamba
+            单层](/0687_ML_Tasks_TimeSeries_Deep_MambaSingleLayer)
+  - Foundation Model
+      - [x] [Foundation Model 总览](/0608_ML_Tasks_TimeSeries_Foundation)
+      - [x] [LLM
+        对时序预测有用吗](/0661_ML_Tasks_TimeSeries_Foundation_LLMUseful)
+      - [x] [GPT4TS](/0650_ML_Tasks_TimeSeries_Foundation_GPT4TS)
+      - [x] [Time-LLM](/0651_ML_Tasks_TimeSeries_Foundation_TimeLLM)
+      - [x] [TimeGPT-1](/0652_ML_Tasks_TimeSeries_Foundation_TimeGPT1)
+      - [x] [Lag-Llama](/0653_ML_Tasks_TimeSeries_Foundation_LagLlama)
+      - [x] [TimesFM](/0654_ML_Tasks_TimeSeries_Foundation_TimesFM)
+      - [x] [TTM](/0655_ML_Tasks_TimeSeries_Foundation_TTM)
+      - [x] [Timer](/0656_ML_Tasks_TimeSeries_Foundation_Timer)
+      - [x] [Moirai](/0657_ML_Tasks_TimeSeries_Foundation_Moirai)
+      - [x] [MOMENT](/0659_ML_Tasks_TimeSeries_Foundation_MOMENT)
+      - [x] [Chronos](/0660_ML_Tasks_TimeSeries_Foundation_Chronos)
+      - [x] [Chronos2](/0682_ML_Tasks_TimeSeries_Foundation_Chronos2)
+      - [x] [Time-MoE](/0662_ML_Tasks_TimeSeries_Foundation_TimeMoE)
+      - [x] [Sundial](/0663_ML_Tasks_TimeSeries_Foundation_Sundial)
+      - [x] [TiRex](/0681_ML_Tasks_TimeSeries_Foundation_TiRex)
+  - 生成与表示
+      - [x] [生成式时间序列模型](/0607_ML_Tasks_TimeSeries_Generative)
+      - [x] [TimeGrad](/0645_ML_Tasks_TimeSeries_Generative_TimeGrad)
+      - [x] [CSDI](/0647_ML_Tasks_TimeSeries_Generative_CSDI)
+      - [x] [TS2Vec](/0646_ML_Tasks_TimeSeries_Generative_TS2Vec)
+  - 异常检测
+      - [x] [时序异常检测](/0609_ML_Tasks_TimeSeries_Anomaly)
+      - [x] [Anomaly
+        Transformer](/0648_ML_Tasks_TimeSeries_Anomaly_AnomalyTransformer)
+      - [x] [TranAD](/0649_ML_Tasks_TimeSeries_Anomaly_TranAD)
+      - [x] [KANAD](/0680_ML_Tasks_TimeSeries_Anomaly_KANAD)
+  - 工具
+      - [ ] Time-Series-Library
+      - [ ] Darts
+      - [ ] GluonTS
+
+## 14 大语言模型
+
+  - 总览
+      - [x] [大模型总览](/0408_LM)
+      - [x] [Large Language Models](/0446_LM_LLMs)
+      - [x] [大模型分布图](/0498_LM_map)
+      - [x] [LLM Parameters](/0502_LM_LLMs_Parameters)
+      - [x] [LLM Metrics](/0503_LM_LLMs_Metrics)
+      - [x] [NLP 数据集](/0021_Datasets_NLP)
+  - NLP 基础
+      - [ ] 分词 Tokenizer BPE
+      - [ ] 词向量 Word2Vec
+      - [ ] 语言模型与困惑度
+      - [ ] 文本分类与 NER
+  - 预训练模型
+      - [x] [LLaMA](/0504_LM_LLMs_LLaMA)
+      - [x] [ChatGPT](/0373_Hot_AIGC_ChatGPT)
+      - [x] [DeepSeek](/0496_Hot_DeepSeek)
+      - [ ] BERT
+      - [ ] GPT 系列
+      - [ ] T5
+      - [ ] Qwen
+      - [ ] Scaling Law
+      - [ ] 预训练数据与流程
+  - 解码与推理
+      - [ ] 采样策略 Temperature Top-p
+      - [ ] KV Cache
+      - [ ] 投机解码 Speculative Decoding
+      - [ ] Reasoning 模型与 CoT
+  - 参数高效微调
+      - [x] [微调总览](/0410_LM_FT)
+      - [x] [Adapter](/0412_LM_FT_Adapter)
+      - [x] [AdapterFusion](/0571_LM_FT_AdapterFusion)
+      - [x] [Prefix Tuning](/0411_LM_FT_PrefixTuning)
+      - [x] [BitFit](/0478_paper_BitFit)
+      - [x] [LoRA](/0406_LM_FT_LoRA)
+      - [x] [QLoRA](/0567_LM_FT_QLoRA)
+      - [x] [AdaLoRA](/0491_LM_FT_AdaLoRA)
+      - [x] [LoHa](/0492_LM_FT_LoHa)
+      - [x] [LoKr](/0493_LM_FT_LoKr)
+      - [x] [IA3](/0494_LM_FT_IA3)
+      - [x] [OFT BOFT](/0495_LM_FT_OFT)
+      - [x] [GaLore ReLoRA](/0569_LM_FT_GaLoreReLoRA)
+      - [ ] Prompt Tuning P-Tuning
+      - [ ] PEFT 库
+  - 对齐与评估
+      - [x] [SFT RLHF DPO](/0568_LM_FT_Alignment)
+      - [x] [微调效果评估](/0574_LM_FT_Evaluation)
+      - [x] [模型合并](/0573_LM_FT_ModelMerging)
+      - [ ] GRPO
+      - [ ] 奖励模型
+      - [ ] Benchmark MMLU 等
+  - 应用开发
+      - [x] [RAG](/0461_LM_RAG)
+      - [x] [大模型工具](/0497_LM_Tools)
+      - [x] [OPEA](/0501_LM_Tools_OPEA)
+      - [x] [Needle](/0665_x_needle)
+      - [ ] Prompt Engineering
+      - [ ] Embedding 模型与向量数据库
+      - [ ] Function Calling
+      - [ ] LangChain LlamaIndex
+  - Agent
+      - [x] [Agent Harness](/0551_Hot_Harness)
+      - [x] [Context Engineering](/0552_Hot_Harness_Context)
+      - [x] [Skills](/0553_Hot_Harness_Skills)
+      - [x] [Orchestration](/0554_Hot_Harness_Orchestration)
+      - [x] [Sandbox](/0555_Hot_Harness_Sandbox)
+      - [x] [MCP](/0556_Hot_Harness_MCP)
+      - [x] [Benchmark](/0557_Hot_Harness_Benchmark)
+      - [ ] ReAct
+      - [ ] Multi-Agent
+
+## 15 多模态与生成
+
+  - 多模态总览
+      - [x] [多模态大模型](/0505_LM_LMMs)
+      - [x] [VLM](/0506_LM_VLM)
+      - [x] [Latent Space](/0455_LM_VLM_LatentSpace)
+      - [ ] LLaVA
+      - [ ] Qwen-VL
+      - [ ] BLIP
+  - CLIP 及适配
+      - [x] [CLIP](/0448_paper_CLIP)
+      - [x] [CLIP Finetune](/0487_paper_CLIP_Finetune)
+      - [x] [CoOP](/0474_paper_CoOP)
+      - [x] [VPT](/0477_paper_VPT)
+      - [x] [Tip-Adapter](/0475_paper_TipAdapter)
+      - [x] [CaFo](/0476_paper_CaFo)
+      - [x] [LFA](/0480_paper_LFA)
+      - [x] [MTA](/0479_paper_MTA)
+      - [ ] SigLIP
+      - [ ] DINOv2
+  - 视觉基础模型
+      - [x] [SAM](/0414_LM_VLM_SAM)
+      - [x] [GLIP](/0463_LM_VLM_GLIP)
+      - [x] [Grounding DINO](/0464_paper_GroundingDINO)
+      - [ ] SAM 2
+  - 扩散模型
+      - [x] [Diffusion Model](/0512_x_DM)
+      - [x] [BLDM](/0514_x_DM_BLDM)
+      - [x] [Stable Diffusion](/0402_LM_VLM_StableDiffusion)
+      - [x] [SD 原理](/0445_LM_VLM_StableDiffusion_Algos)
+      - [x] [SD WebUI](/0440_LM_VLM_StableDiffusion_WebUI)
+      - [x] [Imagen](/0413_LM_VLM_Imagen)
+      - [ ] DDPM 与 DDIM
+      - [ ] DiT
+      - [ ] ComfyUI
+  - 可控生成与编辑
+      - [x] [ControlNet](/0407_paper_ControlNet)
+      - [x] [DreamBooth](/0405_LM_FT_DreamBooth)
+      - [x] [Textual Inversion](/0570_LM_FT_TextualInversion)
+      - [x] [DragGAN](/0429_LM_VLM_DragGAN)
+      - [x] [LaMa 图像修复](/0404_LM_VLM_LaMa)
+      - [ ] IP-Adapter
+      - [ ] 视频生成
+  - AIGC
+      - [x] [AIGC](/0374_Hot_AIGC)
+      - [x] [AIGC Tools](/0456_Hot_AIGC_Tools)
+      - [x] [Cool Demo](/0409_x_Demo)
+
+## 16 强化学习与机器人
+
+  - 基础
+      - [x] [RL 总览](/0290_RL)
+      - [x]
+        [马尔可夫决策过程](https://junxnone.github.io/math/#/0143_概率论_随机过程初步_马尔可夫决策过程)
+      - [ ] Bellman 方程
+      - [ ] 动态规划
+      - [ ] 蒙特卡洛与 TD
+      - [ ] 探索与利用
+  - Value-based
+      - [ ] Q-Learning
+      - [ ] SARSA
+      - [ ] DQN
+      - [ ] Double DQN 与 Dueling DQN
+  - Policy-based
+      - [x] [Actor Critic](/0459_RL_AC)
+      - [x] [A2C](/0460_RL_A2C)
+      - [ ] REINFORCE
+      - [ ] PPO
+      - [ ] DDPG TD3
+      - [ ] SAC
+  - 进阶
+      - [ ] Model-based RL
+      - [ ] 模仿学习
+      - [ ] Offline RL
+      - [ ] 多智能体 RL
+  - 环境与工具
+      - [x] [RL Tasks](/0457_RL_Taks)
+      - [x] [RL Tools](/0454_RL_Tools)
+      - [x] [Gymnasium](/0453_Tools_Gym)
+      - [x] [Isaac Gym](/0452_Tools_IsaacGym)
+      - [ ] Stable-Baselines3
+      - [ ] MuJoCo
+  - 机器人
+      - [x] [Robot 总览](/0458_RL_Robot)
+      - [x] [Transform](/0766_RL_Robot_Transform)
+      - [x] [Rotation](/0777_RL_Robot_Rotation)
+      - [x] [Kinematics](/0768_RL_Robot_Kinematics)
+      - [x] [Dynamics](/0795_RL_Robot_Dynamics)
+      - [x] [CSpace](/0794_RL_Robot_CSpace)
+      - [x] [Control](/0796_RL_Robot_Control)
+      - [x] [Simulation](/0797_RL_Robot_Simulation)
+      - [x] [Sim2Real](/0798_RL_Robot_Sim2Real)
+      - [ ] ROS 2
+      - [ ] 运动规划
+  - 具身智能
+      - [x] [Eureka](/0470_paper_Eureka)
+      - [x] [RDT-1B](/0507_paper_RDT)
+      - [x] [RDT-1B 翻译](/0508_paper_RDT_CN)
+      - [x] [世界模型](/0566_Hot_WorldModel)
+      - [ ] VLA 模型 RT-2 OpenVLA
+      - [ ] Diffusion Policy
+
+## 17 模型压缩
+
+  - 基础
+      - [x] [模型性能优化总览](/0471_MO)
+      - [x] [Model Precision](/0450_x_Model_Precision)
+      - [x] [效率指标](/0721_ML_Metrics_Efficiency)
+  - 量化
+      - [x] [量化总览](/0312_MO_Quantization)
+      - [x] [量化基础原理](/0699_MO_Quantization_Basics)
+      - [x] [量化数据类型](/0700_MO_Quantization_DataType)
+      - [x] [量化校准](/0701_MO_Quantization_Calibration)
+      - [x] [PTQ](/0702_MO_Quantization_PTQ)
+      - [x] [QAT](/0703_MO_Quantization_QAT)
+      - [x] [低比特量化](/0704_MO_Quantization_LowBit)
+      - [x] [混合精度量化](/0705_MO_Quantization_MixedPrecision)
+      - [x] [量化工具对比](/0709_MO_Quantization_Tools)
+      - [x] [量化发展历史](/0688_MO_Quantization_History)
+  - LLM 量化
+      - [x] [LLM 权重量化](/0706_MO_Quantization_LLM_Weight)
+      - [x] [LLM 权重+激活量化](/0707_MO_Quantization_LLM_WA)
+      - [x] [KV Cache 量化](/0708_MO_Quantization_KVCache)
+      - [ ] GGUF 与 llama.cpp
+  - 知识蒸馏
+      - [x] [知识蒸馏总览](/0207_MO_KD)
+      - [x] [Distilling the Knowledge](/0208_MO_KD_s)
+      - [x] [蒸馏发展历史](/0336_MO_KD_History)
+      - [x] [蒸馏理论与实践](/0698_MO_KD_Theory)
+      - [x] [响应蒸馏](/0689_MO_KD_Response)
+      - [x] [特征蒸馏](/0690_MO_KD_Feature)
+      - [x] [关系蒸馏](/0691_MO_KD_Relation)
+      - [x] [在线蒸馏](/0692_MO_KD_Online)
+      - [x] [自蒸馏](/0693_MO_KD_Self)
+      - [x] [无数据蒸馏](/0694_MO_KD_DataFree)
+      - [x] [检测/分割/ViT 蒸馏](/0695_MO_KD_CV)
+      - [x] [LLM 白盒蒸馏](/0696_MO_KD_LLM_WhiteBox)
+      - [x] [LLM 黑盒蒸馏](/0697_MO_KD_LLM_BlackBox)
+  - 剪枝与其他
+      - [ ] 非结构化剪枝
+      - [ ] 结构化剪枝
+      - [ ] 稀疏化 2:4
+      - [ ] 低秩分解
+      - [ ] 硬件感知 NAS
+
+## 18 部署与推理优化
+
+  - 模型导出
+      - [x] [torch.export](/0600_Tools_Pytorch_Export)
+      - [x] [TorchScript](/0490_Tools_Pytorch_TorchScript)
+      - [x] [ExecuTorch](/0601_Tools_Pytorch_ExecuTorch)
+      - [ ] ONNX 格式
+      - [ ] ONNX Runtime
+  - OpenVINO 入门
+      - [x] [OpenVINO 总览](/0185_Tools_OV)
+      - [x] [Model Optimizer](/0181_Tools_OV_MO)
+      - [x] [Inference Engine](/0180_Tools_OV_IE)
+      - [x] [静态 vs 动态 Shape](/0581_Tools_OV_InputShape)
+      - [x] [OpenVINO Tips](/0184_Tools_OV_Tips)
+      - [x] [OpenVINO Debug](/0527_Tools_OV_Debug)
+      - [x] [OpenVINO Blob](/0183_Tools_OV_CompileTool)
+      - [x] [Security](/0176_Tools_OV_Security)
+      - [x] [DevCloud](/0179_Tools_OV_DevCloud)
+      - [x] [Workbench](/0178_Tools_OV_Workbench)
+      - [ ] OpenVINO GenAI
+      - [ ] Optimum Intel
+      - [ ] OpenVINO Model Server
+  - OpenVINO 图优化
+      - [x] [算子融合](/0563_Tools_OV_MO_Fusion)
+      - [x] [BN Folding](/0564_Tools_OV_MO_BNFolding)
+      - [x] [布局重排](/0565_Tools_OV_MO_Layout)
+      - [x] [LPT 低精度转换](/0579_Tools_OV_LPT)
+      - [x] [OpenVINO 优化](/0509_Tools_OV_Optimizations)
+  - OpenVINO 量化
+      - [x] [NNCF](/0451_Tools_OV_NNCF)
+      - [x] [NNCF PTQ](/0561_Tools_OV_NNCF_PTQ)
+      - [x] [NNCF 训练时优化](/0562_Tools_OV_NNCF_TTOP)
+      - [x] [NNCF 权重压缩](/0560_Tools_OV_NNCF_WC)
+      - [x] [INT8 Model](/0182_Tools_OV_INT8Model)
+      - [x] [POT](/0177_Tools_OV_POT)
+  - OpenVINO 插件与算子
+      - [x] [OpenVINO Ops](/0528_Tools_OV_OPs)
+      - [x] [Ops Impl](/0533_Tools_OV_OPs_Impl)
+      - [x] [AUTO HETERO MULTI](/0578_Tools_OV_OPs_PluginScheduling)
+      - [x] [CPU Impl](/0534_Tools_OV_OPs_CPUImpl)
+      - [x] [Snippets](/0576_Tools_OV_OPs_CPUImpl_Snippets)
+      - [x] [oneDNN Post-ops](/0577_Tools_OV_OneDNN_PostOps)
+      - [x] [GPU Impl](/0531_Tools_OV_OPs_GPUImpl)
+      - [x] [GPU Crop](/0530_Tools_OV_OPs_GPUImpl_Crop)
+      - [x] [GPU Permute](/0532_Tools_OV_OPs_GPUImpl_Permute)
+      - [x] [GPU Reorder](/0529_Tools_OV_OPs_GPUImpl_Reorder)
+      - [x] [NPU Impl](/0575_Tools_OV_OPs_NPUImpl)
+  - 性能分析
+      - [x] [OpenVINO 性能分析工具](/0580_Tools_OV_Profiling)
+      - [x] [性能优化](https://junxnone.github.io/opt/#/0003_OPT)
+      - [x] [Intel
+        VTune](https://junxnone.github.io/opt/#/0006_Tools_Vtune)
+      - [ ] benchmark\_app
+      - [ ] Roofline 分析
+  - OpenCV 加速
+      - [x] [CPU Optimizations](/0438_OpenCV_CPUOpt)
+      - [x] [HAL Universal Intrinsics](/0435_OpenCV_HAL)
+      - [x] [OpenCV with IPP](/0430_OpenCV_IPP)
+      - [x] [OpenCV with OpenCL](/0432_OpenCV_OpenCL)
+      - [x] [TAPI](/0436_OpenCV_TAPI)
+      - [x] [parallel\_for\_](/0437_OpenCV_ParallelFor)
+      - [x] [G-API](/0439_OpenCV_GAPI)
+      - [x] [Performance Test](/0431_OpenCV_PerfTest)
+  - 其他推理框架
+      - [ ] TensorRT
+      - [ ] vLLM
+      - [ ] llama.cpp
+      - [ ] TFLite 与端侧部署
+  - 工程化
+      - [x] [多 LoRA 生产部署](/0572_LM_FT_MultiLoRAServing)
+      - [ ] 推理服务化 Triton
+      - [ ] Continuous Batching
+      - [ ] Docker 部署
+      - [ ] 模型监控
+
+## 19 AutoML 与数据高效学习
+
+  - AutoML
+      - [x] [AutoML 总览](/0012_ML_AutoML)
+      - [x] [Feature Engineering](/0206_ML_AutoML_FE)
+  - 超参优化
+      - [x] [HPO](/0013_ML_AutoML_HPO)
+      - [x] [GridSearch](/0205_ML_AutoML_HPO_GridSearch)
+      - [x] [Random Search](/0204_ML_AutoML_HPO_RandomSearch)
+      - [x] [Bayesian Optimization](/0022_ML_AutoML_HPO_BO)
+      - [x] [BO History](/0398_ML_AutoML_HPO_BO_History)
+      - [x] [Acquisition Function](/0222_ML_AutoML_HPO_BO_AF)
+      - [x] [SMBO](/0218_ML_AutoML_HPO_BO_SMBO)
+      - [x] [TPE](/0221_ML_AutoML_HPO_BO_TPE)
+      - [x] [SMAC](/0220_ML_AutoML_HPO_BO_SMAC)
+      - [x] [BOHB](/0219_ML_AutoML_HPO_BO_BOHB)
+      - [ ] Hyperband
+  - NAS
+      - [x] [NAS](/0014_ML_AutoML_NAS)
+      - [x] [Search Space](/0392_ML_AutoML_NAS_SearchSpace)
+      - [x] [NASwRL](/0390_ML_AutoML_NAS_NASwRL)
+      - [x] [NASNet](/0395_ML_AutoML_NAS_NASNet)
+      - [x] [ENAS](/0391_ML_AutoML_NAS_ENAS)
+      - [x] [PNAS](/0388_ML_AutoML_NAS_PNAS)
+      - [x] [DARTS](/0389_ML_AutoML_NAS_DARTS)
+      - [x] [One-Shot](/0393_ML_AutoML_NAS_OneShot)
+      - [x] [ProxylessNAS](/0387_ML_AutoML_NAS_ProxylessNAS)
+      - [x] [NAS Metrics](/0394_ML_AutoML_NAS_Metrics)
+  - AutoML 工具
+      - [x] [AutoML Tools](/0427_ML_AutoML_Tools)
+      - [x] [NNI](/0016_ML_AutoML_Tools_NNI)
+      - [x] [Optuna](/0486_x_Optuna)
+      - [x] [SigOpt](/0015_ML_AutoML_Tools_SIGOPT)
+      - [x] [SigOpt Options](/0142_ML_AutoML_Tools_SIGOPT_Options)
+      - [x] [SigOpt UseCase](/0141_ML_AutoML_Tools_SIGOPT_UseCase)
+      - [ ] Ray Tune
+  - 主动学习
+      - [x] [Active Learning](/0118_ML_AL)
+      - [x] [查询策略](/0276_ML_AL_QS)
+      - [x] [Pool-Based Sampling](/0274_ML_AL_QS_PoolBasedSampling)
+      - [x] [Stream-based
+        Sampling](/0273_ML_AL_QS_StreamBasedSelectiveSampling)
+      - [x] [Uncertainty Sampling](/0275_ML_AL_QS_UncertaintySampling)
+      - [x] [QBC](/0272_ML_AL_QS_QBC)
+      - [x] [AL Tools](/0175_ML_AL_Tools)
+      - [x] [AIDE](/0270_ML_AL_Tools_AIDE)
+  - 半监督与持续学习
+      - [x] [半监督学习](/0271_ML_SSL)
+      - [x] [增量学习/持续学习](/0536_ML_IL)
+      - [ ] 伪标签
+      - [ ] 少样本学习
+      - [ ] 域适应
+
+## 20 论文与前沿
+
+  - 论文阅读
+      - [x] [论文阅读相关](/0072_Tools_ReadPapers)
+      - [x] [Papers 总览](/0386_paper)
+      - [ ] arXiv 与 Papers with Code
+      - [ ] 论文复现方法
+  - 前沿热点
+      - [x] [AI 热点](/0375_Hot)
+      - [x] [模型可解释性](/0558_Hot_Interpretability)
+      - [x] [世界模型](/0566_Hot_WorldModel)
+      - [x] [KnowledgeGraph](/0329_KnowledgeGraph)
+      - [ ] AI 安全与对齐
+  - 杂项
+      - [x] [x 总览](/0418_x)
+      - [x] [Question](/0447_x_Q)
+      - [x] [有趣的工具](/0462_有趣的工具)
