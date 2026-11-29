@@ -3,7 +3,7 @@
 | Title     | RL Robot                                              |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2023-11-21T07:46:49Z`                                |
-| Updated @ | `2026-11-25T16:34:11Z`                                |
+| Updated @ | `2026-11-29T12:30:32Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/458) |
 
@@ -151,25 +151,18 @@ $$ T=\\begin{bmatrix}R & p\\ 0 & 1\\end{bmatrix} $$
 
 ## 延伸主题
 
+  - [RL Robot Rotation](0777_RL_Robot_Rotation.md)：四种旋转表示、转换公式、万向锁、Slerp
+  - [RL Robot Transform](0766_RL_Robot_Transform.md)：坐标系、$SE(3)$、李群与李代数
+  - [RL Robot Kinematics](0768_RL_Robot_Kinematics.md)：正/逆运动学、DH、雅可比、奇异性
+  - [RL Robot CSpace](0794_RL_Robot_CSpace.md)：C-obstacle、PRM / RRT
+    采样规划、势场法
   - [RL Robot
-    Rotation](https://github.com/junxnone/aiwiki/issues/777)：四种旋转表示、转换公式、万向锁、Slerp
-  - [RL Robot
-    Transform](https://github.com/junxnone/aiwiki/issues/766)：坐标系、$SE(3)$、李群与李代数
-  - [RL Robot
-    Kinematics](https://github.com/junxnone/aiwiki/issues/768)：正/逆运动学、DH、雅可比、奇异性
-  - [RL Robot
-    CSpace](https://github.com/junxnone/aiwiki/issues/794)：C-obstacle、PRM
-    / RRT 采样规划、势场法
-  - [RL Robot
-    Dynamics](https://github.com/junxnone/aiwiki/issues/795)：动力学方程、拉格朗日与牛顿-欧拉法、RNEA
+    Dynamics](0795_RL_Robot_Dynamics.md)：动力学方程、拉格朗日与牛顿-欧拉法、RNEA
     / ABA
-  - [RL Robot
-    Control](https://github.com/junxnone/aiwiki/issues/796)：PID、计算力矩、任务空间控制、阻抗控制
-  - [RL Robot
-    Simulation](https://github.com/junxnone/aiwiki/issues/797)：URDF /
+  - [RL Robot Control](0796_RL_Robot_Control.md)：PID、计算力矩、任务空间控制、阻抗控制
+  - [RL Robot Simulation](0797_RL_Robot_Simulation.md)：URDF /
     MJCF、物理引擎、MuJoCo / PyBullet / Isaac Lab
-  - [RL Robot
-    Sim2Real](https://github.com/junxnone/aiwiki/issues/798)：现实差距、域随机化、系统辨识、师生蒸馏
+  - [RL Robot Sim2Real](0798_RL_Robot_Sim2Real.md)：现实差距、域随机化、系统辨识、师生蒸馏
 
 ## Reference
 
