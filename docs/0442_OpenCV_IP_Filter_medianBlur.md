@@ -2,7 +2,7 @@
 Title | OpenCV IP Filter medianBlur
 -- | --
 Created @ | `2023-09-20T15:22:41Z`
-Updated @| `2026-11-26T09:13:24Z`
+Updated @| `2026-11-29T12:28:19Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/442)
 
@@ -49,8 +49,8 @@ ksize | 窗口边长，奇数且大于 1；为 3 或 5 时可处理 8 位、16 �
 
 | 滤波 | 类型 | 擅长 | 边缘 |
 | --- | --- | --- | --- |
-| 均值（[blur](https://github.com/junxnone/aiwiki/issues/441)） | 线性 | 快速平滑 | 模糊 |
-| 高斯（[GaussianBlur](https://github.com/junxnone/aiwiki/issues/320)） | 线性 | 高斯噪声 | 较模糊 |
+| 均值（[blur](0441_OpenCV_IP_Filter_blur.md)） | 线性 | 快速平滑 | 模糊 |
+| 高斯（[GaussianBlur](0320_OpenCV_IP_Filter_GaussianBlur.md)） | 线性 | 高斯噪声 | 较模糊 |
 | 中值 | 非线性（排序） | 椒盐噪声 | 较好保留 |
 
 表中：对比结论：噪声是孤立的极端点时优先用中值滤波。
