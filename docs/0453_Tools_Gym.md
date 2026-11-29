@@ -2,14 +2,14 @@
 Title | Tools Gym
 -- | --
 Created @ | `2023-10-30T10:03:49Z`
-Updated @| `2026-11-26T08:07:36Z`
+Updated @| `2026-11-29T12:29:08Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/453)
 
 ---
 # Gym -> Gymnasium
 
-Gym 是 RL 环境的统一接口库：把「环境」抽象成 `reset` / `step`，让算法与环境解耦。所属背景见 [RL Tools](https://github.com/junxnone/aiwiki/issues/454)，任务类型见 [RL Tasks](https://github.com/junxnone/aiwiki/issues/457)。
+Gym 是 RL 环境的统一接口库：把「环境」抽象成 `reset` / `step`，让算法与环境解耦。所属背景见 [RL Tools](0454_RL_Tools.md)，任务类型见 [RL Tasks](0457_RL_Taks.md)。
 
 ## 演进
 
@@ -67,7 +67,7 @@ env.close()
 
 ## 向量化环境
 
-为提高采样效率，可同时运行多个环境实例（`gym.vector`），一次 `step` 返回 $N$ 个环境的批量结果，与 A2C 的并行 Worker 思想一致（见 [RL A2C](https://github.com/junxnone/aiwiki/issues/460)）。
+为提高采样效率，可同时运行多个环境实例（`gym.vector`），一次 `step` 返回 $N$ 个环境的批量结果，与 A2C 的并行 Worker 思想一致（见 [RL A2C](0460_RL_A2C.md)）。
 
 ## Reference
 - [gym - OpenAI](https://github.com/openai/gym) [[docs](https://www.gymlibrary.dev/content/vectorising/#vectorized-environments)]
