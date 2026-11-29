@@ -2,6 +2,7 @@ mode: tree
 
 - @0329  # KnowledgeGraph
 - @0380  # 资源参考
+- @0855  # AI RoadMap
 - @0416 基础 Foundations
   - 机器学习基础
     - @0003  # ML/DL 常见任务
