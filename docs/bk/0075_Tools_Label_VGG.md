@@ -3,7 +3,7 @@
 | Title     | Tools Label VGG                                      |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2019-01-18T02:14:53Z`                               |
-| Updated @ | `2026-11-26T09:54:55Z`                               |
+| Updated @ | `2026-11-29T12:03:13Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/75) |
 
@@ -48,8 +48,8 @@ Open the file via.html to start the app.
 
   - **区域**：图片中被标注的形状；**属性**：区域对应的类别或其他信息
   - 对比结论：VIA 适合小规模、需要灵活属性和多种形状的标注任务；标注框的目标检测可用
-    [LabelImg](https://github.com/junxnone/aiwiki/issues/250)，工具总览见
-    [标注工具](https://github.com/junxnone/aiwiki/issues/6)
+    [LabelImg](0250_Tools_Label_LabelImg.md)，工具总览见
+    [标注工具](0006_Tools_Label.md)
 
 ## Reference
 
