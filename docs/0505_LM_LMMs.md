@@ -2,7 +2,7 @@
 Title | LM LMMs
 -- | --
 Created @ | `2025-02-08T08:03:32Z`
-Updated @| `2026-11-26T08:28:51Z`
+Updated @| `2026-11-29T12:35:03Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/505)
 
@@ -52,7 +52,7 @@ $$
 - $N$：一个 batch 内的图文对数量；$v_i$：第 $i$ 张图像的特征；$t_i$：与它配对的文本特征
 - $\mathrm{sim}(\cdot,\cdot)$：余弦相似度；$\tau$：温度系数，控制分布的尖锐程度
 - 分子是配对样本的相似度，分母遍历 batch 里的所有文本，目标是让配对样本相似度最高
-- 实际中还有对称的「文本到图像」项；详见 [paper CLIP](https://github.com/junxnone/aiwiki/issues/448)
+- 实际中还有对称的「文本到图像」项；详见 [paper CLIP](0448_paper_CLIP.md)
 
 ### 常见训练阶段
 
@@ -60,7 +60,7 @@ $$
 | --- | --- | --- |
 | 预训练 / 对齐 | 让视觉特征对齐到语言空间 | 冻结编码器和 LLM，只训练连接模块，使用图文对 |
 | 指令微调 | 学会按指令回答视觉问题 | 解冻 LLM 或加 LoRA，用视觉问答、对话数据 |
-| 偏好对齐 | 减少幻觉、提高可靠性 | RLHF / DPO（见 [大模型对齐训练](https://github.com/junxnone/aiwiki/issues/568)） |
+| 偏好对齐 | 减少幻觉、提高可靠性 | RLHF / DPO（见 [大模型对齐训练](0568_LM_FT_Alignment.md)） |
 
 表中：
 
