@@ -3,7 +3,7 @@
 | Title     | ML Transformer History                                |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-19T05:16:38Z`                                |
-| Updated @ | `2026-11-19T06:11:51Z`                                |
+| Updated @ | `2026-11-29T12:36:35Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/664) |
 
@@ -369,7 +369,7 @@ Supervision**：图文对比学习，打通视觉与语言的多模态表示。
 
 \[[Paper](https://arxiv.org/abs/2103.00112)\]
 \[[Code](https://github.com/huawei-noah/noah-research/tree/master/TNT)\]
-\[[Note](https://github.com/junxnone/aiwiki/issues/360)\]
+\[[Note](0360_ML_Transformer_TiT.md)\]
 
 ### 2021-03 Swin Transformer
 

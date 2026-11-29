@@ -2,7 +2,7 @@
 Title | ML Transformer History
 -- | --
 Created @ | `2026-11-19T05:16:38Z`
-Updated @| `2026-11-19T06:11:51Z`
+Updated @| `2026-11-29T12:36:35Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/664)
 
@@ -297,7 +297,7 @@ DeepSeek 发布 V4（V4-Pro 1.6T 总参数 / 49B 激活，V4-Flash 284B / 13B）
 
 **Transformer in Transformer**。#Classification
 
-[[Paper](https://arxiv.org/abs/2103.00112)] [[Code](https://github.com/huawei-noah/noah-research/tree/master/TNT)] [[Note](https://github.com/junxnone/aiwiki/issues/360)]
+[[Paper](https://arxiv.org/abs/2103.00112)] [[Code](https://github.com/huawei-noah/noah-research/tree/master/TNT)] [[Note](0360_ML_Transformer_TiT.md)]
 
 ### 2021-03  Swin Transformer
 
