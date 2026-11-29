@@ -2,7 +2,7 @@
 Title | ML PostP
 -- | --
 Created @ | `2023-02-02T09:27:51Z`
-Updated @| `2026-11-26T10:15:22Z`
+Updated @| `2026-11-29T12:19:29Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/370)
 
@@ -29,5 +29,5 @@ $$
 \mathrm{IoU}(A,B)=\frac{\lvert A\cap B\rvert}{\lvert A\cup B\rvert}
 $$
 
-其中：$A,B$ 为两个检测框的区域，$\lvert\cdot\rvert$ 为面积；$\mathrm{IoU}$ 超过阈值（如 0.5）时，只保留得分高的那个框。指标计算见 [ML Metrics](https://github.com/junxnone/aiwiki/issues/138)。
+其中：$A,B$ 为两个检测框的区域，$\lvert\cdot\rvert$ 为面积；$\mathrm{IoU}$ 超过阈值（如 0.5）时，只保留得分高的那个框。指标计算见 [ML Metrics](0138_ML_Metrics.md)。
 
