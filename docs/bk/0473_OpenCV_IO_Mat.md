@@ -3,7 +3,7 @@
 | Title     | OpenCV IO Mat                                         |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2024-08-27T08:01:25Z`                                |
-| Updated @ | `2026-11-26T10:06:58Z`                                |
+| Updated @ | `2026-11-29T12:32:52Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/473) |
 
@@ -22,7 +22,7 @@ flowchart LR
 ```
 
 图中：Mat 头很小，记录如何解释数据；数据在另一块内存里，多个 Mat 头可以共享同一块数据（拷贝构造只拷贝头，见
-[Core](https://github.com/junxnone/aiwiki/issues/425)）。
+[Core](0425_OpenCV_Core.md)）。
 
 ## elemSize
 
