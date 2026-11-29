@@ -3,7 +3,7 @@
 | Title     | Datasets NLP                                         |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2021-09-08T06:25:32Z`                               |
-| Updated @ | `2026-11-26T10:13:16Z`                               |
+| Updated @ | `2026-11-29T12:01:24Z`                               |
 | Labels    | `index`                                              |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/21) |
 
@@ -25,6 +25,5 @@
   - **任务**：数据集面向的问题；**说明**：数据集的内容或用途
   - 对比结论：GLUE 一类的合集用于评估通用语言理解能力，单一数据集用于特定任务
 
-大语言模型的评估见 [LLMs
-Metrics](https://github.com/junxnone/aiwiki/issues/503)。其他类型的数据集见
-[Datasets](https://github.com/junxnone/aiwiki/issues/17)。
+大语言模型的评估见 [LLMs Metrics](0503_LM_LLMs_Metrics.md)。其他类型的数据集见
+[Datasets](0017_Datasets.md)。
