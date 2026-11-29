@@ -3,7 +3,7 @@
 | Title     | ML Arch Func                                          |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2023-02-06T01:58:21Z`                                |
-| Updated @ | `2026-11-26T08:33:43Z`                                |
+| Updated @ | `2026-11-29T12:20:33Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/378) |
 
@@ -47,14 +47,14 @@ f(x\_i;\\theta)\\big),\\qquad
 
 ## 常见损失函数
 
-| 任务          | 损失                                                                       | 公式（单样本）                                                |
-| ----------- | ------------------------------------------------------------------------ | ------------------------------------------------------ |
-| 回归          | 均方误差 MSE                                                                 | $(y-\\hat{y})^2$                                       |
-| 回归          | 平均绝对误差 MAE                                                               | $\\lvert y-\\hat{y}\\rvert$                            |
-| 二分类         | 二元交叉熵                                                                    | $-\\big\[y\\log\\hat{y}+(1-y)\\log(1-\\hat{y})\\big\]$ |
-| 多分类         | 交叉熵                                                                      | $-\\sum\_{c}y\_c\\log\\hat{y}\_c$                      |
-| 难样本 / 类别不平衡 | Focal Loss（见 [FocalLoss](https://github.com/junxnone/aiwiki/issues/284)） | 在交叉熵上乘调制因子                                             |
-| 分割          | Dice Loss（见 [DiceLoss](https://github.com/junxnone/aiwiki/issues/283)）   | 基于预测与真值的重叠度                                            |
+| 任务          | 损失                                                                     | 公式（单样本）                                                |
+| ----------- | ---------------------------------------------------------------------- | ------------------------------------------------------ |
+| 回归          | 均方误差 MSE                                                               | $(y-\\hat{y})^2$                                       |
+| 回归          | 平均绝对误差 MAE                                                             | $\\lvert y-\\hat{y}\\rvert$                            |
+| 二分类         | 二元交叉熵                                                                  | $-\\big\[y\\log\\hat{y}+(1-y)\\log(1-\\hat{y})\\big\]$ |
+| 多分类         | 交叉熵                                                                    | $-\\sum\_{c}y\_c\\log\\hat{y}\_c$                      |
+| 难样本 / 类别不平衡 | Focal Loss（见 [FocalLoss](0284_ML_Arch_Func_LossFunction_FocalLoss.md)） | 在交叉熵上乘调制因子                                             |
+| 分割          | Dice Loss（见 [DiceLoss](0283_ML_Arch_Func_LossFunction_DiceLoss.md)）    | 基于预测与真值的重叠度                                            |
 
 表中：
 
@@ -62,4 +62,4 @@ f(x\_i;\\theta)\\big),\\qquad
     的真值（one-hot）与预测概率
   - 对比结论：回归常用 MSE / MAE，分类常用交叉熵，样本不平衡或分割任务用专用损失
 
-更多见 [Cost Function 代价函数](https://github.com/junxnone/aiwiki/issues/282)。
+更多见 [Cost Function 代价函数](0282_ML_Arch_Func_CostFunction.md)。
