@@ -3,7 +3,7 @@
 | Title     | 3D Tools PCL IO PCD                                   |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2023-03-30T07:15:33Z`                                |
-| Updated @ | `2026-11-26T09:16:32Z`                                |
+| Updated @ | `2026-11-29T12:22:20Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/400) |
 
@@ -84,5 +84,4 @@ pcl::io::savePCDFileBinary("b.pcd", *cloud);              // 保存为二进制�
 ```
 
   - ASCII 便于人读和调试，二进制读写更快、文件更小
-  - 与 [PLY 格式](https://github.com/junxnone/aiwiki/issues/401) 相比，PCD
-    专为点云设计，PLY 还可以描述网格
+  - 与 [PLY 格式](0401_3D_Tools_PCL_IO_PLY.md) 相比，PCD 专为点云设计，PLY 还可以描述网格
