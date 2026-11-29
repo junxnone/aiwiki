@@ -2,7 +2,7 @@
 Title | 3D Tools PCL IO PLY
 -- | --
 Created @ | `2023-03-30T07:48:14Z`
-Updated @| `2026-11-26T09:16:34Z`
+Updated @| `2026-11-29T12:22:36Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/401)
 
@@ -101,7 +101,7 @@ end_header
 | 扩展性 | 可自定义元素和属性 | 通过 FIELDS 自定义字段 |
 | 有序点云 | 不直接支持 | 支持（WIDTH×HEIGHT） |
 
-表中：对比结论：需要保存网格或交换给通用 3D 软件用 PLY；在 PCL 内部处理点云用 [PCD](https://github.com/junxnone/aiwiki/issues/400)。
+表中：对比结论：需要保存网格或交换给通用 3D 软件用 PLY；在 PCL 内部处理点云用 [PCD](0400_3D_Tools_PCL_IO_PCD.md)。
 
 ## Reference
 - [The PLY Polygon File Format](http://gamma.cs.unc.edu/POWERPLANT/papers/ply.pdf)
