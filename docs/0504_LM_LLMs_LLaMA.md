@@ -2,7 +2,7 @@
 Title | LM LLMs LLaMA
 -- | --
 Created @ | `2025-02-08T08:02:01Z`
-Updated @| `2026-11-26T08:28:49Z`
+Updated @| `2026-11-29T12:34:46Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/504)
 
@@ -23,7 +23,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/504)
 表中：
 
 - **B**：十亿（Billion）参数；**T**：万亿（Trillion）token
-- Llama 2 同时发布对话微调版（Llama 2-Chat），采用 SFT + RLHF（见 [大模型对齐训练](https://github.com/junxnone/aiwiki/issues/568)）
+- Llama 2 同时发布对话微调版（Llama 2-Chat），采用 SFT + RLHF（见 [大模型对齐训练](0568_LM_FT_Alignment.md)）
 - 对比结论：LLaMA 的思路是「在给定推理预算下，多训练数据比加大模型更划算」
 
 ## 结构相对标准 Transformer 的改动
@@ -87,7 +87,7 @@ $$
 - [Alpaca] - 斯坦福 指令跟随微调模型
 - [Vicuna] - 对用户分享的对话进行了精细调优的聊天助手
 - [Koala] - 对用户分享的对话和开源数据集进行了精细调优的聊天机器人
-- [Baize] - 用 ChatGPT 自我对话生成的数据，结合 LoRA 微调（见 [LoRA](https://github.com/junxnone/aiwiki/issues/406)）
+- [Baize] - 用 ChatGPT 自我对话生成的数据，结合 LoRA 微调（见 [LoRA](0406_LM_FT_LoRA.md)）
 - [Luotuo] - 骆驼，面向中文的 LLaMA 指令微调模型
 
 ## Reference
