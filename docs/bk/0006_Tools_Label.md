@@ -3,7 +3,7 @@
 | Title     | Tools Label                                         |
 | --------- | --------------------------------------------------- |
 | Created @ | `2021-08-31T08:56:52Z`                              |
-| Updated @ | `2026-11-26T10:09:34Z`                              |
+| Updated @ | `2026-11-29T12:00:01Z`                              |
 | Labels    | \`\`                                                |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/6) |
 
@@ -34,14 +34,14 @@
 
 ## 常用工具对比
 
-| 工具                                                        | 标注类型       | 特点                                                          |
-| --------------------------------------------------------- | ---------- | ----------------------------------------------------------- |
-| [LabelImg](https://github.com/junxnone/aiwiki/issues/250) | 矩形框        | 轻量桌面应用，输出 Pascal VOC / YOLO 格式                              |
-| Labelme                                                   | 多边形、矩形、点等  | 适合分割，输出 JSON                                                |
-| [VIA](https://github.com/junxnone/aiwiki/issues/75)       | 多种形状       | 单个 HTML 离线运行，输出 CSV / JSON                                  |
-| CVAT                                                      | 框、多边形、视频跟踪 | Web 平台，多人协作                                                 |
-| VoTT                                                      | 框、多边形      | Microsoft 开源，支持视频                                           |
-| 带主动学习的工具                                                  | 视工具而定      | 见 [AL Tools](https://github.com/junxnone/aiwiki/issues/175) |
+| 工具                                       | 标注类型       | 特点                                |
+| ---------------------------------------- | ---------- | --------------------------------- |
+| [LabelImg](0250_Tools_Label_LabelImg.md) | 矩形框        | 轻量桌面应用，输出 Pascal VOC / YOLO 格式    |
+| Labelme                                  | 多边形、矩形、点等  | 适合分割，输出 JSON                      |
+| [VIA](0075_Tools_Label_VGG.md)           | 多种形状       | 单个 HTML 离线运行，输出 CSV / JSON        |
+| CVAT                                     | 框、多边形、视频跟踪 | Web 平台，多人协作                       |
+| VoTT                                     | 框、多边形      | Microsoft 开源，支持视频                 |
+| 带主动学习的工具                                 | 视工具而定      | 见 [AL Tools](0175_ML_AL_Tools.md) |
 
 表中：
 
@@ -57,7 +57,7 @@
 | COCO       | 整个数据集一个 JSON | $(x,y,w,h)$，左上角加宽高，像素坐标                      |
 
 表中：$c$ 为类别编号；$(x\_c,y\_c)$ 为框中心；$w,h$ 为框宽高。不同格式之间需要换算，如 VOC 转 YOLO 的公式见
-[LabelImg](https://github.com/junxnone/aiwiki/issues/250)。
+[LabelImg](0250_Tools_Label_LabelImg.md)。
 
 ## NLP标注工具
 
