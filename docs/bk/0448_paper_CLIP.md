@@ -3,7 +3,7 @@
 | Title     | paper CLIP                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2023-10-17T06:40:49Z`                                |
-| Updated @ | `2026-11-26T08:43:47Z`                                |
+| Updated @ | `2026-11-29T12:28:52Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/448) |
 
@@ -95,7 +95,7 @@ $$
     bird"）经文本编码器得到的嵌入
   - $K$：类别总数；$\\tau$：温度系数
   - 相当于用文本嵌入当分类器权重，所以可以不训练就换类别；文字描述（prompt）怎么写会影响效果，进一步优化见 [CLIP
-    Finetune](https://github.com/junxnone/aiwiki/issues/487)
+    Finetune](0487_paper_CLIP_Finetune.md)
 
 ## Reference
 
