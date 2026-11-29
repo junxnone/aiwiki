@@ -3,7 +3,7 @@
 | Title     | Media Image Color Space                              |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2020-11-11T06:09:50Z`                               |
-| Updated @ | `2026-11-26T10:18:25Z`                               |
+| Updated @ | `2026-11-29T12:02:08Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/41) |
 
@@ -20,7 +20,7 @@
       - CIEUVW
       - CIELUV
       - CIELAB
-  - [颜色空间变换](https://github.com/junxnone/aiwiki/issues/120)
+  - [颜色空间变换](0120_Media_Image_Color_Space_Transform.md)
   - [RGB 色表](/RGB_色表)
 
 ## 常见颜色空间
@@ -38,10 +38,9 @@
   - **设备相关**：同一组数值在不同设备上显示可能不同；**感知均匀**：数值差越大，人眼感觉差异越大
   - 对比结论：显示和存储用 sRGB；需要计算颜色差异用 Lab；跨设备转换时用 XYZ 作中间空间
 
-色彩空间与色彩模型、色域的关系见
-[Color](https://github.com/junxnone/aiwiki/issues/126)、[Color
-Model](https://github.com/junxnone/aiwiki/issues/125)、[Gamut
-色域](https://github.com/junxnone/aiwiki/issues/124)。
+色彩空间与色彩模型、色域的关系见 [Color](0126_Media_Image_Color.md)、[Color
+Model](0125_Media_Image_Color_Model.md)、[Gamut
+色域](0124_Media_Image_Color_Gamut.md)。
 
 ## Reference
 
