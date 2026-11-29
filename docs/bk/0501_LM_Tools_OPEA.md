@@ -3,7 +3,7 @@
 | Title     | LM Tools OPEA                                         |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2025-02-08T07:52:04Z`                                |
-| Updated @ | `2026-11-26T10:23:54Z`                                |
+| Updated @ | `2026-11-29T12:34:30Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/501) |
 
@@ -54,7 +54,7 @@ Embedding、向量库检索、重排后交给 LLM 生成回答。下面的三张
 | GenAIEval  | 评估性能、准确性、安全性                              |
 
 表中：对比结论：GenAIComps 是积木，GenAIExamples 把积木拼成完整应用，GenAIInfra 负责部署，GenAIEval
-负责评估。RAG 的原理见 [RAG](https://github.com/junxnone/aiwiki/issues/461)。
+负责评估。RAG 的原理见 [RAG](0461_LM_RAG.md)。
 
 ![Image](media/b8ee4302e7d926ff498f17682d32d01b7aabf9da.png)
 
