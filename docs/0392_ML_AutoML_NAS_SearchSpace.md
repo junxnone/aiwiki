@@ -2,7 +2,7 @@
 Title | ML AutoML NAS SearchSpace
 -- | --
 Created @ | `2020-07-17T06:25:15Z`
-Updated @| `2026-11-26T09:28:24Z`
+Updated @| `2026-11-29T12:21:22Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/392)
 
@@ -66,5 +66,5 @@ chain-structured neural networks | multi-branch networks
 - 左为链式结构网络（层与层依次串联），右为多分支网络（含跳连、并行分支）
 - 对比结论：多分支结构的表达能力更强，但搜索空间更大
 
-评价搜索方法见 [NAS Metrics](https://github.com/junxnone/aiwiki/issues/394)。
+评价搜索方法见 [NAS Metrics](0394_ML_AutoML_NAS_Metrics.md)。
 
