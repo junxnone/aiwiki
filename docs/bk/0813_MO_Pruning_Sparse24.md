@@ -3,7 +3,7 @@
 | Title     | MO Pruning Sparse24                                   |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-26T14:35:29Z`                                |
-| Updated @ | `2026-11-26T14:36:01Z`                                |
+| Updated @ | `2026-11-29T12:40:42Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/813) |
 
@@ -13,8 +13,7 @@
 
 N:M 稀疏要求：**每连续 $M$ 个权重中，最多保留 $N$ 个非零**。最典型的是 2:4（每 4 个保留 2 个，稀疏度
 50%）。它介于非结构化和结构化之间：模式规则到硬件可以识别，粒度又细到精度损失较小。系列总览见
-[剪枝](https://github.com/junxnone/aiwiki/issues/808)，粒度对比见
-[基础原理](https://github.com/junxnone/aiwiki/issues/809)。
+[剪枝](0808_MO_Pruning.md)，粒度对比见 [基础原理](0809_MO_Pruning_Basics.md)。
 
 ## 2:4 稀疏模式
 
@@ -75,7 +74,7 @@ flowchart LR
 ## 与量化叠加
 
 2:4 稀疏可与 INT8 等量化同时使用，两者的收益相乘；先稀疏再量化，或稀疏微调时同时做量化感知训练（见
-[QAT](https://github.com/junxnone/aiwiki/issues/703)）。
+[QAT](0703_MO_Quantization_QAT.md)）。
 
 ## 局限
 
@@ -84,5 +83,4 @@ flowchart LR
   - 矩阵维度需满足对齐要求
 
 更高稀疏度的 N:M（如 1:4、1:8）需要新的硬件或软件内核支持。LLM 上的 2:4 剪枝见 [LLM
-剪枝](https://github.com/junxnone/aiwiki/issues/814)，框架支持见
-[工具](https://github.com/junxnone/aiwiki/issues/815)。
+剪枝](0814_MO_Pruning_LLM.md)，框架支持见 [工具](0815_MO_Pruning_Tools.md)。
