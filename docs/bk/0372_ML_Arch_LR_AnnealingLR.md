@@ -3,7 +3,7 @@
 | Title     | ML Arch LR AnnealingLR                                |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2023-02-03T03:08:43Z`                                |
-| Updated @ | `2026-11-26T08:33:50Z`                                |
+| Updated @ | `2026-11-29T12:19:45Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/372) |
 
@@ -62,11 +62,11 @@ $T\_{mult}\>1$，后续周期逐渐变长。
 
 ## 对比
 
-| 方法                                                         | 学习率曲线     | 特点                  |
-| ---------------------------------------------------------- | --------- | ------------------- |
-| CosineAnnealingLR                                          | 单周期单调下降   | 简单稳定，最常用            |
-| CosineAnnealingWarmRestarts                                | 多周期锯齿     | 能跳出局部极小，支持快照集成      |
-| [CLR 周期学习率](https://github.com/junxnone/aiwiki/issues/266) | 在上下限间周期往复 | 无需精细衰减，配合 LR Finder |
+| 方法                                  | 学习率曲线     | 特点                  |
+| ----------------------------------- | --------- | ------------------- |
+| CosineAnnealingLR                   | 单周期单调下降   | 简单稳定，最常用            |
+| CosineAnnealingWarmRestarts         | 多周期锯齿     | 能跳出局部极小，支持快照集成      |
+| [CLR 周期学习率](0266_ML_Arch_LR_CLR.md) | 在上下限间周期往复 | 无需精细衰减，配合 LR Finder |
 
 表中：
 

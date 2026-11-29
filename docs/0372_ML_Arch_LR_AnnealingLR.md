@@ -2,7 +2,7 @@
 Title | ML Arch LR AnnealingLR
 -- | --
 Created @ | `2023-02-03T03:08:43Z`
-Updated @| `2026-11-26T08:33:50Z`
+Updated @| `2026-11-29T12:19:45Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/372)
 
@@ -60,7 +60,7 @@ PyTorch 中对应 `CosineAnnealingWarmRestarts(optimizer, T_0, T_mult, eta_min)`
 | --- | --- | --- |
 | CosineAnnealingLR | 单周期单调下降 | 简单稳定，最常用 |
 | CosineAnnealingWarmRestarts | 多周期锯齿 | 能跳出局部极小，支持快照集成 |
-| [CLR 周期学习率](https://github.com/junxnone/aiwiki/issues/266) | 在上下限间周期往复 | 无需精细衰减，配合 LR Finder |
+| [CLR 周期学习率](0266_ML_Arch_LR_CLR.md) | 在上下限间周期往复 | 无需精细衰减，配合 LR Finder |
 
 表中：
 
