@@ -2,7 +2,7 @@
 Title | LM VLM LaMa
 -- | --
 Created @ | `2023-05-31T02:40:17Z`
-Updated @| `2026-11-26T08:28:43Z`
+Updated @| `2026-11-29T12:23:26Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/404)
 
@@ -80,7 +80,7 @@ $$
 
 ## 用途与局限
 
-- 用途：去除物体和水印、修补破损照片、配合分割工具（如 [SAM](https://github.com/junxnone/aiwiki/issues/414)）做「圈选后擦除」
+- 用途：去除物体和水印、修补破损照片、配合分割工具（如 [SAM](0414_LM_VLM_SAM.md)）做「圈选后擦除」
 - 局限：对极复杂的语义内容生成能力有限（不如扩散模型想象力强），但速度快、可在高分辨率图上运行
 
 ## Reference
