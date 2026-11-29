@@ -2,7 +2,7 @@
 Title | Media Tools GStreamer gstlaunch
 -- | --
 Created @ | `2018-11-27T15:45:35Z`
-Updated @| `2026-11-26T09:16:42Z`
+Updated @| `2026-11-29T12:04:54Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/110)
 
@@ -60,8 +60,8 @@ flowchart LR
 - 查看某个元素的属性和支持的格式：`gst-inspect-1.0 <元素名>`
 - 指定媒体格式（caps）：在两个元素之间写 `video/x-raw,width=640,height=480`
 - 查看日志：环境变量 `GST_DEBUG=3`（数字越大越详细）
-- 查看媒体文件信息：[gst-discoverer](https://github.com/junxnone/aiwiki/issues/111)
-- 常用元素见 [GStreamer Plugins](https://github.com/junxnone/aiwiki/issues/143)
+- 查看媒体文件信息：[gst-discoverer](0111_Media_Tools_GStreamer_gstdiscoverer.md)
+- 常用元素见 [GStreamer Plugins](0143_Media_Tools_GStreamer_Plugins.md)
 
 ## Reference
 - [gstreamer基础教程10-GStreamer tools](https://blog.csdn.net/knowledgebao/article/details/82789613)
