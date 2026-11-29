@@ -2,21 +2,21 @@
 Title | RL Robot Simulation
 -- | --
 Created @ | `2026-11-25T16:33:43Z`
-Updated @| `2026-11-25T16:34:13Z`
+Updated @| `2026-11-29T12:38:47Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/797)
 
 ---
 # Simulation
 
-机器人仿真：用物理引擎在计算机里模拟机器人与环境，是强化学习训练和算法验证的基础设施。所属总览见 [RL Robot](https://github.com/junxnone/aiwiki/issues/458)，动力学见 [RL Robot Dynamics](https://github.com/junxnone/aiwiki/issues/795)。
+机器人仿真：用物理引擎在计算机里模拟机器人与环境，是强化学习训练和算法验证的基础设施。所属总览见 [RL Robot](0458_RL_Robot.md)，动力学见 [RL Robot Dynamics](0795_RL_Robot_Dynamics.md)。
 
 ## 为什么需要仿真
 
 - 安全：真机训练易损坏，仿真中摔倒无成本
 - 速度：可比实时快几十到几千倍，并行成百上千个环境
 - 可复现：状态可任意重置、种子固定
-- 代价：仿真与现实存在差距（见 [RL Robot Sim2Real](https://github.com/junxnone/aiwiki/issues/798)）
+- 代价：仿真与现实存在差距（见 [RL Robot Sim2Real](0798_RL_Robot_Sim2Real.md)）
 
 ## 仿真流程
 
