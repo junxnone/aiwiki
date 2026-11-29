@@ -2,7 +2,7 @@
 Title | paper MTA
 -- | --
 Created @ | `2024-10-11T03:12:36Z`
-Updated @| `2026-11-26T08:43:54Z`
+Updated @| `2026-11-29T12:33:57Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/479)
 
@@ -60,5 +60,5 @@ $$
 ## Reference
 - [On the test-time zero-shot generalization of vision-language models: Do we really need prompt learning?](https://arxiv.org/abs/2405.02266)
 - [Code](https://github.com/MaxZanella/MTA)
-- 所属方法汇总见 [CLIP Finetune](https://github.com/junxnone/aiwiki/issues/487)
+- 所属方法汇总见 [CLIP Finetune](0487_paper_CLIP_Finetune.md)
 
