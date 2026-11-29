@@ -3,7 +3,7 @@
 | Title     | paper Eureka                                          |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2024-06-22T09:43:36Z`                                |
-| Updated @ | `2026-11-26T08:44:01Z`                                |
+| Updated @ | `2026-11-29T12:32:10Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/470) |
 
@@ -25,7 +25,7 @@
 ## 为什么需要它
 
 强化学习的效果高度依赖**奖励函数**（见 [RL
-Tasks](https://github.com/junxnone/aiwiki/issues/457)），但手工设计奖励既费时又需要经验。Eureka
+Tasks](0457_RL_Taks.md)），但手工设计奖励既费时又需要经验。Eureka
 让大语言模型读环境代码和任务描述，直接写出奖励函数代码，再通过进化式的迭代不断改进。
 
 ## Arch
@@ -47,9 +47,8 @@ flowchart LR
 图中：
 
   - LLM 一次采样多个奖励函数候选（避免单个候选质量不稳定）
-  - 每个候选都在仿真环境中训练一个 RL 策略（常见环境见 [Tools
-    Gym](https://github.com/junxnone/aiwiki/issues/453)、[RL Robot
-    Simulation](https://github.com/junxnone/aiwiki/issues/797)）
+  - 每个候选都在仿真环境中训练一个 RL 策略（常见环境见 [Tools Gym](0453_Tools_Gym.md)、[RL Robot
+    Simulation](0797_RL_Robot_Simulation.md)）
   - 用任务本身的成功指标评价各候选；选出最好的一个
   - **奖励反思**：把最优候选训练过程中各奖励分量的变化等统计文字化，反馈给 LLM，让它针对性地修改
   - 循环若干轮，奖励函数逐步进化
