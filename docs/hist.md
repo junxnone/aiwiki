@@ -827,6 +827,8 @@
 
 #### **Updated**
 
+- 2026-11-29 20:33&nbsp;&nbsp; [Tip-Adapter](/0475_paper_TipAdapter)&nbsp;&nbsp; :bookmark:paper :bookmark:TipAdapter
+- 2026-11-29 20:33&nbsp;&nbsp; [CoOP](/0474_paper_CoOP)&nbsp;&nbsp; :bookmark:paper :bookmark:CoOP
 - 2026-11-29 20:32&nbsp;&nbsp; [OpenCV Mat](/0473_OpenCV_IO_Mat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IO :bookmark:Mat
 - 2026-11-29 20:32&nbsp;&nbsp; [模型性能优化技术](/0471_MO)&nbsp;&nbsp; :bookmark:MO
 - 2026-11-29 20:32&nbsp;&nbsp; [Eureka](/0470_paper_Eureka)&nbsp;&nbsp; :bookmark:paper :bookmark:Eureka
@@ -1028,10 +1030,8 @@
 - 2026-11-26 16:44&nbsp;&nbsp; [AnomalyDiffusion](/0513_paper_AnomalyDiffusion)&nbsp;&nbsp; :bookmark:paper :bookmark:AnomalyDiffusion
 - 2026-11-26 16:44&nbsp;&nbsp; [DualAnoDiff](/0522_paper_DualAnoDiff)&nbsp;&nbsp; :bookmark:paper :bookmark:DualAnoDiff
 - 2026-11-26 16:44&nbsp;&nbsp; [CSPNet](/0385_paper_CSPNet)&nbsp;&nbsp; :bookmark:paper :bookmark:CSPNet
-- 2026-11-26 16:43&nbsp;&nbsp; [CoOP](/0474_paper_CoOP)&nbsp;&nbsp; :bookmark:paper :bookmark:CoOP
 - 2026-11-26 16:43&nbsp;&nbsp; [CaFo](/0476_paper_CaFo)&nbsp;&nbsp; :bookmark:paper :bookmark:CaFo
 - 2026-11-26 16:43&nbsp;&nbsp; [MTA](/0479_paper_MTA)&nbsp;&nbsp; :bookmark:paper :bookmark:MTA
-- 2026-11-26 16:43&nbsp;&nbsp; [Tip-Adapter](/0475_paper_TipAdapter)&nbsp;&nbsp; :bookmark:paper :bookmark:TipAdapter
 - 2026-11-26 16:43&nbsp;&nbsp; [CLIP Finetune](/0487_paper_CLIP_Finetune)&nbsp;&nbsp; :bookmark:paper :bookmark:CLIP :bookmark:Finetune
 - 2026-11-26 16:33&nbsp;&nbsp; [Cutout](/0257_ML_PreP_DataAug_Cutout)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:Cutout
 - 2026-11-26 16:28&nbsp;&nbsp; [多模态大模型](/0505_LM_LMMs)&nbsp;&nbsp; :bookmark:LM :bookmark:LMMs
