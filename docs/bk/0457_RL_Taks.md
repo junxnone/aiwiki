@@ -3,7 +3,7 @@
 | Title     | RL Taks                                               |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2023-11-14T07:13:45Z`                                |
-| Updated @ | `2026-11-26T08:07:29Z`                                |
+| Updated @ | `2026-11-29T12:43:14Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/457) |
 
@@ -12,9 +12,8 @@
 # RL Tasks
 
 强化学习（RL）的任务由「环境 + 状态 + 动作 + 奖励」定义。本文按任务类型列出常见的 RL 任务及示例。所属背景见 [RL
-Robot](https://github.com/junxnone/aiwiki/issues/458)，常用环境库见 [Tools
-Gym](https://github.com/junxnone/aiwiki/issues/453) 和 [RL
-Tools](https://github.com/junxnone/aiwiki/issues/454)。
+Robot](0458_RL_Robot.md)，常用环境库见 [Tools Gym](0453_Tools_Gym.md) 和 [RL
+Tools](0454_RL_Tools.md)。
 
 ## 任务的基本要素
 
@@ -74,6 +73,5 @@ $$ \\mathcal{M}=(\\mathcal{S},\\mathcal{A},P,r,\\gamma) $$
 
   - **常用算法**：该类任务上常见的 RL 方法；缩写：DQN 深度 Q 网络、SAC 软性 Actor-Critic、PPO
     近端策略优化
-  - 对比结论：游戏多用值函数方法，机器人连续控制多用 Actor-Critic（见 [RL
-    AC](https://github.com/junxnone/aiwiki/issues/459)、[RL
-    A2C](https://github.com/junxnone/aiwiki/issues/460)）和 PPO
+  - 对比结论：游戏多用值函数方法，机器人连续控制多用 Actor-Critic（见 [RL AC](0459_RL_AC.md)、[RL
+    A2C](0460_RL_A2C.md)）和 PPO
