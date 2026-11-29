@@ -2,7 +2,7 @@
 Title | ML AL Tools AIDE
 -- | --
 Created @ | `2020-09-30T01:53:27Z`
-Updated @| `2026-11-26T10:09:29Z`
+Updated @| `2026-11-29T12:13:04Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/270)
 
@@ -33,11 +33,11 @@ flowchart LR
 | 特点 | 说明 |
 | --- | --- |
 | Web 界面 | 浏览器标注，支持多人协作 |
-| 主动学习 | 模型驱动选择待标注样本，见 [QBC](https://github.com/junxnone/aiwiki/issues/272) 等采样策略 |
+| 主动学习 | 模型驱动选择待标注样本，见 [QBC](0272_ML_AL_QS_QBC.md) 等采样策略 |
 | 任务类型 | 图像分类、点标注、边界框、语义分割等 |
 | 部署 | 提供 Docker 方式，也可用 Python 手动安装 |
 
-表中：对比结论：适合需要标注大量图像、希望减少标注量的场景；工具对比见 [AL Tools](https://github.com/junxnone/aiwiki/issues/175)。
+表中：对比结论：适合需要标注大量图像、希望减少标注量的场景；工具对比见 [AL Tools](0175_ML_AL_Tools.md)。
 
 ## Reference
 - [AIDE](https://github.com/microsoft/aerial_wildlife_detection)
