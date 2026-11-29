@@ -2,14 +2,14 @@
 Title | MO Pruning History
 -- | --
 Created @ | `2026-11-26T14:40:59Z`
-Updated @| `2026-11-26T14:40:59Z`
+Updated @| `2026-11-29T12:41:42Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/816)
 
 ---
 # 剪枝发展历史
 
-> 神经网络剪枝（Pruning）的发展时间线。系列文章：[总览](https://github.com/junxnone/aiwiki/issues/808)、[基础原理](https://github.com/junxnone/aiwiki/issues/809)、[重要性准则](https://github.com/junxnone/aiwiki/issues/810)、[剪枝流程与时机](https://github.com/junxnone/aiwiki/issues/811)、[结构化剪枝](https://github.com/junxnone/aiwiki/issues/812)、[N:M 半结构化稀疏](https://github.com/junxnone/aiwiki/issues/813)、[LLM 剪枝](https://github.com/junxnone/aiwiki/issues/814)、[工具](https://github.com/junxnone/aiwiki/issues/815)。
+> 神经网络剪枝（Pruning）的发展时间线。系列文章：[总览](0808_MO_Pruning.md)、[基础原理](0809_MO_Pruning_Basics.md)、[重要性准则](0810_MO_Pruning_Criteria.md)、[剪枝流程与时机](0811_MO_Pruning_Schedule.md)、[结构化剪枝](0812_MO_Pruning_Structured.md)、[N:M 半结构化稀疏](0813_MO_Pruning_Sparse24.md)、[LLM 剪枝](0814_MO_Pruning_LLM.md)、[工具](0815_MO_Pruning_Tools.md)。
 >
 > 按技术路线给条目归类：
 >
@@ -30,11 +30,11 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/816)
 
 ### 1989  Optimal Brain Damage
 
-LeCun 等人提出用 Hessian 的对角元素估计删除权重引起的损失变化，删除「显著性」最小的权重。详见 [重要性准则](https://github.com/junxnone/aiwiki/issues/810)。
+LeCun 等人提出用 Hessian 的对角元素估计删除权重引起的损失变化，删除「显著性」最小的权重。详见 [重要性准则](0810_MO_Pruning_Criteria.md)。
 
 ### 1993  Optimal Brain Surgeon
 
-Hassibi 与 Stork 用完整的 Hessian 逆给出删除某权重后对其余权重的最优补偿，精度高于 OBD，但计算量大。它是后来 SparseGPT 的理论基础，见 [LLM 剪枝](https://github.com/junxnone/aiwiki/issues/814)。
+Hassibi 与 Stork 用完整的 Hessian 逆给出删除某权重后对其余权重的最优补偿，精度高于 OBD，但计算量大。它是后来 SparseGPT 的理论基础，见 [LLM 剪枝](0814_MO_Pruning_LLM.md)。
 
 ## 深度学习时代的非结构化剪枝
 
@@ -44,7 +44,7 @@ Han 等人 *Learning both Weights and Connections for Efficient Neural Networks*
 
 ### 2015-10-01  Deep Compression
 
-剪枝 + 训练量化与权重共享 + 霍夫曼编码三段式流水线。[arXiv:1510.00149](https://arxiv.org/abs/1510.00149) 其中量化部分见 [量化](https://github.com/junxnone/aiwiki/issues/312)。
+剪枝 + 训练量化与权重共享 + 霍夫曼编码三段式流水线。[arXiv:1510.00149](https://arxiv.org/abs/1510.00149) 其中量化部分见 [量化](0312_MO_Quantization.md)。
 
 ## 结构化剪枝
 
@@ -58,7 +58,7 @@ Wen 等人提出用组稀疏正则学习结构化稀疏（[arXiv:1608.03665](htt
 
 ### 2017-08  Network Slimming
 
-在 BN 的缩放因子 $\gamma$ 上加 L1 正则，训练后剪掉 $\gamma$ 接近 0 的通道。[arXiv:1708.06519](https://arxiv.org/abs/1708.06519) 详解见 [结构化剪枝](https://github.com/junxnone/aiwiki/issues/812)。
+在 BN 的缩放因子 $\gamma$ 上加 L1 正则，训练后剪掉 $\gamma$ 接近 0 的通道。[arXiv:1708.06519](https://arxiv.org/abs/1708.06519) 详解见 [结构化剪枝](0812_MO_Pruning_Structured.md)。
 
 ### 2018-02  AMC
 
@@ -72,7 +72,7 @@ Wen 等人提出用组稀疏正则学习结构化稀疏（[arXiv:1608.03665](htt
 
 ### 2017-10  To prune, or not to prune
 
-Zhu 与 Gupta 提出训练中渐进式幅度剪枝（三次多项式调度），并比较「大而稀疏」与「小而稠密」的模型。[arXiv:1710.01878](https://arxiv.org/abs/1710.01878) 见 [剪枝流程与时机](https://github.com/junxnone/aiwiki/issues/811)。
+Zhu 与 Gupta 提出训练中渐进式幅度剪枝（三次多项式调度），并比较「大而稀疏」与「小而稠密」的模型。[arXiv:1710.01878](https://arxiv.org/abs/1710.01878) 见 [剪枝流程与时机](0811_MO_Pruning_Schedule.md)。
 
 ### 2018-03-09  彩票假说
 
@@ -102,7 +102,7 @@ Michel 等人 *Are Sixteen Heads Really Better than One?*（[arXiv:1905.10650](h
 
 ### 2020-05  Ampere 与 2:4 稀疏
 
-NVIDIA A100（Ampere 架构）引入 Sparse Tensor Core，原生支持 2:4 稀疏，使半结构化稀疏获得真实加速。详见 [N:M 半结构化稀疏](https://github.com/junxnone/aiwiki/issues/813)。
+NVIDIA A100（Ampere 架构）引入 Sparse Tensor Core，原生支持 2:4 稀疏，使半结构化稀疏获得真实加速。详见 [N:M 半结构化稀疏](0813_MO_Pruning_Sparse24.md)。
 
 ### 2021-04  Accelerating Sparse Deep Neural Networks
 
@@ -114,13 +114,13 @@ Hoefler 等人对剪枝与稀疏训练的系统综述。[arXiv:2102.00554](https
 
 ### 2023-01  DepGraph
 
-自动构建参数依赖图，实现对任意网络的结构化剪枝，是 Torch-Pruning 的核心。[arXiv:2301.12900](https://arxiv.org/abs/2301.12900) 见 [工具](https://github.com/junxnone/aiwiki/issues/815)。
+自动构建参数依赖图，实现对任意网络的结构化剪枝，是 Torch-Pruning 的核心。[arXiv:2301.12900](https://arxiv.org/abs/2301.12900) 见 [工具](0815_MO_Pruning_Tools.md)。
 
 ## LLM 剪枝
 
 ### 2023-01-02  SparseGPT
 
-单次、逐层、无需重训练，用 OBS 的近似求解局部问题，把大模型剪到 50% 稀疏度而精度基本不降。[arXiv:2301.00774](https://arxiv.org/abs/2301.00774) 详解见 [LLM 剪枝](https://github.com/junxnone/aiwiki/issues/814)。
+单次、逐层、无需重训练，用 OBS 的近似求解局部问题，把大模型剪到 50% 稀疏度而精度基本不降。[arXiv:2301.00774](https://arxiv.org/abs/2301.00774) 详解见 [LLM 剪枝](0814_MO_Pruning_LLM.md)。
 
 ### 2023-05  LLM-Pruner
 
@@ -144,5 +144,5 @@ ShortGPT（[arXiv:2403.03853](https://arxiv.org/abs/2403.03853)）与 *The Unrea
 
 ### 2024-07  剪枝加蒸馏
 
-NVIDIA *Compact Language Models via Pruning and Knowledge Distillation*：先结构化剪枝，再用蒸馏恢复，得到更小的模型。[arXiv:2407.14679](https://arxiv.org/abs/2407.14679) 蒸馏见 [知识蒸馏](https://github.com/junxnone/aiwiki/issues/207)。
+NVIDIA *Compact Language Models via Pruning and Knowledge Distillation*：先结构化剪枝，再用蒸馏恢复，得到更小的模型。[arXiv:2407.14679](https://arxiv.org/abs/2407.14679) 蒸馏见 [知识蒸馏](0207_MO_KD.md)。
 
