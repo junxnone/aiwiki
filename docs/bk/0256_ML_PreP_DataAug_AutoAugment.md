@@ -3,7 +3,7 @@
 | Title     | ML PreP DataAug AutoAugment                           |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2020-07-10T05:17:03Z`                                |
-| Updated @ | `2026-11-26T08:33:55Z`                                |
+| Updated @ | `2026-11-29T12:11:29Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/256) |
 
@@ -81,7 +81,7 @@ $$ J(\\theta)=\\mathbb{E}*{P\\sim\\pi*\\theta}\\left\[R(P)\\right\] $$
 ![image](media/f75fb91dad29b38952cd9b8e799e2eca288b7d36.png)
 
 图中：该图为原文档附带的贝叶斯优化相关示意图，对应上文「搜索方法」中的 Bayesian Optimization；贝叶斯优化的基础见 [ML
-AutoML HPO BO](https://github.com/junxnone/aiwiki/issues/22)。
+AutoML HPO BO](0022_ML_AutoML_HPO_BO.md)。
 
 ## Reference
 
