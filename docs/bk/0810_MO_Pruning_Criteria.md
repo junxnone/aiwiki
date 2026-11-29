@@ -3,7 +3,7 @@
 | Title     | MO Pruning Criteria                                   |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-26T14:35:18Z`                                |
-| Updated @ | `2026-11-26T14:35:54Z`                                |
+| Updated @ | `2026-11-29T12:39:53Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/810) |
 
@@ -12,8 +12,7 @@
 # 重要性准则
 
 剪枝要回答一个问题：**去掉哪些参数，对损失影响最小？** 重要性准则（saliency）就是给每个参数或结构打分，得分低的先剪。系列总览见
-[剪枝](https://github.com/junxnone/aiwiki/issues/808)，基础概念见
-[基础原理](https://github.com/junxnone/aiwiki/issues/809)。
+[剪枝](0808_MO_Pruning.md)，基础概念见 [基础原理](0809_MO_Pruning_Basics.md)。
 
 ## 从损失变化出发
 
@@ -32,16 +31,16 @@ $$
 
 ## 常见准则
 
-| 准则              | 评分 $S\_i$                                                           | 需要                  | 特点                                                            |
-| --------------- | ------------------------------------------------------------------- | ------------------- | ------------------------------------------------------------- |
-| 幅度（Magnitude）   | $\\lvert w\_i\\rvert$                                               | 仅权重                 | 最简单，至今是强基线                                                    |
-| 范数（L1 / L2，结构化） | $\\lVert W\_{k}\\rVert\_p$                                          | 权重                  | 对滤波器 $k$ 整体打分，用于通道剪枝                                          |
-| BN 缩放因子         | $\\lvert\\gamma\_c\\rvert$                                          | 训练时对 $\\gamma$ 加 L1 | Network Slimming，用 BN 的 $\\gamma$ 代表通道重要性                     |
-| 一阶泰勒            | $\\lvert g\_iw\_i\\rvert$ 或 $(g\_iw\_i)^2$                          | 梯度                  | 衡量对损失的一阶影响                                                    |
-| 二阶（OBD）         | $\\tfrac12h\_{ii}w\_i^2$                                            | Hessian 对角          | 考虑曲率，计算量更大                                                    |
-| 二阶（OBS）         | $\\dfrac{w\_i^2}{2,\[H^{-1}\]\_{ii}}$                               | Hessian 逆           | 精度最高，并给出对其余权重的补偿                                              |
-| 连接敏感度（SNIP）     | $\\dfrac{\\lvert g\_iw\_i\\rvert}{\\sum\_k\\lvert g\_kw\_k\\rvert}$ | 一批数据的梯度             | 训练前剪枝，见 [剪枝流程](https://github.com/junxnone/aiwiki/issues/811) |
-| 移动剪枝（Movement）  | $-w\_i,g\_i$（累积）                                                    | 微调期间的梯度             | 剪「在微调中朝 0 移动」的权重，适合迁移学习                                       |
+| 准则              | 评分 $S\_i$                                                           | 需要                  | 特点                                          |
+| --------------- | ------------------------------------------------------------------- | ------------------- | ------------------------------------------- |
+| 幅度（Magnitude）   | $\\lvert w\_i\\rvert$                                               | 仅权重                 | 最简单，至今是强基线                                  |
+| 范数（L1 / L2，结构化） | $\\lVert W\_{k}\\rVert\_p$                                          | 权重                  | 对滤波器 $k$ 整体打分，用于通道剪枝                        |
+| BN 缩放因子         | $\\lvert\\gamma\_c\\rvert$                                          | 训练时对 $\\gamma$ 加 L1 | Network Slimming，用 BN 的 $\\gamma$ 代表通道重要性   |
+| 一阶泰勒            | $\\lvert g\_iw\_i\\rvert$ 或 $(g\_iw\_i)^2$                          | 梯度                  | 衡量对损失的一阶影响                                  |
+| 二阶（OBD）         | $\\tfrac12h\_{ii}w\_i^2$                                            | Hessian 对角          | 考虑曲率，计算量更大                                  |
+| 二阶（OBS）         | $\\dfrac{w\_i^2}{2,\[H^{-1}\]\_{ii}}$                               | Hessian 逆           | 精度最高，并给出对其余权重的补偿                            |
+| 连接敏感度（SNIP）     | $\\dfrac{\\lvert g\_iw\_i\\rvert}{\\sum\_k\\lvert g\_kw\_k\\rvert}$ | 一批数据的梯度             | 训练前剪枝，见 [剪枝流程](0811_MO_Pruning_Schedule.md) |
+| 移动剪枝（Movement）  | $-w\_i,g\_i$（累积）                                                    | 微调期间的梯度             | 剪「在微调中朝 0 移动」的权重，适合迁移学习                     |
 
 表中：
 
@@ -68,7 +67,7 @@ W\_k\[c,i,j\]\\rvert $$
 
 其中：$C\_{in}$ 为输入通道数，$K$ 为卷积核大小；$S\_k$
 是该滤波器所有权重绝对值之和。范数小的滤波器输出幅度小，通常对后续影响也小，整体移除，见
-[结构化剪枝](https://github.com/junxnone/aiwiki/issues/812)。
+[结构化剪枝](0812_MO_Pruning_Structured.md)。
 
 ## 二阶方法：OBD 与 OBS
 
@@ -84,12 +83,11 @@ L\_q=\\frac{w\_q^2}{2,\[H^{-1}\]*{qq}} $$
   - $L\_q$：剪掉 $w\_q$ 引起的最小损失增量，用作评分
   - OBD 是 OBS 的简化：只用 Hessian 的对角元素，忽略权重之间的相互作用
   - 现代 LLM 剪枝（SparseGPT）的理论基础就是 OBS 的逐层近似，见 [LLM
-    剪枝](https://github.com/junxnone/aiwiki/issues/814)
+    剪枝](0814_MO_Pruning_LLM.md)
 
 ## 选择建议
 
   - 只想要一个快速可用的基线：幅度剪枝（全局或层内）
   - 结构化通道剪枝：滤波器 L1 范数，或带 BN 稀疏正则的 Network Slimming
   - 有少量数据且要求更高精度：泰勒或二阶方法
-  - LLM：Wanda、SparseGPT（见 [LLM
-    剪枝](https://github.com/junxnone/aiwiki/issues/814)）
+  - LLM：Wanda、SparseGPT（见 [LLM 剪枝](0814_MO_Pruning_LLM.md)）

@@ -2,14 +2,14 @@
 Title | MO Pruning Criteria
 -- | --
 Created @ | `2026-11-26T14:35:18Z`
-Updated @| `2026-11-26T14:35:54Z`
+Updated @| `2026-11-29T12:39:53Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/810)
 
 ---
 # 重要性准则
 
-剪枝要回答一个问题：**去掉哪些参数，对损失影响最小？** 重要性准则（saliency）就是给每个参数或结构打分，得分低的先剪。系列总览见 [剪枝](https://github.com/junxnone/aiwiki/issues/808)，基础概念见 [基础原理](https://github.com/junxnone/aiwiki/issues/809)。
+剪枝要回答一个问题：**去掉哪些参数，对损失影响最小？** 重要性准则（saliency）就是给每个参数或结构打分，得分低的先剪。系列总览见 [剪枝](0808_MO_Pruning.md)，基础概念见 [基础原理](0809_MO_Pruning_Basics.md)。
 
 ## 从损失变化出发
 
@@ -35,7 +35,7 @@ $$
 | 一阶泰勒 | $\lvert g_iw_i\rvert$ 或 $(g_iw_i)^2$ | 梯度 | 衡量对损失的一阶影响 |
 | 二阶（OBD） | $\tfrac12h_{ii}w_i^2$ | Hessian 对角 | 考虑曲率，计算量更大 |
 | 二阶（OBS） | $\dfrac{w_i^2}{2\,[H^{-1}]_{ii}}$ | Hessian 逆 | 精度最高，并给出对其余权重的补偿 |
-| 连接敏感度（SNIP） | $\dfrac{\lvert g_iw_i\rvert}{\sum_k\lvert g_kw_k\rvert}$ | 一批数据的梯度 | 训练前剪枝，见 [剪枝流程](https://github.com/junxnone/aiwiki/issues/811) |
+| 连接敏感度（SNIP） | $\dfrac{\lvert g_iw_i\rvert}{\sum_k\lvert g_kw_k\rvert}$ | 一批数据的梯度 | 训练前剪枝，见 [剪枝流程](0811_MO_Pruning_Schedule.md) |
 | 移动剪枝（Movement） | $-w_i\,g_i$（累积） | 微调期间的梯度 | 剪「在微调中朝 0 移动」的权重，适合迁移学习 |
 
 表中：
@@ -62,7 +62,7 @@ $$
 S_k=\lVert W_k\rVert_1=\sum_{c,i,j}\lvert W_k[c,i,j]\rvert
 $$
 
-其中：$C_{in}$ 为输入通道数，$K$ 为卷积核大小；$S_k$ 是该滤波器所有权重绝对值之和。范数小的滤波器输出幅度小，通常对后续影响也小，整体移除，见 [结构化剪枝](https://github.com/junxnone/aiwiki/issues/812)。
+其中：$C_{in}$ 为输入通道数，$K$ 为卷积核大小；$S_k$ 是该滤波器所有权重绝对值之和。范数小的滤波器输出幅度小，通常对后续影响也小，整体移除，见 [结构化剪枝](0812_MO_Pruning_Structured.md)。
 
 ## 二阶方法：OBD 与 OBS
 
@@ -78,12 +78,12 @@ $$
 - $\delta w$：剪掉 $w_q$ 后，对其余权重的**补偿调整**，使损失增加最小
 - $L_q$：剪掉 $w_q$ 引起的最小损失增量，用作评分
 - OBD 是 OBS 的简化：只用 Hessian 的对角元素，忽略权重之间的相互作用
-- 现代 LLM 剪枝（SparseGPT）的理论基础就是 OBS 的逐层近似，见 [LLM 剪枝](https://github.com/junxnone/aiwiki/issues/814)
+- 现代 LLM 剪枝（SparseGPT）的理论基础就是 OBS 的逐层近似，见 [LLM 剪枝](0814_MO_Pruning_LLM.md)
 
 ## 选择建议
 
 - 只想要一个快速可用的基线：幅度剪枝（全局或层内）
 - 结构化通道剪枝：滤波器 L1 范数，或带 BN 稀疏正则的 Network Slimming
 - 有少量数据且要求更高精度：泰勒或二阶方法
-- LLM：Wanda、SparseGPT（见 [LLM 剪枝](https://github.com/junxnone/aiwiki/issues/814)）
+- LLM：Wanda、SparseGPT（见 [LLM 剪枝](0814_MO_Pruning_LLM.md)）
 
