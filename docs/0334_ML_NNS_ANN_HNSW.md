@@ -2,7 +2,7 @@
 Title | ML NNS ANN HNSW
 -- | --
 Created @ | `2021-08-18T03:22:52Z`
-Updated @| `2026-11-26T09:28:15Z`
+Updated @| `2026-11-29T12:16:20Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/334)
 
@@ -88,8 +88,8 @@ labels, distances = index.knn_query(data[:5], k=3)
 | 方法 | 特点 |
 | --- | --- |
 | HNSW | 召回高、查询快，内存占用较大，支持增量插入 |
-| [Annoy](https://github.com/junxnone/aiwiki/issues/333) | 内存映射，索引只读，轻量 |
-| KD 树 | 低维高效，高维下退化，见 [FLANN](https://github.com/junxnone/aiwiki/issues/122) |
+| [Annoy](0333_ML_NNS_ANN_Annoy.md) | 内存映射，索引只读，轻量 |
+| KD 树 | 低维高效，高维下退化，见 [FLANN](0122_ML_NNS_KDTree_FLANN.md) |
 
 ## Reference
 - 2016.03 **[HNSW]** Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs [[Paper](https://arxiv.org/abs/1603.09320)] [[Code](https://github.com/nmslib/hnswlib)]
