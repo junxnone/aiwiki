@@ -2,14 +2,14 @@
 Title | RL Robot CSpace
 -- | --
 Created @ | `2026-11-25T16:30:11Z`
-Updated @| `2026-11-25T16:30:11Z`
+Updated @| `2026-11-29T12:37:49Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/794)
 
 ---
 # CSpace
 
-位形空间（Configuration Space）中的运动规划：把机器人缩成一个点，在自由空间里为它找一条无碰撞的路径。所属总览见 [RL Robot](https://github.com/junxnone/aiwiki/issues/458)，运动学见 [RL Robot Kinematics](https://github.com/junxnone/aiwiki/issues/768)。
+位形空间（Configuration Space）中的运动规划：把机器人缩成一个点，在自由空间里为它找一条无碰撞的路径。所属总览见 [RL Robot](0458_RL_Robot.md)，运动学见 [RL Robot Kinematics](0768_RL_Robot_Kinematics.md)。
 
 ## 从工作空间到位形空间
 
