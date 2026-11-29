@@ -2,7 +2,7 @@
 Title | OpenCV IP Filter Sobel
 -- | --
 Created @ | `2023-09-20T15:23:49Z`
-Updated @| `2026-11-26T10:07:15Z`
+Updated @| `2026-11-29T12:28:36Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/443)
 
@@ -132,7 +132,7 @@ edge = cv2.addWeighted(cv2.convertScaleAbs(gx), 0.5, cv2.convertScaleAbs(gy), 0.
 | Sobel | 一阶导数，带平滑，抗噪，边缘较粗 |
 | Scharr | 与 Sobel 相似，精度更高 |
 | Laplacian | 二阶导数，对噪声敏感，边缘定位更细 |
-| Canny | 多步骤（平滑、梯度、非极大抑制、双阈值），边缘细而连续，见 [Canny](https://github.com/junxnone/aiwiki/issues/101) |
+| Canny | 多步骤（平滑、梯度、非极大抑制、双阈值），边缘细而连续，见 [Canny](0101_CV_Edge_Canny.md) |
 
 表中：对比结论：快速得到梯度用 Sobel；需要细而连续的边缘用 Canny。
 
