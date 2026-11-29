@@ -2,22 +2,22 @@
 Title | 3D Tools PCL Install Linux
 -- | --
 Created @ | `2021-06-18T07:48:19Z`
-Updated @| `2026-11-26T10:18:12Z`
+Updated @| `2026-11-29T12:03:45Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/79)
 
 ---
 # Build PCL with Linux
 
-在 Linux 上从源码编译 PCL（Point Cloud Library）。包管理器安装与其他方式见 [Install PCL](https://github.com/junxnone/aiwiki/issues/337)。
+在 Linux 上从源码编译 PCL（Point Cloud Library）。包管理器安装与其他方式见 [Install PCL](0337_3D_Tools_PCL_Install.md)。
 
 ## 依赖
 
 | 依赖 | 作用 |
 | --- | --- |
 | Boost | 基础库 |
-| Eigen | 线性代数（见 [Eigen](https://github.com/junxnone/aiwiki/issues/303)） |
-| FLANN | 近邻搜索（见 [FLANN](https://github.com/junxnone/aiwiki/issues/122)） |
+| Eigen | 线性代数（见 [Eigen](0303_Tools_Eigen.md)） |
+| FLANN | 近邻搜索（见 [FLANN](0122_ML_NNS_KDTree_FLANN.md)） |
 | VTK（可选） | 可视化 |
 | Qt（可选） | 图形界面 |
 
