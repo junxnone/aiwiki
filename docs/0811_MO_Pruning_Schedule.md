@@ -2,14 +2,14 @@
 Title | MO Pruning Schedule
 -- | --
 Created @ | `2026-11-26T14:35:21Z`
-Updated @| `2026-11-26T14:35:56Z`
+Updated @| `2026-11-29T12:40:09Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/811)
 
 ---
 # 剪枝流程与时机
 
-剪枝不只是「选哪些权重」，还有「**什么时候剪、剪几次**」。时机不同，所需的数据、算力和最终精度都不同。系列总览见 [剪枝](https://github.com/junxnone/aiwiki/issues/808)，评分方法见 [重要性准则](https://github.com/junxnone/aiwiki/issues/810)。
+剪枝不只是「选哪些权重」，还有「**什么时候剪、剪几次**」。时机不同，所需的数据、算力和最终精度都不同。系列总览见 [剪枝](0808_MO_Pruning.md)，评分方法见 [重要性准则](0810_MO_Pruning_Criteria.md)。
 
 ## 三种时机
 
@@ -100,9 +100,9 @@ flowchart LR
     D -- 是 --> E[在目标硬件上评估速度和精度]
 ```
 
-图中：经典的「训练 → 剪枝 → 微调」循环，直到满足目标稀疏度，最后在真实硬件上验证（避免「稀疏了但不快」，见 [基础原理](https://github.com/junxnone/aiwiki/issues/809)）。
+图中：经典的「训练 → 剪枝 → 微调」循环，直到满足目标稀疏度，最后在真实硬件上验证（避免「稀疏了但不快」，见 [基础原理](0809_MO_Pruning_Basics.md)）。
 
 - 微调的学习率通常小于原训练的学习率
 - 每次不要剪得太猛，层间稀疏度分配要谨慎，输入输出附近的层通常更敏感
-- 剪枝可与蒸馏同时进行，用 [知识蒸馏](https://github.com/junxnone/aiwiki/issues/207) 损失恢复精度
+- 剪枝可与蒸馏同时进行，用 [知识蒸馏](0207_MO_KD.md) 损失恢复精度
 
