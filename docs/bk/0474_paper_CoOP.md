@@ -3,7 +3,7 @@
 | Title     | paper CoOP                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2024-10-08T03:31:04Z`                                |
-| Updated @ | `2026-11-26T08:43:59Z`                                |
+| Updated @ | `2026-11-29T12:33:09Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/474) |
 
@@ -73,7 +73,7 @@ $$ v\_m(x)=v\_m+\\pi,\\qquad \\pi=h\_\\theta\\big(f(x)\\big) $$
 | 训练/推理开销 | 小       | 稍大（每张图要生成提示词）    |
 
 表中：对比结论：CoCoOP 以略多的开销换取对新类别更好的泛化；方法汇总见 [CLIP
-Finetune](https://github.com/junxnone/aiwiki/issues/487)。
+Finetune](0487_paper_CLIP_Finetune.md)。
 
 ## Reference
 
