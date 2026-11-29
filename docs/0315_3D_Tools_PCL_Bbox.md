@@ -2,7 +2,7 @@
 Title | 3D Tools PCL Bbox
 -- | --
 Created @ | `2022-09-21T05:56:12Z`
-Updated @| `2026-11-26T10:18:21Z`
+Updated @| `2026-11-29T12:14:59Z`
 Labels | `index`
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/315)
 
@@ -49,7 +49,7 @@ $$
 | 计算 | 极快 | 需要 PCA，稍慢 |
 | 用途 | 粗略碰撞检测、范围裁剪 | 抓取、物体尺寸测量 |
 
-表中：对比结论：快速粗略判断用 AABB；需要准确的尺寸和朝向用 OBB。PCL 中对应 `pcl::MomentOfInertiaEstimation` 等类，相关文章见 [PCL](https://github.com/junxnone/aiwiki/issues/77)。
+表中：对比结论：快速粗略判断用 AABB；需要准确的尺寸和朝向用 OBB。PCL 中对应 `pcl::MomentOfInertiaEstimation` 等类，相关文章见 [PCL](0077_3D_Tools_PCL.md)。
 
 ## Reference
 - [PCL求点云外接立方体：AABB（轴对齐）和OBB（带方向](https://blog.csdn.net/h649070/article/details/112308932)
