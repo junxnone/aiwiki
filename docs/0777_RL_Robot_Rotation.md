@@ -2,14 +2,14 @@
 Title | RL Robot Rotation
 -- | --
 Created @ | `2026-11-25T16:22:06Z`
-Updated @| `2026-11-25T16:22:06Z`
+Updated @| `2026-11-29T12:37:33Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/777)
 
 ---
 # Rotation
 
-三维旋转的四种常用表示（旋转矩阵、欧拉角、轴角、单位四元数）、它们之间的转换，以及各自适用的场景。所属总览见 [RL Robot](https://github.com/junxnone/aiwiki/issues/458)。
+三维旋转的四种常用表示（旋转矩阵、欧拉角、轴角、单位四元数）、它们之间的转换，以及各自适用的场景。所属总览见 [RL Robot](0458_RL_Robot.md)。
 
 ## 表示方式对比
 
