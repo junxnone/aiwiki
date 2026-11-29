@@ -2,7 +2,7 @@
 Title | paper AdaBLDM envs
 -- | --
 Created @ | `2025-08-08T07:55:07Z`
-Updated @| `2026-11-26T10:11:23Z`
+Updated @| `2026-11-29T12:36:17Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/524)
 
@@ -65,5 +65,5 @@ Out[2]: True
 
 其中：`torch.xpu.is_available()` 返回 `True` 表示 PyTorch 能够识别 Intel GPU；返回 `False` 时请检查驱动和 PyTorch 的 XPU 版本是否匹配。
 
-相关方法见 [DualAnoDiff](https://github.com/junxnone/aiwiki/issues/522)、[AnomalyDiffusion](https://github.com/junxnone/aiwiki/issues/513)。
+相关方法见 [DualAnoDiff](0522_paper_DualAnoDiff.md)、[AnomalyDiffusion](0513_paper_AnomalyDiffusion.md)。
 
