@@ -3,7 +3,7 @@
 | Title     | 3D Algos Reconstruction                               |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2022-04-01T06:28:06Z`                                |
-| Updated @ | `2026-11-26T09:16:38Z`                                |
+| Updated @ | `2026-11-29T12:14:09Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/305) |
 
@@ -13,7 +13,7 @@
 
   - 3D Reconstrution - 三维重建
   - 由图像、深度图或点云恢复场景/物体的三维几何
-  - [KinectFusion](https://github.com/junxnone/aiwiki/issues/306)
+  - [KinectFusion](0306_3D_Algos_Reconstruction_KinectFusion.md)
   - Kintinuous
   - ElasticFusion
   - ElasticReconstruction
@@ -37,7 +37,7 @@ flowchart LR
   - 位姿估计 / 配准：确定每一帧相对于全局的位置，常用 ICP 或特征匹配
   - 融合：把多帧数据合并到统一的模型（体素、面元、点云）
   - 表面提取：得到三角网格（如
-    [GreedyProjectionTriangulation](https://github.com/junxnone/aiwiki/issues/399)）
+    [GreedyProjectionTriangulation](0399_3D_Algos_triangulation.md)）
   - 关键结论：位姿越准，重建越清晰；误差累积（漂移）是主要难题
 
 ## 三维表示
