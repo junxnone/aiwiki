@@ -2,7 +2,7 @@
 Title | Tools TF
 -- | --
 Created @ | `2021-11-22T08:48:38Z`
-Updated @| `2026-11-26T09:54:46Z`
+Updated @| `2026-11-29T12:07:13Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/140)
 
@@ -11,7 +11,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/140)
 
 TensorFlow 是 Google 开源的深度学习框架。常用的高层接口是 `tf.keras`：用几行代码搭建、训练和保存模型。
 
-- [Tensorflow Datasets](https://github.com/junxnone/aiwiki/issues/313)
+- [Tensorflow Datasets](0313_Tools_TF_Datasets.md)
 - Tensorflow Keras API
 
 ## 最小示例
@@ -42,12 +42,12 @@ model.save('saved_model_dir')        # 保存为 SavedModel
 | 组件 | 作用 |
 | --- | --- |
 | `tf.keras` | 高层建模与训练接口 |
-| `tf.data` / TFDS | 数据输入管道与数据集（见 [Tensorflow Datasets](https://github.com/junxnone/aiwiki/issues/313)） |
+| `tf.data` / TFDS | 数据输入管道与数据集（见 [Tensorflow Datasets](0313_Tools_TF_Datasets.md)） |
 | TensorFlow Lite | 移动端 / 嵌入式推理 |
 | TensorFlow.js | 浏览器中推理 |
 | TensorFlow Serving | 服务端部署 |
 
-表中：对比结论：训练用 `tf.keras`，部署按平台选择 Lite、JS 或 Serving；转换到 OpenVINO 的方法见 [OpenVINO Model Optimizer](https://github.com/junxnone/aiwiki/issues/181)。
+表中：对比结论：训练用 `tf.keras`，部署按平台选择 Lite、JS 或 Serving；转换到 OpenVINO 的方法见 [OpenVINO Model Optimizer](0181_Tools_OV_MO.md)。
 
 ## Reference
 - [tf.keras API](https://www.tensorflow.org/api_docs/python/tf/keras)
