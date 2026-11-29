@@ -3,7 +3,7 @@
 | Title     | ML AutoML HPO BO SMAC                                 |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2021-03-30T07:39:41Z`                                |
-| Updated @ | `2026-11-26T09:28:19Z`                                |
+| Updated @ | `2026-11-29T12:10:56Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/220) |
 
@@ -19,7 +19,7 @@
   - ROAR - Randomized Online Aggressive Racing
 
 SMAC 是一种贝叶斯优化方法，用**随机森林**代替高斯过程做代理模型，因此天然支持离散、类别和条件超参数。基础概念见 [ML AutoML
-HPO BO](https://github.com/junxnone/aiwiki/issues/22)。
+HPO BO](0022_ML_AutoML_HPO_BO.md)。
 
 ## 流程
 
