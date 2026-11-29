@@ -3,7 +3,7 @@
 | Title     | Media Tools GStreamer gstdiscoverer                   |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2021-02-05T03:30:10Z`                                |
-| Updated @ | `2026-11-26T09:16:44Z`                                |
+| Updated @ | `2026-11-29T12:05:10Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/111) |
 
@@ -83,6 +83,6 @@
 ## 用法
 
   - 详细输出：`gst-discoverer-1.0 -v file.mp4`
-  - 与 [gst-launch](https://github.com/junxnone/aiwiki/issues/110) 搭配：先用
+  - 与 [gst-launch](0110_Media_Tools_GStreamer_gstlaunch.md) 搭配：先用
     discoverer 看编码格式，再选择对应的解码器写 pipeline
   - 类似的工具：ffprobe、MediaInfo
