@@ -287,6 +287,50 @@ mode: tree
   - @0158  # Traditional Image Segmentation 传统图像分割
   - @0199  # Traditional OCR 传统字符识别
   - @0063  # CV Tools
+  - @0105  # OpenCV
+    - @0364  # OpenCV 数据结构
+    - @0426  # OpenCV 读写
+      - @0361  # Image
+      - @0473  # OpenCV Mat
+      - @0352  # Video
+      - @0351  # 读取 RTSP Camera
+    - @0425  # Core functionality 核心功能函数
+      - @0353  # absdiff 检测物体运动
+      - @0444  # bitwise_xxx
+    - @0316  # Image Processing
+      - @0363  # Image Filtering
+        - @0319  # boxFilter
+        - @0441  # blur 模糊处理
+        - @0320  # GaussianBlur 高斯滤波
+        - @0442  # medianBlur 中值滤波
+        - @0317  # Bilateral Filter 双边滤波
+          - @0318  # Bilateral Filtering for Gray and Color Images
+        - @0443  # 用于边缘检测的线性滤波器 Sobel
+        - @0344  # 膨胀腐蚀
+      - misc
+        - @0330  # OpenCV 二值化
+        - @0346  # distanceTransform 处理区域粘连
+      - shape
+        - @0343  # Contours 轮廓
+      - Feature
+        - @0340  # Hough  Line Circle 霍夫线圆
+      - @0433  # OpenCV MatchTemplate 模板匹配
+      - @0349  # ColorMaps
+    - @0341  # 直方图均衡
+    - @0348  # Brisk  特征点匹配
+    - @0362  # OpenCV UseCase
+      - @0350  # 计算图片 average brightness
+    - 性能优化与加速
+      - @0438  # OpenCV CPU Optimizations
+      - @0435  # HAL - Universal Intrinsics
+      - @0437  # OpenCV parallel_for_
+      - @0430  # OpenCV With IPP
+      - @0432  # OpenCV with OpenCL
+      - @0436  # TAPI - Transparent API
+      - @0439  # G-API - Graph API
+      - @0431  # OpenCV Performance Test
+    - @0434  # Debug OpenCV
+    - @0339  # OpenCV js
 - @0420 视觉任务 Image Tasks
   - @0061  # Classification
     - @0166  # History
@@ -711,49 +755,6 @@ mode: tree
     - @0178  # Workbench
     - @0179  # DevCloud
     - @0177  # ~~POT~~
-  - @0105  # OpenCV
-    - @0364  # OpenCV 数据结构
-    - @0426  # OpenCV 读写
-      - @0361  # Image
-      - @0473  # OpenCV Mat
-      - @0352  # Video
-      - @0351  # 读取 RTSP Camera
-    - @0425  # Core functionality 核心功能函数
-      - @0353  # absdiff 检测物体运动
-      - @0444  # bitwise_xxx
-    - @0316  # Image Processing
-      - @0363  # Image Filtering
-        - @0319  # boxFilter
-        - @0441  # blur 模糊处理
-        - @0320  # GaussianBlur 高斯滤波
-        - @0442  # medianBlur 中值滤波
-        - @0317  # Bilateral Filter 双边滤波
-          - @0318  # Bilateral Filtering for Gray and Color Images
-        - @0443  # 用于边缘检测的线性滤波器 Sobel
-        - @0344  # 膨胀腐蚀
-      - misc
-        - @0330  # OpenCV 二值化
-        - @0346  # distanceTransform 处理区域粘连
-      - shape
-        - @0343  # Contours 轮廓
-      - Feature
-        - @0340  # Hough  Line Circle 霍夫线圆
-      - @0433  # OpenCV MatchTemplate 模板匹配
-      - @0349  # ColorMaps
-    - @0341  # 直方图均衡
-    - @0348  # Brisk  特征点匹配
-    - @0362  # OpenCV UseCase
-      - @0350  # 计算图片 average brightness
-    - @0438  # OpenCV CPU Optimizations
-    - @0435  # HAL - Universal Intrinsics
-    - @0437  # OpenCV parallel_for_
-    - @0430  # OpenCV With IPP
-    - @0432  # OpenCV with OpenCL
-    - @0436  # TAPI - Transparent API
-    - @0439  # G-API - Graph API
-    - @0431  # OpenCV Performance Test
-    - @0434  # Debug OpenCV
-    - @0339  # OpenCV js
 - @0415 工具与框架
   - @0328  # Numpy
   - @0303  # Eigen
