@@ -2,14 +2,14 @@
 Title | RL Tools
 -- | --
 Created @ | `2023-10-31T09:22:19Z`
-Updated @| `2026-11-26T08:07:39Z`
+Updated @| `2026-11-29T12:29:34Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/454)
 
 ---
 # RL Tools
 
-强化学习常用的环境接口、算法框架与物理仿真器。所属背景见 [RL Robot](https://github.com/junxnone/aiwiki/issues/458)，仿真原理见 [RL Robot Simulation](https://github.com/junxnone/aiwiki/issues/797)。
+强化学习常用的环境接口、算法框架与物理仿真器。所属背景见 [RL Robot](0458_RL_Robot.md)，仿真原理见 [RL Robot Simulation](0797_RL_Robot_Simulation.md)。
 
 ## 工具栈总览
 
@@ -30,7 +30,7 @@ flowchart LR
 - [rl-games](https://github.com/Denys88/rl_games)：高性能 RL 算法库，支持 PPO、A2C 等，与 Isaac Gym 集成
 - [Gym](https://github.com/openai/gym) ==> [[Gymnasium](https://github.com/Farama-Foundation/Gymnasium)]
   - `OpenAI` ==> `Farama-Foundation`
-  - 详见 [Tools Gym](https://github.com/junxnone/aiwiki/issues/453)
+  - 详见 [Tools Gym](0453_Tools_Gym.md)
 
 ## 物理引擎模拟器
 
