@@ -3,7 +3,7 @@
 | Title     | CV TIS                                                |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2021-04-13T06:40:04Z`                                |
-| Updated @ | `2026-11-26T10:21:05Z`                                |
+| Updated @ | `2026-11-29T12:08:18Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/158) |
 
@@ -87,4 +87,4 @@ cv2.grabCut(img, mask, rect, bgd, fgd, 5, cv2.GC_INIT_WITH_RECT)
 | GrabCut | 是（给框） | 对颜色差异明显的目标效果好，颜色相近会出错 |
 
 表中：对比结论：深度学习的语义分割（见 [ML Tasks Image
-Segmentation](https://github.com/junxnone/aiwiki/issues/159)）已大幅超过这类传统方法，但它们不需要训练数据，仍适合交互式抠图。
+Segmentation](0159_ML_Tasks_Image_Segmentation.md)）已大幅超过这类传统方法，但它们不需要训练数据，仍适合交互式抠图。
