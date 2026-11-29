@@ -3,7 +3,7 @@
 | Title     | OpenCV OpenCL                                         |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2023-08-02T14:32:23Z`                                |
-| Updated @ | `2026-11-26T10:07:03Z`                                |
+| Updated @ | `2026-11-29T12:27:05Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/432) |
 
@@ -12,8 +12,8 @@
 # OpenCV with OpenCL
 
 OpenCL 是跨平台的异构计算接口。OpenCV 通过 T-API（见
-[TAPI](https://github.com/junxnone/aiwiki/issues/436)）自动把部分函数交给 OpenCL
-设备（如 GPU）执行。
+[TAPI](0436_OpenCV_TAPI.md)）自动把部分函数交给 OpenCL 设备（如
+GPU）执行。
 
   - OpenCL Enable
       - Windows GPU Driver 自带 OpenCL Runtime, 不需要再安装依赖
