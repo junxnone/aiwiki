@@ -3,7 +3,7 @@
 | Title     | LM VLM StableDiffusion                                |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2023-05-16T13:25:14Z`                                |
-| Updated @ | `2026-11-26T10:21:09Z`                                |
+| Updated @ | `2026-11-29T12:22:53Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/402) |
 
@@ -62,7 +62,7 @@ $$
 
 其中：$\\varnothing$ 为空提示；$s$ 为引导系数（webui 中的 CFG
 Scale），越大越贴合提示词，但多样性下降。参数的使用见
-[SD 应用 webui](https://github.com/junxnone/aiwiki/issues/440)。
+[SD 应用 webui](0440_LM_VLM_StableDiffusion_WebUI.md)。
 
 ## Text2Image
 
@@ -91,8 +91,8 @@ Scale），越大越贴合提示词，但多样性下降。参数的使用见
 | Depth2Image | 图像 + 深度 + 文本 | 用深度图约束结构，只改变风格和内容          |
 
 表中：对比结论：三种任务共用同一个模型，区别只在起点（噪声或加噪的图）和额外条件。相关微调见
-[DreamBooth](https://github.com/junxnone/aiwiki/issues/405)、[LoRA](https://github.com/junxnone/aiwiki/issues/406)，对比模型见
-[Imagen](https://github.com/junxnone/aiwiki/issues/413)。
+[DreamBooth](0405_LM_FT_DreamBooth.md)、[LoRA](0406_LM_FT_LoRA.md)，对比模型见
+[Imagen](0413_LM_VLM_Imagen.md)。
 
 ## Reference
 
