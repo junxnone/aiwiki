@@ -3,7 +3,7 @@
 | Title     | ML AutoML HPO GridSearch                              |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2019-03-18T05:45:44Z`                                |
-| Updated @ | `2026-11-26T10:11:31Z`                                |
+| Updated @ | `2026-11-29T12:10:24Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/205) |
 
@@ -55,5 +55,5 @@ print(search.best_params_, search.best_score_)
 | 重要超参数 | 取值数量少    | 每次都有新取值  |
 
 表中：对比结论：超参数少且范围明确时用网格搜索；维度较高时优先用
-[随机搜索](https://github.com/junxnone/aiwiki/issues/204)。更多见
-[Hyperparameter](https://github.com/junxnone/aiwiki/issues/368)。
+[随机搜索](0204_ML_AutoML_HPO_RandomSearch.md)。更多见
+[Hyperparameter](0368_ML_Arch_HP.md)。
