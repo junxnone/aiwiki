@@ -2,14 +2,14 @@
 Title | paper CLIP Finetune
 -- | --
 Created @ | `2024-10-16T09:23:21Z`
-Updated @| `2026-11-26T08:43:49Z`
+Updated @| `2026-11-29T12:34:14Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/487)
 
 ---
 # CLIP Finetune 
 
-CLIP（见 [CLIP](https://github.com/junxnone/aiwiki/issues/448)）零样本能力强，但在下游任务（尤其小样本）上还可以进一步适配。下面按「改动哪里」归类：
+CLIP（见 [CLIP](0448_paper_CLIP.md)）零样本能力强，但在下游任务（尤其小样本）上还可以进一步适配。下面按「改动哪里」归类：
 
 - [CoOP](/0474_paper_CoOP) - 自动优化提示词
 - [CoCoOP](/0474_paper_CoOP?id=cocoop) - 条件提示学习
