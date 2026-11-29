@@ -2,14 +2,14 @@
 Title | MO Pruning Tools
 -- | --
 Created @ | `2026-11-26T14:35:37Z`
-Updated @| `2026-11-26T14:36:05Z`
+Updated @| `2026-11-29T12:41:14Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/815)
 
 ---
 # 工具
 
-主流框架和工具对剪枝的支持。系列总览见 [剪枝](https://github.com/junxnone/aiwiki/issues/808)。
+主流框架和工具对剪枝的支持。系列总览见 [剪枝](0808_MO_Pruning.md)。
 
 ## 工具一览
 
@@ -17,10 +17,10 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/815)
 | --- | --- | --- |
 | `torch.nn.utils.prune` | 非结构化（L1、随机）、结构化（`ln_structured`）、全局剪枝 | PyTorch 自带，通过掩码实现，不会真的缩小张量 |
 | Torch-Pruning | 结构化剪枝，DepGraph 自动处理依赖 | 真正修改张量形状，得到更小的模型 |
-| NNCF | 幅度稀疏、滤波器剪枝等 | OpenVINO 生态，见 [NNCF](https://github.com/junxnone/aiwiki/issues/451) |
-| NVIDIA ASP / ModelOpt | 2:4 半结构化稀疏 | 配合 Sparse Tensor Core，见 [N:M 稀疏](https://github.com/junxnone/aiwiki/issues/813) |
+| NNCF | 幅度稀疏、滤波器剪枝等 | OpenVINO 生态，见 [NNCF](0451_Tools_OV_NNCF.md) |
+| NVIDIA ASP / ModelOpt | 2:4 半结构化稀疏 | 配合 Sparse Tensor Core，见 [N:M 稀疏](0813_MO_Pruning_Sparse24.md) |
 | TensorFlow Model Optimization | `prune_low_magnitude` 渐进式幅度剪枝 | Keras 层封装 |
-| SparseGPT / Wanda 官方仓库 | LLM 一次性剪枝 | 见 [LLM 剪枝](https://github.com/junxnone/aiwiki/issues/814) |
+| SparseGPT / Wanda 官方仓库 | LLM 一次性剪枝 | 见 [LLM 剪枝](0814_MO_Pruning_LLM.md) |
 
 表中：
 
@@ -60,7 +60,7 @@ w = model.fc.weight
 sparsity = (w == 0).sum().item() / w.numel()
 ```
 
-其中：`sparsity` 即稀疏度 $s$（见 [基础原理](https://github.com/junxnone/aiwiki/issues/809)），`w == 0` 统计为 0 的元素个数，`w.numel()` 是元素总数。
+其中：`sparsity` 即稀疏度 $s$（见 [基础原理](0809_MO_Pruning_Basics.md)），`w == 0` 统计为 0 的元素个数，`w.numel()` 是元素总数。
 
 ## 选择建议
 
