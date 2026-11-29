@@ -3,7 +3,7 @@
 | Title     | OpenCV IP Filter                                      |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2022-12-27T09:28:59Z`                                |
-| Updated @ | `2026-11-26T10:11:38Z`                                |
+| Updated @ | `2026-11-29T12:18:23Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/363) |
 
@@ -18,18 +18,17 @@
   - `Output Image` 拥有和 `Input Image` 相同的宽高和通道数
   - 需要通过扩展边界像素(BorderTypes) 来计算边界像素值
   - **Func**
-      - [bilateralFilter](https://github.com/junxnone/aiwiki/issues/317)
-        - 双边滤波器 - 减少不需要的噪音, 并保持边缘, 处理速度较慢
+      - [bilateralFilter](0317_OpenCV_IP_Filter_bilateralFilter.md) -
+        双边滤波器 - 减少不需要的噪音, 并保持边缘, 处理速度较慢
       - [boxFilter](/OpenCV_boxFilter) - 方框滤波
-      - [blur](https://github.com/junxnone/aiwiki/issues/441) - 均值滤波
+      - [blur](0441_OpenCV_IP_Filter_blur.md) - 均值滤波
           - `blur(src, dst, ksize, anchor, borderType)` 等同于
             `boxFilter(src, dst, src.type(), ksize, anchor, true,
             borderType)`
-      - [GaussianBlur](https://github.com/junxnone/aiwiki/issues/320)
+      - [GaussianBlur](0320_OpenCV_IP_Filter_GaussianBlur.md)
         采用高斯函数的权重计算
-      - [medianBlur](https://github.com/junxnone/aiwiki/issues/442) 中值滤波
-      - [Sobel](https://github.com/junxnone/aiwiki/issues/443) -
-        求图像梯度，用于边缘检测
+      - [medianBlur](0442_OpenCV_IP_Filter_medianBlur.md) 中值滤波
+      - [Sobel](0443_OpenCV_IP_Filter_Sobel.md) - 求图像梯度，用于边缘检测
 
 ## 线性滤波的数学形式
 
