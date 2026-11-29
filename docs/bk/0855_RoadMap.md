@@ -3,13 +3,13 @@
 | Title     | RoadMap                                               |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:13Z`                                |
-| Updated @ | `2026-11-28T14:28:13Z`                                |
+| Updated @ | `2026-11-29T06:36:33Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/855) |
 
 -----
 
-# AI RoadMap
+# [AI RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0855_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)
 
 ## 1 预备知识
 
