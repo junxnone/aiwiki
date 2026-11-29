@@ -3,7 +3,7 @@
 | Title     | ML AutoML Tools SIGOPT UseCase                        |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2021-11-25T08:00:46Z`                                |
-| Updated @ | `2026-11-26T10:11:33Z`                                |
+| Updated @ | `2026-11-29T12:07:29Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/141) |
 
@@ -12,7 +12,7 @@
 # UseCase
 
 SigOpt 是一个超参数优化服务（后被 Intel 收购）：把训练脚本交给它，它根据每次的结果自动建议下一组超参数，属于贝叶斯优化类方法（见
-[ML AutoML HPO BO](https://github.com/junxnone/aiwiki/issues/22)）。
+[ML AutoML HPO BO](0022_ML_AutoML_HPO_BO.md)）。
 
 ``` mermaid
 flowchart LR
