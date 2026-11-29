@@ -2,7 +2,7 @@
 Title | KnowledgeGraph
 -- | --
 Created @ | `2022-12-16T14:07:10Z`
-Updated @| `2026-11-26T10:18:16Z`
+Updated @| `2026-11-29T12:15:47Z`
 Labels | `index`
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/329)
 
@@ -42,7 +42,7 @@ $$
 | 存储 | 图数据库（如 Neo4j）、三元组库 |
 | 抽取 | 命名实体识别、关系抽取，现在多用大模型 |
 | 推理 | 图嵌入、规则推理、图神经网络 |
-| 问答 | 基于知识图谱的问答，与 [RAG](https://github.com/junxnone/aiwiki/issues/461) 结合 |
+| 问答 | 基于知识图谱的问答，与 [RAG](0461_LM_RAG.md) 结合 |
 
 表中：对比结论：知识图谱适合关系明确、需要可解释推理的场景；与大模型结合可以降低幻觉。
 
