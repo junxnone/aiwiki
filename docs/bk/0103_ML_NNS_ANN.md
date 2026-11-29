@@ -3,7 +3,7 @@
 | Title     | ML NNS ANN                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2021-08-18T03:39:23Z`                                |
-| Updated @ | `2026-11-26T10:23:56Z`                                |
+| Updated @ | `2026-11-29T12:04:18Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/103) |
 
@@ -15,7 +15,7 @@
   - **近似最近邻算法** - 通过牺牲精度来换取时间和空间的方式从大量样本中获取最近邻
 
 精确最近邻在高维、大规模数据上接近线性扫描，代价太高；ANN 允许少量错误，换来数量级的加速。问题定义见 [Nearest Neighbor
-Search](https://github.com/junxnone/aiwiki/issues/102)。
+Search](0102_ML_NNS.md)。
 
 ## 评价：召回率与速度
 
@@ -33,7 +33,7 @@ $$ \\text{Recall@}k=\\frac{\\lvert,\\text{ANN}\_k\\cap
 
 ## Algos
 
-  - [KDTree](https://github.com/junxnone/aiwiki/issues/122)
+  - [KDTree](0122_ML_NNS_KDTree_FLANN.md)
   - LSH - `Locality Sensitive Hashing`
       - QALSH - `Query-Aware LSH`
       - SRS
@@ -46,11 +46,11 @@ $$ \\text{Recall@}k=\\frac{\\lvert,\\text{ANN}\_k\\cap
       - NAPP - `Neighborhood APProximation index`
   - Tree-Based Space Partitioning Methods
       - FLANN
-      - [Annoy](https://github.com/junxnone/aiwiki/issues/333)
+      - [Annoy](0333_ML_NNS_ANN_Annoy.md)
       - VP-Tree
   - Neighborhood-Based Methods
       - SW - `Small World Graph`
-      - [HNSW](https://github.com/junxnone/aiwiki/issues/334)
+      - [HNSW](0334_ML_NNS_ANN_HNSW.md)
       - RCT - `Rank Cover Tree`
       - KGraph
       - DPG - `Diversified Proximity Graph`
