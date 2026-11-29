@@ -2,7 +2,7 @@
 Title | OpenCV UC brightness
 -- | --
 Created @ | `2019-05-29T09:35:01Z`
-Updated @| `2026-11-26T10:18:14Z`
+Updated @| `2026-11-29T12:17:08Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/350)
 
@@ -36,7 +36,7 @@ $$
 | 灰度平均 | $Y=0.299R+0.587G+0.114B$ 后求平均 | 更接近人眼对亮度的感知 |
 | Lab 的 L 通道 | 感知均匀的明度 | 更准确，计算稍慢 |
 
-表中：对比结论：做粗略的亮暗判断用 V 通道就够；需要贴近视觉感受时用灰度或 Lab 的 L。颜色空间转换见 [Color Space 转换](https://github.com/junxnone/aiwiki/issues/120)。
+表中：对比结论：做粗略的亮暗判断用 V 通道就够；需要贴近视觉感受时用灰度或 Lab 的 L。颜色空间转换见 [Color Space 转换](0120_Media_Image_Color_Space_Transform.md)。
 
 ## 注意
 
