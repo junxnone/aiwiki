@@ -2,7 +2,7 @@
 Title | ML AL Tools
 -- | --
 Created @ | `2019-01-28T05:58:27Z`
-Updated @| `2026-11-26T10:09:32Z`
+Updated @| `2026-11-29T12:08:50Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/175)
 
@@ -32,10 +32,10 @@ Name | From | UI | Open Source
 
 | 需求 | 推荐 |
 | --- | --- |
-| 图像标注加主动学习的完整工具 | [AIDE](https://github.com/junxnone/aiwiki/issues/270) |
+| 图像标注加主动学习的完整工具 | [AIDE](0270_ML_AL_Tools_AIDE.md) |
 | 通用标注平台，可对接自己的模型 | label-studio |
 | 研究采样策略（不确定性、委员会等） | modAL、ALiPy |
 | 无需自建的云服务 | EasyDL、ModelArts |
 
-表中：采样策略的原理见 [QBC](https://github.com/junxnone/aiwiki/issues/272)、[Stream-based Selective Sampling](https://github.com/junxnone/aiwiki/issues/273)。
+表中：采样策略的原理见 [QBC](0272_ML_AL_QS_QBC.md)、[Stream-based Selective Sampling](0273_ML_AL_QS_StreamBasedSelectiveSampling.md)。
 
