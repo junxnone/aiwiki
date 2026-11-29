@@ -3,7 +3,7 @@
 | Title     | ML Tasks MetricLearning                               |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2019-12-10T10:10:12Z`                                |
-| Updated @ | `2026-11-26T09:28:26Z`                                |
+| Updated @ | `2026-11-29T12:08:02Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/157) |
 
@@ -38,10 +38,10 @@ f\_\\theta(x\_i)-f\_\\theta(x\_j)\\big\\rVert\_2 $$
 
 ## 常见损失
 
-| 方法            | 输入       | 损失                                                                                       |
-| ------------- | -------- | ---------------------------------------------------------------------------------------- |
-| Siamese（对比损失） | 一对样本     | 同类拉近，不同类拉开到间隔 $m$ 以上                                                                     |
-| Triplet       | 锚点、正、负样本 | 要求 $d(a,p)+m\<d(a,n)$，见 [Triplet Network](https://github.com/junxnone/aiwiki/issues/156) |
+| 方法            | 输入       | 损失                                                                                              |
+| ------------- | -------- | ----------------------------------------------------------------------------------------------- |
+| Siamese（对比损失） | 一对样本     | 同类拉近，不同类拉开到间隔 $m$ 以上                                                                            |
+| Triplet       | 锚点、正、负样本 | 要求 $d(a,p)+m\<d(a,n)$，见 [Triplet Network](0156_ML_Tasks_Image_Retrieval_CBIR_TripletNetwork.md) |
 
 表中：
 
@@ -61,8 +61,7 @@ $$ L=\\frac{1}{2}\\Big\[y,d^{2}+(1-y)\\max(0,\\ m-d)^{2}\\Big\] $$
 
   - 人脸识别 / 验证、图像检索、重识别（ReID）
   - 小样本分类：只需少量样本，用嵌入距离判断类别
-  - 检索得到的嵌入可用近似最近邻加速，见 [ML NNS
-    ANN](https://github.com/junxnone/aiwiki/issues/103)
+  - 检索得到的嵌入可用近似最近邻加速，见 [ML NNS ANN](0103_ML_NNS_ANN.md)
 
 ## Reference
 
