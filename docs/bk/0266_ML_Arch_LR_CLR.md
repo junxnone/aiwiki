@@ -3,7 +3,7 @@
 | Title     | ML Arch LR CLR                                        |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2019-09-03T08:50:27Z`                                |
-| Updated @ | `2026-11-26T08:33:52Z`                                |
+| Updated @ | `2026-11-29T12:12:31Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/266) |
 
@@ -57,10 +57,8 @@ x=\\left|\\frac{t}{s}-2c+1\\right|,\\quad
 
   - stepsize 通常取每个 epoch 迭代数的 2 到 10 倍
   - 训练结束于一个 cycle 的末尾（学习率最低点）效果更好
-  - 上下限用 [学习率选择（LR
-    Finder）](https://github.com/junxnone/aiwiki/issues/263) 确定
-  - 与退火系列对比见
-    [AnnealingLR](https://github.com/junxnone/aiwiki/issues/372)
+  - 上下限用 [学习率选择（LR Finder）](0263_ML_Arch_LR_LRFinder.md) 确定
+  - 与退火系列对比见 [AnnealingLR](0372_ML_Arch_LR_AnnealingLR.md)
 
 ## Reference
 
