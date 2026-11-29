@@ -2,14 +2,14 @@
 Title | ML NNS KDTree FLANN Install
 -- | --
 Created @ | `2021-10-27T08:23:55Z`
-Updated @| `2026-11-26T09:28:30Z`
+Updated @| `2026-11-29T12:06:31Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/128)
 
 ---
 # Flann Install
 
-FLANN（Fast Library for Approximate Nearest Neighbors，见 [FLANN](https://github.com/junxnone/aiwiki/issues/122)）的安装方法：包管理器安装，或从源码编译。
+FLANN（Fast Library for Approximate Nearest Neighbors，见 [FLANN](0122_ML_NNS_KDTree_FLANN.md)）的安装方法：包管理器安装，或从源码编译。
 
 ## Install on Ubuntu
 
@@ -69,7 +69,7 @@ find_package(flann REQUIRED)
 target_link_libraries(my_app flann::flann)
 ```
 
-其中：`find_package(flann)` 查找已安装的 FLANN；`flann::flann` 是导出的链接目标。PCL 和 OpenCV 内部也使用 FLANN（见 [FLANN UseCase](https://github.com/junxnone/aiwiki/issues/130)）。
+其中：`find_package(flann)` 查找已安装的 FLANN；`flann::flann` 是导出的链接目标。PCL 和 OpenCV 内部也使用 FLANN（见 [FLANN UseCase](0130_ML_NNS_KDTree_FLANN_UseCase.md)）。
 
 ## 方式对比
 
