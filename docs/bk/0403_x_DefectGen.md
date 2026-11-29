@@ -3,7 +3,7 @@
 | Title     | x DefectGen                                           |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2023-05-30T14:51:48Z`                                |
-| Updated @ | `2026-11-26T10:11:29Z`                                |
+| Updated @ | `2026-11-29T12:23:10Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/403) |
 
@@ -22,11 +22,11 @@
 
 ## 方法分类
 
-| 类别   | 做法                                  | 例子                                                                                                                             |
-| ---- | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| 手工合成 | 把缺陷纹理（如 Cutout、噪声、Perlin 噪声）叠加到正常图上 | Copy-Paste、CutPaste                                                                                                            |
-| GAN  | 用生成对抗网络学习缺陷外观                       | Defect-GAN                                                                                                                     |
-| 扩散模型 | 用少量缺陷样本微调扩散模型生成缺陷                   | [AnomalyDiffusion](https://github.com/junxnone/aiwiki/issues/513)、[DualAnoDiff](https://github.com/junxnone/aiwiki/issues/522) |
+| 类别   | 做法                                  | 例子                                                                                          |
+| ---- | ----------------------------------- | ------------------------------------------------------------------------------------------- |
+| 手工合成 | 把缺陷纹理（如 Cutout、噪声、Perlin 噪声）叠加到正常图上 | Copy-Paste、CutPaste                                                                         |
+| GAN  | 用生成对抗网络学习缺陷外观                       | Defect-GAN                                                                                  |
+| 扩散模型 | 用少量缺陷样本微调扩散模型生成缺陷                   | [AnomalyDiffusion](0513_paper_AnomalyDiffusion.md)、[DualAnoDiff](0522_paper_DualAnoDiff.md) |
 
 表中：
 
@@ -37,7 +37,7 @@
 
 生成质量通常用 IS（Inception Score）、IC-LPIPS 等评价生成的真实度与多样性，并最终看合成数据对下游检测 /
 分割模型的提升，指标定义见
-[AnomalyDiffusion](https://github.com/junxnone/aiwiki/issues/513)。
+[AnomalyDiffusion](0513_paper_AnomalyDiffusion.md)。
 
 ## Reference
 
