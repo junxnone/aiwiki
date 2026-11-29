@@ -3,7 +3,7 @@
 | Title     | Reference                                             |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2023-02-15T03:28:19Z`                                |
-| Updated @ | `2026-11-26T10:15:34Z`                                |
+| Updated @ | `2026-11-29T12:20:50Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/380) |
 
@@ -45,4 +45,4 @@
 | huggingface    | 模型与数据集 | 下载预训练模型、数据集，代码库     |
 
 表中：对比结论：找论文用 paperswithcode 和 arxiv，学原理看教材，要用模型直接去 huggingface；数据集总览见
-[Datasets](https://github.com/junxnone/aiwiki/issues/17)。
+[Datasets](0017_Datasets.md)。
