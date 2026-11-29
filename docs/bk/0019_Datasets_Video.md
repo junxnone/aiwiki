@@ -3,7 +3,7 @@
 | Title     | Datasets Video                                       |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2021-09-08T06:25:12Z`                               |
-| Updated @ | `2026-11-26T10:13:18Z`                               |
+| Updated @ | `2026-11-29T12:00:51Z`                               |
 | Labels    | `index`                                              |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/19) |
 
@@ -40,4 +40,4 @@
   - **任务**：数据集的主要用途；**说明**：数据来源与特点
   - 对比结论：UCF101、HMDB51 规模小，适合快速验证；Kinetics、YouTube-8M 规模大，用于预训练
 
-其他类型的数据集见 [Datasets](https://github.com/junxnone/aiwiki/issues/17)。
+其他类型的数据集见 [Datasets](0017_Datasets.md)。
