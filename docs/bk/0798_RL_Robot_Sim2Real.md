@@ -3,7 +3,7 @@
 | Title     | RL Robot Sim2Real                                     |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-25T16:33:47Z`                                |
-| Updated @ | `2026-11-25T16:34:16Z`                                |
+| Updated @ | `2026-11-29T12:39:04Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/798) |
 
@@ -12,8 +12,8 @@
 # Sim2Real
 
 Sim2Real（仿真到现实）：把在仿真中训练的策略迁移到真实机器人上，并缩小两者之间的差距（reality gap）。所属总览见 [RL
-Robot](https://github.com/junxnone/aiwiki/issues/458)，仿真见 [RL Robot
-Simulation](https://github.com/junxnone/aiwiki/issues/797)。
+Robot](0458_RL_Robot.md)，仿真见 [RL Robot
+Simulation](0797_RL_Robot_Simulation.md)。
 
 ## 现实差距
 
