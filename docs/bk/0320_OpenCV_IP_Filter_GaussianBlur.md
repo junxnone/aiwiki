@@ -3,7 +3,7 @@
 | Title     | OpenCV IP Filter GaussianBlur                         |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2022-11-29T07:55:56Z`                                |
-| Updated @ | `2026-11-26T09:13:22Z`                                |
+| Updated @ | `2026-11-29T12:15:31Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/320) |
 
@@ -59,10 +59,10 @@ dst = cv2.GaussianBlur(src, (5, 5), sigmaX=0)   # ksize=(5,5); sigmaX=0 时由 k
 
 ## 与其他滤波对比
 
-| 滤波       | 权重       | 特点                                                                     |
-| -------- | -------- | ---------------------------------------------------------------------- |
-| 均值（blur） | 窗口内相等    | 最简单，会模糊边缘，见 [blur](https://github.com/junxnone/aiwiki/issues/441)      |
-| 高斯       | 距离中心越近越大 | 平滑自然，擅长抑制高斯噪声                                                          |
-| 中值       | 取窗口中值    | 对椒盐噪声效果好，见 [medianBlur](https://github.com/junxnone/aiwiki/issues/442) |
+| 滤波       | 权重       | 特点                                                           |
+| -------- | -------- | ------------------------------------------------------------ |
+| 均值（blur） | 窗口内相等    | 最简单，会模糊边缘，见 [blur](0441_OpenCV_IP_Filter_blur.md)            |
+| 高斯       | 距离中心越近越大 | 平滑自然，擅长抑制高斯噪声                                                |
+| 中值       | 取窗口中值    | 对椒盐噪声效果好，见 [medianBlur](0442_OpenCV_IP_Filter_medianBlur.md) |
 
 表中：对比结论：高斯噪声选高斯滤波，椒盐噪声选中值滤波，只需快速模糊选均值滤波。
