@@ -2,14 +2,14 @@
 Title | ML NNS KDTree nanoflann
 -- | --
 Created @ | `2021-08-05T16:16:46Z`
-Updated @| `2026-11-26T10:24:04Z`
+Updated @| `2026-11-29T12:05:59Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/123)
 
 ---
 # nanoflann
 
-nanoflann 是 FLANN 中 kd 树部分的精简重写：C++11 的**纯头文件**库，专门为低维点集（如点云）做快速的最近邻和半径搜索。与 [FLANN](https://github.com/junxnone/aiwiki/issues/122) 的关系见下表。
+nanoflann 是 FLANN 中 kd 树部分的精简重写：C++11 的**纯头文件**库，专门为低维点集（如点云）做快速的最近邻和半径搜索。与 [FLANN](0122_ML_NNS_KDTree_FLANN.md) 的关系见下表。
 
 - 基于 FLANN
 - 相对 [Original FLANN](https://github.com/junxnone/tech-io/issues/991) 50% 性能提升
