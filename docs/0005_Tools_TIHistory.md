@@ -2,7 +2,7 @@
 Title | Tools TIHistory
 -- | --
 Created @ | `2021-08-31T08:43:50Z`
-Updated @| `2026-11-26T10:21:13Z`
+Updated @| `2026-11-29T11:59:45Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/5)
 
@@ -38,12 +38,12 @@ gantt
 
 Name | Description
 -- | --
-[Tensorflow](https://github.com/junxnone/aiwiki/issues/140) | Google 主导开发的开源训练工具
-[Pytorch](https://github.com/junxnone/aiwiki/issues/168) | Facebook 主导开发的开源训练工具
+[Tensorflow](0140_Tools_TF.md) | Google 主导开发的开源训练工具
+[Pytorch](0168_Tools_Pytorch.md) | Facebook 主导开发的开源训练工具
 Paddle | Baidu 主导开发的开源训练工具
 MXNet | Apache 主导开发的开源训练工具
 ONNX  | Microsoft 主导，多家支持开发的开源模型交换格式
-[Darknet](https://github.com/junxnone/aiwiki/issues/260) | YOLO Model Tools
+[Darknet](0260_Tools_Darknet.md) | YOLO Model Tools
 
 表中：
 
@@ -53,7 +53,7 @@ ONNX  | Microsoft 主导，多家支持开发的开源模型交换格式
 ## Inference Only Tools
 Name | Description
 -- | --
-[OpenVINO](https://github.com/junxnone/aiwiki/issues/185) | Intel 主导开发的Inference工具
+[OpenVINO](0185_Tools_OV.md) | Intel 主导开发的Inference工具
 
 表中：Inference Only 指只用于推理、不用于训练的工具；对比结论：训练用框架，部署用推理工具，通过 ONNX 或各自的转换工具衔接。
 
