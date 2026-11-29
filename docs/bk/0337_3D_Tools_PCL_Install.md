@@ -3,7 +3,7 @@
 | Title     | 3D Tools PCL Install                                  |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2021-05-11T03:31:05Z`                                |
-| Updated @ | `2026-11-26T10:23:59Z`                                |
+| Updated @ | `2026-11-29T12:16:36Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/337) |
 
@@ -11,8 +11,7 @@
 
 # Install PCL
 
-PCL（Point Cloud Library，见
-[PCL](https://github.com/junxnone/aiwiki/issues/77)）的安装方式：包管理器、源码编译。
+PCL（Point Cloud Library，见 [PCL](0077_3D_Tools_PCL.md)）的安装方式：包管理器、源码编译。
 
 ## Install
 
@@ -37,16 +36,14 @@ PCL（Point Cloud Library，见
 
 其中：`-DCMAKE_BUILD_TYPE=Release` 开启优化，运行速度比默认配置快得多；`make -j 8` 用 8
 个并行任务编译；`sudo make install` 安装到系统目录。更详细的 Linux 编译见 [Build
-PCL with Linux](https://github.com/junxnone/aiwiki/issues/79)。
+PCL with Linux](0079_3D_Tools_PCL_Install_Linux.md)。
 
 #### Windows
 
   - Install `AllinOne` package
       - Boost - C++ 标准库 扩展
-      - [Eigen](https://github.com/junxnone/aiwiki/issues/303) -
-        线性代数/矩阵矢量运算/数值分析 C++库
-      - [FLANN](https://github.com/junxnone/aiwiki/issues/122) -
-        快速最近邻逼近搜索函数库
+      - [Eigen](0303_Tools_Eigen.md) - 线性代数/矩阵矢量运算/数值分析 C++库
+      - [FLANN](0122_ML_NNS_KDTree_FLANN.md) - 快速最近邻逼近搜索函数库
       - Ohull - 计算几何库/凸包（Qhull）
       - VTK - 三维图形学/图形处理/可视化
       - OpenNI2 - 音视频传感器抽象层
