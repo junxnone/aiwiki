@@ -2,7 +2,7 @@
 Title | ML Arch LR LRFinder
 -- | --
 Created @ | `2019-09-03T09:29:52Z`
-Updated @| `2026-11-26T08:33:48Z`
+Updated @| `2026-11-29T12:12:05Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/263)
 
@@ -46,7 +46,7 @@ $$
 表中：
 
 - 选值经验：取损失下降最陡处，或最低点再缩小约一个数量级的位置，不要取最低点本身（那里已接近不稳定）
-- 配合 [CLR 周期学习率](https://github.com/junxnone/aiwiki/issues/266) 时，该范围可作为学习率上下限
+- 配合 [CLR 周期学习率](0266_ML_Arch_LR_CLR.md) 时，该范围可作为学习率上下限
 
 ## 注意
 
