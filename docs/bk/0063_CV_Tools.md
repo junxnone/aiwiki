@@ -3,7 +3,7 @@
 | Title     | CV Tools                                             |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2021-10-11T02:38:42Z`                               |
-| Updated @ | `2026-11-26T10:18:23Z`                               |
+| Updated @ | `2026-11-29T12:02:24Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/63) |
 
@@ -29,14 +29,14 @@
 
 ## 对比
 
-| 库            | 定位             | 特点                                                                                          |
-| ------------ | -------------- | ------------------------------------------------------------------------------------------- |
-| OpenCV       | 通用 CV 库        | 功能最全，C++ 核心，有 Python 绑定，见 [Image Processing](https://github.com/junxnone/aiwiki/issues/316) |
-| Numpy        | 数组计算           | 图像在内存中就是数组，见 [Numpy](https://github.com/junxnone/aiwiki/issues/328)                         |
-| Scikit-Image | 图像处理算法         | 纯 Python，接口简洁，适合科研与教学                                                                       |
-| TorchVision  | 深度学习视觉         | 数据集、预训练模型、图像变换，与 PyTorch 集成                                                                 |
-| MMCV         | OpenMMLab 的基础库 | 提供训练框架组件与 CUDA 算子                                                                           |
-| CV-CUDA      | GPU 加速的前后处理    | NVIDIA 的 GPU 图像处理算子，用于加速推理流水线                                                               |
+| 库            | 定位             | 特点                                                              |
+| ------------ | -------------- | --------------------------------------------------------------- |
+| OpenCV       | 通用 CV 库        | 功能最全，C++ 核心，有 Python 绑定，见 [Image Processing](0316_OpenCV_IP.md) |
+| Numpy        | 数组计算           | 图像在内存中就是数组，见 [Numpy](0328_Tools_Numpy.md)                       |
+| Scikit-Image | 图像处理算法         | 纯 Python，接口简洁，适合科研与教学                                           |
+| TorchVision  | 深度学习视觉         | 数据集、预训练模型、图像变换，与 PyTorch 集成                                     |
+| MMCV         | OpenMMLab 的基础库 | 提供训练框架组件与 CUDA 算子                                               |
+| CV-CUDA      | GPU 加速的前后处理    | NVIDIA 的 GPU 图像处理算子，用于加速推理流水线                                   |
 
 表中：
 
