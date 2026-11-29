@@ -2,23 +2,6 @@ mode: tree
 - @0855 AI RoadMap
 - @0416 机器学习基础
   - @0003  # ML/DL 常见任务
-  - @0367  # Traditional Machine Learning 传统机器学习
-    - @0730  # DBSCAN 密度聚类
-    - @0113  # Decision Tree 决策树
-    - @0726  # Ensemble Learning 集成学习
-      - @0727  # GBDT 梯度提升决策树
-      - @0728  # XGBoost 极端梯度提升
-    - @0733  # Isolation Forest 孤立森林
-    - @0729  # K-Means K 均值聚类
-    - @0724  # KNN K 近邻
-    - @0722  # Linear Regression 线性回归
-    - @0723  # Logistic Regression 逻辑回归
-    - @0725  # Naive Bayes 朴素贝叶斯
-    - @0731  # PCA 主成分分析
-    - @0114  # Random Forest 随机森林
-    - @0115  # SVM 支持向量机
-      - @0116  # SVM 原理推导
-    - @0732  # t-SNE 非线性降维
   - @0376  # ML 架构
     - @0378  # Loss/Cost/ Object Function - 损失代价目标函数
       - @0282  # Cost Function 代价函数
@@ -26,44 +9,58 @@ mode: tree
         - @0283  # Dice Loss
         - @0284  # Focal Loss
     - @0147  # Gradient Descent & Optimizer
-      - @0149  # 梯度下降及其优化器的发展时间线
-      - @0150  # Momentum
-      - @0148  # BGD SGD MBGD
       - @0151  # GD 原理推导
-    - @0368  # Hyperparameter 超参数
+      - @0148  # BGD SGD MBGD
+      - @0150  # Momentum
+      - @0149  # 梯度下降及其优化器的发展时间线
     - @0265  # Learning Rate 学习率
+      - @0263  # 学习率选择
       - @0372  # AnnealingLR 退火学习率
       - @0266  # Cyclical Learning Rate 周期学习率
-      - @0263  # 学习率选择
       - @0264  # One Cycle Policy
+    - @0368  # Hyperparameter 超参数
+  - @0367  # Traditional Machine Learning 传统机器学习
+    - @0722  # Linear Regression 线性回归
+    - @0723  # Logistic Regression 逻辑回归
+    - @0724  # KNN K 近邻
+    - @0725  # Naive Bayes 朴素贝叶斯
+    - @0115  # SVM 支持向量机
+      - @0116  # SVM 原理推导
+    - @0113  # Decision Tree 决策树
+    - @0114  # Random Forest 随机森林
+    - @0726  # Ensemble Learning 集成学习
+      - @0727  # GBDT 梯度提升决策树
+      - @0728  # XGBoost 极端梯度提升
+    - @0729  # K-Means K 均值聚类
+    - @0730  # DBSCAN 密度聚类
+    - @0731  # PCA 主成分分析
+    - @0732  # t-SNE 非线性降维
+    - @0733  # Isolation Forest 孤立森林
   - @0138  # Metrics 评价指标
     - @0137  # Metrics for Classification
+    - @0710  # Regression Metrics 回归指标
     - @0719  # Clustering Metrics 聚类指标
-    - @0249  # Cross Validation 交叉验证
     - @0230  # Detection Metrics
-      - @0382  # AP & mAP & AR 平均精度与召回
-      - @0525  # Center Distance 中心点距离
-      - @0384  # COCO Detection Metrics COCO 检测评估指标
-      - @0716  # IoU Loss Family 边界框回归损失
-      - @0232  # Generalized IoU 广义交并比
       - @0383  # Intersection over Union 交并比
       - @0381  # TPR & FPR 真正率与假正率
-    - @0721  # Efficiency Metrics 模型效率指标
-    - @0718  # Image Generation Metrics 图像生成与重建指标
-    - @0717  # Keypoint Metrics 关键点指标
-    - @0139  # Pairwise Metrics 成对相似度与距离
-    - @0710  # Regression Metrics 回归指标
-    - @0712  # Retrieval Metrics 检索指标
+      - @0382  # AP & mAP & AR 平均精度与召回
+      - @0384  # COCO Detection Metrics COCO 检测评估指标
+      - @0232  # Generalized IoU 广义交并比
+      - @0716  # IoU Loss Family 边界框回归损失
+      - @0525  # Center Distance 中心点距离
     - @0231  # Segmentation Metrics
-      - @0526  # Boundary F1-Score 分割边界 F1
       - @0714  # Dice Coefficient 骰子系数
+      - @0526  # Boundary F1-Score 分割边界 F1
       - @0715  # Hausdorff Distance 豪斯多夫距离
       - @0713  # Panoptic Quality 全景分割质量
+    - @0717  # Keypoint Metrics 关键点指标
+    - @0712  # Retrieval Metrics 检索指标
+    - @0718  # Image Generation Metrics 图像生成与重建指标
+    - @0139  # Pairwise Metrics 成对相似度与距离
+    - @0721  # Efficiency Metrics 模型效率指标
+    - @0249  # Cross Validation 交叉验证
     - @0720  # Statistical Significance 统计显著性
   - @0102  # Nearest Neighbor Search 最近邻搜索
-    - @0103  # Approximate Nearest Neighbor 近似最近邻
-      - @0333  # Approximate Nearest Neighbors Oh Yeah
-      - @0334  # Hierarchical Navigable Small World
     - @0332  # BSTree 二叉排序树
     - @0104  # KDTree
       - @0122  # FLANN
@@ -71,61 +68,66 @@ mode: tree
         - @0129  # Source Code Structure
         - @0130  # UseCase
       - @0123  # nanoflann
+    - @0103  # Approximate Nearest Neighbor 近似最近邻
+      - @0333  # Annoy
+      - @0334  # Hierarchical Navigable Small World
 - 深度学习组件
   - @0366  # Op
-    - @0279  # Activation Function 激活函数
-      - @0616  # ML Op AF ReLU 系与现代激活函数
-      - @0280  # sigmoid
-      - @0335  # Softmax
-    - @0009  # ML Op Convolution
-      - @0396  # Convolution Flops
-      - @0011  # 卷积在 DL 中的应用
-      - @0010  # 卷积 数学定义
-    - @0258  # Dropout
-      - @0259  # Multi-Sample Dropout
-    - @0620  # ML Op Elementwise 与 Reduce
-    - @0617  # ML Op Embedding
     - @0612  # ML Op Linear
-    - @0613  # ML Op Normalization 总览
-      - @0614  # ML Op BatchNorm
-      - @0615  # ML Op Norm LayerNorm
+    - @0009  # ML Op Convolution
+      - @0010  # 卷积 数学定义
+      - @0011  # 卷积在 DL 中的应用
+      - @0396  # Convolution Flops
     - @0268  # Pooling 池化
       - @0267  # Global Average Pooling
       - @0365  # Spatial Pyramid Pooling - 空间金字塔池化
-    - @0618  # ML Op Recurrent
+    - @0279  # Activation Function 激活函数
+      - @0280  # sigmoid
+      - @0335  # Softmax
+      - @0616  # ML Op AF ReLU 系与现代激活函数
+    - @0613  # ML Op Normalization 总览
+      - @0614  # ML Op BatchNorm
+      - @0615  # ML Op Norm LayerNorm
+    - @0258  # Dropout
+      - @0259  # Multi-Sample Dropout
     - @0252  # Regularization 正则化
+    - @0617  # ML Op Embedding
+    - @0618  # ML Op Recurrent
+    - @0620  # ML Op Elementwise 与 Reduce
     - @0619  # ML Op Resize 与上采样相关算子
     - @0621  # ML Op Shape 与数据搬运
+  - @0209  # AutoEncoder
   - @0210  # Attention 注意力
     - @0214  # Bahdanau Attention
     - @0211  # Luong Attention
+    - @0499  # Scaled Dot-Product Attention
     - @0500  # Multi-Head Attention
     - @0213  # Position Encoding
     - @0212  # Attention Is All You Need
-    - @0499  # Scaled Dot-Product Attention
   - @0229  # Transformer
-    - @0228  # Bottleneck Transformers
-    - @0253  # DeiT
-    - @0225  # Efficient Attention
     - @0664  # Transformer History
-    - @0224  # Linformer
+    - @0226  # Vision
+    - @0223  # ViT
+    - @0253  # DeiT
     - @0227  # T2T-ViT
     - @0360  # Transformer in Transformer
-    - @0223  # ViT
-    - @0226  # Vision
-  - @0209  # AutoEncoder
+    - @0228  # Bottleneck Transformers
+    - @0225  # Efficient Attention
+    - @0224  # Linformer
 - 数据与标注
   - @0017  # Datasets 数据集
     - @0018  # 图像数据集
       - @0028  # 图像分类数据集
-        - @0032  # CIFAR
-        - @0031  # ImageNet
-        - @0029  # Oxford-IIIT Pets
         - @0030  # MNIST
+        - @0032  # CIFAR
+        - @0029  # Oxford-IIIT Pets
+        - @0031  # ImageNet
       - @0237  # Image Object Detection Datasets
         - @0488  # BBox Format
         - @0246  # BIT-Vehicle
         - @0489  # CPPE-5
+      - @0247  # COCO
+      - @0092  # PascalVOC
       - @0097  # Segmentation 分割数据集
         - @0090  # Balloon
         - @0096  # CHAOS
@@ -140,270 +142,268 @@ mode: tree
       - @0240  # OCR 文字检测与识别数据集
       - @0238  # Face 人脸数据集
       - @0248  # KeyPoint 关键点 / 姿态数据集
-      - @0245  # Defect/Anomaly Dataset 缺陷与异常检测数据集
-      - @0244  # AutoML 基准数据集
       - @0239  # Object Counting 计数数据集
-      - @0247  # COCO
+      - @0245  # Defect/Anomaly Dataset 缺陷与异常检测数据集
       - @0481  # DTD - Describable Textures Dataset
       - @0482  # DTD-Synthetic
+      - @0244  # AutoML 基准数据集
       - @0098  # Edge Detection
-      - @0092  # PascalVOC
     - @0087  # 3D 数据集
+    - @0019  # Video
     - @0020  # Audio
-    - @0544  # BOP
     - @0021  # NLP
     - @0623  # 时间序列数据集
-    - @0019  # Video
-  - @0369  # PreProcessing
-    - @0255  # Data Augmentation 数据增强
-      - @0256  # AutoAugment
-      - @0269  # Copy-Pasting
-      - @0257  # Cutout
-    - @0251  # Data Normalization 数据标准化
-  - @0370  # PostProcessing
+    - @0544  # BOP
   - @0006  # 标注工具
-    - @0073  # CVAT
     - @0250  # LabelImg
     - @0074  # Labelme
-    - @0075  # VIA VGG Image Annotator
+    - @0073  # CVAT
+    - @0075  # VIA - VGG Image Annotator
+  - @0369  # PreProcessing
+    - @0255  # Data Augmentation 数据增强
+      - @0257  # Cutout
+      - @0256  # AutoAugment
+      - @0269  # Copy-Pasting
+    - @0251  # Data Normalization 数据标准化
+  - @0370  # PostProcessing
 - 学习范式
-  - @0012  # AutoML
-    - @0206  # Feature Engineering
-    - @0013  # HPO
-      - @0022  # Bayesian Optimization
-        - @0222  # Acquisition Function
-        - @0219  # BOHB
-        - @0398  # Bayesian Optimization History
-        - @0220  # SMAC
-        - @0218  # SMBO
-        - @0221  # TPE
-      - @0205  # GridSearch
-      - @0204  # Random Search
-    - @0014  # NAS
-      - @0389  # DARTS
-      - @0391  # ENAS
-      - @0394  # NAS Metrics
-      - @0395  # NASNet
-      - @0390  # NASwRL
-      - @0393  # One-Shot
-      - @0388  # PNAS
-      - @0387  # ProxylessNAS
-      - @0392  # Search Space
-    - @0427  # AutoML Tools
-      - @0486  # Optuna
-      - @0016  # NNI
-      - @0015  # SIGOPT
-        - @0142  # Options
-        - @0141  # UseCase
+  - @0271  # Semi-Supervised Learning 半监督学习
   - @0118  # Active Learning
     - @0276  # Query Strategy 查询/抽样 策略
       - @0274  # Pool-Based Sampling
-      - @0272  # QBC
       - @0273  # Stream-based Selective Sampling
       - @0275  # Uncertainty Sampling
+      - @0272  # QBC
     - @0175  # Tools
       - @0270  # AIDE
   - @0536  # 增量学习/持续学习
     - @0537  # PatchCore 持续学习
-  - @0271  # Semi-Supervised Learning 半监督学习
+  - @0012  # AutoML
+    - @0206  # Feature Engineering
+    - @0013  # HPO
+      - @0205  # Grid Search
+      - @0204  # Random Search
+      - @0022  # Bayesian Optimization
+        - @0398  # Bayesian Optimization History
+        - @0218  # SMBO
+        - @0222  # Acquisition Function
+        - @0221  # TPE
+        - @0220  # SMAC
+        - @0219  # BOHB
+    - @0014  # NAS
+      - @0392  # Search Space
+      - @0390  # NASwRL
+      - @0395  # NASNet
+      - @0391  # ENAS
+      - @0388  # PNAS
+      - @0389  # DARTS
+      - @0387  # ProxylessNAS
+      - @0393  # One-Shot
+      - @0394  # NAS Metrics
+    - @0427  # AutoML Tools
+      - @0016  # NNI
+      - @0015  # SIGOPT
+        - @0141  # UseCase
+        - @0142  # Options
+      - @0486  # Optuna
   - @0290  # RL 强化学习
-    - @0460  # Advantage Actor Critic
-    - @0459  # Actor Critic
-    - @0458  # Robot
-      - @0794  # CSpace
-      - @0796  # Control
-      - @0795  # Dynamics
-      - @0768  # Kinematics
-      - @0777  # Rotation
-      - @0798  # Sim2Real
-      - @0797  # Simulation
-      - @0766  # Transform
     - @0457  # RL Tasks
+    - @0459  # Actor Critic
+    - @0460  # Advantage Actor Critic
+    - @0458  # Robot
+      - @0777  # Rotation
+      - @0766  # Transform
+      - @0794  # CSpace
+      - @0768  # Kinematics
+      - @0795  # Dynamics
+      - @0796  # Control
+      - @0797  # Simulation
+      - @0798  # Sim2Real
     - @0454  # RL Tools
 - @0417  # Media
   - @0325  # Image 图像
     - @0035  # 2D 图像
     - @0039  # 3D 图像
     - @0107  # Camera
-      - @0787  # Calibration
+      - @0788  # Sensor
       - @0789  # Exposure
+      - @0119  # 像素格式
       - @0106  # GenICam
         - @0108  # GenICam Aravis
       - @0037  # 低延迟
-      - @0119  # 像素格式
-      - @0788  # Sensor
       - @0038  # 定拍 vs 飞拍
+      - @0787  # Calibration
+      - @0548  # 相机坐标系
       - @0547  # 相机内参
         - @0546  # dx、dy：单个像素物理宽/高 通俗解释
-      - @0548  # 相机坐标系
+    - @0784  # Bayer
+    - @0785  # ISP
     - @0126  # Color
-      - @0783  # Gamma
-      - @0124  # Gamut 色域
       - @0125  # Color Model 色彩模型
         - @0121  # YUV Color Model
-      - @0127  # RGB 色表
       - @0041  # Color Space 色彩空间
         - @0120  # Color Space 转换
-    - @0786  # Affine
-    - @0784  # Bayer
+      - @0124  # Gamut 色域
+      - @0783  # Gamma
+      - @0127  # RGB 色表
     - @0782  # Image Format
     - @0342  # Histogram 图像直方图
-    - @0785  # ISP
-    - @0345  # Perspective Transformation - 透视变换
     - @0347  # Resize
+    - @0786  # Affine
+    - @0345  # Perspective Transformation - 透视变换
   - @0036  # Video 视频
-    - @0770  # Video Codec
     - @0776  # Video Container
+    - @0770  # Video Codec
     - @0772  # Video HWCodec
     - @0771  # Video Streaming
+  - @0767  # Audio 音频
+    - @0775  # Audio Basics
+    - @0769  # Audio Codec
   - @0421  # 多媒体处理工具
     - @0109  # GStreamer 流媒体应用框架
       - @0117  # Install
       - @0144  # Concepts
       - @0143  # Plugins
-      - @0111  # gst-discoverer
-      - @0112  # gst-inspect
       - @0110  # gst-launch
+      - @0112  # gst-inspect
+      - @0111  # gst-discoverer
     - @0774  # FFmpeg
     - @0773  # MediaInfo
-  - @0767  # Audio 音频
-    - @0775  # Audio Basics
-    - @0769  # Audio Codec
 - @0371  # CV 计算机视觉
   - @0099  # Thresholding 二值化
     - @0331  # scikit-image 二值化
-  - @0068  # Blob Detection
+  - @0100  # Histogram Equalization 直方图均衡
+  - @0397  # Nearest Neighbor interpolation - 最近邻插值
   - @0065  # 边缘
     - @0101  # Canny 边缘检测
-  - @0064  # 图像特征
-    - @0067  # Harris Corner
-    - @0066  # Moravec Corner
-    - @0069  # SIFT 尺度不变特征变换
-  - @0100  # Histogram Equalization 直方图均衡
   - @0071  # Hough Transform 霍夫变换
-  - @0397  # Nearest Neighbor interpolation - 最近邻插值
-  - @0559  # 光流 Optical Flow
+  - @0068  # Blob Detection
+  - @0064  # 图像特征
+    - @0066  # Moravec Corner
+    - @0067  # Harris Corner
+    - @0069  # SIFT 尺度不变特征变换
   - @0070  # Structure Tensor 结构张量
+  - @0559  # 光流 Optical Flow
   - @0158  # Traditional Image Segmentation 传统图像分割
   - @0199  # Traditional OCR 传统字符识别
-  - @0063  # Tools
+  - @0063  # CV Tools
 - @0420 视觉任务 Image Tasks
   - @0061  # Classification
-    - @0027  # AlexNet
-    - @0799  # DenseNet
-    - @0801  # EfficientNet
     - @0166  # History
+    - @0024  # LeNet
+    - @0027  # AlexNet
+    - @0146  # VGGNet
     - @0049  # Inception
       - @0048  # Inception V1
       - @0046  # Inception V2V3
       - @0047  # Inception V4
-    - @0024  # LeNet
+    - @0051  # ResNet
+    - @0050  # Xception
     - @0045  # MobileNet
       - @0042  # MobileNet V1
       - @0043  # MobileNet V2
       - @0044  # MobileNet V3
-    - @0051  # ResNet
+    - @0799  # DenseNet
     - @0800  # SENet
-    - @0146  # VGGNet
-    - @0050  # Xception
+    - @0801  # EfficientNet
   - @0152  # Detection
-    - @0803  # FPN
+    - @0057  # RCNN
     - @0058  # FastRCNN
     - @0059  # FasterRCNN
-    - @0805  # Loss
-    - @0057  # RCNN
     - @0060  # RCNN VS Fast RCNN VS Faster RCNN
-    - @0804  # RetinaNet
-    - @0802  # SSD
+    - @0803  # FPN
     - @0053  # YOLO 系列
       - @0054  # YOLO V1
       - @0055  # YOLO V2
       - @0056  # YOLO V3
       - @0379  # YOLO V5
       - @0052  # YOLO tiny
+    - @0802  # SSD
+    - @0804  # RetinaNet
+    - @0805  # Loss
   - @0159  # Segmentation
-    - @0162  # Deeplab
     - @0160  # FCN
-    - @0167  # Instance Segmentation 实例分割
-    - @0164  # Mask Scoring RCNN
-    - @0163  # MaskRCNN
-    - @0806  # PSPNet
     - @0161  # UNet
+    - @0162  # Deeplab
+    - @0806  # PSPNet
+    - @0167  # Instance Segmentation 实例分割
+    - @0163  # MaskRCNN
+    - @0164  # Mask Scoring RCNN
   - @0278  # Image Retrieval
-    - @0807  # ArcFace
     - @0155  # CBIR
+      - @0154  # VLAD
       - @0153  # Siamese Network
       - @0156  # Triplet Network
-      - @0154  # VLAD
+    - @0807  # ArcFace
   - @0200  # OCR
-    - @0793  # Attention
-    - @0203  # Augmentation
-    - @0186  # CA-FCN
-    - @0196  # CRNN
-    - @0189  # CTC
     - @0197  # CTPN
+    - @0193  # EAST
+    - @0778  # DBNet
+    - @0194  # TextField
+    - @0195  # FOTS
+    - @0188  # Sliding Windows CNN CTC
+    - @0189  # CTC
+    - @0196  # CRNN
+    - @0793  # Attention
+    - @0186  # CA-FCN
+    - @0191  # SCAN
+    - @0192  # TextScanner
+    - @0779  # SVTR
+    - @0780  # TrOCR
+    - @0781  # Donut
+    - @0790  # DeepSeek-OCR
+    - @0792  # Tesseract
+    - @0791  # PaddleOCR
     - @0201  # Calamari
       - @0202  # Calamari Voting
-    - @0778  # DBNet
-    - @0790  # DeepSeek-OCR
-    - @0781  # Donut
-    - @0193  # EAST
-    - @0195  # FOTS
+    - @0203  # Augmentation
     - @0198  # Lexicon
     - @0190  # Metrics
-    - @0791  # PaddleOCR
-    - @0191  # SCAN
-    - @0779  # SVTR
-    - @0188  # Sliding Windows CNN CTC
-    - @0792  # Tesseract
-    - @0194  # TextField
-    - @0192  # TextScanner
     - Tools
       - @0187  # TextRecognitionDataGenerator
-    - @0780  # TrOCR
-  - @0540  # Specular Highlight Removal
+  - @0157  # Metric Learning
   - @0243  # Motion Detection 运动侦测
-  - @0157  # MetricLearning
+  - @0540  # Specular Highlight Removal
 - @0076  # 3D
   - @0040  # 3D Camera
     - @0307  # 双目
-    - @0354  # Reference
     - @0308  # 结构光3D Camera
       - @0309  # 相移法重建
+    - @0354  # Reference
   - @0423  # 3D Cloud 点云
-    - @0424  # 3D Cloud Features 点云特征描述子
-      - @0587  # 3DSC - 3D Shape Context
-      - @0583  # CVFH - Clustered Viewpoint Feature Histogram
-      - @0304  # 3D Cloud Curvature 点云曲率
-      - @0299  # FPFH
-      - @0588  # Harris 3D 关键点
-      - @0302  # ISS KeyPoint
-      - @0586  # NARF - Normal Aligned Radial Feature
-      - @0298  # PFH
-      - @0584  # RIFT - Rotation Invariant Feature Transform
-      - @0585  # RSD - Radius-based Surface Descriptor
-      - @0582  # VFH - Viewpoint Feature Histogram
-    - @0286  # 3D 点云拼接
     - @0234  # Rotation Matrix 旋转矩阵
-    - @0287  # 离群点移除
     - @0285  # 降采样 (Point Cloud Downsampling)
+    - @0287  # 离群点移除
+    - @0424  # 3D Cloud Features 点云特征描述子
+      - @0304  # 3D Cloud Curvature 点云曲率
+      - @0302  # ISS KeyPoint
+      - @0588  # Harris 3D 关键点
+      - @0298  # PFH
+      - @0299  # FPFH
+      - @0582  # VFH - Viewpoint Feature Histogram
+      - @0583  # CVFH - Clustered Viewpoint Feature Histogram
+      - @0585  # RSD - Radius-based Surface Descriptor
+      - @0587  # 3DSC - 3D Shape Context
+      - @0586  # NARF - Normal Aligned Radial Feature
+      - @0584  # RIFT - Rotation Invariant Feature Transform
+    - @0286  # 3D 点云拼接
   - @0422  # 3D 算法
-    - @0305  # 3D 重建
-      - @0306  # KinectFusion
     - @0235  # Registration 配准
-      - @0589  # 4PCS - 4-Point Congruent Sets
-      - @0591  # FGR - Fast Global Registration
-      - @0086  # ICP 精配准
-        - @0296  # GICP - Generalized ICP
-        - @0592  # MBICP - Metric-Based ICP
-        - @0594  # NICP - Normal Iterative Closest Point
-        - @0593  # PLICP - Point-to-Line ICP
-      - @0236  # Registration Metrics 配准评价指标
-      - @0295  # NDT Normal Distributions Transform 正态分布变换
-      - @0085  # PPF 粗配准
       - @0595  # RANSAC - Random Sample Consensus
       - @0300  # SAC-IA
+      - @0085  # PPF 粗配准
+      - @0589  # 4PCS - 4-Point Congruent Sets
       - @0590  # Super4PCS
+      - @0591  # FGR - Fast Global Registration
+      - @0086  # ICP 精配准
+        - @0593  # PLICP - Point-to-Line ICP
+        - @0592  # MBICP - Metric-Based ICP
+        - @0594  # NICP - Normal Iterative Closest Point
+        - @0296  # GICP - Generalized ICP
+      - @0295  # NDT Normal Distributions Transform 正态分布变换
+      - @0236  # Registration Metrics 配准评价指标
+    - @0305  # 3D 重建
+      - @0306  # KinectFusion
     - @0399  # GreedyProjectionTriangulation
   - @0233  # 3D 深度学习技术综述
   - @0419  # 3D Tools
@@ -414,172 +414,209 @@ mode: tree
       - @0080  # Read/Write
         - @0400  # PCD Format
         - @0401  # PLY Format
-      - @0084  # Range Image
-      - @0082  # Downsampling
       - @0081  # PCL Tools
+      - @0082  # Downsampling
+      - @0084  # Range Image
       - @0315  # AABB OBB
-      - @0083  # PPF
       - @0314  # SAC
+      - @0083  # PPF
 - 异常检测 Anomaly Detection
   - @0277  # Image Anomaly Detection
     - @0323  # MVTec
     - @0521  # 算法落地实践
     - @0517  # 异常缺陷生成
-  - @0403  # 缺陷图片生成
   - @0711  # Anomaly Detection Metrics 异常检测指标
   - @0321  # anomalib
+  - @0403  # 缺陷图片生成
   - @0609  # 时间序列-异常检测
     - @0648  # Anomaly Transformer
-    - @0680  # KANAD
     - @0649  # TranAD
+    - @0680  # KANAD
   - 论文：特征建模（嵌入 / 记忆库 / 归一化流）
+    - @0322  # PaDiM 补丁分布建模
+    - @0535  # PatchCore 记忆库补丁检索
+    - @0759  # MHPatchCore 马氏距离 PatchCore
+    - @0757  # RAD 检索式异常检测
     - @0750  # CFA 耦合超球面特征适配
     - @0741  # DFKDE 深度特征核密度估计
     - @0740  # DFM 深度特征建模
     - @0742  # FRE 特征重构误差
-    - @0759  # MHPatchCore 马氏距离 PatchCore
-    - @0322  # PaDiM 补丁分布建模
-    - @0535  # PatchCore 记忆库补丁检索
-    - @0757  # RAD 检索式异常检测
     - @0735  # CFlow 条件归一化流异常检测
-    - @0737  # CSFlow 跨尺度流异常检测
     - @0736  # FastFlow 二维归一化流异常检测
-    - @0739  # PatchFlow 基于补丁特征的归一化流
+    - @0737  # CSFlow 跨尺度流异常检测
     - @0738  # UFlow U 形流与无监督阈值
+    - @0739  # PatchFlow 基于补丁特征的归一化流
   - 论文：重构与蒸馏
+    - @0743  # GANomaly 对抗训练的异常检测
     - @0744  # DRAEM 判别式重构嵌入
     - @0745  # DSR 双子空间重投影
-    - @0753  # Dinomaly 基于 ViT 的特征重构
-    - @0743  # GANomaly 对抗训练的异常检测
-    - @0754  # INPFormer 单图内固有正常原型
-    - @0752  # L2BT 学着做一个 Transformer
     - @0747  # SuperSimpleNet 统一监督与无监督的缺陷检测
-    - @0748  # EfficientAD 毫秒级异常检测
-    - @0749  # ReverseDistillation 反向蒸馏
+    - @0753  # Dinomaly 基于 ViT 的特征重构
+    - @0752  # L2BT 学着做一个 Transformer
+    - @0754  # INPFormer 单图内固有正常原型
     - @0324  # STFPM 师生特征金字塔匹配
+    - @0749  # ReverseDistillation 反向蒸馏
+    - @0748  # EfficientAD 毫秒级异常检测
     - @0751  # UniNet 统一对比学习框架
   - 论文：零样本/少样本与基础模型
+    - @0468  # WinCLIP 零样本异常检测
     - @0466  # AnomalyCLIP
-    - @0756  # AnomalyDINO 基于 DINOv2 的少样本异常检测
-    - @0761  # AnomalyVFM 把视觉基础模型变成零样本异常检测器
-    - @0762  # CFM 跨模态特征映射
     - @0472  # FiLo
-    - @0760  # FoundAD 基础视觉编码器即少样本异常检测器
-    - @0755  # GeneralAD 跨领域的异常检测
     - @0467  # MuSC
     - @0469  # SAA+
+    - @0756  # AnomalyDINO 基于 DINOv2 的少样本异常检测
+    - @0760  # FoundAD 基础视觉编码器即少样本异常检测器
+    - @0761  # AnomalyVFM 把视觉基础模型变成零样本异常检测器
     - @0758  # SuperADD 免训练的类别无关异常分割
+    - @0755  # GeneralAD 跨领域的异常检测
     - @0763  # VLMAD 视觉语言模型异常检测
-    - @0468  # WinCLIP 零样本异常检测
+    - @0762  # CFM 跨模态特征映射
   - 论文：异常合成
+    - @0511  # A Survey on Industrial Anomalies Synthesis
+    - @0513  # AnomalyDiffusion
     - @0510  # AdaBLDM
+      - @0524  # AdaBLDM 环境设置
       - @0516  # Inference Code 分析
       - @0515  # AdaBLDM 译文
-      - @0524  # AdaBLDM 环境设置
-    - @0511  # A Survey on Industrial Anomalies Synthesis
-    - @0519  # AnomalyAny
-      - @0520  # AnomalyAny CN
-    - @0513  # AnomalyDiffusion
     - @0522  # DualAnoDiff
       - @0523  # DualAnoDiff CN
+    - @0519  # AnomalyAny
+      - @0520  # AnomalyAny CN
     - @0746  # GLASS 梯度上升异常合成
   - 论文：视频异常
     - @0764  # AIVAD 基于属性表示的视频异常检测
     - @0765  # FUVAS 少样本无监督视频异常分割
 - @0603  # 时间序列模型
+  - @0611  # 时间序列模型发展时间线
   - @0604  # 经典统计时间序列模型
     - @0624  # ARIMA
+  - @0605  # 机器学习时间序列模型
+    - @0627  # ROCKET
+    - @0658  # GBDT
   - @0606  # 深度学习时间序列模型
-    - @0636  # Autoformer
-    - @0685  # Crossformer
-    - @0630  # DLinear
     - @0625  # DeepAR
-    - @0668  # ETSformer
-    - @0637  # FEDformer
-    - @0676  # FiLM
-    - @0673  # FreTS
-    - @0635  # Informer
-    - @0672  # Koopa
-    - @0667  # LightTS
+    - @0626  # TCN
+    - @0674  # SCINet
+    - @0666  # SegRNN
     - @0683  # MICN
-    - @0675  # MSGNet
-    - @0643  # Mamba
-    - @0687  # MambaSingleLayer
-    - @0686  # MultiPatchFormer
     - @0628  # N-BEATS
     - @0629  # N-HiTS
-    - @0669  # Non-stationary Transformers
-    - @0679  # PAttn
-    - @0638  # PatchTST
-    - @0684  # Pyraformer
-    - @0670  # Reformer
-    - @0642  # S4
-    - @0674  # SCINet
-    - @0644  # S-Mamba
-    - @0641  # SOFTS
-    - @0666  # SegRNN
-    - @0626  # TCN
-    - @0634  # TFT
+    - @0630  # DLinear
+    - @0673  # FreTS
+    - @0667  # LightTS
     - @0632  # TSMixer
-    - @0671  # TiDE
-    - @0678  # TimeFilter
     - @0633  # TimeMixer
-    - @0640  # TimeXer
-    - @0631  # TimesNet
+    - @0671  # TiDE
+    - @0641  # SOFTS
     - @0677  # WPMixer
+    - @0678  # TimeFilter
+    - @0670  # Reformer
+    - @0635  # Informer
+    - @0636  # Autoformer
+    - @0637  # FEDformer
+    - @0684  # Pyraformer
+    - @0668  # ETSformer
+    - @0669  # Non-stationary Transformers
+    - @0638  # PatchTST
+    - @0679  # PAttn
+    - @0685  # Crossformer
     - @0639  # iTransformer
-  - @0608  # 时间序列-Foundation Model
-    - @0660  # Chronos
-    - @0682  # Chronos2
-    - @0650  # GPT4TS
-    - @0661  # LLM 对时序预测有用吗
-    - @0653  # Lag-Llama
-    - @0659  # MOMENT
-    - @0657  # Moirai
-    - @0663  # Sundial
-    - @0655  # TTM
-    - @0681  # TiRex
-    - @0652  # TimeGPT-1
-    - @0651  # Time-LLM
-    - @0662  # Time-MoE
-    - @0656  # Timer
-    - @0654  # TimesFM
+    - @0634  # TFT
+    - @0686  # MultiPatchFormer
+    - @0631  # TimesNet
+    - @0676  # FiLM
+    - @0672  # Koopa
+    - @0675  # MSGNet
+    - @0640  # TimeXer
+    - @0642  # S4
+    - @0643  # Mamba
+    - @0644  # S-Mamba
+    - @0687  # MambaSingleLayer
   - @0607  # 生成式时间序列模型
     - @0647  # CSDI
     - @0646  # TS2Vec
     - @0645  # TimeGrad
-  - @0605  # 机器学习时间序列模型
-    - @0658  # GBDT
-    - @0627  # ROCKET
+  - @0608  # 时间序列-Foundation Model
+    - @0650  # GPT4TS
+    - @0651  # Time-LLM
+    - @0661  # LLM 对时序预测有用吗
+    - @0653  # Lag-Llama
+    - @0652  # TimeGPT-1
+    - @0656  # Timer
+    - @0654  # TimesFM
+    - @0657  # Moirai
+    - @0660  # Chronos
+    - @0659  # MOMENT
+    - @0662  # Time-MoE
+    - @0655  # TTM
+    - @0663  # Sundial
+    - @0681  # TiRex
+    - @0682  # Chronos2
   - @0610  # 时间序列模型评估指标
-  - @0611  # 时间序列模型发展时间线
 - @0408  # 大模型
+  - @0817  # Lifecycle
+  - @0498  # 大模型分布图
+  - @0446  # Large Language Models
+    - @0502  # LLM Parameters
+    - @0504  # LLaMA
+    - @0503  # LLMs Metrics
+  - @0818  # Train
+    - @0821  # Data
+    - @0822  # Tokenizer
+    - @0823  # Architecture
+    - @0828  # MoE
+    - @0824  # Pretrain
+    - @0830  # Optimizer
+    - @0825  # Distributed
+    - @0832  # Cluster
+    - @0826  # Efficiency
+    - @0831  # Stability
+    - @0829  # LongContext
+    - @0827  # Eval
   - @0410  # 大模型微调
-    - @0491  # AdaLoRA
     - @0412  # Adapter FineTuning
     - @0571  # AdapterFusion
-    - @0568  # 大模型对齐训练：SFT / RLHF / DPO
-    - @0405  # DreamBooth
-    - @0574  # 微调效果评估
-    - @0569  # GaLore / ReLoRA：用低秩技巧做全参数训练
+    - @0411  # Prefix Tuning
+    - @0406  # LoRA
+    - @0491  # AdaLoRA
+    - @0567  # QLoRA
     - @0494  # IA3
     - @0492  # LoHa
     - @0493  # LoKr
-    - @0406  # LoRA
+    - @0495  # OFT/BOFT
+    - @0569  # GaLore / ReLoRA：用低秩技巧做全参数训练
+    - @0568  # 大模型对齐训练：SFT / RLHF / DPO
+    - @0833  # Reasoning
+    - @0405  # DreamBooth
+    - @0570  # Textual Inversion
     - @0573  # 模型合并（Model Merging）
     - @0572  # 多 LoRA 生产部署（Multi-LoRA Serving）
-    - @0495  # OFT/BOFT
-    - @0411  # Prefix Tuning
-    - @0567  # QLoRA
-    - @0570  # Textual Inversion
-  - @0446  # Large Language Models
-    - @0504  # LLaMA
-    - @0503  # LLMs Metrics
-    - @0502  # LLM Parameters
-  - @0505  # 多模态大模型
+    - @0574  # 微调效果评估
+  - @0819  # Infer
+    - @0834  # Basics
+    - @0838  # KVCache
+    - @0839  # Attention
+    - @0835  # Optimization
+    - @0836  # Parallel
+    - @0837  # Speculative
+    - @0840  # StructuredOutput
+    - @0841  # CPU
+  - @0820  # Deploy
+    - @0844  # Sizing
+    - @0843  # Format
+    - @0842  # Frameworks
+    - @0845  # Service
+    - @0851  # Gateway
+    - @0850  # Kubernetes
+    - @0848  # OpenVINO
+    - @0854  # Edge
+    - @0853  # MultiModal
+    - @0852  # ToolCalling
+    - @0846  # Ops
+    - @0847  # Safety
+    - @0849  # Benchmark
   - @0461  # RAG
-  - @0497  # 大模型相关工具
-    - @0501  # OPEA
+  - @0505  # 多模态大模型
   - @0506  # VLM
     - @0429  # DragGAN
     - @0463  # GLIP
@@ -590,7 +627,8 @@ mode: tree
     - @0402  # Stable Diffusion
       - @0445  # Stable Diffusion 原理
       - @0440  # SD 应用 webui
-  - @0498  # 大模型分布图
+  - @0497  # 大模型相关工具
+    - @0501  # OPEA
 - 生成模型
   - @0512  # Diffusion Model
     - @0514  # BLDM
@@ -599,117 +637,128 @@ mode: tree
     - @0456  # AIGC Tools
   - @0566  # 世界模型（World Model）
 - 模型优化与部署
+  - @0026  # FLOPs Parameters 计算
   - @0471  # 模型性能优化技术
     - @0450  # Model Precision
-    - @0207  # 知识蒸馏
-      - @0695  # 检测/分割/ViT 蒸馏
-      - @0694  # 无数据蒸馏（Data-Free KD）
-      - @0690  # 特征蒸馏（Feature-based KD）
-      - @0336  # 知识蒸馏发展历史
-      - LLM
-        - @0697  # LLM 黑盒蒸馏
-        - @0696  # LLM 白盒蒸馏
-      - @0692  # 在线蒸馏（Online KD）
-      - @0691  # 关系蒸馏（Relation-based KD）
-      - @0689  # 响应蒸馏（Response-based KD）
-      - @0693  # 自蒸馏（Self-Distillation）
-      - @0698  # 蒸馏理论与实践
-      - @0208  # Distilling the Knowledge in a Neural Network
     - @0312  # 量化
-      - @0699  # 量化基础原理
-      - @0701  # 量化校准（Calibration）
-      - @0700  # 量化数据类型（FP8/MX/NF4）
       - @0688  # 量化发展历史
-      - @0708  # KV Cache 量化
+      - @0699  # 量化基础原理
+      - @0700  # 量化数据类型（FP8/MX/NF4）
+      - @0701  # 量化校准（Calibration）
+      - @0702  # 训练后量化（PTQ）
+      - @0703  # 量化感知训练（QAT）
+      - @0705  # 混合精度量化
+      - @0704  # 低比特量化（二值/三值）
       - LLM
         - @0707  # LLM 权重+激活量化
         - @0706  # LLM 权重量化
-      - @0704  # 低比特量化（二值/三值）
-      - @0705  # 混合精度量化
-      - @0702  # 训练后量化（PTQ）
-      - @0703  # 量化感知训练（QAT）
+      - @0708  # KV Cache 量化
       - @0709  # 量化工具对比
+    - @0808  # 剪枝
+      - @0816  # 剪枝发展历史
+      - @0809  # 基础原理
+      - @0810  # 重要性准则
+      - @0811  # 剪枝流程与时机
+      - @0812  # 结构化剪枝
+      - @0813  # N:M 半结构化稀疏
+      - @0814  # LLM 剪枝
+      - @0815  # 工具
+    - @0207  # 知识蒸馏
+      - @0336  # 知识蒸馏发展历史
+      - @0208  # Distilling the Knowledge in a Neural Network
+      - @0698  # 蒸馏理论与实践
+      - @0689  # 响应蒸馏（Response-based KD）
+      - @0690  # 特征蒸馏（Feature-based KD）
+      - @0691  # 关系蒸馏（Relation-based KD）
+      - @0692  # 在线蒸馏（Online KD）
+      - @0693  # 自蒸馏（Self-Distillation）
+      - @0694  # 无数据蒸馏（Data-Free KD）
+      - @0695  # 检测/分割/ViT 蒸馏
+      - LLM
+        - @0697  # LLM 黑盒蒸馏
+        - @0696  # LLM 白盒蒸馏
   - @0185  # OpenVINO
     - @0181  # Model Optimizer (Converter)
       - @0564  # OpenVINO BatchNorm 折叠（BN Folding）
       - @0563  # OpenVINO 算子融合
       - @0565  # OpenVINO 布局重排（Layout Transformation）
-    - @0180  # Inference Engine
-    - @0177  # ~~POT~~
-    - @0183  # OpenVINO Blob
-    - @0527  # OpenVINO Debug
-    - @0179  # DevCloud
     - @0182  # OpenVINO INT8 Model
-    - @0581  # 静态 Shape vs 动态 Shape
-    - @0579  # LPT（Low Precision Transformations，低精度转换）
     - @0451  # NNCF - Neural Network Compression Framework
       - @0561  # NNCF Post-training Quantization
-      - @0562  # NNCF Training-time Optimization
       - @0560  # NNCF Weight Compression
+      - @0562  # NNCF Training-time Optimization
+    - @0579  # LPT（Low Precision Transformations，低精度转换）
+    - @0180  # Inference Engine
+    - @0581  # 静态 Shape vs 动态 Shape
+    - @0183  # OpenVINO Blob
     - @0528  # OpenVINO Ops
+      - @0533  # OpenVINO Ops Impl
       - @0534  # OPs CPU Impl
         - @0576  # Snippets（CPU 子图 JIT 编译器）
       - @0531  # OPs GPU Impl
         - @0530  # GPU Impl Crop
         - @0532  # GPU Impl Permute
         - @0529  # GPU Impl Reorder
-      - @0533  # OpenVINO Ops Impl
       - @0575  # OPs NPU Impl
       - @0578  # AUTO / HETERO / MULTI 插件调度
     - OneDNN
       - @0577  # oneDNN Post-ops
     - @0509  # OpenVINO 优化
     - @0580  # OpenVINO 性能分析工具合集
+    - @0527  # OpenVINO Debug
     - @0176  # Security
     - @0184  # Tips
     - @0178  # Workbench
+    - @0179  # DevCloud
+    - @0177  # ~~POT~~
   - @0105  # OpenCV
+    - @0364  # OpenCV 数据结构
     - @0426  # OpenCV 读写
       - @0361  # Image
       - @0473  # OpenCV Mat
-      - @0351  # 读取 RTSP Camera
       - @0352  # Video
-    - @0362  # OpenCV UseCase
-      - @0350  # 计算图片 average brightness
+      - @0351  # 读取 RTSP Camera
+    - @0425  # Core functionality 核心功能函数
+      - @0353  # absdiff 检测物体运动
+      - @0444  # bitwise_xxx
     - @0316  # Image Processing
-      - @0349  # ColorMaps
-      - Feature
-        - @0340  # Hough  Line Circle 霍夫线圆
       - @0363  # Image Filtering
-        - @0320  # GaussianBlur
-        - @0443  # 用于边缘检测的线性滤波器 Sobel
+        - @0319  # boxFilter
+        - @0441  # blur 模糊处理
+        - @0320  # GaussianBlur 高斯滤波
+        - @0442  # medianBlur 中值滤波
         - @0317  # Bilateral Filter 双边滤波
           - @0318  # Bilateral Filtering for Gray and Color Images
-        - @0441  # blur 模糊处理
-        - @0319  # boxFilter
-        - @0442  # medianBlur 中值滤波
+        - @0443  # 用于边缘检测的线性滤波器 Sobel
         - @0344  # 膨胀腐蚀
-      - @0433  # OpenCV MatchTemplate 模板匹配
       - misc
         - @0330  # OpenCV 二值化
         - @0346  # distanceTransform 处理区域粘连
       - shape
         - @0343  # Contours 轮廓
-    - @0425  # Core functionality 核心功能函数
-      - @0353  # absdiff 检测物体运动
-      - @0444  # bitwise_xxx
-    - @0348  # Brisk  特征点匹配
+      - Feature
+        - @0340  # Hough  Line Circle 霍夫线圆
+      - @0433  # OpenCV MatchTemplate 模板匹配
+      - @0349  # ColorMaps
     - @0341  # 直方图均衡
+    - @0348  # Brisk  特征点匹配
+    - @0362  # OpenCV UseCase
+      - @0350  # 计算图片 average brightness
     - @0438  # OpenCV CPU Optimizations
-    - @0434  # Debug OpenCV
-    - @0439  # G-API - Graph API
     - @0435  # HAL - Universal Intrinsics
+    - @0437  # OpenCV parallel_for_
     - @0430  # OpenCV With IPP
     - @0432  # OpenCV with OpenCL
-    - @0437  # OpenCV parallel_for_
-    - @0431  # OpenCV Performance Test
     - @0436  # TAPI - Transparent API
-    - @0364  # OpenCV 数据结构
-    - @0339  # js
-  - @0026  # FLOPs Parameters 计算
+    - @0439  # G-API - Graph API
+    - @0431  # OpenCV Performance Test
+    - @0434  # Debug OpenCV
+    - @0339  # OpenCV js
 - @0415 工具与框架
   - @0328  # Numpy
+  - @0303  # Eigen
   - @0168  # Pytorch
+    - @0359  # Pytorch Data
     - @0173  # Pytorch Pipeline
     - @0174  # Pytorch Optimizer
     - @0172  # Early Stopping
@@ -723,55 +772,53 @@ mode: tree
       - @0598  # FSDP2 - Fully Sharded Data Parallel
       - @0599  # 张量并行 / 流水线并行
     - @0170  # Pytorch Tips
-    - @0359  # Pytorch Data
-    - @0601  # ExecuTorch
-    - @0600  # torch.export
     - @0490  # TorchScript
+    - @0600  # torch.export
+    - @0601  # ExecuTorch
   - @0140  # Tensorflow
-    - @0313  # Datasets
+    - @0313  # Tensorflow Datasets
   - @0260  # Darknet
-    - @0261  # Tips
     - @0262  # Config Files
+    - @0261  # Tips
   - @0133  # 模型可视化
+    - @0135  # 模型结构可视化工具 netron
     - @0134  # ONNX 可视化工具
     - @0136  # Quiver
-    - @0135  # 模型结构可视化工具 netron
-  - @0303  # Eigen
   - @0453  # Gym -> Gymnasium
   - @0452  # Isaac Gym - Nvidia
   - @0072  # 论文阅读相关
   - @0005  # Training & Inference Tools History
 - @0386 论文 Papers
   - 多模态与提示微调
-    - @0478  # BitFit
     - @0448  # CLIP
       - @0487  # CLIP Finetune
-    - @0476  # CaFo
     - @0474  # CoOP
-    - @0480  # LFA
-    - @0479  # MTA
     - @0475  # Tip-Adapter
+    - @0476  # CaFo
     - @0477  # VPT - Visual Prompt Tuning
+    - @0478  # BitFit
+    - @0479  # MTA
+    - @0480  # LFA
   - 检测与分割
-    - @0385  # CSPNet
     - @0165  # DETR
-    - @0483  # DINO
     - @0484  # Deformable DETR
+    - @0483  # DINO
     - @0464  # Grounding DINO
       - @0485  # Grounding DINO 翻译
-    - @0734  # IS-Net：高精度二分图像分割（DIS）
-    - @0538  # SpecularityNet-PSD
-    - @0539  # Uformer
     - @0465  # YOLO-World
+    - @0385  # CSPNet
+    - @0734  # IS-Net：高精度二分图像分割（DIS）
+    - @0539  # Uformer
+    - @0538  # SpecularityNet-PSD
   - 3D 与机器人
-    - @0470  # Eureka
+    - @0541  # PointNet++
     - @0549  # FoundationPose
+    - @0545  # SAM-6D
     - @0542  # FoundationStereo 系列
       - @0543  # Fast-FoundationStereo: Real-Time Zero-Shot Stereo Matching 读书笔记
-    - @0541  # PointNet++
+    - @0470  # Eureka
     - @0507  # RDT-1B 一种用于双手操作的扩散基础模型
       - @0508  # RDT-1B 翻译
-    - @0545  # SAM-6D
   - 生成与时序
     - @0407  # ControlNet
     - @0622  # TimesNet
@@ -779,19 +826,19 @@ mode: tree
   - @0375  # AI 热点
     - @0496  # DeepSeek
     - @0551  # Agent Harness
-      - @0557  # Harness Benchmark
       - @0552  # Harness Context Engineering
+      - @0553  # Harness Skills
       - @0556  # Harness MCP
       - @0554  # Harness Orchestration
       - @0555  # Harness Sandbox
-      - @0553  # Harness Skills
+      - @0557  # Harness Benchmark
     - @0558  # 模型可解释性前沿状态
   - @0428  # 应用
     - @0550  # 3D Pin Picking 完整解析
   - @0462  # 有趣的工具
-  - @0418 杂项 x  # x
+  - @0418 杂项 x
     - @0409  # Cool Demo
     - @0447  # Question
     - @0665  # Needle
-- @0329  # KnowledgeGraph
+- @0329  # Knowledge Graph
 - @0380  # 资源参考
