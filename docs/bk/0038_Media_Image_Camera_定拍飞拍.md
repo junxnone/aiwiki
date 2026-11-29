@@ -3,7 +3,7 @@
 | Title     | Media Image Camera 定拍飞拍                              |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2021-04-26T08:23:35Z`                               |
-| Updated @ | `2026-11-26T10:24:11Z`                               |
+| Updated @ | `2026-11-29T12:01:51Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/38) |
 
@@ -58,7 +58,7 @@ T\_{\\text{飞拍}}=T\_{move}+T\_{process}' $$
 | 对光源要求 | 一般 | 高（短曝光、频闪） |
 
 表中：对比结论：精度优先选定拍，效率优先选飞拍；延迟概念见
-[低延迟](https://github.com/junxnone/aiwiki/issues/37)。
+[低延迟](0037_Media_Image_Camera_LowLatency.md)。
 
 ## Reference
 
