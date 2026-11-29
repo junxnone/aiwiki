@@ -3,7 +3,7 @@
 | Title     | LM VLM GLIP                                           |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2024-04-09T06:55:23Z`                                |
-| Updated @ | `2026-11-26T08:28:40Z`                                |
+| Updated @ | `2026-11-29T12:31:54Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/463) |
 
@@ -18,8 +18,7 @@
 
 ## 核心思想
 
-CLIP（见 [paper
-CLIP](https://github.com/junxnone/aiwiki/issues/448)）把整张图和整句话对齐，粒度是**图像级**；GLIP
+CLIP（见 [paper CLIP](0448_paper_CLIP.md)）把整张图和整句话对齐，粒度是**图像级**；GLIP
 把**目标检测**重新定义为 **phrase
 grounding**，把「区域」和「短语中的词」对齐，粒度到**区域-词级**。这样检测和定位任务就能和大规模图文数据一起预训练，并能用文字提示做零样本检测。
 
@@ -77,9 +76,7 @@ flowchart LR
 
   - GLIPv2：把定位和理解任务进一步统一
   - Grounding DINO：将类 DINO 检测器与文本融合，开放词汇检测的常用方案
-  - 与 SAM（见 [LM VLM
-    SAM](https://github.com/junxnone/aiwiki/issues/414)）组合：先用文字检测出框，再用
-    SAM 分割出掩码
+  - 与 SAM（见 [LM VLM SAM](0414_LM_VLM_SAM.md)）组合：先用文字检测出框，再用 SAM 分割出掩码
 
 ## Reference
 
