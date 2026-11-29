@@ -3,7 +3,7 @@
 | Title     | LM VLM Imagen                                         |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2023-06-07T02:03:36Z`                                |
-| Updated @ | `2026-11-26T10:21:07Z`                                |
+| Updated @ | `2026-11-29T12:23:59Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/413) |
 
@@ -41,8 +41,8 @@ flowchart LR
 
   - 文本由**冻结的大型语言模型**（T5）编码，论文发现增大语言模型比增大图像扩散模型对质量更重要
   - 先生成低分辨率（64×64）图像，再用两个超分扩散模型逐级放大到 256×256、1024×1024
-  - 与 [Stable Diffusion](https://github.com/junxnone/aiwiki/issues/402)
-    不同，Imagen 的扩散直接在**像素空间**进行，不使用潜空间
+  - 与 [Stable Diffusion](0402_LM_VLM_StableDiffusion.md) 不同，Imagen
+    的扩散直接在**像素空间**进行，不使用潜空间
 
 采样时使用无分类器引导（classifier-free guidance）增强文本对齐：
 
