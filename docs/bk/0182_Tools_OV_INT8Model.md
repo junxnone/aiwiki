@@ -3,7 +3,7 @@
 | Title     | Tools OV INT8Model                                    |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2020-03-18T08:44:15Z`                                |
-| Updated @ | `2026-11-26T10:24:01Z`                                |
+| Updated @ | `2026-11-29T12:09:35Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/182) |
 
@@ -32,7 +32,7 @@ $$ q=\\mathrm{clip}\\big(\\mathrm{round}(x/s)+z,\\ -128,\\ 127\\big) $$
 
 其中：$x$ 为浮点值；$s$ 为 scale；$z$ 为 zero point；$q$ 为量化后的整数。INT8 的存储只有 FP32 的
 $1/4$，并能使用硬件的 INT8 指令加速，因此「增加性能、减少模型大小」。量化的详细原理见
-[POT](https://github.com/junxnone/aiwiki/issues/177)、[NNCF](https://github.com/junxnone/aiwiki/issues/451)。
+[POT](0177_Tools_OV_POT.md)、[NNCF](0451_Tools_OV_NNCF.md)。
 
 | 方法                          | 数据需求          | 精度损失              |
 | --------------------------- | ------------- | ----------------- |
