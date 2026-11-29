@@ -827,6 +827,7 @@
 
 #### **Updated**
 
+- 2026-11-29 20:40&nbsp;&nbsp; [结构化剪枝](/0812_MO_Pruning_Structured)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:Structured
 - 2026-11-29 20:40&nbsp;&nbsp; [剪枝流程与时机](/0811_MO_Pruning_Schedule)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:Schedule
 - 2026-11-29 20:39&nbsp;&nbsp; [重要性准则](/0810_MO_Pruning_Criteria)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:Criteria
 - 2026-11-29 20:39&nbsp;&nbsp; [基础原理](/0809_MO_Pruning_Basics)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:Basics
@@ -1016,7 +1017,6 @@
 - 2026-11-26 22:36&nbsp;&nbsp; [工具](/0815_MO_Pruning_Tools)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:Tools
 - 2026-11-26 22:36&nbsp;&nbsp; [LLM 剪枝](/0814_MO_Pruning_LLM)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:LLM
 - 2026-11-26 22:36&nbsp;&nbsp; [N:M 半结构化稀疏](/0813_MO_Pruning_Sparse24)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:Sparse24
-- 2026-11-26 22:35&nbsp;&nbsp; [结构化剪枝](/0812_MO_Pruning_Structured)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:Structured
 - 2026-11-26 18:24&nbsp;&nbsp; [Security](/0176_Tools_OV_Security)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Security
 - 2026-11-26 18:18&nbsp;&nbsp; [Blob Detection](/0068_CV_Blob)&nbsp;&nbsp; :bookmark:CV :bookmark:Blob
 - 2026-11-26 18:15&nbsp;&nbsp; [Question](/0447_x_Q)&nbsp;&nbsp; :bookmark:x :bookmark:Q
