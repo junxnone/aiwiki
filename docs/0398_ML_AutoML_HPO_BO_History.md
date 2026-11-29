@@ -2,14 +2,14 @@
 Title | ML AutoML HPO BO History
 -- | --
 Created @ | `2021-03-22T06:02:13Z`
-Updated @| `2026-11-26T10:21:02Z`
+Updated @| `2026-11-29T12:21:54Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/398)
 
 ---
 # Bayesian Optimization History
 
-贝叶斯优化相关论文的时间线。基础原理见 [ML AutoML HPO BO](https://github.com/junxnone/aiwiki/issues/22)，SMAC 详见 [SMAC](https://github.com/junxnone/aiwiki/issues/220)。
+贝叶斯优化相关论文的时间线。基础原理见 [ML AutoML HPO BO](0022_ML_AutoML_HPO_BO.md)，SMAC 详见 [SMAC](0220_ML_AutoML_HPO_BO_SMAC.md)。
 
 **Pattern**
 ```
