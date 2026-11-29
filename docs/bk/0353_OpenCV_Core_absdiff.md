@@ -3,7 +3,7 @@
 | Title     | OpenCV Core absdiff                                   |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2022-07-04T01:28:29Z`                                |
-| Updated @ | `2026-11-26T10:07:18Z`                                |
+| Updated @ | `2026-11-29T12:17:51Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/353) |
 
@@ -62,7 +62,7 @@ contours, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
 提取运动物体的外轮廓。
 
 局限：对缓慢移动或与背景相似的物体不敏感，光照变化会引起整幅图的差异；更鲁棒的方法见背景建模。相关内容：[Motion Detection
-运动侦测](https://github.com/junxnone/aiwiki/issues/243)。
+运动侦测](0243_ML_Tasks_MD.md)。
 
 ## Reference
 
