@@ -2,7 +2,7 @@
 Title | Tools OV
 -- | --
 Created @ | `2018-08-26T08:02:48Z`
-Updated @| `2026-11-26T10:21:00Z`
+Updated @| `2026-11-29T12:09:52Z`
 Labels | `index`
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/185)
 
@@ -11,16 +11,16 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/185)
 
 OpenVINO 是 Intel 的深度学习推理工具套件：把训练好的模型转换并优化后，部署到 Intel 的 CPU、集成显卡、NPU 等设备上高效运行。
 
-- [Model Optimizer](https://github.com/junxnone/aiwiki/issues/181)
-- [Inference Engine](https://github.com/junxnone/aiwiki/issues/180)
-- [DevCloud](https://github.com/junxnone/aiwiki/issues/179)
-- [Workbench](https://github.com/junxnone/aiwiki/issues/178)
-- [Post-Training Optimization Toolkit](https://github.com/junxnone/aiwiki/issues/177)
-- [Security](https://github.com/junxnone/aiwiki/issues/176)
-- [OpenVINO INT8 Model](https://github.com/junxnone/aiwiki/issues/182)
-- [OpenVINO Compile Tool](https://github.com/junxnone/aiwiki/issues/183)
-- [OpenVINO Tips](https://github.com/junxnone/aiwiki/issues/184)
-- [OpenVINO Debug](https://github.com/junxnone/aiwiki/issues/527)
+- [Model Optimizer](0181_Tools_OV_MO.md)
+- [Inference Engine](0180_Tools_OV_IE.md)
+- [DevCloud](0179_Tools_OV_DevCloud.md)
+- [Workbench](0178_Tools_OV_Workbench.md)
+- [Post-Training Optimization Toolkit](0177_Tools_OV_POT.md)
+- [Security](0176_Tools_OV_Security.md)
+- [OpenVINO INT8 Model](0182_Tools_OV_INT8Model.md)
+- [OpenVINO Compile Tool](0183_Tools_OV_CompileTool.md)
+- [OpenVINO Tips](0184_Tools_OV_Tips.md)
+- [OpenVINO Debug](0527_Tools_OV_Debug.md)
 
 ## 基本流程
 
@@ -42,7 +42,7 @@ flowchart LR
 | --- | --- |
 | Model Optimizer | 模型转换与图优化（融合、折叠等） |
 | Inference Engine | 推理 API，加载 IR 并在设备上执行 |
-| POT / NNCF | 训练后量化；POT 已被 [NNCF](https://github.com/junxnone/aiwiki/issues/451) 替代 |
+| POT / NNCF | 训练后量化；POT 已被 [NNCF](0451_Tools_OV_NNCF.md) 替代 |
 | INT8 Model | INT8 模型的使用 |
 | Compile Tool | 把模型离线编译成设备可直接加载的 blob |
 | Workbench / DevCloud | 图形化工具与在线测试环境（均可能已弃用） |
