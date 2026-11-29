@@ -3,7 +3,7 @@
 | Title     | ML Tasks                                            |
 | --------- | --------------------------------------------------- |
 | Created @ | `2021-08-31T07:41:22Z`                              |
-| Updated @ | `2026-11-26T10:21:17Z`                              |
+| Updated @ | `2026-11-29T11:59:29Z`                              |
 | Labels    | \`\`                                                |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/3) |
 
@@ -34,29 +34,25 @@ flowchart LR
       - `2D Image` --\> `3D Image`
       - `Image` --\> `Video`
   - **Image**
-      - [Classification -
-        图像分类](https://github.com/junxnone/aiwiki/issues/61)
-      - [Object Detection -
-        目标检测](https://github.com/junxnone/aiwiki/issues/152)
+      - [Classification - 图像分类](0061_ML_Tasks_Image_Classification.md)
+      - [Object Detection - 目标检测](0152_ML_Tasks_Image_Detection.md)
       - [Semantic Segmentation -
-        语义分割](https://github.com/junxnone/aiwiki/issues/159)
+        语义分割](0159_ML_Tasks_Image_Segmentation.md)
       - Instance Segmentation - 实例分割
       - 全景分割
       - Pose Estimation - 姿态估计
-      - [异常检测](https://github.com/junxnone/aiwiki/issues/277)
+      - [异常检测](0277_ML_Tasks_Image_Anomaly.md)
       - GAN
-      - [Image Retrival -
-        图像检索](https://github.com/junxnone/aiwiki/issues/278)
+      - [Image Retrival - 图像检索](0278_ML_Tasks_Image_Retrieval.md)
   - **Video**
       - Object Tracking - 目标跟踪
-      - [Motion
-        Detection](https://github.com/junxnone/aiwiki/issues/243)
+      - [Motion Detection](0243_ML_Tasks_MD.md)
   - 一些精细的研究领域取得了比较好的成果
       - 人脸检测识别
       - 人脸关键点
       - 表情识别
       - 人体骨骼关键点
-  - **3D**（见 [3D 算法](https://github.com/junxnone/aiwiki/issues/422)）
+  - **3D**（见 [3D 算法](0422_3D_Algos.md)）
       - 点云配准
       - 点云识别
       - Semantic Segmentation
@@ -74,8 +70,7 @@ flowchart LR
 
   - **mAP**：mean Average Precision，各类别平均精度的均值；**mIoU**：mean Intersection
     over Union，各类别交并比的均值；**AUROC**：ROC 曲线下面积
-  - 对比结论：不同任务输出形式不同，评价指标也不同，指标的计算见 [ML
-    Metrics](https://github.com/junxnone/aiwiki/issues/138)
+  - 对比结论：不同任务输出形式不同，评价指标也不同，指标的计算见 [ML Metrics](0138_ML_Metrics.md)
 
 ## Auido
 
@@ -93,11 +88,11 @@ flowchart LR
 ## RL - 强化学习
 
   - 游戏/设计/筛选...
-  - 详见 [RL Tasks](https://github.com/junxnone/aiwiki/issues/457)
+  - 详见 [RL Tasks](0457_RL_Taks.md)
 
 ## Sequential
 
-  - 时间序列数据，见 [TimeSeries](https://github.com/junxnone/aiwiki/issues/603)
+  - 时间序列数据，见 [TimeSeries](0603_ML_Tasks_TimeSeries.md)
 
 ## Graphs
 
