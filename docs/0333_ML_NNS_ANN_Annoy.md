@@ -2,7 +2,7 @@
 Title | ML NNS ANN Annoy
 -- | --
 Created @ | `2021-08-18T03:23:33Z`
-Updated @| `2026-11-26T09:28:13Z`
+Updated @| `2026-11-29T12:16:03Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/333)
 
@@ -12,7 +12,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/333)
 - Annoy - `Approximate Nearest Neighbors Oh Yeah`
 - Spotify 开源的近似最近邻库，C++ 实现，带 Python 绑定
 - 用**随机投影树森林**做索引，索引可保存为文件并用内存映射（mmap）共享，适合「构建一次、多进程查询」
-- 所属背景见 [ML NNS ANN](https://github.com/junxnone/aiwiki/issues/103)
+- 所属背景见 [ML NNS ANN](0103_ML_NNS_ANN.md)
 
 ## 原理
 
@@ -80,8 +80,8 @@ ids = index.get_nns_by_vector(query, 5)  # 查询最近的 5 个
 | 方法 | 索引结构 | 特点 |
 | --- | --- | --- |
 | Annoy | 随机投影树森林 | 内存映射，索引只读，轻量 |
-| [HNSW](https://github.com/junxnone/aiwiki/issues/334) | 分层近邻图 | 召回高、查询快，内存占用较大 |
-| [FLANN](https://github.com/junxnone/aiwiki/issues/122) | kd 树 / k-means 树，自动配置 | 通用，OpenCV、PCL 使用 |
+| [HNSW](0334_ML_NNS_ANN_HNSW.md) | 分层近邻图 | 召回高、查询快，内存占用较大 |
+| [FLANN](0122_ML_NNS_KDTree_FLANN.md) | kd 树 / k-means 树，自动配置 | 通用，OpenCV、PCL 使用 |
 
 ## Reference
 - [Annoy - GitHub](https://github.com/spotify/annoy)
