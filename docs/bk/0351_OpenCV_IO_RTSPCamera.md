@@ -3,7 +3,7 @@
 | Title     | OpenCV IO RTSPCamera                                  |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2018-11-30T09:42:47Z`                                |
-| Updated @ | `2026-11-26T10:11:27Z`                                |
+| Updated @ | `2026-11-29T12:17:25Z`                                |
 | Labels    | `ML`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/351) |
 
@@ -58,15 +58,14 @@ cv2.destroyAllWindows()
 
 ## 常见问题
 
-| 问题       | 原因                  | 处理                                                                                 |
-| -------- | ------------------- | ---------------------------------------------------------------------------------- |
-| 画面延迟越来越大 | 读取慢于摄像头出帧，缓冲堆积      | 单独线程持续读取只保留最新帧，或减小缓冲                                                               |
-| 打不开流     | 地址、账号密码错误，或网络 / 防火墙 | 先用 VLC 或 `ffplay` 验证地址                                                             |
-| 花屏或绿屏    | 丢包，UDP 传输           | 改用 TCP 传输                                                                          |
-| 帧率低      | 解码在 CPU 上           | 使用硬件解码（GStreamer 管道，见 [gst-launch](https://github.com/junxnone/aiwiki/issues/110)） |
+| 问题       | 原因                  | 处理                                                                           |
+| -------- | ------------------- | ---------------------------------------------------------------------------- |
+| 画面延迟越来越大 | 读取慢于摄像头出帧，缓冲堆积      | 单独线程持续读取只保留最新帧，或减小缓冲                                                         |
+| 打不开流     | 地址、账号密码错误，或网络 / 防火墙 | 先用 VLC 或 `ffplay` 验证地址                                                       |
+| 花屏或绿屏    | 丢包，UDP 传输           | 改用 TCP 传输                                                                    |
+| 帧率低      | 解码在 CPU 上           | 使用硬件解码（GStreamer 管道，见 [gst-launch](0110_Media_Tools_GStreamer_gstlaunch.md)） |
 
-表中：对比结论：低延迟需求要避免缓冲堆积，延迟概念见
-[低延迟](https://github.com/junxnone/aiwiki/issues/37)。
+表中：对比结论：低延迟需求要避免缓冲堆积，延迟概念见 [低延迟](0037_Media_Image_Camera_LowLatency.md)。
 
 指定 TCP 传输（FFmpeg 后端）：设置环境变量
 `OPENCV_FFMPEG_CAPTURE_OPTIONS="rtsp_transport;tcp"`。
