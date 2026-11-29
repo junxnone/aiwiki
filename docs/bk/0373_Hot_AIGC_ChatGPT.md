@@ -3,7 +3,7 @@
 | Title     | Hot AIGC ChatGPT                                      |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2023-02-03T07:43:08Z`                                |
-| Updated @ | `2026-11-26T08:28:57Z`                                |
+| Updated @ | `2026-11-29T12:20:01Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/373) |
 
@@ -48,7 +48,7 @@ flowchart LR
   - **SFT**：用高质量「指令-回答」数据让模型学会按指令回应
   - **奖励模型**：用人类对多个回答的排序训练一个打分模型
   - **RLHF**：用强化学习让模型生成更符合人类偏好的回答
-  - 细节见 [大模型对齐训练](https://github.com/junxnone/aiwiki/issues/568)
+  - 细节见 [大模型对齐训练](0568_LM_FT_Alignment.md)
 
 预训练目标是自回归语言模型损失：
 
@@ -63,6 +63,5 @@ x\_{\<t}\\right) $$
 
 ## 局限
 
-  - 会产生看似合理但不真实的内容（幻觉），可用检索增强缓解（见
-    [RAG](https://github.com/junxnone/aiwiki/issues/461)）
+  - 会产生看似合理但不真实的内容（幻觉），可用检索增强缓解（见 [RAG](0461_LM_RAG.md)）
   - 知识有截止日期；上下文长度有限
