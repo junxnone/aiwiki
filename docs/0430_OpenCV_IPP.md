@@ -2,7 +2,7 @@
 Title | OpenCV IPP
 -- | --
 Created @ | `2023-08-01T14:08:47Z`
-Updated @| `2026-11-26T10:07:05Z`
+Updated @| `2026-11-29T12:26:48Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/430)
 
@@ -39,7 +39,7 @@ cmake -DWITH_IPP=ON ..                # 编译时启用 IPP
 export OPENCV_IPP=disabled            # 运行时关闭 IPP
 ```
 
-其中：`WITH_IPP` 是 CMake 选项；`OPENCV_IPP` 是运行时环境变量，用于限制或关闭 IPP 使用的指令集，常用于对比有无 IPP 的性能或排查问题。运行时分发机制见 [CPU Optimizations](https://github.com/junxnone/aiwiki/issues/438)。
+其中：`WITH_IPP` 是 CMake 选项；`OPENCV_IPP` 是运行时环境变量，用于限制或关闭 IPP 使用的指令集，常用于对比有无 IPP 的性能或排查问题。运行时分发机制见 [CPU Optimizations](0438_OpenCV_CPUOpt.md)。
 
 ---
 <script src="https://emgithub.com/embed-v2.js?target=https%3A%2F%2Fgithub.com%2Fopencv%2Fopencv%2Fblob%2F0052d46b8e33c7bfe0e1450e4bff28b88f455570%2FCMakeLists.txt%23L290-L292&style=default&type=code&showBorder=on&showLineNumbers=on&showFileMeta=on&showFullPath=on&showCopy=on"></script>

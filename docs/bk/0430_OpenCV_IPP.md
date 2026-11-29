@@ -3,7 +3,7 @@
 | Title     | OpenCV IPP                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2023-08-01T14:08:47Z`                                |
-| Updated @ | `2026-11-26T10:07:05Z`                                |
+| Updated @ | `2026-11-29T12:26:48Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/430) |
 
@@ -46,7 +46,7 @@ IPP 版本，代替自己的纯 C++ / SIMD 实现。
 
 其中：`WITH_IPP` 是 CMake 选项；`OPENCV_IPP` 是运行时环境变量，用于限制或关闭 IPP
 使用的指令集，常用于对比有无 IPP 的性能或排查问题。运行时分发机制见 [CPU
-Optimizations](https://github.com/junxnone/aiwiki/issues/438)。
+Optimizations](0438_OpenCV_CPUOpt.md)。
 
 -----
 
