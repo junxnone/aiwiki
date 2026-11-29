@@ -2,7 +2,7 @@
 Title | Datasets Audio
 -- | --
 Created @ | `2021-09-08T06:25:22Z`
-Updated @| `2026-11-26T10:13:14Z`
+Updated @| `2026-11-29T12:01:07Z`
 Labels | `index`
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/20)
 
@@ -23,5 +23,5 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/20)
 - **任务**：数据集面向的问题；**说明**：数据集的特点
 - 对比结论：做语音识别用 LibriSpeech 一类带转写文本的语料；做声音事件检测则用 AudioSet 类的事件标注数据
 
-相关基础见 [Audio Basics](https://github.com/junxnone/aiwiki/issues/775)。其他类型的数据集见 [Datasets](https://github.com/junxnone/aiwiki/issues/17)。
+相关基础见 [Audio Basics](0775_Media_Audio_Basics.md)。其他类型的数据集见 [Datasets](0017_Datasets.md)。
 
