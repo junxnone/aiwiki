@@ -2,7 +2,7 @@
 Title | paper DualAnoDiff
 -- | --
 Created @ | `2025-06-10T02:39:25Z`
-Updated @| `2026-11-26T08:44:05Z`
+Updated @| `2026-11-29T12:36:01Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/522)
 
@@ -51,13 +51,13 @@ flowchart LR
 - **输入**: 一组 Prompt `a vfx with sks` 和 `sks`
 - **输出**: 一组异常图像及对应的异常部分图像
 
-其中 `sks` 是在训练（类似 DreamBooth，见 [DreamBooth](https://github.com/junxnone/aiwiki/issues/405)）中绑定到异常外观的稀有标识词，`vfx` 为用于指代异常的标识。
+其中 `sks` 是在训练（类似 DreamBooth，见 [DreamBooth](0405_LM_FT_DreamBooth.md)）中绑定到异常外观的稀有标识词，`vfx` 为用于指代异常的标识。
 
 ## 与其他方法对比
 
 | 方法 | 生成内容 | 特点 |
 | --- | --- | --- |
-| AnomalyDiffusion | 在给定掩码位置生成异常 | 需要提供异常掩码，见 [AnomalyDiffusion](https://github.com/junxnone/aiwiki/issues/513) |
+| AnomalyDiffusion | 在给定掩码位置生成异常 | 需要提供异常掩码，见 [AnomalyDiffusion](0513_paper_AnomalyDiffusion.md) |
 | DualAnoDiff | 同步生成异常图像与异常部分 | 两分支一致，无需给定掩码 |
 
 表中：对比结论：DualAnoDiff 从提示词出发同时得到图像和异常区域；AnomalyDiffusion 则由掩码控制位置。
