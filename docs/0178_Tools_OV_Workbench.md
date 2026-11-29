@@ -2,7 +2,7 @@
 Title | Tools OV Workbench
 -- | --
 Created @ | `2020-02-03T03:42:45Z`
-Updated @| `2026-11-26T09:54:37Z`
+Updated @| `2026-11-29T12:09:10Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/178)
 
@@ -11,7 +11,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/178)
 
 Deep Learning Workbench（DL Workbench）是 OpenVINO 提供的基于 Web 的图形界面工具，把「下载模型 → 转换 → 量化 → 精度检查 → 性能对比」整条流程放在一个界面里完成，不需要手写命令行。
 
-> 该工具在较新的 OpenVINO 版本中已被官方弃用，请以官方文档为准；命令行替代方案是 Model Optimizer / `ovc`、`benchmark_app`、NNCF（见 [NNCF](https://github.com/junxnone/aiwiki/issues/451)）。
+> 该工具在较新的 OpenVINO 版本中已被官方弃用，请以官方文档为准；命令行替代方案是 Model Optimizer / `ovc`、`benchmark_app`、NNCF（见 [NNCF](0451_Tools_OV_NNCF.md)）。
 
 - 基于web的图形界面
 - Download Intel OpenVINO model zoo 
@@ -50,7 +50,7 @@ flowchart LR
 | 模型转换 | Model Optimizer（`mo`）/ `ovc` |
 | 性能测试 | `benchmark_app` |
 | 精度检查 | Accuracy Checker |
-| INT8 量化 | POT（已被 NNCF 替代，见 [POT](https://github.com/junxnone/aiwiki/issues/177)） |
+| INT8 量化 | POT（已被 NNCF 替代，见 [POT](0177_Tools_OV_POT.md)） |
 
 表中：对比结论：Workbench 是这些命令行工具的图形化封装，适合入门和快速对比。
 
