@@ -2,7 +2,7 @@
 Title | OpenCV HAL
 -- | --
 Created @ | `2023-08-10T14:40:37Z`
-Updated @| `2026-11-26T09:13:28Z`
+Updated @| `2026-11-29T12:27:31Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/435)
 
@@ -73,7 +73,7 @@ void add(const float* a, const float* b, float* c, int n) {
 
 - **基线（baseline）**：编译时指定一组最低的指令集（如 SSE3），所有代码都按这组编译
 - **分发（dispatch）**：对关键函数，额外按更高指令集（如 AVX2）编译多个版本，**运行时**检测 CPU 并选择最合适的版本
-- 详见 [OpenCV CPU Optimizations](https://github.com/junxnone/aiwiki/issues/438)
+- 详见 [OpenCV CPU Optimizations](0438_OpenCV_CPUOpt.md)
 
 ## Reference
 - [Universal Intrinsics](https://docs.opencv.org/4.x/df/d91/group__core__hal__intrin.html)
