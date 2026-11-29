@@ -2,7 +2,7 @@
 Title | ML AutoML HPO RandomSearch
 -- | --
 Created @ | `2022-01-19T10:48:34Z`
-Updated @| `2026-11-26T08:34:00Z`
+Updated @| `2026-11-29T12:10:08Z`
 Labels | `index`
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/204)
 
@@ -44,12 +44,12 @@ $$
 
 表中：
 
-- 对比结论：同样预算下，随机搜索更容易找到好的配置；网格搜索见 [GridSearch](https://github.com/junxnone/aiwiki/issues/205)
+- 对比结论：同样预算下，随机搜索更容易找到好的配置；网格搜索见 [GridSearch](0205_ML_AutoML_HPO_GridSearch.md)
 
 ## 实践建议
 
 - 对学习率、正则强度等按**对数均匀**采样（如 $10^{U(-5,-1)}$），而不是线性均匀
 - 先用大范围粗搜，再在表现好的区域缩小范围细搜
-- 预算更紧时可用贝叶斯优化（见 [ML AutoML HPO BO](https://github.com/junxnone/aiwiki/issues/22)）
-- 总体超参数概念见 [Hyperparameter 超参数](https://github.com/junxnone/aiwiki/issues/368)
+- 预算更紧时可用贝叶斯优化（见 [ML AutoML HPO BO](0022_ML_AutoML_HPO_BO.md)）
+- 总体超参数概念见 [Hyperparameter 超参数](0368_ML_Arch_HP.md)
 
