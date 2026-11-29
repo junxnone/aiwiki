@@ -3,7 +3,7 @@
 | Title     | paper                                                 |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2023-02-21T23:31:53Z`                                |
-| Updated @ | `2026-11-26T10:13:30Z`                                |
+| Updated @ | `2026-11-29T12:21:06Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/386) |
 
@@ -27,9 +27,9 @@
 
 ## 已整理的论文笔记（部分）
 
-  - 视觉-语言微调：[CLIP](https://github.com/junxnone/aiwiki/issues/448)、[CoOP](https://github.com/junxnone/aiwiki/issues/474)、[Tip-Adapter](https://github.com/junxnone/aiwiki/issues/475)、[CaFo](https://github.com/junxnone/aiwiki/issues/476)、[MTA](https://github.com/junxnone/aiwiki/issues/479)
-  - 异常生成：[AnomalyDiffusion](https://github.com/junxnone/aiwiki/issues/513)、[DualAnoDiff](https://github.com/junxnone/aiwiki/issues/522)
-  - 强化学习：[Eureka](https://github.com/junxnone/aiwiki/issues/470)
-  - 骨干网络：[CSPNet](https://github.com/junxnone/aiwiki/issues/385)
+  - 视觉-语言微调：[CLIP](0448_paper_CLIP.md)、[CoOP](0474_paper_CoOP.md)、[Tip-Adapter](0475_paper_TipAdapter.md)、[CaFo](0476_paper_CaFo.md)、[MTA](0479_paper_MTA.md)
+  - 异常生成：[AnomalyDiffusion](0513_paper_AnomalyDiffusion.md)、[DualAnoDiff](0522_paper_DualAnoDiff.md)
+  - 强化学习：[Eureka](0470_paper_Eureka.md)
+  - 骨干网络：[CSPNet](0385_paper_CSPNet.md)
 
-论文读书笔记的读法与写法见 [论文阅读相关](https://github.com/junxnone/aiwiki/issues/72)。
+论文读书笔记的读法与写法见 [论文阅读相关](0072_Tools_ReadPapers.md)。
