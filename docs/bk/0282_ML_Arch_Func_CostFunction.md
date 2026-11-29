@@ -3,7 +3,7 @@
 | Title     | ML Arch Func CostFunction                             |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2018-12-12T09:57:45Z`                                |
-| Updated @ | `2026-11-26T08:33:46Z`                                |
+| Updated @ | `2026-11-29T12:13:37Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/282) |
 
@@ -51,8 +51,7 @@ B}\\ell\\big(y\_i,\\ \\hat{y}\_i\\big) $$
   - $B$：随机抽取的一个 mini-batch；$|B|$：其样本数
   - $J\_B$：batch 上的损失，是 $J$ 的无偏估计，用于随机梯度下降（SGD）的每一步更新
 
-更多概念见 [Loss/Cost/Object
-Function](https://github.com/junxnone/aiwiki/issues/378)。
+更多概念见 [Loss/Cost/Object Function](0378_ML_Arch_Func.md)。
 
 ## Reference
 
