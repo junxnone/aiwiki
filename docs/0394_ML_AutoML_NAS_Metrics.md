@@ -2,7 +2,7 @@
 Title | ML AutoML NAS Metrics
 -- | --
 Created @ | `2020-07-17T02:37:41Z`
-Updated @| `2026-11-26T09:28:22Z`
+Updated @| `2026-11-29T12:21:38Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/394)
 
@@ -68,5 +68,5 @@ ND | discordant
 | GPU Days | 搜索成本 | 越低 |
 | Kendall $\tau$ | 代理评估与真实性能的一致性 | 越接近 1 |
 
-表中：完整的 NAS 评价要同时给出这三类指标。搜索空间的设计见 [Search Space](https://github.com/junxnone/aiwiki/issues/392)。
+表中：完整的 NAS 评价要同时给出这三类指标。搜索空间的设计见 [Search Space](0392_ML_AutoML_NAS_SearchSpace.md)。
 
