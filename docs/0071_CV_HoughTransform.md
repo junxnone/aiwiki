@@ -2,7 +2,7 @@
 Title | CV HoughTransform
 -- | --
 Created @ | `2020-11-10T06:34:44Z`
-Updated @| `2026-11-26T08:17:00Z`
+Updated @| `2026-11-29T12:02:40Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/71)
 
@@ -47,5 +47,5 @@ k = ∞ | ![image](https://user-images.githubusercontent.com/2216970/98333415-a5
 
 
 ---
-- [ OpenCV Examples](https://github.com/junxnone/aiwiki/issues/340)
+- [ OpenCV Examples](0340_OpenCV_IP_Feature_Hough.md)
 
