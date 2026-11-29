@@ -2,7 +2,7 @@
 Title | Media Image Color
 -- | --
 Created @ | `2021-10-25T03:13:08Z`
-Updated @| `2026-11-26T09:13:30Z`
+Updated @| `2026-11-29T12:06:15Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/126)
 
@@ -11,10 +11,10 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/126)
 
 颜色相关三个基本概念：颜色模型、色域、颜色空间，它们的关系是：**颜色空间 = 颜色模型 + 色域**。
 
-- [Image Color Model](https://github.com/junxnone/aiwiki/issues/125)
-- [Image Color Spaces](https://github.com/junxnone/aiwiki/issues/41)
-- [Image Color Gamut](https://github.com/junxnone/aiwiki/issues/124)
-- [Color Space 转换](https://github.com/junxnone/aiwiki/issues/120)
+- [Image Color Model](0125_Media_Image_Color_Model.md)
+- [Image Color Spaces](0041_Media_Image_Color_Space.md)
+- [Image Color Gamut](0124_Media_Image_Color_Gamut.md)
+- [Color Space 转换](0120_Media_Image_Color_Space_Transform.md)
 
 Name | Description | Example
 -- | -- | --
