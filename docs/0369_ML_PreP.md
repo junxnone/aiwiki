@@ -2,7 +2,7 @@
 Title | ML PreP
 -- | --
 Created @ | `2023-02-02T09:16:27Z`
-Updated @| `2026-11-26T10:15:19Z`
+Updated @| `2026-11-29T12:19:03Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/369)
 
@@ -18,8 +18,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/369)
 | 步骤 | 目的 | 文章 |
 | --- | --- | --- |
 | 数据清洗 | 去除错误、重复、缺失的样本 | |
-| 归一化 / 标准化 | 把特征缩放到相近范围，加快收敛 | [Data Normalization](https://github.com/junxnone/aiwiki/issues/251) |
-| 数据增强 | 增加数据多样性，减少过拟合 | [DataAug](https://github.com/junxnone/aiwiki/issues/255)、[Cutout](https://github.com/junxnone/aiwiki/issues/257)、[AutoAugment](https://github.com/junxnone/aiwiki/issues/256)、[Copy-Pasting](https://github.com/junxnone/aiwiki/issues/269) |
+| 归一化 / 标准化 | 把特征缩放到相近范围，加快收敛 | [Data Normalization](0251_ML_PreP_DataNorm.md) |
+| 数据增强 | 增加数据多样性，减少过拟合 | [DataAug](0255_ML_PreP_DataAug.md)、[Cutout](0257_ML_PreP_DataAug_Cutout.md)、[AutoAugment](0256_ML_PreP_DataAug_AutoAugment.md)、[Copy-Pasting](0269_ML_PreP_DataAug_CP.md) |
 
 表中：对比结论：清洗是前提，归一化保证训练稳定，增强提升泛化。
 
