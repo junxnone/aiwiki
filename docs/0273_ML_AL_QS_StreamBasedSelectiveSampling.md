@@ -2,7 +2,7 @@
 Title | ML AL QS StreamBasedSelectiveSampling
 -- | --
 Created @ | `2020-10-23T02:23:33Z`
-Updated @| `2026-11-26T10:09:25Z`
+Updated @| `2026-11-29T12:13:21Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/273)
 
@@ -54,7 +54,7 @@ $$
 - $x$：到来的样本；$P_\theta(y\mid x)$：当前模型对类别 $y$ 的预测概率
 - $\max_y P_\theta(y\mid x)$：模型最有把握的类别的概率，越小说明模型越不确定
 - $\tau$：置信度阈值；低于它就请求标注（$1$ 表示查询，$0$ 表示不查询）
-- 也可以用委员会分歧等判据，见 [QBC](https://github.com/junxnone/aiwiki/issues/272)
+- 也可以用委员会分歧等判据，见 [QBC](0272_ML_AL_QS_QBC.md)
 
 ## History
 - 1992 - [Query by committee]()
