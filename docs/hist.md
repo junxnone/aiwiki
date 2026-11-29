@@ -827,6 +827,7 @@
 
 #### **Updated**
 
+- 2026-11-29 20:41&nbsp;&nbsp; [剪枝发展历史](/0816_MO_Pruning_History)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:History
 - 2026-11-29 20:41&nbsp;&nbsp; [工具](/0815_MO_Pruning_Tools)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:Tools
 - 2026-11-29 20:40&nbsp;&nbsp; [LLM 剪枝](/0814_MO_Pruning_LLM)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:LLM
 - 2026-11-29 20:40&nbsp;&nbsp; [N:M 半结构化稀疏](/0813_MO_Pruning_Sparse24)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:Sparse24
@@ -1016,7 +1017,6 @@
 - 2026-11-26 23:41&nbsp;&nbsp; [Train](/0818_LM_Train)&nbsp;&nbsp; :bookmark:LM :bookmark:Train
 - 2026-11-26 23:41&nbsp;&nbsp; [Lifecycle](/0817_LM_Lifecycle)&nbsp;&nbsp; :bookmark:LM :bookmark:Lifecycle
 - 2026-11-26 23:16&nbsp;&nbsp; [像素格式](/0119_Media_Image_Camera_PixelFormat)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:PixelFormat
-- 2026-11-26 22:40&nbsp;&nbsp; [剪枝发展历史](/0816_MO_Pruning_History)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:History
 - 2026-11-26 18:24&nbsp;&nbsp; [Security](/0176_Tools_OV_Security)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Security
 - 2026-11-26 18:18&nbsp;&nbsp; [Blob Detection](/0068_CV_Blob)&nbsp;&nbsp; :bookmark:CV :bookmark:Blob
 - 2026-11-26 18:15&nbsp;&nbsp; [Question](/0447_x_Q)&nbsp;&nbsp; :bookmark:x :bookmark:Q
