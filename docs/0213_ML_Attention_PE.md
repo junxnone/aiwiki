@@ -2,7 +2,7 @@
 Title | ML Attention PE
 -- | --
 Created @ | `2021-01-29T09:56:40Z`
-Updated @| `2026-11-26T09:28:28Z`
+Updated @| `2026-11-29T12:10:40Z`
 Labels | `index`
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/213)
 
@@ -62,7 +62,7 @@ $$
 | 正弦（固定） | 上面的公式 | 无需学习，可外推到更长序列的一部分 |
 | 可学习 | 每个位置一个可训练向量 | 灵活，但长度受训练最大长度限制（BERT、GPT-2 用） |
 | 相对位置 | 在注意力里加入相对距离偏置 | 直接建模相对位置 |
-| RoPE | 对 query/key 做与位置相关的旋转 | 注意力只依赖相对位置，见 [LLaMA](https://github.com/junxnone/aiwiki/issues/504) |
+| RoPE | 对 query/key 做与位置相关的旋转 | 注意力只依赖相对位置，见 [LLaMA](0504_LM_LLMs_LLaMA.md) |
 
 表中：对比结论：固定编码简单，可学习编码灵活，RoPE 等相对位置方法在大语言模型中成为主流。
 
