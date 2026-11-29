@@ -2,7 +2,7 @@
 Title | LM RAG
 -- | --
 Created @ | `2024-02-20T01:35:11Z`
-Updated @| `2026-11-26T08:28:38Z`
+Updated @| `2026-11-29T12:31:22Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/461)
 
@@ -29,7 +29,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/461)
 表中：
 
 - **幻觉**：模型生成看似合理但与事实不符的内容
-- 对比结论：RAG 适合「知识经常变、需要引用来源、数据保密」的场景；需要改变模型风格、格式或能力时更适合微调（见 [大模型对齐训练](https://github.com/junxnone/aiwiki/issues/568)）
+- 对比结论：RAG 适合「知识经常变、需要引用来源、数据保密」的场景；需要改变模型风格、格式或能力时更适合微调（见 [大模型对齐训练](0568_LM_FT_Alignment.md)）
 
 ## 基本流程
 
@@ -66,7 +66,7 @@ $$
 - $q$：问题的 Embedding 向量；$d$：文档块的 Embedding 向量
 - $q\cdot d$：向量内积；$\lVert\cdot\rVert$：向量的模
 - $\text{sim}\in[-1,1]$，越大表示语义越接近；取相似度最高的 $k$ 个块作为上下文
-- 向量规模大时用近似最近邻（ANN）加速，见 [ML NNS ANN](https://github.com/junxnone/aiwiki/issues/103)、[Annoy](https://github.com/junxnone/aiwiki/issues/333)、[HNSW](https://github.com/junxnone/aiwiki/issues/334)
+- 向量规模大时用近似最近邻（ANN）加速，见 [ML NNS ANN](0103_ML_NNS_ANN.md)、[Annoy](0333_ML_NNS_ANN_Annoy.md)、[HNSW](0334_ML_NNS_ANN_HNSW.md)
 
 ## 生成：RAG 的概率形式
 
