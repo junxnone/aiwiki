@@ -3,7 +3,7 @@
 | Title     | RoadMap                                               |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:13Z`                                |
-| Updated @ | `2026-11-29T06:36:33Z`                                |
+| Updated @ | `2026-11-29T15:45:44Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/855) |
 
@@ -57,7 +57,8 @@
       - [ ] Pandas
       - [ ] Matplotlib
       - [ ] Conda 与虚拟环境
-      - [ ] GPU 驱动与 CUDA 环境
+      - [x] [GPU 驱动与 CUDA
+        环境](https://junxnone.github.io/xwiki/#/0392_Hardware_GPU_NVIDIA_CUDA)
 
 ## 2 数据
 
@@ -967,7 +968,8 @@
       - [ ] 预训练数据与流程
   - 解码与推理
       - [ ] 采样策略 Temperature Top-p
-      - [ ] KV Cache
+      - [x] [KV
+        Cache](https://junxnone.github.io/xwiki/#/0449_Hardware_Perf_LLMBench)
       - [ ] 投机解码 Speculative Decoding
       - [ ] Reasoning 模型与 CoT
   - 参数高效微调
@@ -1117,6 +1119,23 @@
 
 ## 17 模型压缩
 
+  - 硬件基础
+      - [x] [硬件
+        RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
+      - [x] [FP16 与
+        BF16](https://junxnone.github.io/xwiki/#/0351_Hardware_Precision_FP16BF16)
+      - [x]
+        [FP8](https://junxnone.github.io/xwiki/#/0352_Hardware_Precision_FP8)
+      - [x] [INT8
+        与量化](https://junxnone.github.io/xwiki/#/0353_Hardware_Precision_INT8)
+      - [x] [MX
+        与低比特格式](https://junxnone.github.io/xwiki/#/0428_Hardware_Precision_MX)
+      - [x]
+        [VNNI](https://junxnone.github.io/xwiki/#/0385_Hardware_SIMD_VNNI)
+      - [x]
+        [AMX](https://junxnone.github.io/xwiki/#/0384_Hardware_SIMD_AMX)
+      - [x] [GPU Tensor
+        Core](https://junxnone.github.io/xwiki/#/0420_Hardware_GPU_NVIDIA_TensorCore)
   - 基础
       - [x] [模型性能优化总览](/0471_MO)
       - [x] [Model Precision](/0450_x_Model_Precision)
@@ -1136,7 +1155,8 @@
       - [x] [LLM 权重量化](/0706_MO_Quantization_LLM_Weight)
       - [x] [LLM 权重+激活量化](/0707_MO_Quantization_LLM_WA)
       - [x] [KV Cache 量化](/0708_MO_Quantization_KVCache)
-      - [ ] GGUF 与 llama.cpp
+      - [x] [GGUF 与
+        llama.cpp](https://junxnone.github.io/xwiki/#/0449_Hardware_Perf_LLMBench)
   - 知识蒸馏
       - [x] [知识蒸馏总览](/0207_MO_KD)
       - [x] [Distilling the Knowledge](/0208_MO_KD_s)
@@ -1160,6 +1180,21 @@
 
 ## 18 部署与推理优化
 
+  - 硬件与选型
+      - [x]
+        [硬件选型指南](https://junxnone.github.io/xwiki/#/0450_Hardware_Practice_Selection)
+      - [x] [LLM 推理基准 TTFT
+        TPOT](https://junxnone.github.io/xwiki/#/0449_Hardware_Perf_LLMBench)
+      - [x] [GPU
+        计算库](https://junxnone.github.io/xwiki/#/0446_Hardware_Lib_GPU)
+      - [x]
+        [专用加速器](https://junxnone.github.io/xwiki/#/0441_Hardware_Accelerator)
+      - [x]
+        [系统配置清单](https://junxnone.github.io/xwiki/#/0451_Hardware_Practice_Config)
+      - [x]
+        [标准基准套件](https://junxnone.github.io/xwiki/#/0448_Hardware_Perf_Suites)
+      - [x] [内存带宽与
+        HBM](https://junxnone.github.io/xwiki/#/0373_Hardware_Memory_Bandwidth)
   - 模型导出
       - [x] [torch.export](/0600_Tools_Pytorch_Export)
       - [x] [TorchScript](/0490_Tools_Pytorch_TorchScript)
@@ -1211,7 +1246,8 @@
       - [x] [Intel
         VTune](https://junxnone.github.io/opt/#/0006_Tools_Vtune)
       - [ ] benchmark\_app
-      - [ ] Roofline 分析
+      - [x] [Roofline
+        分析](https://junxnone.github.io/xwiki/#/0406_Hardware_Perf_Roofline)
   - OpenCV 加速
       - [x] [CPU Optimizations](/0438_OpenCV_CPUOpt)
       - [x] [HAL Universal Intrinsics](/0435_OpenCV_HAL)
@@ -1224,7 +1260,8 @@
   - 其他推理框架
       - [ ] TensorRT
       - [ ] vLLM
-      - [ ] llama.cpp
+      - [x]
+        [llama.cpp](https://junxnone.github.io/xwiki/#/0449_Hardware_Perf_LLMBench)
       - [ ] TFLite 与端侧部署
   - 工程化
       - [x] [多 LoRA 生产部署](/0572_LM_FT_MultiLoRAServing)
