@@ -2,7 +2,7 @@
 Title | Hot AIGC Tools
 -- | --
 Created @ | `2023-11-08T15:13:08Z`
-Updated @| `2026-11-26T10:18:09Z`
+Updated @| `2026-11-29T12:29:50Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/456)
 
@@ -26,7 +26,7 @@ AIGC（AI Generated Content，人工智能生成内容）工具：用生成模�
 
 | 工具 | 类型 | 特点 |
 | --- | --- | --- |
-| Stable Diffusion | 开源模型 | 可本地部署、可微调（见 [Stable Diffusion](https://github.com/junxnone/aiwiki/issues/402)、[SD webui](https://github.com/junxnone/aiwiki/issues/440)） |
+| Stable Diffusion | 开源模型 | 可本地部署、可微调（见 [Stable Diffusion](0402_LM_VLM_StableDiffusion.md)、[SD webui](0440_LM_VLM_StableDiffusion_WebUI.md)） |
 | Midjourney | 闭源在线服务 | 画面风格强，通过 Discord 等使用 |
 | DALL-E | 闭源 API / 产品 | 与 ChatGPT 等产品结合，文字理解较好 |
 | ImageGen | 闭源（Google） | 文生图模型 |
@@ -40,6 +40,6 @@ AIGC（AI Generated Content，人工智能生成内容）工具：用生成模�
 
 ## 相关技术
 
-- 个性化微调：[DreamBooth](https://github.com/junxnone/aiwiki/issues/405)、[LoRA](https://github.com/junxnone/aiwiki/issues/406)
-- 图像编辑：[DragGAN](https://github.com/junxnone/aiwiki/issues/429)、[LaMa](https://github.com/junxnone/aiwiki/issues/404)
+- 个性化微调：[DreamBooth](0405_LM_FT_DreamBooth.md)、[LoRA](0406_LM_FT_LoRA.md)
+- 图像编辑：[DragGAN](0429_LM_VLM_DragGAN.md)、[LaMa](0404_LM_VLM_LaMa.md)
 
