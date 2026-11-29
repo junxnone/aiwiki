@@ -2,7 +2,7 @@
 Title | ML NNS KDTree FLANN
 -- | --
 Created @ | `2021-05-25T02:53:26Z`
-Updated @| `2026-11-26T09:28:32Z`
+Updated @| `2026-11-29T12:05:43Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/122)
 
@@ -14,8 +14,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/122)
   - **最近邻搜索问题**: `在度量空间X给定一组点P=p1,p2,…,pn,  查询点q属于X, 在P中找到距离q最近的点的问题`
 - Support Languages - C++/C/MATLAB/Python/Ruby
 - OpenMP support
-- [Flann Install](https://github.com/junxnone/aiwiki/issues/128)
-- [Flann UseCase](https://github.com/junxnone/aiwiki/issues/130)
+- [Flann Install](0128_ML_NNS_KDTree_FLANN_Install.md)
+- [Flann UseCase](0130_ML_NNS_KDTree_FLANN_UseCase.md)
 - [Flann Source Code](Flann_Source_Code)
 - [Code Analysis](https://github.com/junxnone/flann/issues/1)
 
@@ -76,7 +76,7 @@ index.knnSearch(query, indices, dists, k, flann::SearchParams(128));        // c
 
 ## 相关
 
-- 其他近似最近邻：[Annoy](https://github.com/junxnone/aiwiki/issues/333)、[HNSW](https://github.com/junxnone/aiwiki/issues/334)；轻量的 kd 树库见 [nanoflann](https://github.com/junxnone/aiwiki/issues/123)
+- 其他近似最近邻：[Annoy](0333_ML_NNS_ANN_Annoy.md)、[HNSW](0334_ML_NNS_ANN_HNSW.md)；轻量的 kd 树库见 [nanoflann](0123_ML_NNS_KDTree_nanoflann.md)
 - OpenCV 和 PCL 的近邻搜索内部基于 FLANN
 
 ## Reference
