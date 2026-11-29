@@ -2,14 +2,14 @@
 Title | Tools TF Datasets
 -- | --
 Created @ | `2022-07-16T10:03:54Z`
-Updated @| `2026-11-26T10:09:42Z`
+Updated @| `2026-11-29T12:14:43Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/313)
 
 ---
 # Tensorflow Datasets
 
-TensorFlow Datasets（TFDS）是一个现成数据集的集合：用统一的 API 下载、缓存并加载，返回 `tf.data.Dataset`，可以直接用于 `tf.keras` 训练（见 [Tensorflow](https://github.com/junxnone/aiwiki/issues/140)）。
+TensorFlow Datasets（TFDS）是一个现成数据集的集合：用统一的 API 下载、缓存并加载，返回 `tf.data.Dataset`，可以直接用于 `tf.keras` 训练（见 [Tensorflow](0140_Tools_TF.md)）。
 
 - 可以通过API 直接下载预定义数据集 - mnist/cifar/coco/...
 
@@ -42,7 +42,7 @@ print(info.features, info.splits['train'].num_examples)
 | 目标检测 | coco、voc |
 | 文本 | imdb_reviews、glue |
 
-表中：对比结论：小数据集（mnist、cifar）用来快速验证流程；大数据集（imagenet、coco）需要先手动下载原始文件放到指定目录。常见数据集说明见 [Datasets](https://github.com/junxnone/aiwiki/issues/17)。
+表中：对比结论：小数据集（mnist、cifar）用来快速验证流程；大数据集（imagenet、coco）需要先手动下载原始文件放到指定目录。常见数据集说明见 [Datasets](0017_Datasets.md)。
 
 ## Reference
 - [Tensorflow Datasets](https://www.tensorflow.org/datasets)
