@@ -3,7 +3,7 @@
 | Title     | paper TipAdapter                                      |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2024-10-09T01:53:49Z`                                |
-| Updated @ | `2026-11-26T08:43:52Z`                                |
+| Updated @ | `2026-11-29T12:33:25Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/475) |
 
@@ -80,7 +80,7 @@ $$
 | CoOP          | 训练提示词 | 需要较长训练        |
 
 表中：对比结论：Tip-Adapter 用极小代价获得接近需要训练的方法的效果，见 [CLIP
-Finetune](https://github.com/junxnone/aiwiki/issues/487)。
+Finetune](0487_paper_CLIP_Finetune.md)。
 
 ## Reference
 
