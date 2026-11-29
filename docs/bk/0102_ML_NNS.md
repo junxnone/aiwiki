@@ -3,7 +3,7 @@
 | Title     | ML NNS                                                |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2021-08-20T02:38:42Z`                                |
-| Updated @ | `2026-11-26T10:24:09Z`                                |
+| Updated @ | `2026-11-29T12:04:02Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/102) |
 
@@ -16,8 +16,8 @@
       - 1973 **post-office problem** `分配一个地址到最近的邮局`
   - **精确搜索**
       - 线性搜索 - 遍历数据集
-      - 空间分割 - [KDTree](https://github.com/junxnone/aiwiki/issues/122)
-  - 近似搜索 - [ANN](https://github.com/junxnone/aiwiki/issues/103)
+      - 空间分割 - [KDTree](0122_ML_NNS_KDTree_FLANN.md)
+  - 近似搜索 - [ANN](0103_ML_NNS_ANN.md)
 
 形式化：
 
@@ -41,7 +41,7 @@ $$ NN(q)=\\arg\\min\_{p\\in S}\\ d(q,p),\\qquad kNN(q)=\\text{距离
 
   - **Description**：适用的维度和特点；**Algos**：常用算法；**应用**：典型场景
   - 对比结论：低维（如 3D 点云）用 KD-Tree 等精确方法；高维（如图像特征）用近似方法，见
-    [nanoflann](https://github.com/junxnone/aiwiki/issues/123)、[HNSW](https://github.com/junxnone/aiwiki/issues/334)
+    [nanoflann](0123_ML_NNS_KDTree_nanoflann.md)、[HNSW](0334_ML_NNS_ANN_HNSW.md)
 
 ## 应用
 
