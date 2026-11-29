@@ -2,7 +2,7 @@
 Title | Media Tools GStreamer Install
 -- | --
 Created @ | `2021-10-21T03:13:36Z`
-Updated @| `2026-11-26T10:18:30Z`
+Updated @| `2026-11-29T12:05:26Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/117)
 
@@ -24,7 +24,7 @@ apt-get install libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libgstreame
 | 包 | 作用 |
 | --- | --- |
 | libgstreamer1.0-dev、libgstreamer-plugins-base1.0-dev | 开发库与头文件（写代码需要） |
-| gstreamer1.0-plugins-base / good / bad / ugly | 各插件集，见 [Plugins](https://github.com/junxnone/aiwiki/issues/143) |
+| gstreamer1.0-plugins-base / good / bad / ugly | 各插件集，见 [Plugins](0143_Media_Tools_GStreamer_Plugins.md) |
 | gstreamer1.0-libav | 基于 libav 的编解码插件 |
 | gstreamer1.0-doc | 文档 |
 
@@ -37,7 +37,7 @@ gst-launch-1.0 --version
 gst-inspect-1.0 | head
 ```
 
-可用 [gst-launch](https://github.com/junxnone/aiwiki/issues/110) 搭建测试管道确认安装成功。
+可用 [gst-launch](0110_Media_Tools_GStreamer_gstlaunch.md) 搭建测试管道确认安装成功。
 
 ### build from source
 - Cerbero  - 支持跨平台编译 - Android/IOS/UWP/...
