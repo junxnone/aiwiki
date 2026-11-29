@@ -3,7 +3,7 @@
 | Title     | Tools Darknet                                         |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2018-09-06T07:36:20Z`                                |
-| Updated @ | `2026-11-26T09:54:53Z`                                |
+| Updated @ | `2026-11-29T12:11:45Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/260) |
 
@@ -19,10 +19,10 @@ Darknet 是 Joseph Redmon 用 C 和 CUDA 编写的开源神经网络框架，也
 
 ## 版本
 
-| 仓库               | 说明                                                                                                |
-| ---------------- | ------------------------------------------------------------------------------------------------- |
-| pjreddie/darknet | 原作者版本，YOLOv1\~v3                                                                                  |
-| AlexeyAB/darknet | 社区维护的增强版，支持 YOLOv4 等，用于目标检测训练，见 [Darknet AlexeyAB](https://github.com/junxnone/aiwiki/issues/261) |
+| 仓库               | 说明                                                                                 |
+| ---------------- | ---------------------------------------------------------------------------------- |
+| pjreddie/darknet | 原作者版本，YOLOv1\~v3                                                                   |
+| AlexeyAB/darknet | 社区维护的增强版，支持 YOLOv4 等，用于目标检测训练，见 [Darknet AlexeyAB](0261_Tools_Darknet_AlexeyAB.md) |
 
 表中：对比结论：做新项目训练一般使用 AlexeyAB 版本；原版适合学习和运行经典 YOLOv3。
 
@@ -76,9 +76,8 @@ Makefile 里常用的开关：
   - `detect`：检测子命令；后面依次是网络配置文件、权重文件、输入图片
   - 结果保存为 `predictions.jpg`，并在终端打印检测到的类别和置信度
   - `yolov3-tiny` 是更小更快的版本，精度较低
-  - 模型原理见 [YOLO
-    V3](https://github.com/junxnone/aiwiki/issues/56)，配置文件说明见
-    [Config Files](https://github.com/junxnone/aiwiki/issues/262)
+  - 模型原理见 [YOLO V3](0056_ML_Tasks_Image_Detection_YOLO_V3.md)，配置文件说明见
+    [Config Files](0262_Tools_Darknet_cfgFiles.md)
 
 ## Reference
 
