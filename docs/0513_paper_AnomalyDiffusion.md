@@ -2,14 +2,14 @@
 Title | paper AnomalyDiffusion
 -- | --
 Created @ | `2025-04-15T09:15:27Z`
-Updated @| `2026-11-26T08:44:07Z`
+Updated @| `2026-11-29T12:35:35Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/513)
 
 ---
 # AnomalyDiffusion
 
-用少量异常样本训练扩散模型，在指定的掩码位置生成逼真的异常，用于扩充异常检测与分割数据（见 [DualAnoDiff](https://github.com/junxnone/aiwiki/issues/522) 的对比）。
+用少量异常样本训练扩散模型，在指定的掩码位置生成逼真的异常，用于扩充异常检测与分割数据（见 [DualAnoDiff](0522_paper_DualAnoDiff.md) 的对比）。
 
 ## Arch
 
