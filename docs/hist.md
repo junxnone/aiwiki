@@ -827,6 +827,7 @@
 
 #### **Updated**
 
+- 2026-11-29 20:36&nbsp;&nbsp; [Transformer History](/0664_ML_Transformer_History)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:History
 - 2026-11-29 20:36&nbsp;&nbsp; [AdaBLDM 环境设置](/0524_paper_AdaBLDM_envs)&nbsp;&nbsp; :bookmark:paper :bookmark:AdaBLDM :bookmark:envs
 - 2026-11-29 20:36&nbsp;&nbsp; [DualAnoDiff](/0522_paper_DualAnoDiff)&nbsp;&nbsp; :bookmark:paper :bookmark:DualAnoDiff
 - 2026-11-29 20:35&nbsp;&nbsp; [AnomalyDiffusion](/0513_paper_AnomalyDiffusion)&nbsp;&nbsp; :bookmark:paper :bookmark:AnomalyDiffusion
@@ -1361,7 +1362,6 @@
 - 2026-11-19 17:38&nbsp;&nbsp; [Vision](/0226_ML_Transformer_Vision)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:Vision
 - 2026-11-19 17:38&nbsp;&nbsp; [Efficient Attention](/0225_ML_Transformer_EfficientAttention)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:EfficientAttention
 - 2026-11-19 17:38&nbsp;&nbsp; [ViT](/0223_ML_Transformer_ViT)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:ViT
-- 2026-11-19 14:11&nbsp;&nbsp; [Transformer History](/0664_ML_Transformer_History)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:History
 - 2026-11-12 14:21&nbsp;&nbsp; [TimesNet](/0622_paper_TimesNet)&nbsp;&nbsp; :bookmark:paper :bookmark:TimesNet
 - 2026-11-12 09:28&nbsp;&nbsp; [梯度下降及其优化器的发展时间线](/0149_ML_Arch_GD_History)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:GD :bookmark:History
 - 2026-11-11 17:39&nbsp;&nbsp; [3D Camera](/0040_3D_Camera)&nbsp;&nbsp; :bookmark:3D :bookmark:Camera
