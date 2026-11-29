@@ -3,7 +3,7 @@
 | Title     | paper CaFo                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2024-10-11T01:52:10Z`                                |
-| Updated @ | `2026-11-26T08:43:57Z`                                |
+| Updated @ | `2026-11-29T12:33:41Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/476) |
 
@@ -53,8 +53,7 @@ flowchart LR
 
   - 前三步在训练前构建缓存模型：GPT-3 写描述，DALL-E 画图，生成图和真实训练图一起提取特征作为缓存
   - 推理时测试图的特征作为查询，从缓存中检索，并把来自 CLIP 与 DINO 的预测集成
-  - 缓存模型的原理类似
-    [Tip-Adapter](https://github.com/junxnone/aiwiki/issues/475)
+  - 缓存模型的原理类似 [Tip-Adapter](0475_paper_TipAdapter.md)
 
 ![image](media/bac5eeb3c29c90f66766a8e4643ac2da02131ee0.png)
 
@@ -69,5 +68,4 @@ flowchart LR
   - [Prompt, Generate, then Cache: Cascade of Foundation Models makes
     Strong Few-shot Learners](https://arxiv.org/abs/2303.02151)
   - [Code](https://github.com/OpenGVLab/CaFo)
-  - 所属方法汇总见 [CLIP
-    Finetune](https://github.com/junxnone/aiwiki/issues/487)
+  - 所属方法汇总见 [CLIP Finetune](0487_paper_CLIP_Finetune.md)
