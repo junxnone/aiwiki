@@ -3,7 +3,7 @@
 | Title     | ML PreP DataAug CP                                    |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2019-12-09T10:17:07Z`                                |
-| Updated @ | `2026-11-26T08:33:57Z`                                |
+| Updated @ | `2026-11-29T12:12:48Z`                                |
 | Labels    | `index`                                               |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/269) |
 
@@ -84,8 +84,7 @@ flowchart LR
 ## 相关工作
 
   - Simple Copy-Paste（2021）：在实例分割中随机缩放、平移后粘贴，成为强力的通用增强
-  - 与 Cutout（见
-    [Cutout](https://github.com/junxnone/aiwiki/issues/257)）相反，Copy-Paste
+  - 与 Cutout（见 [Cutout](0257_ML_PreP_DataAug_Cutout.md)）相反，Copy-Paste
     是「添加」目标，Cutout 是「遮挡」区域
 
 ## Reference
