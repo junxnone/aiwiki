@@ -3,7 +3,7 @@
 | Title     | LM VLM StableDiffusion WebUI                          |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2023-09-20T04:15:30Z`                                |
-| Updated @ | `2026-11-26T10:21:19Z`                                |
+| Updated @ | `2026-11-29T12:27:47Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/440) |
 
@@ -13,7 +13,7 @@
 
 Stable Diffusion WebUI（AUTOMATIC1111）是 Stable Diffusion
 最常用的网页界面，通过调整提示词和参数控制生成结果。模型原理见
-[Stable Diffusion](https://github.com/junxnone/aiwiki/issues/402)。
+[Stable Diffusion](0402_LM_VLM_StableDiffusion.md)。
 
   - 运行环境
   - 提示词
@@ -103,12 +103,11 @@ $$
 ### LoRA Block Weight
 
 扩展：对 LoRA 的不同层（block）分别设置权重，精细控制 LoRA 对画面不同方面（如人物与背景）的影响，LoRA 原理见
-[LoRA](https://github.com/junxnone/aiwiki/issues/406)。
+[LoRA](0406_LM_FT_LoRA.md)。
 
 ### Segment Anything
 
-扩展：用 [SAM](https://github.com/junxnone/aiwiki/issues/414)
-分割出物体掩码，用于局部重绘（inpaint）。
+扩展：用 [SAM](0414_LM_VLM_SAM.md) 分割出物体掩码，用于局部重绘（inpaint）。
 
 ## Reference
 
