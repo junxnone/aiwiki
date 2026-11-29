@@ -2,7 +2,7 @@
 Title | Tools VIS netron
 -- | --
 Created @ | `2018-12-13T15:37:35Z`
-Updated @| `2026-11-26T09:54:57Z`
+Updated @| `2026-11-29T12:06:47Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/135)
 
@@ -67,7 +67,7 @@ netron.start('model.onnx')       # 启动服务并打开浏览器
 | 输入输出 | 张量的名称、类型、形状 |
 | 权重 | 点击节点可查看权重的形状和数值 |
 
-表中：对比结论：netron 适合快速检查转换后的模型结构是否正确，例如确认 ONNX 导出后的算子和形状；ONNX 相关可视化见 [ONNX 可视化工具](https://github.com/junxnone/aiwiki/issues/134)。
+表中：对比结论：netron 适合快速检查转换后的模型结构是否正确，例如确认 ONNX 导出后的算子和形状；ONNX 相关可视化见 [ONNX 可视化工具](0134_Tools_VIS_ONNX.md)。
 
 ## Reference
 
