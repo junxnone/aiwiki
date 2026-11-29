@@ -2,7 +2,7 @@
 Title | ML AutoML Tools NNI
 -- | --
 Created @ | `2019-03-10T11:35:45Z`
-Updated @| `2026-11-26T10:11:36Z`
+Updated @| `2026-11-29T12:00:18Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/16)
 
@@ -20,8 +20,8 @@ NNI（Neural Network Intelligence）是 Microsoft 开源的自动机器学习工
 | 功能 | 说明 | 相关 |
 | --- | --- | --- |
 | FE | Feature Engineering，特征工程 | |
-| HPO | Hyperparameter Optimization，超参数优化（TPE、SMAC 等 Tuner） | [SMAC](https://github.com/junxnone/aiwiki/issues/220)、[BO](https://github.com/junxnone/aiwiki/issues/22) |
-| NAS | Neural Architecture Search，网络结构搜索 | [Search Space](https://github.com/junxnone/aiwiki/issues/392)、[NAS Metrics](https://github.com/junxnone/aiwiki/issues/394) |
+| HPO | Hyperparameter Optimization，超参数优化（TPE、SMAC 等 Tuner） | [SMAC](0220_ML_AutoML_HPO_BO_SMAC.md)、[BO](0022_ML_AutoML_HPO_BO.md) |
+| NAS | Neural Architecture Search，网络结构搜索 | [Search Space](0392_ML_AutoML_NAS_SearchSpace.md)、[NAS Metrics](0394_ML_AutoML_NAS_Metrics.md) |
 | Model Compression | 模型压缩（剪枝、量化） | |
 
 表中：对比结论：NNI 把「试验（trial）运行 + Tuner 搜索 + 实验管理」做成统一框架。
