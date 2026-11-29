@@ -827,6 +827,9 @@
 
 #### **Updated**
 
+- 2026-11-29 20:26&nbsp;&nbsp; [应用](/0428_应用)&nbsp;&nbsp; :bookmark:应用
+- 2026-11-29 20:26&nbsp;&nbsp; [AutoML Tools](/0427_ML_AutoML_Tools)&nbsp;&nbsp; :bookmark:ML :bookmark:AutoML :bookmark:Tools
+- 2026-11-29 20:25&nbsp;&nbsp; [OpenCV 读写](/0426_OpenCV_IO)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IO
 - 2026-11-29 20:25&nbsp;&nbsp; [3D 算法](/0422_3D_Algos)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos
 - 2026-11-29 20:25&nbsp;&nbsp; [3D Tools](/0419_3D_Tools)&nbsp;&nbsp; :bookmark:3D :bookmark:Tools
 - 2026-11-29 20:25&nbsp;&nbsp; [x](/0418_x)&nbsp;&nbsp; :bookmark:x
@@ -982,10 +985,7 @@
 - 2026-11-26 18:18&nbsp;&nbsp; [Blob Detection](/0068_CV_Blob)&nbsp;&nbsp; :bookmark:CV :bookmark:Blob
 - 2026-11-26 18:18&nbsp;&nbsp; [AIGC Tools](/0456_Hot_AIGC_Tools)&nbsp;&nbsp; :bookmark:Hot :bookmark:AIGC :bookmark:Tools
 - 2026-11-26 18:15&nbsp;&nbsp; [有趣的工具](/0462_有趣的工具)&nbsp;&nbsp; :bookmark:有趣的工具
-- 2026-11-26 18:15&nbsp;&nbsp; [应用](/0428_应用)&nbsp;&nbsp; :bookmark:应用
 - 2026-11-26 18:15&nbsp;&nbsp; [Question](/0447_x_Q)&nbsp;&nbsp; :bookmark:x :bookmark:Q
-- 2026-11-26 18:15&nbsp;&nbsp; [OpenCV 读写](/0426_OpenCV_IO)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IO
-- 2026-11-26 18:15&nbsp;&nbsp; [AutoML Tools](/0427_ML_AutoML_Tools)&nbsp;&nbsp; :bookmark:ML :bookmark:AutoML :bookmark:Tools
 - 2026-11-26 18:11&nbsp;&nbsp; [Inference Code 分析](/0516_paper_AdaBLDM_InferenceCode)&nbsp;&nbsp; :bookmark:paper :bookmark:AdaBLDM :bookmark:InferenceCode
 - 2026-11-26 18:11&nbsp;&nbsp; [AdaBLDM 环境设置](/0524_paper_AdaBLDM_envs)&nbsp;&nbsp; :bookmark:paper :bookmark:AdaBLDM :bookmark:envs
 - 2026-11-26 18:09&nbsp;&nbsp; [Visualization 可视化](/0171_Tools_Pytorch_VIS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Pytorch :bookmark:VIS
