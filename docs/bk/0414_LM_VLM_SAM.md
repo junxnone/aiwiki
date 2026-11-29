@@ -3,7 +3,7 @@
 | Title     | LM VLM SAM                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2023-06-07T02:11:14Z`                                |
-| Updated @ | `2026-11-26T08:28:47Z`                                |
+| Updated @ | `2026-11-29T12:24:15Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/414) |
 
@@ -67,9 +67,9 @@ $$
 其中：
 
   - $\\mathcal{L}\_{focal}$：Focal Loss，缓解前景背景像素不平衡，见 [Focal
-    Loss](https://github.com/junxnone/aiwiki/issues/284)
+    Loss](0284_ML_Arch_Func_LossFunction_FocalLoss.md)
   - $\\mathcal{L}\_{dice}$：Dice Loss，衡量预测与真值的重叠程度，见 [Dice
-    Loss](https://github.com/junxnone/aiwiki/issues/283)
+    Loss](0283_ML_Arch_Func_LossFunction_DiceLoss.md)
   - 系数 20：Focal Loss 的权重相对较大（论文设定的 20:1 比例）
   - 另外还有对 IoU 预测的均方误差损失，使模型学会评估自己掩码的质量
 
@@ -88,10 +88,8 @@ $$
 
 ## 应用
 
-  - 与 LaMa（见
-    [LaMa](https://github.com/junxnone/aiwiki/issues/404)）组合：圈选后擦除并修复
-  - 与 GLIP / Grounding DINO（见
-    [GLIP](https://github.com/junxnone/aiwiki/issues/463)）组合：用文字检测出框，再用
+  - 与 LaMa（见 [LaMa](0404_LM_VLM_LaMa.md)）组合：圈选后擦除并修复
+  - 与 GLIP / Grounding DINO（见 [GLIP](0463_LM_VLM_GLIP.md)）组合：用文字检测出框，再用
     SAM 得到精细掩码
 
 ## Reference
