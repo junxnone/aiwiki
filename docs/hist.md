@@ -827,6 +827,7 @@
 
 #### **Updated**
 
+- 2026-11-29 20:32&nbsp;&nbsp; [OpenCV Mat](/0473_OpenCV_IO_Mat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IO :bookmark:Mat
 - 2026-11-29 20:32&nbsp;&nbsp; [模型性能优化技术](/0471_MO)&nbsp;&nbsp; :bookmark:MO
 - 2026-11-29 20:32&nbsp;&nbsp; [Eureka](/0470_paper_Eureka)&nbsp;&nbsp; :bookmark:paper :bookmark:Eureka
 - 2026-11-29 20:31&nbsp;&nbsp; [GLIP](/0463_LM_VLM_GLIP)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:GLIP
@@ -1011,7 +1012,6 @@
 - 2026-11-26 18:07&nbsp;&nbsp; [bitwise_xxx](/0444_OpenCV_Core_bitwisexxx)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:bitwisexxx
 - 2026-11-26 18:07&nbsp;&nbsp; [OpenCV parallel_for_](/0437_OpenCV_ParallelFor)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor
 - 2026-11-26 18:07&nbsp;&nbsp; [OpenCV js](/0339_OpenCV_js)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:js
-- 2026-11-26 18:06&nbsp;&nbsp; [OpenCV Mat](/0473_OpenCV_IO_Mat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IO :bookmark:Mat
 - 2026-11-26 17:54&nbsp;&nbsp; [Numpy](/0328_Tools_Numpy)&nbsp;&nbsp; :bookmark:Tools :bookmark:Numpy
 - 2026-11-26 17:54&nbsp;&nbsp; [DevCloud](/0179_Tools_OV_DevCloud)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DevCloud
 - 2026-11-26 17:54&nbsp;&nbsp; [Tips](/0184_Tools_OV_Tips)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Tips
