@@ -2,14 +2,14 @@
 Title | RL Robot Dynamics
 -- | --
 Created @ | `2026-11-25T16:30:13Z`
-Updated @| `2026-11-25T16:30:38Z`
+Updated @| `2026-11-29T12:38:15Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/795)
 
 ---
 # Dynamics
 
-机器人动力学：研究关节力矩与运动（位置、速度、加速度）之间的关系。运动学只讨论几何，动力学加入质量、惯量与力。所属总览见 [RL Robot](https://github.com/junxnone/aiwiki/issues/458)，运动学见 [RL Robot Kinematics](https://github.com/junxnone/aiwiki/issues/768)。
+机器人动力学：研究关节力矩与运动（位置、速度、加速度）之间的关系。运动学只讨论几何，动力学加入质量、惯量与力。所属总览见 [RL Robot](0458_RL_Robot.md)，运动学见 [RL Robot Kinematics](0768_RL_Robot_Kinematics.md)。
 
 ## 正动力学与逆动力学
 
@@ -49,7 +49,7 @@ $$
 
 - $\tau_f$：关节摩擦力矩，如粘性摩擦 $B\dot{q}$ 加库仑摩擦
 - $F_{ext}$：末端受到的外力/外力矩
-- $J$：雅可比矩阵（见 [RL Robot Kinematics](https://github.com/junxnone/aiwiki/issues/768)）；$J^{\top}F_{ext}$ 把末端外力映射成关节力矩
+- $J$：雅可比矩阵（见 [RL Robot Kinematics](0768_RL_Robot_Kinematics.md)）；$J^{\top}F_{ext}$ 把末端外力映射成关节力矩
 
 ## 性质
 
