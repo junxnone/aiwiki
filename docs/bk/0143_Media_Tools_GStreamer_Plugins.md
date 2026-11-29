@@ -3,7 +3,7 @@
 | Title     | Media Tools GStreamer Plugins                         |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2021-12-11T04:02:35Z`                                |
-| Updated @ | `2026-11-26T09:16:46Z`                                |
+| Updated @ | `2026-11-29T12:07:45Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/143) |
 
@@ -95,7 +95,7 @@ flowchart LR
 
   - 查看有哪些插件和元素：`gst-inspect-1.0`；查看某个元素的详细信息：`gst-inspect-1.0 x264enc`
   - 搭建 pipeline 的方法见
-    [gst-launch](https://github.com/junxnone/aiwiki/issues/110)
+    [gst-launch](0110_Media_Tools_GStreamer_gstlaunch.md)
   - 安装：不同插件集通常对应不同的软件包（如 `gstreamer1.0-plugins-good`）
 
 ## Reference
