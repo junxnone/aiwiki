@@ -2,7 +2,7 @@
 Title | 3D Algos Reconstruction KinectFusion
 -- | --
 Created @ | `2022-04-05T03:11:35Z`
-Updated @| `2026-11-26T09:16:36Z`
+Updated @| `2026-11-29T12:14:26Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/306)
 
@@ -82,7 +82,7 @@ $$
 
 ## 局限
 
-- 体素体积固定，难以覆盖大场景（后续如 Kintinuous 等扩展，见 [3D 重建](https://github.com/junxnone/aiwiki/issues/305)）
+- 体素体积固定，难以覆盖大场景（后续如 Kintinuous 等扩展，见 [3D 重建](0305_3D_Algos_Reconstruction.md)）
 - 依赖 GPU 实时运行；对几何特征少的场景（平坦墙面）跟踪容易漂移
 
 ## Reference
