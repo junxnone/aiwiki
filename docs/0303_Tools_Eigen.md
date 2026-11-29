@@ -2,7 +2,7 @@
 Title | Tools Eigen
 -- | --
 Created @ | `2021-05-25T07:11:11Z`
-Updated @| `2026-11-26T09:54:48Z`
+Updated @| `2026-11-29T12:13:53Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/303)
 
@@ -47,7 +47,7 @@ Matrix3d R = AngleAxisd(M_PI / 4, Vector3d::UnitZ()).toRotationMatrix();  // 绕
 
 - `Matrix3d`：$3\times3$ 的 double 矩阵；`Vector3d`：3 维向量
 - `colPivHouseholderQr().solve(b)`：用带列主元的 QR 分解求解线性方程组 $Ax=b$
-- `AngleAxisd`：轴角表示的旋转，可转成旋转矩阵（见 [RL Robot Rotation](https://github.com/junxnone/aiwiki/issues/777)）
+- `AngleAxisd`：轴角表示的旋转，可转成旋转矩阵（见 [RL Robot Rotation](0777_RL_Robot_Rotation.md)）
 
 ## 分解方法选择
 
