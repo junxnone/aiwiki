@@ -3,7 +3,7 @@
 | Title     | OpenCV IP Filter blur                                 |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2023-09-20T15:22:00Z`                                |
-| Updated @ | `2026-11-26T09:13:26Z`                                |
+| Updated @ | `2026-11-29T12:28:03Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/441) |
 
@@ -53,8 +53,8 @@ K=\\frac{1}{k\_w,k\_h}\\begin{bmatrix}1&1&\\cdots&1\\vdots&\\vdots&\\ddots&\\vdo
   - 速度快：可用积分图 / 滑动窗口把每个像素的计算降到与窗口大小无关
   - 缺点：所有像素权重相同，会同时模糊边缘；对椒盐噪声效果不如中值滤波
   - 对比：权重随距离衰减的
-    [GaussianBlur](https://github.com/junxnone/aiwiki/issues/320)，对孤立噪声更好的
-    [medianBlur](https://github.com/junxnone/aiwiki/issues/442)
+    [GaussianBlur](0320_OpenCV_IP_Filter_GaussianBlur.md)，对孤立噪声更好的
+    [medianBlur](0442_OpenCV_IP_Filter_medianBlur.md)
 
 ## Reference
 
