@@ -2,7 +2,7 @@
 Title | Tools Pytorch ES
 -- | --
 Created @ | `2020-06-12T07:57:19Z`
-Updated @| `2026-11-26T10:09:38Z`
+Updated @| `2026-11-29T12:08:34Z`
 Labels | `index`
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/172)
 
@@ -77,7 +77,7 @@ model.load_state_dict(torch.load("best.pt"))
 | `min_delta` | 最小改善量 | 过滤噪声造成的微小波动 |
 | `mode` | `min` 或 `max` | 指标越小越好（损失）或越大越好（准确率） |
 
-表中：对比结论：配合学习率衰减（见 [AnnealingLR](https://github.com/junxnone/aiwiki/issues/372)）使用时，`patience` 应设得更大，以免在学习率下降前就停止。超参数概念见 [Hyperparameter](https://github.com/junxnone/aiwiki/issues/368)。
+表中：对比结论：配合学习率衰减（见 [AnnealingLR](0372_ML_Arch_LR_AnnealingLR.md)）使用时，`patience` 应设得更大，以免在学习率下降前就停止。超参数概念见 [Hyperparameter](0368_ML_Arch_HP.md)。
 
 ## Reference
 - [early-stopping-pytorch](https://github.com/Bjarten/early-stopping-pytorch)
