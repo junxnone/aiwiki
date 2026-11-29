@@ -2,7 +2,7 @@
 Title | MO Pruning
 -- | --
 Created @ | `2026-11-26T14:35:10Z`
-Updated @| `2026-11-26T14:41:13Z`
+Updated @| `2026-11-29T12:39:20Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/808)
 
@@ -11,7 +11,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/808)
 
 - Pruning - 剪枝
 - 把网络里「不重要」的参数或结构移除，减少参数量和计算量
-- 与 [量化](https://github.com/junxnone/aiwiki/issues/312)、[知识蒸馏](https://github.com/junxnone/aiwiki/issues/207) 并称模型压缩的三大手段，总览见 [模型性能优化技术](https://github.com/junxnone/aiwiki/issues/471)
+- 与 [量化](0312_MO_Quantization.md)、[知识蒸馏](0207_MO_KD.md) 并称模型压缩的三大手段，总览见 [模型性能优化技术](0471_MO.md)
 
 ## 系列文章
 
@@ -19,14 +19,14 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/808)
 
 | 文章 | 覆盖内容 |
 | --- | --- |
-| [基础原理](https://github.com/junxnone/aiwiki/issues/809) | 掩码与稀疏度、粒度分类、稀疏不等于加速、CSR 存储开销、评价指标 |
-| [重要性准则](https://github.com/junxnone/aiwiki/issues/810) | 幅度、范数、BN 缩放因子、泰勒展开、OBD / OBS、SNIP、移动剪枝 |
-| [剪枝流程与时机](https://github.com/junxnone/aiwiki/issues/811) | 训练前 / 中 / 后、一次性与迭代、渐进式调度、彩票假说、RigL |
-| [结构化剪枝](https://github.com/junxnone/aiwiki/issues/812) | 通道耦合、Network Slimming、依赖图、Transformer 的头与层剪枝 |
-| [N:M 半结构化稀疏](https://github.com/junxnone/aiwiki/issues/813) | 2:4 模式、Sparse Tensor Core、存储开销、ASP 流程 |
-| [LLM 剪枝](https://github.com/junxnone/aiwiki/issues/814) | 逐层重构、SparseGPT、Wanda、LLM-Pruner、Sheared-LLaMA、层剪枝 |
-| [工具](https://github.com/junxnone/aiwiki/issues/815) | `torch.nn.utils.prune`、Torch-Pruning、NNCF、ASP、TFMOT |
-| [发展历史](https://github.com/junxnone/aiwiki/issues/816) | 剪枝技术发展时间线：OBD / OBS、三步法、结构化剪枝、彩票假说、2:4 稀疏、LLM 剪枝 |
+| [基础原理](0809_MO_Pruning_Basics.md) | 掩码与稀疏度、粒度分类、稀疏不等于加速、CSR 存储开销、评价指标 |
+| [重要性准则](0810_MO_Pruning_Criteria.md) | 幅度、范数、BN 缩放因子、泰勒展开、OBD / OBS、SNIP、移动剪枝 |
+| [剪枝流程与时机](0811_MO_Pruning_Schedule.md) | 训练前 / 中 / 后、一次性与迭代、渐进式调度、彩票假说、RigL |
+| [结构化剪枝](0812_MO_Pruning_Structured.md) | 通道耦合、Network Slimming、依赖图、Transformer 的头与层剪枝 |
+| [N:M 半结构化稀疏](0813_MO_Pruning_Sparse24.md) | 2:4 模式、Sparse Tensor Core、存储开销、ASP 流程 |
+| [LLM 剪枝](0814_MO_Pruning_LLM.md) | 逐层重构、SparseGPT、Wanda、LLM-Pruner、Sheared-LLaMA、层剪枝 |
+| [工具](0815_MO_Pruning_Tools.md) | `torch.nn.utils.prune`、Torch-Pruning、NNCF、ASP、TFMOT |
+| [发展历史](0816_MO_Pruning_History.md) | 剪枝技术发展时间线：OBD / OBS、三步法、结构化剪枝、彩票假说、2:4 稀疏、LLM 剪枝 |
 
 表中：
 
@@ -43,7 +43,7 @@ flowchart LR
     D --> E[稀疏 / 更小的模型]
 ```
 
-图中：剪枝的基本流程是「评分 → 移除 → 微调」，可以一次完成，也可以多轮迭代（见 [剪枝流程与时机](https://github.com/junxnone/aiwiki/issues/811)）。
+图中：剪枝的基本流程是「评分 → 移除 → 微调」，可以一次完成，也可以多轮迭代（见 [剪枝流程与时机](0811_MO_Pruning_Schedule.md)）。
 
 用掩码 $M$ 表示：
 
@@ -51,7 +51,7 @@ $$
 W'=M\odot W,\qquad s=1-\frac{\lVert M\rVert_0}{N}
 $$
 
-其中：$W$ 为原始权重（共 $N$ 个元素），$M\in\{0,1\}^N$ 为掩码，$W'$ 为剪枝后权重，$s$ 为稀疏度（被置零的比例）。详见 [基础原理](https://github.com/junxnone/aiwiki/issues/809)。
+其中：$W$ 为原始权重（共 $N$ 个元素），$M\in\{0,1\}^N$ 为掩码，$W'$ 为剪枝后权重，$s$ 为稀疏度（被置零的比例）。详见 [基础原理](0809_MO_Pruning_Basics.md)。
 
 ## 分类
 
@@ -67,8 +67,8 @@ $$
 
 非结构化剪枝即使稀疏度很高，如果没有专用稀疏内核或硬件（如 2:4 的 Sparse Tensor Core），推理速度也不会变快，只是存储变小。要真实加速，应选择：
 
-- 结构化剪枝（见 [结构化剪枝](https://github.com/junxnone/aiwiki/issues/812)）：剪完是更小的稠密模型
-- N:M 稀疏（见 [N:M 半结构化稀疏](https://github.com/junxnone/aiwiki/issues/813)）：硬件原生支持的稀疏模式
+- 结构化剪枝（见 [结构化剪枝](0812_MO_Pruning_Structured.md)）：剪完是更小的稠密模型
+- N:M 稀疏（见 [N:M 半结构化稀疏](0813_MO_Pruning_Sparse24.md)）：硬件原生支持的稀疏模式
 
 ## 与其他压缩手段的组合
 
@@ -87,8 +87,8 @@ $$
 | 通用 GPU / CPU 上要真实加速 | 结构化剪枝 |
 | NVIDIA Ampere 及以上 GPU | 2:4 稀疏 |
 | 只想最小化模型体积 | 非结构化剪枝 + 压缩存储 |
-| 已有的大语言模型 | Wanda、SparseGPT，见 [LLM 剪枝](https://github.com/junxnone/aiwiki/issues/814) |
-| 快速实验 | `torch.nn.utils.prune`，见 [工具](https://github.com/junxnone/aiwiki/issues/815) |
+| 已有的大语言模型 | Wanda、SparseGPT，见 [LLM 剪枝](0814_MO_Pruning_LLM.md) |
+| 快速实验 | `torch.nn.utils.prune`，见 [工具](0815_MO_Pruning_Tools.md) |
 
 表中：选择的关键是「目标硬件能否利用稀疏」。
 
