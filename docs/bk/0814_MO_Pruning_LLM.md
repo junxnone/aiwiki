@@ -3,7 +3,7 @@
 | Title     | MO Pruning LLM                                        |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-26T14:35:33Z`                                |
-| Updated @ | `2026-11-26T14:36:03Z`                                |
+| Updated @ | `2026-11-29T12:40:58Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/814) |
 
@@ -12,8 +12,7 @@
 # LLM 剪枝
 
 大语言模型的参数量巨大，重训练代价极高，所以 LLM 剪枝的特点是：**只用少量校准数据、不做（或只做很轻的）重训练**，逐层完成。系列总览见
-[剪枝](https://github.com/junxnone/aiwiki/issues/808)，评分原理见
-[重要性准则](https://github.com/junxnone/aiwiki/issues/810)。
+[剪枝](0808_MO_Pruning.md)，评分原理见 [重要性准则](0810_MO_Pruning_Criteria.md)。
 
 ## 逐层剪枝问题
 
@@ -27,13 +26,12 @@ WX-\\hat{W}X\\big\\rVert\_2^{2}\\quad\\text{s.t.}\\quad\\hat{W}\\
 
   - $W$：该层原始权重；$\\hat{W}$：剪枝后的权重；$X$：校准数据经过前面各层后，输入到该层的激活
   - $\\lVert\\cdot\\rVert\_2^2$：输出差异的平方范数，这是各层「局部」的重构误差
-  - 稀疏约束：如非结构化 50%、2:4（见 [N:M
-    稀疏](https://github.com/junxnone/aiwiki/issues/813)）
+  - 稀疏约束：如非结构化 50%、2:4（见 [N:M 稀疏](0813_MO_Pruning_Sparse24.md)）
   - 这种逐层重构只需要少量前向，不需要端到端的梯度
 
 ## SparseGPT
 
-基于 OBS（见 [重要性准则](https://github.com/junxnone/aiwiki/issues/810)）的一次性剪枝：
+基于 OBS（见 [重要性准则](0810_MO_Pruning_Criteria.md)）的一次性剪枝：
 
   - 对每层按列逐个处理：选定要剪的权重后，用 Hessian 的逆把误差**补偿到同一行尚未处理的权重上**，使输出尽量不变
   - Hessian 由校准数据的激活得到：
@@ -87,10 +85,9 @@ $$ S\_{ij}=\\lvert W\_{ij}\\rvert\\cdot\\lVert X\_j\\rVert\_2 $$
 ## 与量化组合
 
 LLM 部署中常先剪枝再量化：稀疏化降低计算量，量化降低显存带宽（见 [LLM
-权重量化](https://github.com/junxnone/aiwiki/issues/706)）。两者同时使用时注意：稀疏模式要保证量化后的计算内核仍能利用稀疏。
+权重量化](0706_MO_Quantization_LLM_Weight.md)）。两者同时使用时注意：稀疏模式要保证量化后的计算内核仍能利用稀疏。
 
 ## 要点
 
   - 在 held-out 数据和下游任务上评估，不能只看困惑度（perplexity）
-  - 非结构化稀疏若没有专用内核，只能节省存储，不能加速推理（见
-    [基础原理](https://github.com/junxnone/aiwiki/issues/809)）
+  - 非结构化稀疏若没有专用内核，只能节省存储，不能加速推理（见 [基础原理](0809_MO_Pruning_Basics.md)）
