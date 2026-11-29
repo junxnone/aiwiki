@@ -2,7 +2,7 @@
 Title | ML Tasks MD
 -- | --
 Created @ | `2019-08-21T01:55:30Z`
-Updated @| `2026-11-26T10:21:11Z`
+Updated @| `2026-11-29T12:11:12Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/243)
 
@@ -50,9 +50,9 @@ flowchart LR
 
 | 方法 | 原理 | 特点 |
 | --- | --- | --- |
-| 帧差分 | 相邻帧相减，见 [absdiff](https://github.com/junxnone/aiwiki/issues/353) | 简单快速，对缓慢运动、光照变化敏感 |
+| 帧差分 | 相邻帧相减，见 [absdiff](0353_OpenCV_Core_absdiff.md) | 简单快速，对缓慢运动、光照变化敏感 |
 | 背景减除 | 建立背景模型，当前帧与背景比较 | 适合固定摄像头，需要更新背景 |
-| 光流 | 估计像素运动向量，见 [光流](https://github.com/junxnone/aiwiki/issues/559) | 可用于运动摄像头，计算量大 |
+| 光流 | 估计像素运动向量，见 [光流](0559_CV_OpticalFlow.md) | 可用于运动摄像头，计算量大 |
 
 表中：对比结论：固定摄像头、要求快用帧差分或背景减除；需要运动方向和速度用光流。
 
