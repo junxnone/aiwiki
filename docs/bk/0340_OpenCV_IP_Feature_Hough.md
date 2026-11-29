@@ -3,7 +3,7 @@
 | Title     | OpenCV IP Feature Hough                               |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2020-11-06T06:00:25Z`                                |
-| Updated @ | `2026-11-26T10:07:09Z`                                |
+| Updated @ | `2026-11-29T12:16:52Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/340) |
 
@@ -12,7 +12,7 @@
 # Hough Line Circle 霍夫线圆
 
 霍夫变换把图像空间中的点映射到参数空间，通过「投票」找出共同满足某种形状（直线、圆）的点集。基本原理见 [Hough
-Transform](https://github.com/junxnone/aiwiki/issues/71)。
+Transform](0071_CV_HoughTransform.md)。
 
 ## OpenCV Hough Line
 
@@ -52,8 +52,7 @@ linesP = cv2.HoughLinesP(edges, 1, np.pi/180, 50, minLineLength=30, maxLineGap=1
 
   - 第 2、3 个参数是 $\\rho$、$\\theta$ 的累加器分辨率；第 4 个参数是投票阈值，越大越严格
   - `minLineLength`：线段最短长度；`maxLineGap`：同一直线上允许的最大断开间隔
-  - 输入必须是边缘图（如 [Canny](https://github.com/junxnone/aiwiki/issues/101)
-    的输出）
+  - 输入必须是边缘图（如 [Canny](0101_CV_Edge_Canny.md) 的输出）
 
 ## OpenCV Hough Circle
 
