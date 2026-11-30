@@ -3,13 +3,16 @@
 | Title     | RoadMap                                               |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:13Z`                                |
-| Updated @ | `2026-11-29T15:45:44Z`                                |
+| Updated @ | `2026-11-30T15:14:59Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/855) |
 
 -----
 
 # [AI RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0855_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)
+
+> 计算机视觉专题路线（成像、传统视觉、检测分割、3D、部署）见 [CV
+> RoadMap](https://junxnone.github.io/aiwiki/#/0857_CV_RoadMap)。
 
 ## 1 预备知识
 
@@ -430,6 +433,8 @@
 
 ## 8 传统视觉与 OpenCV
 
+  - 专题路线
+      - [x] [CV RoadMap](/0857_CV_RoadMap)
   - 总览
       - [x] [CV 计算机视觉](/0371_CV)
       - [x] [CV Tools](/0063_CV_Tools)
