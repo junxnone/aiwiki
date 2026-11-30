@@ -3,7 +3,7 @@
 | Title     | CV RoadMap                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-30T06:37:44Z`                                |
-| Updated @ | `2026-11-30T15:59:53Z`                                |
+| Updated @ | `2026-11-30T16:12:45Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/857) |
 
@@ -24,7 +24,7 @@
       - [ ] 手工特征时代 SIFT 与 HOG
       - [ ] CNN 时代 AlexNet 到 ResNet
       - [ ] 检测与分割时代 R-CNN 到 YOLO
-      - [ ] Transformer 与基础模型时代 ViT CLIP SAM
+      - [ ] Transformer 与基础模型
       - [ ] 入门项目 手写数字与猫狗分类
       - [ ] 进阶项目 目标检测落地
       - [ ] 工业项目 缺陷检测
@@ -241,7 +241,7 @@
       - [x] [SENet](/0800_ML_Tasks_Image_Classification_SENet)
       - [x]
         [EfficientNet](/0801_ML_Tasks_Image_Classification_EfficientNet)
-      - [ ] ConvNeXt 设计演进 从 ResNet 到现代 CNN
+      - [ ] ConvNeXt 设计演进
   - 轻量网络
       - [x] [MobileNet](/0045_ML_Tasks_Image_Classification_MobileNet)
       - [x] [Xception](/0050_ML_Tasks_Image_Classification_Xception)
@@ -447,7 +447,7 @@
       - [x] [DRAEM](/0744_paper_DRAEM)
       - [x] [WinCLIP](/0468_paper_WinCLIP)
       - [x] [异常缺陷生成](/0517_ML_Tasks_Image_Anomaly_Synthesis)
-      - [x] [更多异常检测方法见 AI RoadMap 第 10 章](/0855_RoadMap)
+      - [x] [更多方法见 AI RoadMap](/0855_RoadMap)
   - 工业视觉系统
       - [x] [缺陷数据集](/0245_Datasets_Image2D_Defect)
       - [x] [缺陷图片生成](/0403_x_DefectGen)
