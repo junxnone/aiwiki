@@ -2,12 +2,13 @@
 Title | ML Tasks Image Classification ResNet
 -- | --
 Created @ | `2019-02-12T01:59:44Z`
-Updated @| `2026-11-26T01:26:31Z`
+Updated @| `2026-11-30T10:49:38Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/51)
 
 ---
-## Brief
+# ResNet
+
 - ResNet - Residual Network - 残差网络
 - ResNet 提出于 2015 年，在 ImageNet 比赛 Classification 任务上获得第一名
 - 解决的问题
