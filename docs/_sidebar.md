@@ -330,6 +330,7 @@
       - [OpenCV Performance Test](/0431_OpenCV_PerfTest)
     - [Debug OpenCV](/0434_OpenCV_Debug)
     - [OpenCV js](/0339_OpenCV_js)
+  - [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0857_CV_RoadMap)
 - [视觉任务 Image Tasks](/0420_ML_Tasks_Image)
   - [Classification](/0061_ML_Tasks_Image_Classification)
     - [History](/0166_ML_Tasks_Image_Classification_History)
@@ -845,4 +846,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2346451129</sub></kbd>
+<kbd><sub>@1438501130</sub></kbd>
