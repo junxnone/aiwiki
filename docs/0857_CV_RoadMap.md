@@ -2,7 +2,7 @@
 Title | CV RoadMap
 -- | --
 Created @ | `2026-11-30T06:37:44Z`
-Updated @| `2026-11-30T06:37:44Z`
+Updated @| `2026-11-30T15:59:53Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
 
@@ -614,10 +614,10 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
 
 ## 18 相关 RoadMap
 
-| RoadMap | 与 CV 的关系 |
-| -- | -- |
-| [AI RoadMap](/0855_RoadMap) | 总体 AI 路线，CV 只是其中一个方向 |
-| [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap) | SIMD、GPU、媒体引擎、带宽与选型 |
-| [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap) | OpenCV 与视觉算法的 CPU/GPU 优化方法 |
-| [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap) | 线性代数、信号与傅里叶变换、几何 |
+- 相关路线
+  - [x] [AI RoadMap](/0855_RoadMap)
+  - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
+  - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
+  - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
+
 
