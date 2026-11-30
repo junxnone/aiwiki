@@ -270,6 +270,7 @@ mode: tree
     - @0774  # FFmpeg
     - @0773  # MediaInfo
 - @0371  # CV 计算机视觉
+  - @0857  # CV RoadMap
   - @0099  # Thresholding 二值化
     - @0331  # scikit-image 二值化
   - @0100  # Histogram Equalization 直方图均衡
