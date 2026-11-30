@@ -269,6 +269,7 @@
     - [FFmpeg](/0774_Media_Tools_FFmpeg)
     - [MediaInfo](/0773_Media_Tools_MediaInfo)
 - [CV 计算机视觉](/0371_CV)
+  - [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0857_CV_RoadMap)
   - [Thresholding 二值化](/0099_CV_BIN)
     - [scikit-image 二值化](/0331_CV_BIN_ScikitImage)
   - [Histogram Equalization 直方图均衡](/0100_CV_HE)
@@ -330,7 +331,6 @@
       - [OpenCV Performance Test](/0431_OpenCV_PerfTest)
     - [Debug OpenCV](/0434_OpenCV_Debug)
     - [OpenCV js](/0339_OpenCV_js)
-  - [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0857_CV_RoadMap)
 - [视觉任务 Image Tasks](/0420_ML_Tasks_Image)
   - [Classification](/0061_ML_Tasks_Image_Classification)
     - [History](/0166_ML_Tasks_Image_Classification_History)
@@ -846,4 +846,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1438501130</sub></kbd>
+<kbd><sub>@1444301130</sub></kbd>
