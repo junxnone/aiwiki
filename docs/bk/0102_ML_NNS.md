@@ -3,13 +3,13 @@
 | Title     | ML NNS                                                |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2021-08-20T02:38:42Z`                                |
-| Updated @ | `2026-11-29T12:04:02Z`                                |
+| Updated @ | `2026-12-01T01:25:24Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/102) |
 
 -----
 
-# Nearest Neighbor Search 最近邻搜索
+# NNS 最近邻搜索
 
   - NNS - `Nearest Neighbor Search`
   - **问题** : `M` 空间内的点集 `S` 和点 `q`，查找 `S` 中离 `q` 最近的点
