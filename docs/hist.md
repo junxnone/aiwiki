@@ -477,7 +477,7 @@
 - 2023-02-02 17:27&nbsp;&nbsp; [PostProcessing](/0370_ML_PostP)&nbsp;&nbsp; :bookmark:ML :bookmark:PostP
 - 2023-02-02 17:16&nbsp;&nbsp; [PreProcessing](/0369_ML_PreP)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP
 - 2023-02-02 17:12&nbsp;&nbsp; [Hyperparameter 超参数](/0368_ML_Arch_HP)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:HP
-- 2023-02-02 16:57&nbsp;&nbsp; [Traditional Machine Learning 传统机器学习](/0367_ML_OML)&nbsp;&nbsp; :bookmark:ML :bookmark:OML
+- 2023-02-02 16:57&nbsp;&nbsp; [传统机器学习](/0367_ML_OML)&nbsp;&nbsp; :bookmark:ML :bookmark:OML
 - 2023-01-31 15:03&nbsp;&nbsp; [Op](/0366_ML_Op)&nbsp;&nbsp; :bookmark:ML :bookmark:Op
 - 2022-12-28 15:18&nbsp;&nbsp; [OpenCV 数据结构](/0364_OpenCV_data)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:data
 - 2022-12-27 17:28&nbsp;&nbsp; [Image Filtering](/0363_OpenCV_IP_Filter)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IP :bookmark:Filter
@@ -828,6 +828,7 @@
 
 #### **Updated**
 
+- 2026-12-01 09:19&nbsp;&nbsp; [传统机器学习](/0367_ML_OML)&nbsp;&nbsp; :bookmark:ML :bookmark:OML
 - 2026-12-01 00:12&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
 - 2026-11-30 23:14&nbsp;&nbsp; [[AI RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0855_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0855_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-30 18:49&nbsp;&nbsp; [ResNet](/0051_ML_Tasks_Image_Classification_ResNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:ResNet
@@ -1236,7 +1237,6 @@
 - 2026-11-24 13:37&nbsp;&nbsp; [SVM 支持向量机](/0115_ML_OML_SVM)&nbsp;&nbsp; :bookmark:ML :bookmark:OML :bookmark:SVM
 - 2026-11-24 13:37&nbsp;&nbsp; [Random Forest 随机森林](/0114_ML_OML_RandomForest)&nbsp;&nbsp; :bookmark:ML :bookmark:OML :bookmark:RandomForest
 - 2026-11-24 13:37&nbsp;&nbsp; [Decision Tree 决策树](/0113_ML_OML_DecisionTree)&nbsp;&nbsp; :bookmark:ML :bookmark:OML :bookmark:DecisionTree
-- 2026-11-24 13:37&nbsp;&nbsp; [Traditional Machine Learning 传统机器学习](/0367_ML_OML)&nbsp;&nbsp; :bookmark:ML :bookmark:OML
 - 2026-11-24 13:37&nbsp;&nbsp; [Cross Validation 交叉验证](/0249_ML_Metrics_CrossValidation)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:CrossValidation
 - 2026-11-24 13:37&nbsp;&nbsp; [Detection Metrics](/0230_ML_Metrics_Detection)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Detection
 - 2026-11-24 13:37&nbsp;&nbsp; [Metrics 评价指标](/0138_ML_Metrics)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics

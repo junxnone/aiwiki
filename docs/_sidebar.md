@@ -18,7 +18,7 @@
       - [Cyclical Learning Rate 周期学习率](/0266_ML_Arch_LR_CLR)
       - [One Cycle Policy](/0264_ML_Arch_LR_OCP)
     - [Hyperparameter 超参数](/0368_ML_Arch_HP)
-  - [Traditional Machine Learning 传统机器学习](/0367_ML_OML)
+  - [传统机器学习](/0367_ML_OML)
     - [Linear Regression 线性回归](/0722_ML_OML_LinearRegression)
     - [Logistic Regression 逻辑回归](/0723_ML_OML_LogisticRegression)
     - [KNN K 近邻](/0724_ML_OML_KNN)
@@ -846,4 +846,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0013421201</sub></kbd>
+<kbd><sub>@0920401201</sub></kbd>
