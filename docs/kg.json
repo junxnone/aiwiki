@@ -2766,8 +2766,8 @@
     {
       "id": "aiwiki ML Arch Func",
       "group": 3,
-      "title": "Loss/Cost/ Object Function - 损失代价目标函数",
-      "url": "https://junxnone.github.io/aiwiki/#/Cost",
+      "title": "损失代价目标函数",
+      "url": "https://junxnone.github.io/aiwiki/#/0378_ML_Arch_Func",
       "visible": true,
       "expand": true,
       "childLinks": []

@@ -2,7 +2,7 @@
 - [机器学习基础](/0416_ML)
   - [ML/DL 常见任务](/0003_ML_Tasks)
   - [ML 架构](/0376_ML_Arch)
-    - [Loss/Cost/ Object Function - 损失代价目标函数](/0378_ML_Arch_Func)
+    - [损失代价目标函数](/0378_ML_Arch_Func)
       - [Cost Function 代价函数](/0282_ML_Arch_Func_CostFunction)
       - [Loss Function 损失函数](/0281_ML_Arch_Func_LossFunction)
         - [Dice Loss](/0283_ML_Arch_Func_LossFunction_DiceLoss)
@@ -846,4 +846,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0920401201</sub></kbd>
+<kbd><sub>@0921271201</sub></kbd>
