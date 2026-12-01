@@ -67,7 +67,7 @@
         - [Source Code Structure](/0129_ML_NNS_KDTree_FLANN_SourceCode)
         - [UseCase](/0130_ML_NNS_KDTree_FLANN_UseCase)
       - [nanoflann](/0123_ML_NNS_KDTree_nanoflann)
-    - [Approximate Nearest Neighbor 近似最近邻](/0103_ML_NNS_ANN)
+    - [ANN 近似最近邻](/0103_ML_NNS_ANN)
       - [Annoy](/0333_ML_NNS_ANN_Annoy)
       - [Hierarchical Navigable Small World](/0334_ML_NNS_ANN_HNSW)
 - 深度学习组件
@@ -846,4 +846,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0922211201</sub></kbd>
+<kbd><sub>@0922571201</sub></kbd>
