@@ -2919,7 +2919,7 @@
     {
       "id": "aiwiki Tools OV NNCF",
       "group": 3,
-      "title": "NNCF - Neural Network Compression Framework",
+      "title": "NNCF",
       "url": "https://junxnone.github.io/aiwiki/#/0451_Tools_OV_NNCF",
       "visible": true,
       "expand": true,

@@ -727,7 +727,7 @@
       - [OpenVINO 算子融合](/0563_Tools_OV_MO_Fusion)
       - [OpenVINO 布局重排（Layout Transformation）](/0565_Tools_OV_MO_Layout)
     - [OpenVINO INT8 Model](/0182_Tools_OV_INT8Model)
-    - [NNCF - Neural Network Compression Framework](/0451_Tools_OV_NNCF)
+    - [NNCF](/0451_Tools_OV_NNCF)
       - [NNCF Post-training Quantization](/0561_Tools_OV_NNCF_PTQ)
       - [NNCF Weight Compression](/0560_Tools_OV_NNCF_WC)
       - [NNCF Training-time Optimization](/0562_Tools_OV_NNCF_TTOP)
@@ -846,4 +846,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0921271201</sub></kbd>
+<kbd><sub>@0922211201</sub></kbd>
