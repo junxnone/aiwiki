@@ -2,12 +2,14 @@
 Title | Tools OV NNCF
 -- | --
 Created @ | `2023-10-30T07:57:51Z`
-Updated @| `2026-11-26T08:14:47Z`
+Updated @| `2026-12-01T01:21:11Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/451)
 
 ---
-# NNCF - Neural Network Compression Framework
+# NNCF
+
+- NNCF - Neural Network Compression Framework
 
 - NNCF 是 Intel 开源的模型压缩框架，为 OpenVINO 推理优化模型提供一整套**训练后压缩**和**训练时压缩**算法，目标是在尽量小的精度损失下减小模型体积、提升推理速度。
 - 支持的后端：OpenVINO IR（官方首选/支持最全）、PyTorch、ONNX，TensorFlow/TorchFX 部分能力为实验性支持。
