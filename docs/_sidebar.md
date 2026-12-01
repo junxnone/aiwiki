@@ -59,7 +59,7 @@
     - [Efficiency Metrics 模型效率指标](/0721_ML_Metrics_Efficiency)
     - [Cross Validation 交叉验证](/0249_ML_Metrics_CrossValidation)
     - [Statistical Significance 统计显著性](/0720_ML_Metrics_Statistics)
-  - [Nearest Neighbor Search 最近邻搜索](/0102_ML_NNS)
+  - [NNS 最近邻搜索](/0102_ML_NNS)
     - [BSTree 二叉排序树](/0332_ML_NNS_BSTree)
     - [KDTree](/0104_ML_NNS_KDTree)
       - [FLANN](/0122_ML_NNS_KDTree_FLANN)
@@ -846,4 +846,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0924141201</sub></kbd>
+<kbd><sub>@0926251201</sub></kbd>
