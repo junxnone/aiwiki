@@ -433,7 +433,7 @@
 - 2023-06-18 00:50&nbsp;&nbsp; [AutoML Tools](/0427_ML_AutoML_Tools)&nbsp;&nbsp; :bookmark:ML :bookmark:AutoML :bookmark:Tools
 - 2023-06-18 00:43&nbsp;&nbsp; [OpenCV 读写](/0426_OpenCV_IO)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IO
 - 2023-06-18 00:03&nbsp;&nbsp; [Core functionality 核心功能函数](/0425_OpenCV_Core)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core
-- 2023-06-17 23:37&nbsp;&nbsp; [3D Cloud Features 点云特征描述子](/0424_3D_Cloud_Features)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Features
+- 2023-06-17 23:37&nbsp;&nbsp; [点云特征描述子](/0424_3D_Cloud_Features)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Features
 - 2023-06-17 23:36&nbsp;&nbsp; [3D Cloud 点云](/0423_3D_Cloud)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud
 - 2023-06-17 23:33&nbsp;&nbsp; [3D 算法](/0422_3D_Algos)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos
 - 2023-06-17 23:29&nbsp;&nbsp; [多媒体处理工具](/0421_Media_Tools)&nbsp;&nbsp; :bookmark:Media :bookmark:Tools
@@ -828,6 +828,7 @@
 
 #### **Updated**
 
+- 2026-12-01 09:23&nbsp;&nbsp; [点云特征描述子](/0424_3D_Cloud_Features)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Features
 - 2026-12-01 09:21&nbsp;&nbsp; [ANN 近似最近邻](/0103_ML_NNS_ANN)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:ANN
 - 2026-12-01 09:21&nbsp;&nbsp; [NNCF](/0451_Tools_OV_NNCF)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NNCF
 - 2026-12-01 09:20&nbsp;&nbsp; [损失代价目标函数](/0378_ML_Arch_Func)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:Func
@@ -1453,7 +1454,6 @@
 - 2026-10-21 14:29&nbsp;&nbsp; [4PCS - 4-Point Congruent Sets](/0589_3D_Algos_Registration_4PCS)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:Registration :bookmark:4PCS
 - 2026-10-21 14:29&nbsp;&nbsp; [RANSAC - Random Sample Consensus](/0595_3D_Algos_Registration_RANSAC)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:Registration :bookmark:RANSAC
 - 2026-10-21 14:25&nbsp;&nbsp; [NICP - Normal Iterative Closest Point](/0594_3D_Algos_Registration_ICP_NICP)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:Registration :bookmark:ICP :bookmark:NICP
-- 2026-10-21 13:45&nbsp;&nbsp; [3D Cloud Features 点云特征描述子](/0424_3D_Cloud_Features)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Features
 - 2026-10-21 13:39&nbsp;&nbsp; [Harris 3D 关键点](/0588_3D_Cloud_Features_Harris)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Features :bookmark:Harris
 - 2026-10-21 13:39&nbsp;&nbsp; [NARF - Normal Aligned Radial Feature](/0586_3D_Cloud_Features_NARF)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Features :bookmark:NARF
 - 2026-10-21 13:39&nbsp;&nbsp; [CVFH - Clustered Viewpoint Feature Histogram](/0583_3D_Cloud_Features_CVFH)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Features :bookmark:CVFH

@@ -418,7 +418,7 @@
     - [Rotation Matrix 旋转矩阵](/0234_3D_Cloud_RM)
     - [降采样 (Point Cloud Downsampling)](/0285_3D_Cloud_Sampling)
     - [离群点移除](/0287_3D_Cloud_SOR)
-    - [3D Cloud Features 点云特征描述子](/0424_3D_Cloud_Features)
+    - [点云特征描述子](/0424_3D_Cloud_Features)
       - [3D Cloud Curvature 点云曲率](/0304_3D_Cloud_Features_Curvature)
       - [ISS KeyPoint](/0302_3D_Cloud_Features_ISS)
       - [Harris 3D 关键点](/0588_3D_Cloud_Features_Harris)
@@ -846,4 +846,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0922571201</sub></kbd>
+<kbd><sub>@0924141201</sub></kbd>
