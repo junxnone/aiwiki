@@ -3,14 +3,15 @@
 | Title     | ML OML                                                |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2023-02-02T08:57:10Z`                                |
-| Updated @ | `2026-11-24T05:37:08Z`                                |
+| Updated @ | `2026-12-01T01:19:46Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/367) |
 
 -----
 
-# Traditional Machine Learning 传统机器学习
+# 传统机器学习
 
+  - Traditional Machine Learning 传统机器学习
   - 2012 年 AlexNet 之前 常用的机器学习方法
   - OML - `Original Machine
     Learning`，指不依赖深度神经网络的经典机器学习算法：决策树、SVM、集成学习、线性模型、聚类、降维等
