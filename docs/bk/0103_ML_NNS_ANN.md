@@ -3,13 +3,13 @@
 | Title     | ML NNS ANN                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2021-08-18T03:39:23Z`                                |
-| Updated @ | `2026-11-29T12:04:18Z`                                |
+| Updated @ | `2026-12-01T01:21:59Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/103) |
 
 -----
 
-# Approximate Nearest Neighbor 近似最近邻
+# ANN 近似最近邻
 
   - ANN - `Approximate Nearest Neighbor`
   - **近似最近邻算法** - 通过牺牲精度来换取时间和空间的方式从大量样本中获取最近邻
