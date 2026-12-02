@@ -702,22 +702,22 @@
     - [Transformers 推理入门](/0884_LM_Intro_TransformersInfer)
     - [调用在线 API 入门](/0885_LM_Intro_OnlineAPI)
     - [入门项目 本地问答机器人](/0886_LM_Intro_QAProject)
-  - Basics
-    - [GELU Swish 激活函数](/0892_LM_Basics_Activation)
-    - [注意力复杂度分析](/0900_LM_Basics_AttentionComplexity)
-    - [Encoder-only BERT](/0893_LM_Basics_BERT)
+  - 基础知识
     - [Encoder 与 Decoder 架构](/0887_LM_Basics_EncoderDecoder)
+    - [残差连接与归一化](/0888_LM_Basics_ResidualNorm)
     - [FFN 与 SwiGLU](/0889_LM_Basics_FFNSwiGLU)
-    - [Decoder-only GPT](/0894_LM_Basics_GPT)
-    - [MQA 与 GQA](/0897_LM_Basics_GQA)
-    - [KV 的内存占用计算](/0901_LM_Basics_KVMemory)
-    - [MLA 多头潜在注意力](/0898_LM_Basics_MLA)
     - [Pre-LN 与 Post-LN](/0890_LM_Basics_PreLN)
     - [RMSNorm](/0891_LM_Basics_RMSNorm)
-    - [残差连接与归一化](/0888_LM_Basics_ResidualNorm)
-    - [RoPE 与 ALiBi](/0896_LM_Basics_RoPE)
-    - [滑动窗口注意力](/0899_LM_Basics_SlidingWindow)
+    - [GELU Swish 激活函数](/0892_LM_Basics_Activation)
+    - [Encoder-only BERT](/0893_LM_Basics_BERT)
+    - [Decoder-only GPT](/0894_LM_Basics_GPT)
     - [Encoder-Decoder T5](/0895_LM_Basics_T5)
+    - [RoPE 与 ALiBi](/0896_LM_Basics_RoPE)
+    - [MQA 与 GQA](/0897_LM_Basics_GQA)
+    - [MLA 多头潜在注意力](/0898_LM_Basics_MLA)
+    - [滑动窗口注意力](/0899_LM_Basics_SlidingWindow)
+    - [注意力复杂度分析](/0900_LM_Basics_AttentionComplexity)
+    - [KV 的内存占用计算](/0901_LM_Basics_KVMemory)
 - 生成模型
   - [Diffusion Model](/0512_x_DM)
     - [BLDM](/0514_x_DM_BLDM)
@@ -892,4 +892,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1819151202</sub></kbd>
+<kbd><sub>@1819391202</sub></kbd>
