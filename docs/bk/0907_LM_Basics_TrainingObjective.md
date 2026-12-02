@@ -3,7 +3,7 @@
 | Title     | LM Basics TrainingObjective                           |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:26:30Z`                                |
-| Updated @ | `2026-12-02T10:26:30Z`                                |
+| Updated @ | `2026-12-02T13:21:13Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/907) |
 
@@ -55,9 +55,9 @@ x\_{\\setminus\\mathcal M}$ 是遮蔽后的整句。
 | **FIM（Fill-in-the-Middle）** | 把文本拆成前缀/后缀/中间，重排后用 CLM 训练，让模型学会"补中间" | 代码补全（StarCoder、CodeLlama）                                      |
 | **去噪自编码（Denoising）**        | 打乱、删除、遮蔽后恢复                          | BART                                                           |
 | **替换 token 检测（RTD）**        | 判别每个 token 是否被替换                     | ELECTRA，样本效率高                                                  |
-| **对比学习**                    | 拉近正样本、推远负样本                          | Embedding 模型，见 [CLIP 对比学习](1104_LM_VLM_CLIP.md)                |
-| **多 Token 预测**              | 一次预测未来多个 token                       | 加速与表征，见 [多 Token 预测](1164_LM_Frontier_MultiTokenPrediction.md) |
-| **扩散式语言建模**                 | 迭代去噪生成整段文本                           | 前沿，见 [扩散语言模型](1161_LM_Frontier_DiffusionLM.md)                 |
+| **对比学习**                    | 拉近正样本、推远负样本                          | Embedding 模型，见 [CLIP 对比学习](1115_LM_VLM_CLIP.md)                |
+| **多 Token 预测**              | 一次预测未来多个 token                       | 加速与表征，见 [多 Token 预测](1175_LM_Frontier_MultiTokenPrediction.md) |
+| **扩散式语言建模**                 | 迭代去噪生成整段文本                           | 前沿，见 [扩散语言模型](1172_LM_Frontier_DiffusionLM.md)                 |
 
 表中三列：目标、做法、用于。
 
@@ -69,7 +69,7 @@ CLM，再靠后训练扩展能力。
 ## 训练细节
 
   - **损失掩码**：SFT 中只对**回答部分**计算 CLM 损失，提示部分 mask 为 -100，见 [指令微调 SFT
-    实践](0951_LM_FT_SFT.md)；
+    实践](0962_LM_FT_SFT.md)；
   - **序列打包**：把多个短文档拼成定长序列，用文档边界掩码防止跨文档注意力，见 [数据 Tokenize
     与打包](0930_LM_Train_DataPacking.md)；
   - **Loss 归一化**：按 token 数平均，注意不同批次长度不同；
