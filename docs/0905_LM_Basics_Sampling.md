@@ -2,14 +2,14 @@
 Title | LM Basics Sampling
 -- | --
 Created @ | `2026-12-02T10:26:23Z`
-Updated @| `2026-12-02T10:26:23Z`
+Updated @| `2026-12-02T13:21:08Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/905)
 
 ---
 # 采样策略 Top-k Top-p
 
-模型给出的是词表上的概率分布，**如何从中选出下一个 token** 决定了输出的质量与多样性。常用策略：**贪心、束搜索、温度采样、Top-k、Top-p（核采样）、Min-p**。属于 [LM RoadMap](0858_LM_RoadMap.md)，温度见 [Softmax 与温度](0904_LM_Basics_SoftmaxTemperature.md)，实现细节见 [Logprobs 与采样实现](1000_LM_Infer_Logprobs.md)。
+模型给出的是词表上的概率分布，**如何从中选出下一个 token** 决定了输出的质量与多样性。常用策略：**贪心、束搜索、温度采样、Top-k、Top-p（核采样）、Min-p**。属于 [LM RoadMap](0858_LM_RoadMap.md)，温度见 [Softmax 与温度](0904_LM_Basics_SoftmaxTemperature.md)，实现细节见 [Logprobs 与采样实现](1011_LM_Infer_Logprobs.md)。
 
 ## 确定性解码
 
@@ -64,7 +64,7 @@ flowchart LR
 `logit_bias` | 手动增减某些 token 的 logit
 `stop` / `min_tokens` / `max_tokens` | 长度与停止条件
 `seed` | 固定随机数，便于复现
-约束解码 | 语法 / JSON Schema 只允许合法 token，见 [约束解码 Grammar](0999_LM_Infer_GrammarDecoding.md)
+约束解码 | 语法 / JSON Schema 只允许合法 token，见 [约束解码 Grammar](1010_LM_Infer_GrammarDecoding.md)
 `n` / best-of | 多采样后选最好
 
 表中两列：控制项、作用。
@@ -98,7 +98,7 @@ Hugging Face：`model.generate(do_sample=True, temperature=0.7, top_k=50, top_p=
 翻译 / 摘要 | 贪心或 beam=3–5
 聊天 | 温度 0.7，top_p 0.9
 创意写作 | 温度 1.0，top_p 0.95，可加 min_p
-多候选 + 投票（自一致性） | 温度 0.7–1.0，采样多次，见 [自我一致性与反思](1058_LM_Prompt_SelfConsistency.md)
+多候选 + 投票（自一致性） | 温度 0.7–1.0，采样多次，见 [自我一致性与反思](1069_LM_Prompt_SelfConsistency.md)
 
 表中两列：场景、建议设置。
 
@@ -113,4 +113,5 @@ Hugging Face：`model.generate(do_sample=True, temperature=0.7, top_k=50, top_p=
 - [The Curious Case of Neural Text Degeneration (Top-p)](https://arxiv.org/abs/1904.09751)
 - [Hierarchical Neural Story Generation (Top-k)](https://arxiv.org/abs/1805.04833)
 - [Turning Up the Heat: Min-p Sampling](https://arxiv.org/abs/2407.01082)
+
 
