@@ -2,7 +2,7 @@
 Title | LM RoadMap
 -- | --
 Created @ | `2026-12-02T09:52:45Z`
-Updated @| `2026-12-02T10:00:49Z`
+Updated @| `2026-12-02T10:06:26Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
 
@@ -19,18 +19,18 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [大模型分布图](/0498_LM_map)
   - [x] [Large Language Models](/0446_LM_LLMs)
   - [x] [大模型相关工具](/0497_LM_Tools)
-  - [ ] 大模型发展简史
-  - [ ] GPT 系列演进
-  - [ ] 开源与闭源模型对比
-  - [ ] 大模型术语速查
-  - [ ] 如何选择模型
-  - [ ] 模型选型决策树
-  - [ ] 模型与硬件匹配
-  - [ ] 大模型学习路径
-  - [ ] 主流厂商与模型生态
-  - [ ] 国产大模型概览
-  - [ ] 商业模式与 API 计费
-  - [ ] 大模型行业应用概览
+  - [x] [大模型发展简史](/0860_LM_Intro_History)
+  - [x] [GPT 系列演进](/0861_LM_Intro_GPTEvolution)
+  - [x] [开源与闭源模型对比](/0862_LM_Intro_OpenClosed)
+  - [x] [大模型术语速查](/0863_LM_Intro_Glossary)
+  - [x] [如何选择模型](/0864_LM_Intro_ModelSelection)
+  - [x] [模型选型决策树](/0865_LM_Intro_SelectionTree)
+  - [x] [模型与硬件匹配](/0866_LM_Intro_HardwareMatch)
+  - [x] [大模型学习路径](/0867_LM_Intro_LearningPath)
+  - [x] [主流厂商与模型生态](/0868_LM_Intro_Vendors)
+  - [x] [国产大模型概览](/0869_LM_Intro_ChineseLLMs)
+  - [x] [商业模式与 API 计费](/0870_LM_Intro_APIPricing)
+  - [x] [大模型行业应用概览](/0871_LM_Intro_Industries)
 - 能力与边界
   - [ ] 涌现能力与 Scaling Law
   - [ ] 大模型能做什么
@@ -516,5 +516,6 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
   - [x] [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap)
+
 
 
