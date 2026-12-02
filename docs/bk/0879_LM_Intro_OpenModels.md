@@ -3,7 +3,7 @@
 | Title     | LM Intro OpenModels                                   |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:12:12Z`                                |
-| Updated @ | `2026-12-02T10:12:12Z`                                |
+| Updated @ | `2026-12-02T13:20:06Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/879) |
 
@@ -68,9 +68,9 @@ RoadMap](0858_LM_RoadMap.md)，许可证见
 | 通用对话、最大开放能力  | LLaMA 最新大版本 / Qwen 大版本 / DeepSeek                                         |
 | 中文场景         | Qwen、DeepSeek、GLM、InternLM                                                |
 | 推理 / 数学 / 代码 | DeepSeek-R1 系列、Qwen 推理版本、Qwen-Coder                                       |
-| 端侧 / 小设备     | Phi、Gemma 小尺寸、MiniCPM、Qwen 小尺寸，见 [端侧与手机部署](1032_LM_Deploy_Mobile.md)      |
+| 端侧 / 小设备     | Phi、Gemma 小尺寸、MiniCPM、Qwen 小尺寸，见 [端侧与手机部署](1043_LM_Deploy_Mobile.md)      |
 | 学术研究 / 完全开放  | OLMo、Pythia                                                               |
-| RAG 向量       | BGE、GTE 等 Embedding 模型，见 [Embedding 模型选型](1067_LM_RAG_EmbeddingModels.md) |
+| RAG 向量       | BGE、GTE 等 Embedding 模型，见 [Embedding 模型选型](1078_LM_RAG_EmbeddingModels.md) |
 
 表中两列：场景、推荐方向。
 
@@ -80,7 +80,7 @@ RoadMap](0858_LM_RoadMap.md)，许可证见
     生态入门](0881_LM_Intro_HuggingFace.md)、[模型下载与缓存管理](0882_LM_Intro_ModelDownload.md)；
   - 本地快速运行：Ollama / llama.cpp，见 [本地运行大模型
     Ollama](0883_LM_Intro_Ollama.md)；
-  - 生产部署：vLLM / SGLang，见 [vLLM](1004_LM_Infer_vLLM.md)。
+  - 生产部署：vLLM / SGLang，见 [vLLM](1015_LM_Infer_vLLM.md)。
 
 ## Reference
 
