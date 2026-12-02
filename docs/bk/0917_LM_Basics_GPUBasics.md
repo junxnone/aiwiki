@@ -3,7 +3,7 @@
 | Title     | LM Basics GPUBasics                                   |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:27:03Z`                                |
-| Updated @ | `2026-12-02T10:27:03Z`                                |
+| Updated @ | `2026-12-02T13:21:34Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/917) |
 
@@ -73,7 +73,7 @@ flowchart TB
 ## 训练与推理分别看什么
 
   - **训练 / Prefill**：大矩阵乘，**算力受限**（看 TFLOPS 与 MFU），见 [训练吞吐
-    MFU](0944_LM_Train_MFU.md)；
+    MFU](0955_LM_Train_MFU.md)；
   - **Decode**：每个 token 只做小批矩阵向量乘，**带宽受限**：
 
 $$ \\text{tokens/s}\\lesssim
@@ -83,7 +83,7 @@ $$ \\text{tokens/s}\\lesssim
 [模型与硬件匹配](0866_LM_Intro_HardwareMatch.md)；
 
   - **多卡**：张量并行每层都要 AllReduce，需要 NVLink 级带宽；跨机训练依赖 InfiniBand / RoCE，见
-    [通信 NCCL 与拓扑](0946_LM_Train_NCCL.md)。
+    [通信 NCCL 与拓扑](0957_LM_Train_NCCL.md)。
 
 ## 查看与监控
 
@@ -97,7 +97,7 @@ python -c "import torch;p=torch.cuda.get_device_properties(0);print(p.name,p.tot
 ```
 
 `utilization.gpu` 高不代表高效（只表示有 kernel 在跑），要看 MFU 与带宽利用，见 [GPU
-利用率分析](0987_LM_Infer_GPUUtilization.md)。
+利用率分析](0998_LM_Infer_GPUUtilization.md)。
 
 ## 选卡的经验
 
@@ -106,7 +106,7 @@ python -c "import torch;p=torch.cuda.get_device_properties(0);print(p.name,p.tot
 | 本地推理小模型  | 显存容量（24 GB 4090 / 48 GB）与带宽                                   |
 | 高并发线上推理  | 显存容量 + 带宽（H200 / MI300X 优势），FP8 支持                            |
 | 训练 / 微调  | 算力 + 互联 + 显存；多卡 NVLink                                        |
-| 性价比 / 研究 | 消费级卡 + QLoRA；云上按需租用，见 [GPU 云服务选择](1033_LM_Deploy_CloudGPU.md) |
+| 性价比 / 研究 | 消费级卡 + QLoRA；云上按需租用，见 [GPU 云服务选择](1044_LM_Deploy_CloudGPU.md) |
 | 非 NVIDIA | Intel Gaudi / Arc、AMD ROCm、国产 NPU（需要软件栈适配）                    |
 
 表中两列：目标、优先考虑。
