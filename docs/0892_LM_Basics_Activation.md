@@ -2,7 +2,7 @@
 Title | LM Basics Activation
 -- | --
 Created @ | `2026-12-02T10:17:58Z`
-Updated @| `2026-12-02T10:17:58Z`
+Updated @| `2026-12-02T13:20:37Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/892)
 
@@ -61,7 +61,7 @@ flowchart LR
 - **GPT-2/3、BERT**：GELU；
 - **LLaMA、Qwen、Mistral、DeepSeek、PaLM**：SwiGLU（Swish 门控）；
 - **Gemma**：GeGLU（GELU 门控）；
-- **ReLU 系**（ReLU²、dReLU）：因**激活稀疏**对推理加速有利，被用于稀疏化 / 端侧 LLM 研究，见 [稀疏注意力](1021_LM_Compress_SparseAttention.md)。
+- **ReLU 系**（ReLU²、dReLU）：因**激活稀疏**对推理加速有利，被用于稀疏化 / 端侧 LLM 研究，见 [稀疏注意力](1032_LM_Compress_SparseAttention.md)。
 
 ```python
 import torch, torch.nn.functional as F
@@ -74,7 +74,7 @@ print(F.silu(x))                      # Swish(β=1)
 ## 工程注意
 
 1. **数值精度**：激活在 BF16 / FP16 下可能损失精度，关键算子内部用 FP32 计算；
-2. **算子融合**：把激活与前后的线性层 / 逐元素乘融合成一个 kernel，减少显存读写（`torch.compile`、Triton），见 [算子融合与 Triton](1029_MO_Compile_Triton.md)；
+2. **算子融合**：把激活与前后的线性层 / 逐元素乘融合成一个 kernel，减少显存读写（`torch.compile`、Triton），见 [算子融合与 Triton](1040_MO_Compile_Triton.md)；
 3. **量化**：SiLU / GELU 等非线性在 INT8 / FP8 下需要特别处理（查表或分段近似），见 [量化](0312_MO_Quantization.md)；
 4. **部署**：ONNX / OpenVINO 中 GELU、SiLU 是标准算子，不同后端可能用近似实现，导致微小数值差异。
 
@@ -83,4 +83,5 @@ print(F.silu(x))                      # Swish(β=1)
 - [Gaussian Error Linear Units (GELUs)](https://arxiv.org/abs/1606.08415)
 - [Searching for Activation Functions (Swish)](https://arxiv.org/abs/1710.05941)
 - [GLU Variants Improve Transformer](https://arxiv.org/abs/2002.05202)
+
 
