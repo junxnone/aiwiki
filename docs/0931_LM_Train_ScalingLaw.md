@@ -2,7 +2,7 @@
 Title | LM Train ScalingLaw
 -- | --
 Created @ | `2026-12-02T10:45:03Z`
-Updated @| `2026-12-02T10:45:03Z`
+Updated @| `2026-12-02T13:22:05Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/931)
 
@@ -56,7 +56,7 @@ $$
 C_{\text{total}}=C_{\text{train}}+C_{\text{infer}}\approx 6ND+2N\cdot D_{\text{served}}
 $$
 
-其中：$D_{\text{served}}$ 是部署期间服务的总 token 数。服务量很大时，**更小的模型训练更多 token**（过训练）总成本更低：LLaMA-3-8B 训练 15T token（约为 Chinchilla 最优的 90 倍）。见 [Epoch 与过训练](0933_LM_Train_Overtraining.md)。
+其中：$D_{\text{served}}$ 是部署期间服务的总 token 数。服务量很大时，**更小的模型训练更多 token**（过训练）总成本更低：LLaMA-3-8B 训练 15T token（约为 Chinchilla 最优的 90 倍）。见 [Epoch 与过训练](0934_LM_Train_Overtraining.md)。
 
 ## 用 Scaling Law 做规划
 
@@ -78,7 +78,7 @@ flowchart LR
 2. 在**学习率调度完整走完**的前提下比较（否则偏差，是 Kaplan 的主要问题）；
 3. 超参随规模外推：学习率、批大小（临界批大小随损失下降而增大）、$\mu$P 参数化使最优学习率与宽度无关；
 4. 用 **下游基准**而不仅是损失做外推（基准的外推更不稳定，见涌现讨论）；
-5. 算力—数据—时间权衡：GPU 数量决定墙钟时间，见 [训练吞吐 MFU](0944_LM_Train_MFU.md)。
+5. 算力—数据—时间权衡：GPU 数量决定墙钟时间，见 [训练吞吐 MFU](0955_LM_Train_MFU.md)。
 
 ## 示例计算
 
@@ -91,14 +91,14 @@ flowchart LR
 
 高质量文本约数十万亿 token，计划训练规模接近上限：
 
-- **多 epoch 重复**：约 4 个 epoch 内收益接近新数据，之后递减，见 [Epoch 与过训练](0933_LM_Train_Overtraining.md)；
+- **多 epoch 重复**：约 4 个 epoch 内收益接近新数据，之后递减，见 [Epoch 与过训练](0934_LM_Train_Overtraining.md)；
 - **合成数据**、**多模态数据**、**代码与数学**扩充，见 [合成数据](0923_LM_Train_SyntheticData.md)；
 - **数据质量**改变 Scaling 曲线的**常数项**（FineWeb-Edu 使同样 token 数的效果大幅提升）。
 
 ## 其他维度的 Scaling
 
 - **MoE**：总参数与激活参数分开，Scaling 与稠密不同，见 [Train MoE](0828_LM_Train_MoE.md)；
-- **测试时计算**：推理阶段的采样 / 思维链也呈现 Scaling，见 [长思维链与测试时计算](1168_LM_Frontier_TestTimeCompute.md)；
+- **测试时计算**：推理阶段的采样 / 思维链也呈现 Scaling，见 [长思维链与测试时计算](1179_LM_Frontier_TestTimeCompute.md)；
 - **多模态 / 下游任务**的 Scaling；
 - **精度 Scaling**：低精度训练 / 量化的规律（"Scaling Laws for Precision"）；
 - **上下文长度 Scaling**。
@@ -116,4 +116,5 @@ flowchart LR
 - [Training Compute-Optimal Large Language Models (Chinchilla)](https://arxiv.org/abs/2203.15556)
 - [Scaling Data-Constrained Language Models](https://arxiv.org/abs/2305.16264)
 - [Beyond Chinchilla-Optimal: Accounting for Inference](https://arxiv.org/abs/2401.00448)
+
 
