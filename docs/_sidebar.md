@@ -949,6 +949,15 @@
     - [多 Token 预测](/1175_LM_Frontier_MultiTokenPrediction)
     - [小模型新进展](/1176_LM_Frontier_SmallModels)
     - [混合架构 Jamba](/1177_LM_Frontier_HybridArchitecture)
+  - Frontier
+    - [AI for Science](/1181_LM_Frontier_AIForScience)
+    - [自动驾驶大模型](/1184_LM_Frontier_AutonomousDriving)
+    - [Computer Use](/1185_LM_Frontier_ComputerUse)
+    - [具身智能与机器人](/1180_LM_Frontier_Embodied)
+    - [数学证明与形式化](/1182_LM_Frontier_FormalMath)
+    - [推理模型 o1 与 R1](/1178_LM_Frontier_ReasoningModels)
+    - [科学发现与实验](/1183_LM_Frontier_ScientificDiscovery)
+    - [长思维链与测试时计算](/1179_LM_Frontier_TestTimeCompute)
 - 生成模型
   - [Diffusion Model](/0512_x_DM)
     - [BLDM](/0514_x_DM_BLDM)
@@ -1170,4 +1179,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2054381202</sub></kbd>
+<kbd><sub>@2102581202</sub></kbd>

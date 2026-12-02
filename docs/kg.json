@@ -7102,6 +7102,78 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM Frontier ReasoningModels",
+      "group": 3,
+      "title": "推理模型 o1 与 R1",
+      "url": "https://junxnone.github.io/aiwiki/#/1178_LM_Frontier_ReasoningModels",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier TestTimeCompute",
+      "group": 3,
+      "title": "长思维链与测试时计算",
+      "url": "https://junxnone.github.io/aiwiki/#/1179_LM_Frontier_TestTimeCompute",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier Embodied",
+      "group": 3,
+      "title": "具身智能与机器人",
+      "url": "https://junxnone.github.io/aiwiki/#/1180_LM_Frontier_Embodied",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier AIForScience",
+      "group": 3,
+      "title": "AI for Science",
+      "url": "https://junxnone.github.io/aiwiki/#/1181_LM_Frontier_AIForScience",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier FormalMath",
+      "group": 3,
+      "title": "数学证明与形式化",
+      "url": "https://junxnone.github.io/aiwiki/#/1182_LM_Frontier_FormalMath",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier ScientificDiscovery",
+      "group": 3,
+      "title": "科学发现与实验",
+      "url": "https://junxnone.github.io/aiwiki/#/1183_LM_Frontier_ScientificDiscovery",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier AutonomousDriving",
+      "group": 3,
+      "title": "自动驾驶大模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1184_LM_Frontier_AutonomousDriving",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier ComputerUse",
+      "group": 3,
+      "title": "Computer Use",
+      "url": "https://junxnone.github.io/aiwiki/#/1185_LM_Frontier_ComputerUse",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",

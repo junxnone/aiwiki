@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-12-02 21:02&nbsp;&nbsp; [Computer Use](/1185_LM_Frontier_ComputerUse)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:ComputerUse
+- 2026-12-02 21:01&nbsp;&nbsp; [自动驾驶大模型](/1184_LM_Frontier_AutonomousDriving)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:AutonomousDriving
+- 2026-12-02 21:01&nbsp;&nbsp; [科学发现与实验](/1183_LM_Frontier_ScientificDiscovery)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:ScientificDiscovery
+- 2026-12-02 21:01&nbsp;&nbsp; [数学证明与形式化](/1182_LM_Frontier_FormalMath)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:FormalMath
+- 2026-12-02 21:01&nbsp;&nbsp; [AI for Science](/1181_LM_Frontier_AIForScience)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:AIForScience
+- 2026-12-02 21:01&nbsp;&nbsp; [具身智能与机器人](/1180_LM_Frontier_Embodied)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:Embodied
+- 2026-12-02 21:01&nbsp;&nbsp; [长思维链与测试时计算](/1179_LM_Frontier_TestTimeCompute)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:TestTimeCompute
+- 2026-12-02 21:01&nbsp;&nbsp; [推理模型 o1 与 R1](/1178_LM_Frontier_ReasoningModels)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:ReasoningModels
 - 2026-12-02 20:52&nbsp;&nbsp; [混合架构 Jamba](/1177_LM_Frontier_HybridArchitecture)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:HybridArchitecture
 - 2026-12-02 20:52&nbsp;&nbsp; [小模型新进展](/1176_LM_Frontier_SmallModels)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:SmallModels
 - 2026-12-02 20:52&nbsp;&nbsp; [多 Token 预测](/1175_LM_Frontier_MultiTokenPrediction)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:MultiTokenPrediction
@@ -1147,7 +1155,15 @@
 
 #### **Updated**
 
-- 2026-12-02 20:52&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 21:02&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 21:02&nbsp;&nbsp; [Computer Use](/1185_LM_Frontier_ComputerUse)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:ComputerUse
+- 2026-12-02 21:01&nbsp;&nbsp; [自动驾驶大模型](/1184_LM_Frontier_AutonomousDriving)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:AutonomousDriving
+- 2026-12-02 21:01&nbsp;&nbsp; [科学发现与实验](/1183_LM_Frontier_ScientificDiscovery)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:ScientificDiscovery
+- 2026-12-02 21:01&nbsp;&nbsp; [数学证明与形式化](/1182_LM_Frontier_FormalMath)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:FormalMath
+- 2026-12-02 21:01&nbsp;&nbsp; [AI for Science](/1181_LM_Frontier_AIForScience)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:AIForScience
+- 2026-12-02 21:01&nbsp;&nbsp; [具身智能与机器人](/1180_LM_Frontier_Embodied)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:Embodied
+- 2026-12-02 21:01&nbsp;&nbsp; [长思维链与测试时计算](/1179_LM_Frontier_TestTimeCompute)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:TestTimeCompute
+- 2026-12-02 21:01&nbsp;&nbsp; [推理模型 o1 与 R1](/1178_LM_Frontier_ReasoningModels)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:ReasoningModels
 - 2026-12-02 20:52&nbsp;&nbsp; [混合架构 Jamba](/1177_LM_Frontier_HybridArchitecture)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:HybridArchitecture
 - 2026-12-02 20:52&nbsp;&nbsp; [小模型新进展](/1176_LM_Frontier_SmallModels)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:SmallModels
 - 2026-12-02 20:52&nbsp;&nbsp; [多 Token 预测](/1175_LM_Frontier_MultiTokenPrediction)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:MultiTokenPrediction
