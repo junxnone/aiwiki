@@ -4,6 +4,15 @@
 
 #### **Created**
 
+- 2026-12-02 20:32&nbsp;&nbsp; [评测集污染](/1153_LM_Eval_Contamination)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:Contamination
+- 2026-12-02 20:32&nbsp;&nbsp; [人工评测与 Arena](/1152_LM_Eval_Arena)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:Arena
+- 2026-12-02 20:32&nbsp;&nbsp; [LLM-as-Judge](/1151_LM_Eval_LLMJudge)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:LLMJudge
+- 2026-12-02 20:32&nbsp;&nbsp; [评测指标选取](/1150_LM_Eval_MetricSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:MetricSelection
+- 2026-12-02 20:32&nbsp;&nbsp; [评测集构建](/1149_LM_Eval_DatasetConstruction)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:DatasetConstruction
+- 2026-12-02 20:32&nbsp;&nbsp; [长上下文评测](/1148_LM_Eval_LongContext)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:LongContext
+- 2026-12-02 20:32&nbsp;&nbsp; [HELM 与 OpenCompass](/1147_LM_Eval_HELMOpenCompass)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:HELMOpenCompass
+- 2026-12-02 20:32&nbsp;&nbsp; [代码与数学评测](/1146_LM_Eval_CodeMath)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:CodeMath
+- 2026-12-02 20:32&nbsp;&nbsp; [基准测试 MMLU 与 C-Eval](/1145_LM_Eval_MMLU)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:MMLU
 - 2026-12-02 20:26&nbsp;&nbsp; [生成内容检测](/1144_LM_AIGC_Detection)&nbsp;&nbsp; :bookmark:LM :bookmark:AIGC :bookmark:Detection
 - 2026-12-02 20:26&nbsp;&nbsp; [训练自己的扩散模型](/1143_LM_Diffusion_TrainOwn)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:TrainOwn
 - 2026-12-02 20:26&nbsp;&nbsp; [提示词与负向提示](/1142_LM_Diffusion_Prompting)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:Prompting
@@ -1114,7 +1123,16 @@
 
 #### **Updated**
 
-- 2026-12-02 20:26&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 20:32&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 20:32&nbsp;&nbsp; [评测集污染](/1153_LM_Eval_Contamination)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:Contamination
+- 2026-12-02 20:32&nbsp;&nbsp; [人工评测与 Arena](/1152_LM_Eval_Arena)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:Arena
+- 2026-12-02 20:32&nbsp;&nbsp; [LLM-as-Judge](/1151_LM_Eval_LLMJudge)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:LLMJudge
+- 2026-12-02 20:32&nbsp;&nbsp; [评测指标选取](/1150_LM_Eval_MetricSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:MetricSelection
+- 2026-12-02 20:32&nbsp;&nbsp; [评测集构建](/1149_LM_Eval_DatasetConstruction)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:DatasetConstruction
+- 2026-12-02 20:32&nbsp;&nbsp; [长上下文评测](/1148_LM_Eval_LongContext)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:LongContext
+- 2026-12-02 20:32&nbsp;&nbsp; [HELM 与 OpenCompass](/1147_LM_Eval_HELMOpenCompass)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:HELMOpenCompass
+- 2026-12-02 20:32&nbsp;&nbsp; [代码与数学评测](/1146_LM_Eval_CodeMath)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:CodeMath
+- 2026-12-02 20:32&nbsp;&nbsp; [基准测试 MMLU 与 C-Eval](/1145_LM_Eval_MMLU)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:MMLU
 - 2026-12-02 20:26&nbsp;&nbsp; [生成内容检测](/1144_LM_AIGC_Detection)&nbsp;&nbsp; :bookmark:LM :bookmark:AIGC :bookmark:Detection
 - 2026-12-02 20:26&nbsp;&nbsp; [训练自己的扩散模型](/1143_LM_Diffusion_TrainOwn)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:TrainOwn
 - 2026-12-02 20:26&nbsp;&nbsp; [提示词与负向提示](/1142_LM_Diffusion_Prompting)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:Prompting

@@ -914,6 +914,16 @@
     - [成本延迟优化](/1112_LM_App_CostLatency)
     - [测试与持续评估](/1113_LM_App_ContinuousEval)
     - [日志与用户反馈闭环](/1114_LM_App_FeedbackLoop)
+  - 评估与安全
+    - [基准测试 MMLU 与 C-Eval](/1145_LM_Eval_MMLU)
+    - [代码与数学评测](/1146_LM_Eval_CodeMath)
+    - [HELM 与 OpenCompass](/1147_LM_Eval_HELMOpenCompass)
+    - [长上下文评测](/1148_LM_Eval_LongContext)
+    - [评测集构建](/1149_LM_Eval_DatasetConstruction)
+    - [评测指标选取](/1150_LM_Eval_MetricSelection)
+    - [LLM-as-Judge](/1151_LM_Eval_LLMJudge)
+    - [人工评测与 Arena](/1152_LM_Eval_Arena)
+    - [评测集污染](/1153_LM_Eval_Contamination)
 - 生成模型
   - [Diffusion Model](/0512_x_DM)
     - [BLDM](/0514_x_DM_BLDM)
@@ -1135,4 +1145,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2027401202</sub></kbd>
+<kbd><sub>@2033201202</sub></kbd>

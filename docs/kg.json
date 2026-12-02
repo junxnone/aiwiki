@@ -6805,6 +6805,87 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM Eval MMLU",
+      "group": 3,
+      "title": "基准测试 MMLU 与 C-Eval",
+      "url": "https://junxnone.github.io/aiwiki/#/1145_LM_Eval_MMLU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Eval CodeMath",
+      "group": 3,
+      "title": "代码与数学评测",
+      "url": "https://junxnone.github.io/aiwiki/#/1146_LM_Eval_CodeMath",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Eval HELMOpenCompass",
+      "group": 3,
+      "title": "HELM 与 OpenCompass",
+      "url": "https://junxnone.github.io/aiwiki/#/1147_LM_Eval_HELMOpenCompass",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Eval LongContext",
+      "group": 3,
+      "title": "长上下文评测",
+      "url": "https://junxnone.github.io/aiwiki/#/1148_LM_Eval_LongContext",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Eval DatasetConstruction",
+      "group": 3,
+      "title": "评测集构建",
+      "url": "https://junxnone.github.io/aiwiki/#/1149_LM_Eval_DatasetConstruction",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Eval MetricSelection",
+      "group": 3,
+      "title": "评测指标选取",
+      "url": "https://junxnone.github.io/aiwiki/#/1150_LM_Eval_MetricSelection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Eval LLMJudge",
+      "group": 3,
+      "title": "LLM-as-Judge",
+      "url": "https://junxnone.github.io/aiwiki/#/1151_LM_Eval_LLMJudge",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Eval Arena",
+      "group": 3,
+      "title": "人工评测与 Arena",
+      "url": "https://junxnone.github.io/aiwiki/#/1152_LM_Eval_Arena",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Eval Contamination",
+      "group": 3,
+      "title": "评测集污染",
+      "url": "https://junxnone.github.io/aiwiki/#/1153_LM_Eval_Contamination",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
