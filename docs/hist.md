@@ -828,7 +828,7 @@
 
 #### **Updated**
 
-- 2026-12-02 11:33&nbsp;&nbsp; [AI 热点](/0375_Hot_Timeline)&nbsp;&nbsp; :bookmark:Hot :bookmark:Timeline
+- 2026-12-02 11:55&nbsp;&nbsp; [AI 热点](/0375_Hot_Timeline)&nbsp;&nbsp; :bookmark:Hot :bookmark:Timeline
 - 2026-12-02 11:32&nbsp;&nbsp; [量化发展历史](/0688_MO_Quantization_Timeline)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:Timeline
 - 2026-12-02 11:32&nbsp;&nbsp; [Transformer History](/0664_ML_Transformer_Timeline)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:Timeline
 - 2026-12-02 11:32&nbsp;&nbsp; [知识蒸馏发展历史](/0336_MO_KD_Timeline)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Timeline
