@@ -3,7 +3,7 @@
 | Title     | LM RoadMap                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T09:52:45Z`                                |
-| Updated @ | `2026-12-02T12:06:22Z`                                |
+| Updated @ | `2026-12-02T12:13:25Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/858) |
 
@@ -402,17 +402,17 @@
       - [x] [VLM](/0506_LM_VLM)
       - [x] [GLIP](/0463_LM_VLM_GLIP)
       - [x] [SAM](/0414_LM_VLM_SAM)
-      - [ ] CLIP 对比学习
-      - [ ] 视觉编码器与投影层
-      - [ ] LLaVA 类架构
-      - [ ] 视频理解
-      - [ ] Qwen-VL 与 InternVL
-      - [ ] 高分辨率与动态分辨率
-      - [ ] 多模态预训练数据
-      - [ ] 多模态对齐与指令
-      - [ ] 文档与 OCR 理解
-      - [ ] GUI 与屏幕理解
-      - [ ] 多模态评测
+      - [x] [CLIP 对比学习](/1115_LM_VLM_CLIP)
+      - [x] [视觉编码器与投影层](/1116_LM_VLM_VisionEncoder)
+      - [x] [LLaVA 类架构](/1117_LM_VLM_LLaVA)
+      - [x] [视频理解](/1118_LM_VLM_VideoUnderstanding)
+      - [x] [Qwen-VL 与 InternVL](/1119_LM_VLM_QwenVLInternVL)
+      - [x] [高分辨率与动态分辨率](/1120_LM_VLM_HighResolution)
+      - [x] [多模态预训练数据](/1121_LM_VLM_PretrainData)
+      - [x] [多模态对齐与指令](/1122_LM_VLM_InstructionTuning)
+      - [x] [文档与 OCR 理解](/1123_LM_VLM_DocumentOCR)
+      - [x] [GUI 与屏幕理解](/1124_LM_VLM_GUIUnderstanding)
+      - [x] [多模态评测](/1125_LM_VLM_Benchmarks)
       - [ ] 语音识别 ASR
       - [ ] 语音合成 TTS
       - [ ] 全模态与实时语音
