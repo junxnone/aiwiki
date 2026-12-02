@@ -2,12 +2,13 @@
 Title | ML Tasks Image OCR Tools TextRecognitionDataGenerator
 -- | --
 Created @ | `2020-05-08T05:53:53Z`
-Updated @| `2026-11-26T01:27:36Z`
+Updated @| `2026-12-02T09:38:40Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/187)
 
 ---
-## Brief
+# TextRecognitionDataGenerator
+
 - `Now supporting non-latin text! @20200508`
 - handwritten 
 - Chinese
