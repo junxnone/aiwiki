@@ -3,7 +3,7 @@
 | Title     | Tools OV GenAI                                        |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:45:54Z`                                |
-| Updated @ | `2026-12-02T10:45:54Z`                                |
+| Updated @ | `2026-12-02T10:47:16Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/946) |
 
@@ -16,7 +16,7 @@ OpenVINO GenAI 是建在 OpenVINO Runtime 之上的生成式 AI
 KV cache 管理、采样、投机解码等）、解码，一两行代码就能在 CPU、GPU、NPU 上跑 LLM、VLM、文生图、语音识别等。它对 PC
 和笔记本很友好，不依赖外部库（分词用 `openvino-tokenizers`），提供 Python、C++、Node.js 三种
 API。需要通过网络服务提供这些模型时见 [OpenVINO Model
-Server](0939_Tools_OV_OVMS.md)，OVMS 的生成式功能就是用 GenAI 库实现的。
+Server](0945_Tools_OV_OVMS.md)，OVMS 的生成式功能就是用 GenAI 库实现的。
 
 ## 它在整个流程里的位置
 
@@ -175,7 +175,7 @@ Image.fromarray(tensor.data[0]).save("image.png")
 | KV cache 淘汰         | 剪掉影响小的 token，缩小 KV cache | 长上下文用                                                                  |
 | 稀疏注意力               | 只关注注意力矩阵里重要的区域，加速预填充     | 支持 Tri-shape 和 XAttention                                              |
 | 动态 LoRA             | 运行时切换适配器，不用重新加载基础模型      | 文本、图像、视频、VLM 都可以                                                       |
-| 模型缓存                | 缩短第二次加载时间                | 见 [模型缓存](0938_Tools_OV_ModelCache.md)，GenAI 的 GPU 场景下 blob 缓存可明显缩短加载时间 |
+| 模型缓存                | 缩短第二次加载时间                | 见 [模型缓存](0943_Tools_OV_ModelCache.md)，GenAI 的 GPU 场景下 blob 缓存可明显缩短加载时间 |
 | 加密模型                | 模型权重不以明文放在磁盘             | 官方有 `encrypted_model_causal_lm.py` 示例                                  |
 
 表中：权重压缩和模型缓存对所有场景都有用；投机解码、continuous batching 和前缀缓存主要面向 LLM。
@@ -184,13 +184,13 @@ Image.fromarray(tensor.data[0]).save("image.png")
 
   - **CPU**：兼容性最好，可作为基线；2026.0 起要求至少支持 AVX2。
   - **GPU**：集成和独立显卡；吞吐量通常最好。GPU 驱动要装好，见
-    [安装与环境配置](0931_Tools_OV_Install.md)。
+    [安装与环境配置](0933_Tools_OV_Install.md)。
   - **NPU**：功耗低；新模型按版本逐步扩展，支持范围以发行说明为准。NPU 上有一些约束，比如动态形状只有有限的预览支持，见 [OPs
     NPU Impl](0575_Tools_OV_OPs_NPUImpl.md)。
   - 模型第一次编译较慢，用缓存或提前导出 blob 能显著改善启动时间，见
     [Blob](0183_Tools_OV_CompileTool.md)。
   - 性能测量：官方自带 `benchmark_genai.py`；通用基准的注意事项见
-    [基准与对比方法](0935_Tools_OV_Benchmark.md)，生成式场景关注 TTFT（首
+    [基准与对比方法](0938_Tools_OV_Benchmark.md)，生成式场景关注 TTFT（首
     token 时间）和 TPOT（每个 token 的时间）。
 
 ## 版本变化提示
