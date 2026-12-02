@@ -3,7 +3,7 @@
 | Title     | RoadMap                                               |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:13Z`                                |
-| Updated @ | `2026-11-30T15:14:59Z`                                |
+| Updated @ | `2026-12-02T11:13:32Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/855) |
 
@@ -263,7 +263,7 @@
       - [x] [GD 原理推导](/0151_ML_Arch_GD_原理)
       - [x] [BGD SGD MBGD](/0148_ML_Arch_GD_xGD)
       - [x] [Momentum](/0150_ML_Arch_GD_Momentum)
-      - [x] [优化器发展时间线](/0149_ML_Arch_GD_History)
+      - [x] [优化器发展时间线](/0149_ML_Arch_GD_Timeline)
       - [ ] Adam 与 AdamW
       - [ ] 梯度裁剪
   - 学习率与超参数
@@ -405,7 +405,7 @@
   - Transformer
       - [x] [Attention Is All You Need](/0212_ML_Attention_S)
       - [x] [Transformer](/0229_ML_Transformer)
-      - [x] [Transformer History](/0664_ML_Transformer_History)
+      - [x] [Transformer History](/0664_ML_Transformer_Timeline)
       - [x] [Efficient
         Attention](/0225_ML_Transformer_EfficientAttention)
       - [x] [Linformer](/0224_ML_Transformer_Linformer)
@@ -1155,7 +1155,7 @@
       - [x] [低比特量化](/0704_MO_Quantization_LowBit)
       - [x] [混合精度量化](/0705_MO_Quantization_MixedPrecision)
       - [x] [量化工具对比](/0709_MO_Quantization_Tools)
-      - [x] [量化发展历史](/0688_MO_Quantization_History)
+      - [x] [量化发展历史](/0688_MO_Quantization_Timeline)
   - LLM 量化
       - [x] [LLM 权重量化](/0706_MO_Quantization_LLM_Weight)
       - [x] [LLM 权重+激活量化](/0707_MO_Quantization_LLM_WA)
@@ -1165,7 +1165,7 @@
   - 知识蒸馏
       - [x] [知识蒸馏总览](/0207_MO_KD)
       - [x] [Distilling the Knowledge](/0208_MO_KD_s)
-      - [x] [蒸馏发展历史](/0336_MO_KD_History)
+      - [x] [蒸馏发展历史](/0336_MO_KD_Timeline)
       - [x] [蒸馏理论与实践](/0698_MO_KD_Theory)
       - [x] [响应蒸馏](/0689_MO_KD_Response)
       - [x] [特征蒸馏](/0690_MO_KD_Feature)
@@ -1208,18 +1208,27 @@
       - [ ] ONNX Runtime
   - OpenVINO 入门
       - [x] [OpenVINO 总览](/0185_Tools_OV)
+      - [x] [OpenVINO RoadMap](/0859_Tools_OV_RoadMap)
+      - [x] [安装与环境配置](/0933_Tools_OV_Install)
+      - [x] [第一个推理程序](/0935_Tools_OV_Quickstart)
       - [x] [Model Optimizer](/0181_Tools_OV_MO)
+      - [x] [ovc 与 convert\_model](/0940_Tools_OV_OVC)
       - [x] [Inference Engine](/0180_Tools_OV_IE)
       - [x] [静态 vs 动态 Shape](/0581_Tools_OV_InputShape)
       - [x] [OpenVINO Tips](/0184_Tools_OV_Tips)
       - [x] [OpenVINO Debug](/0527_Tools_OV_Debug)
       - [x] [OpenVINO Blob](/0183_Tools_OV_CompileTool)
+      - [x] [模型缓存](/0943_Tools_OV_ModelCache)
+      - [x] [异步推理与多流](/0941_Tools_OV_AsyncInfer)
+      - [x] [benchmark\_app](/0937_Tools_OV_BenchmarkApp)
+      - [x] [基准与对比方法](/0938_Tools_OV_Benchmark)
+      - [x] [Notebooks](/0936_Tools_OV_Notebooks)
       - [x] [Security](/0176_Tools_OV_Security)
-      - [x] [DevCloud](/0179_Tools_OV_DevCloud)
-      - [x] [Workbench](/0178_Tools_OV_Workbench)
-      - [ ] OpenVINO GenAI
+      - [x] [DevCloud 已退役](/0179_Tools_OV_DevCloud)
+      - [x] [Workbench 已停止](/0178_Tools_OV_Workbench)
+      - [x] [OpenVINO GenAI](/0946_Tools_OV_GenAI)
       - [ ] Optimum Intel
-      - [ ] OpenVINO Model Server
+      - [x] [Model Server](/0945_Tools_OV_OVMS)
   - OpenVINO 图优化
       - [x] [算子融合](/0563_Tools_OV_MO_Fusion)
       - [x] [BN Folding](/0564_Tools_OV_MO_BNFolding)
@@ -1336,7 +1345,7 @@
       - [ ] arXiv 与 Papers with Code
       - [ ] 论文复现方法
   - 前沿热点
-      - [x] [AI 热点](/0375_Hot)
+      - [x] [AI 热点](/0375_Hot_Timeline)
       - [x] [模型可解释性](/0558_Hot_Interpretability)
       - [x] [世界模型](/0566_Hot_WorldModel)
       - [x] [KnowledgeGraph](/0329_KnowledgeGraph)
