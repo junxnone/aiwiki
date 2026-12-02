@@ -4,6 +4,34 @@
 
 #### **Created**
 
+- 2026-12-02 18:46&nbsp;&nbsp; [预训练复现与小模型实验](/0959_LM_Train_SmallPretrain)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:SmallPretrain
+- 2026-12-02 18:46&nbsp;&nbsp; [检查点格式转换](/0958_LM_Train_CheckpointConvert)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:CheckpointConvert
+- 2026-12-02 18:46&nbsp;&nbsp; [通信 NCCL 与拓扑](/0957_LM_Train_NCCL)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:NCCL
+- 2026-12-02 18:46&nbsp;&nbsp; [DeepSpeed 与 Megatron](/0956_LM_Train_DeepSpeedMegatron)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DeepSpeedMegatron
+- 2026-12-02 18:46&nbsp;&nbsp; [训练吞吐 MFU](/0955_LM_Train_MFU)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:MFU
+- 2026-12-02 18:46&nbsp;&nbsp; [Loss Spike 排查](/0954_LM_Train_LossSpike)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LossSpike
+- 2026-12-02 18:46&nbsp;&nbsp; [梯度裁剪与溢出](/0953_LM_Train_GradClip)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:GradClip
+- 2026-12-02 18:46&nbsp;&nbsp; [训练监控与排错](/0952_LM_Train_Monitoring)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Monitoring
+- 2026-12-02 18:46&nbsp;&nbsp; [断点续训与容错](/0951_LM_Train_Checkpoint)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Checkpoint
+- 2026-12-02 18:46&nbsp;&nbsp; [张量并行与流水线并行](/0950_LM_Train_TPPP)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:TPPP
+- 2026-12-02 18:45&nbsp;&nbsp; [数据并行与 ZeRO FSDP](/0949_LM_Train_ZeROFSDP)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:ZeROFSDP
+- 2026-12-02 18:45&nbsp;&nbsp; [自定义算子](/0948_Tools_OV_CustomOp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CustomOp
+- 2026-12-02 18:45&nbsp;&nbsp; [损失曲线解读](/0947_LM_Train_LossCurve)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LossCurve
+- 2026-12-02 18:45&nbsp;&nbsp; [OpenVINO GenAI](/0946_Tools_OV_GenAI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenAI
+- 2026-12-02 18:45&nbsp;&nbsp; [OpenVINO Model Server](/0945_Tools_OV_OVMS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMS
+- 2026-12-02 18:45&nbsp;&nbsp; [批大小与梯度累积](/0944_LM_Train_BatchSize)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:BatchSize
+- 2026-12-02 18:45&nbsp;&nbsp; [模型缓存](/0943_Tools_OV_ModelCache)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ModelCache
+- 2026-12-02 18:45&nbsp;&nbsp; [学习率调度与预热](/0942_LM_Train_LRSchedule)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LRSchedule
+- 2026-12-02 18:45&nbsp;&nbsp; [异步推理与多流](/0941_Tools_OV_AsyncInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AsyncInfer
+- 2026-12-02 18:45&nbsp;&nbsp; [小模型消融实验](/0939_LM_Train_Ablation)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Ablation
+- 2026-12-02 18:45&nbsp;&nbsp; [基准与对比方法](/0938_Tools_OV_Benchmark)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Benchmark
+- 2026-12-02 18:45&nbsp;&nbsp; [benchmark_app](/0937_Tools_OV_BenchmarkApp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:BenchmarkApp
+- 2026-12-02 18:45&nbsp;&nbsp; [OpenVINO Notebooks](/0936_Tools_OV_Notebooks)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Notebooks
+- 2026-12-02 18:45&nbsp;&nbsp; [第一个推理程序](/0935_Tools_OV_Quickstart)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Quickstart
+- 2026-12-02 18:45&nbsp;&nbsp; [Epoch 与过训练](/0934_LM_Train_Overtraining)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Overtraining
+- 2026-12-02 18:45&nbsp;&nbsp; [安装与环境配置](/0933_Tools_OV_Install)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Install
+- 2026-12-02 18:45&nbsp;&nbsp; [Chinchilla 最优配比](/0932_LM_Train_Chinchilla)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Chinchilla
+- 2026-12-02 18:45&nbsp;&nbsp; [Scaling Law 与算力预算](/0931_LM_Train_ScalingLaw)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:ScalingLaw
 - 2026-12-02 18:32&nbsp;&nbsp; [数据 Tokenize 与打包](/0930_LM_Train_DataPacking)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataPacking
 - 2026-12-02 18:32&nbsp;&nbsp; [多语言与代码数据](/0929_LM_Train_MultilingualCode)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:MultilingualCode
 - 2026-12-02 18:32&nbsp;&nbsp; [数据去毒与过滤](/0928_LM_Train_DataFiltering)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataFiltering
@@ -901,7 +929,35 @@
 
 #### **Updated**
 
-- 2026-12-02 18:32&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 18:46&nbsp;&nbsp; [安装与环境配置](/0933_Tools_OV_Install)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Install
+- 2026-12-02 18:46&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 18:46&nbsp;&nbsp; [预训练复现与小模型实验](/0959_LM_Train_SmallPretrain)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:SmallPretrain
+- 2026-12-02 18:46&nbsp;&nbsp; [检查点格式转换](/0958_LM_Train_CheckpointConvert)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:CheckpointConvert
+- 2026-12-02 18:46&nbsp;&nbsp; [通信 NCCL 与拓扑](/0957_LM_Train_NCCL)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:NCCL
+- 2026-12-02 18:46&nbsp;&nbsp; [DeepSpeed 与 Megatron](/0956_LM_Train_DeepSpeedMegatron)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DeepSpeedMegatron
+- 2026-12-02 18:46&nbsp;&nbsp; [训练吞吐 MFU](/0955_LM_Train_MFU)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:MFU
+- 2026-12-02 18:46&nbsp;&nbsp; [Loss Spike 排查](/0954_LM_Train_LossSpike)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LossSpike
+- 2026-12-02 18:46&nbsp;&nbsp; [梯度裁剪与溢出](/0953_LM_Train_GradClip)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:GradClip
+- 2026-12-02 18:46&nbsp;&nbsp; [训练监控与排错](/0952_LM_Train_Monitoring)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Monitoring
+- 2026-12-02 18:46&nbsp;&nbsp; [断点续训与容错](/0951_LM_Train_Checkpoint)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Checkpoint
+- 2026-12-02 18:46&nbsp;&nbsp; [张量并行与流水线并行](/0950_LM_Train_TPPP)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:TPPP
+- 2026-12-02 18:45&nbsp;&nbsp; [数据并行与 ZeRO FSDP](/0949_LM_Train_ZeROFSDP)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:ZeROFSDP
+- 2026-12-02 18:45&nbsp;&nbsp; [自定义算子](/0948_Tools_OV_CustomOp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CustomOp
+- 2026-12-02 18:45&nbsp;&nbsp; [损失曲线解读](/0947_LM_Train_LossCurve)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LossCurve
+- 2026-12-02 18:45&nbsp;&nbsp; [OpenVINO GenAI](/0946_Tools_OV_GenAI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenAI
+- 2026-12-02 18:45&nbsp;&nbsp; [OpenVINO Model Server](/0945_Tools_OV_OVMS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMS
+- 2026-12-02 18:45&nbsp;&nbsp; [批大小与梯度累积](/0944_LM_Train_BatchSize)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:BatchSize
+- 2026-12-02 18:45&nbsp;&nbsp; [模型缓存](/0943_Tools_OV_ModelCache)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ModelCache
+- 2026-12-02 18:45&nbsp;&nbsp; [学习率调度与预热](/0942_LM_Train_LRSchedule)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LRSchedule
+- 2026-12-02 18:45&nbsp;&nbsp; [异步推理与多流](/0941_Tools_OV_AsyncInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AsyncInfer
+- 2026-12-02 18:45&nbsp;&nbsp; [小模型消融实验](/0939_LM_Train_Ablation)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Ablation
+- 2026-12-02 18:45&nbsp;&nbsp; [基准与对比方法](/0938_Tools_OV_Benchmark)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Benchmark
+- 2026-12-02 18:45&nbsp;&nbsp; [benchmark_app](/0937_Tools_OV_BenchmarkApp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:BenchmarkApp
+- 2026-12-02 18:45&nbsp;&nbsp; [OpenVINO Notebooks](/0936_Tools_OV_Notebooks)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Notebooks
+- 2026-12-02 18:45&nbsp;&nbsp; [第一个推理程序](/0935_Tools_OV_Quickstart)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Quickstart
+- 2026-12-02 18:45&nbsp;&nbsp; [Epoch 与过训练](/0934_LM_Train_Overtraining)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Overtraining
+- 2026-12-02 18:45&nbsp;&nbsp; [Chinchilla 最优配比](/0932_LM_Train_Chinchilla)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Chinchilla
+- 2026-12-02 18:45&nbsp;&nbsp; [Scaling Law 与算力预算](/0931_LM_Train_ScalingLaw)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:ScalingLaw
 - 2026-12-02 18:32&nbsp;&nbsp; [数据 Tokenize 与打包](/0930_LM_Train_DataPacking)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataPacking
 - 2026-12-02 18:32&nbsp;&nbsp; [多语言与代码数据](/0929_LM_Train_MultilingualCode)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:MultilingualCode
 - 2026-12-02 18:32&nbsp;&nbsp; [数据去毒与过滤](/0928_LM_Train_DataFiltering)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataFiltering

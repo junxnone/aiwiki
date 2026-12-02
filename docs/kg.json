@@ -5005,6 +5005,258 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM Train ScalingLaw",
+      "group": 3,
+      "title": "Scaling Law 与算力预算",
+      "url": "https://junxnone.github.io/aiwiki/#/0931_LM_Train_ScalingLaw",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train Chinchilla",
+      "group": 3,
+      "title": "Chinchilla 最优配比",
+      "url": "https://junxnone.github.io/aiwiki/#/0932_LM_Train_Chinchilla",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Install",
+      "group": 3,
+      "title": "安装与环境配置",
+      "url": "https://junxnone.github.io/aiwiki/#/0933_Tools_OV_Install",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train Overtraining",
+      "group": 3,
+      "title": "Epoch 与过训练",
+      "url": "https://junxnone.github.io/aiwiki/#/0934_LM_Train_Overtraining",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Quickstart",
+      "group": 3,
+      "title": "第一个推理程序",
+      "url": "https://junxnone.github.io/aiwiki/#/0935_Tools_OV_Quickstart",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Notebooks",
+      "group": 3,
+      "title": "OpenVINO Notebooks",
+      "url": "https://junxnone.github.io/aiwiki/#/0936_Tools_OV_Notebooks",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV BenchmarkApp",
+      "group": 3,
+      "title": "benchmark_app",
+      "url": "https://junxnone.github.io/aiwiki/#/0937_Tools_OV_BenchmarkApp",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Benchmark",
+      "group": 3,
+      "title": "基准与对比方法",
+      "url": "https://junxnone.github.io/aiwiki/#/0938_Tools_OV_Benchmark",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train Ablation",
+      "group": 3,
+      "title": "小模型消融实验",
+      "url": "https://junxnone.github.io/aiwiki/#/0939_LM_Train_Ablation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV AsyncInfer",
+      "group": 3,
+      "title": "异步推理与多流",
+      "url": "https://junxnone.github.io/aiwiki/#/0941_Tools_OV_AsyncInfer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train LRSchedule",
+      "group": 3,
+      "title": "学习率调度与预热",
+      "url": "https://junxnone.github.io/aiwiki/#/0942_LM_Train_LRSchedule",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ModelCache",
+      "group": 3,
+      "title": "模型缓存",
+      "url": "https://junxnone.github.io/aiwiki/#/0943_Tools_OV_ModelCache",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train BatchSize",
+      "group": 3,
+      "title": "批大小与梯度累积",
+      "url": "https://junxnone.github.io/aiwiki/#/0944_LM_Train_BatchSize",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV OVMS",
+      "group": 3,
+      "title": "OpenVINO Model Server",
+      "url": "https://junxnone.github.io/aiwiki/#/0945_Tools_OV_OVMS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV GenAI",
+      "group": 3,
+      "title": "OpenVINO GenAI",
+      "url": "https://junxnone.github.io/aiwiki/#/0946_Tools_OV_GenAI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train LossCurve",
+      "group": 3,
+      "title": "损失曲线解读",
+      "url": "https://junxnone.github.io/aiwiki/#/0947_LM_Train_LossCurve",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV CustomOp",
+      "group": 3,
+      "title": "自定义算子",
+      "url": "https://junxnone.github.io/aiwiki/#/0948_Tools_OV_CustomOp",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train ZeROFSDP",
+      "group": 3,
+      "title": "数据并行与 ZeRO FSDP",
+      "url": "https://junxnone.github.io/aiwiki/#/0949_LM_Train_ZeROFSDP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train TPPP",
+      "group": 3,
+      "title": "张量并行与流水线并行",
+      "url": "https://junxnone.github.io/aiwiki/#/0950_LM_Train_TPPP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train Checkpoint",
+      "group": 3,
+      "title": "断点续训与容错",
+      "url": "https://junxnone.github.io/aiwiki/#/0951_LM_Train_Checkpoint",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train Monitoring",
+      "group": 3,
+      "title": "训练监控与排错",
+      "url": "https://junxnone.github.io/aiwiki/#/0952_LM_Train_Monitoring",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train GradClip",
+      "group": 3,
+      "title": "梯度裁剪与溢出",
+      "url": "https://junxnone.github.io/aiwiki/#/0953_LM_Train_GradClip",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train LossSpike",
+      "group": 3,
+      "title": "Loss Spike 排查",
+      "url": "https://junxnone.github.io/aiwiki/#/0954_LM_Train_LossSpike",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train MFU",
+      "group": 3,
+      "title": "训练吞吐 MFU",
+      "url": "https://junxnone.github.io/aiwiki/#/0955_LM_Train_MFU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train DeepSpeedMegatron",
+      "group": 3,
+      "title": "DeepSpeed 与 Megatron",
+      "url": "https://junxnone.github.io/aiwiki/#/0956_LM_Train_DeepSpeedMegatron",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train NCCL",
+      "group": 3,
+      "title": "通信 NCCL 与拓扑",
+      "url": "https://junxnone.github.io/aiwiki/#/0957_LM_Train_NCCL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train CheckpointConvert",
+      "group": 3,
+      "title": "检查点格式转换",
+      "url": "https://junxnone.github.io/aiwiki/#/0958_LM_Train_CheckpointConvert",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train SmallPretrain",
+      "group": 3,
+      "title": "预训练复现与小模型实验",
+      "url": "https://junxnone.github.io/aiwiki/#/0959_LM_Train_SmallPretrain",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -9997,6 +10249,76 @@
       "expand": true
     },
     {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Install",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Quickstart",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Notebooks",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV BenchmarkApp",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Benchmark",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV AsyncInfer",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ModelCache",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OVMS",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV GenAI",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV CustomOp",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki MO KD",
       "target": "aiwiki MO KD s",
       "value": 3,
@@ -11315,6 +11637,132 @@
     {
       "source": "aiwiki LM Train",
       "target": "aiwiki LM Train DataPacking",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train ScalingLaw",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train Chinchilla",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train Overtraining",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train Ablation",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train LRSchedule",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train BatchSize",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train LossCurve",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train ZeROFSDP",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train TPPP",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train Checkpoint",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train Monitoring",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train GradClip",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train LossSpike",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train MFU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train DeepSpeedMegatron",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train NCCL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train CheckpointConvert",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train SmallPretrain",
       "value": 3,
       "visible": true,
       "expand": true
