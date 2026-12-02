@@ -2,7 +2,7 @@
 Title | LM RoadMap
 -- | --
 Created @ | `2026-12-02T09:52:45Z`
-Updated @| `2026-12-02T12:26:45Z`
+Updated @| `2026-12-02T12:32:36Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
 
@@ -449,15 +449,15 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
 ## 10 评估与安全
 
 - 评估
-  - [ ] 基准测试 MMLU 与 C-Eval
-  - [ ] 代码与数学评测
-  - [ ] HELM 与 OpenCompass
-  - [ ] 长上下文评测
-  - [ ] 评测集构建
-  - [ ] 评测指标选取
-  - [ ] LLM-as-Judge
-  - [ ] 人工评测与 Arena
-  - [ ] 评测集污染
+  - [x] [基准测试 MMLU 与 C-Eval](/1145_LM_Eval_MMLU)
+  - [x] [代码与数学评测](/1146_LM_Eval_CodeMath)
+  - [x] [HELM 与 OpenCompass](/1147_LM_Eval_HELMOpenCompass)
+  - [x] [长上下文评测](/1148_LM_Eval_LongContext)
+  - [x] [评测集构建](/1149_LM_Eval_DatasetConstruction)
+  - [x] [评测指标选取](/1150_LM_Eval_MetricSelection)
+  - [x] [LLM-as-Judge](/1151_LM_Eval_LLMJudge)
+  - [x] [人工评测与 Arena](/1152_LM_Eval_Arena)
+  - [x] [评测集污染](/1153_LM_Eval_Contamination)
   - [ ] 成员推理与数据抽取
   - [ ] 后门与投毒攻击
   - [ ] 模型窃取
@@ -517,6 +517,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
   - [x] [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap)
+
 
 
 
