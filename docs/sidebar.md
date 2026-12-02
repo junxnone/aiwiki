@@ -679,6 +679,26 @@ mode: tree
     - @0970  # Prompt Tuning
     - @0971  # P-Tuning
     - @0972  # LoRA 秩与目标层选择
+    - @0973  # DoRA 与 LoRA+
+    - @0974  # 量化感知微调
+    - @0975  # RLHF 与 PPO
+    - @0976  # DPO 与偏好优化
+    - @0977  # GRPO 与 RLVR
+    - @0978  # 奖励模型
+    - @0979  # 偏好数据采集与标注
+    - @0980  # RLAIF 与 Constitutional AI
+    - @0981  # KTO ORPO SimPO
+    - @0982  # PPO 实现细节
+    - @0983  # 奖励黑客与过优化
+    - @0984  # 过程奖励 PRM
+    - @0985  # 蒸馏式对齐
+    - @0986  # 微调框架对比
+    - @0987  # 微调显存估算
+    - @0988  # LLaMA-Factory 与 Unsloth
+    - @0989  # TRL 与 Axolotl
+    - @0990  # 多卡微调 DeepSpeed
+    - @0991  # 微调失败排查
+    - @0992  # 微调后的合并与导出
   - @0819  # Infer
     - @0834  # Basics
     - @0838  # KVCache
