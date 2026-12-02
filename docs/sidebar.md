@@ -708,6 +708,26 @@ mode: tree
     - @0837  # Speculative
     - @0840  # StructuredOutput
     - @0841  # CPU
+    - @0993  # Prefill 与 Decode
+    - @0994  # 推理延迟与吞吐指标
+    - @0995  # TTFT 与 TPOT
+    - @0996  # Roofline 与访存瓶颈
+    - @0997  # 批处理与吞吐
+    - @0998  # GPU 利用率分析
+    - @0999  # FlashAttention
+    - @1000  # PagedAttention 与 vLLM
+    - @1001  # Continuous Batching
+    - @1002  # Prefix Cache
+    - @1003  # Prefill Decode 分离
+    - @1004  # Chunked Prefill
+    - @1005  # RadixAttention
+    - @1006  # KV Cache 卸载与分层
+    - @1007  # LoRA 动态加载
+    - @1008  # 长序列调度与抢占
+    - @1009  # 投机解码 Medusa EAGLE
+    - @1010  # 约束解码 Grammar
+    - @1011  # Logprobs 与采样实现
+    - @1012  # 长上下文推理
   - @0820  # Deploy
     - @0844  # Sizing
     - @0843  # Format
