@@ -4,6 +4,25 @@
 
 #### **Created**
 
+- 2026-12-02 18:27&nbsp;&nbsp; [HBM 带宽与 Roofline](/0920_LM_Basics_Roofline)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Roofline
+- 2026-12-02 18:27&nbsp;&nbsp; [Tensor Core 与算力单位](/0919_LM_Basics_TensorCore)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TensorCore
+- 2026-12-02 18:27&nbsp;&nbsp; [CUDA 与 GPU 架构入门](/0918_LM_Basics_CUDA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:CUDA
+- 2026-12-02 18:27&nbsp;&nbsp; [GPU 显存与算力基础](/0917_LM_Basics_GPUBasics)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:GPUBasics
+- 2026-12-02 18:27&nbsp;&nbsp; [混合精度 FP16 BF16](/0916_LM_Basics_MixedPrecision)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:MixedPrecision
+- 2026-12-02 18:26&nbsp;&nbsp; [优化器 SGD 与 Adam](/0915_LM_Basics_Optimizers)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Optimizers
+- 2026-12-02 18:26&nbsp;&nbsp; [反向传播与梯度](/0914_LM_Basics_Backprop)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Backprop
+- 2026-12-02 18:26&nbsp;&nbsp; [显存占用估算](/0913_LM_Basics_MemoryEstimate)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:MemoryEstimate
+- 2026-12-02 18:26&nbsp;&nbsp; [训练 FLOPs 估算](/0912_LM_Basics_TrainFLOPs)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TrainFLOPs
+- 2026-12-02 18:26&nbsp;&nbsp; [参数量计算公式](/0911_LM_Basics_ParamCount)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:ParamCount
+- 2026-12-02 18:26&nbsp;&nbsp; [BPE 与 SentencePiece](/0910_LM_Basics_BPE)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:BPE
+- 2026-12-02 18:26&nbsp;&nbsp; [词表与 Token 化概览](/0909_LM_Basics_Tokenization)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Tokenization
+- 2026-12-02 18:26&nbsp;&nbsp; [交叉熵损失](/0908_LM_Basics_CrossEntropy)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:CrossEntropy
+- 2026-12-02 18:26&nbsp;&nbsp; [语言模型的训练目标 CLM 与 MLM](/0907_LM_Basics_TrainingObjective)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TrainingObjective
+- 2026-12-02 18:26&nbsp;&nbsp; [Prompt 与上下文](/0906_LM_Basics_PromptContext)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:PromptContext
+- 2026-12-02 18:26&nbsp;&nbsp; [采样策略 Top-k Top-p](/0905_LM_Basics_Sampling)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Sampling
+- 2026-12-02 18:26&nbsp;&nbsp; [Softmax 与温度](/0904_LM_Basics_SoftmaxTemperature)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:SoftmaxTemperature
+- 2026-12-02 18:26&nbsp;&nbsp; [困惑度 Perplexity](/0903_LM_Basics_Perplexity)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Perplexity
+- 2026-12-02 18:26&nbsp;&nbsp; [自回归语言建模](/0902_LM_Basics_Autoregressive)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Autoregressive
 - 2026-12-02 18:18&nbsp;&nbsp; [KV 的内存占用计算](/0901_LM_Basics_KVMemory)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:KVMemory
 - 2026-12-02 18:18&nbsp;&nbsp; [注意力复杂度分析](/0900_LM_Basics_AttentionComplexity)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:AttentionComplexity
 - 2026-12-02 18:18&nbsp;&nbsp; [滑动窗口注意力](/0899_LM_Basics_SlidingWindow)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:SlidingWindow
@@ -872,6 +891,25 @@
 
 #### **Updated**
 
+- 2026-12-02 18:27&nbsp;&nbsp; [HBM 带宽与 Roofline](/0920_LM_Basics_Roofline)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Roofline
+- 2026-12-02 18:27&nbsp;&nbsp; [Tensor Core 与算力单位](/0919_LM_Basics_TensorCore)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TensorCore
+- 2026-12-02 18:27&nbsp;&nbsp; [CUDA 与 GPU 架构入门](/0918_LM_Basics_CUDA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:CUDA
+- 2026-12-02 18:27&nbsp;&nbsp; [GPU 显存与算力基础](/0917_LM_Basics_GPUBasics)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:GPUBasics
+- 2026-12-02 18:27&nbsp;&nbsp; [混合精度 FP16 BF16](/0916_LM_Basics_MixedPrecision)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:MixedPrecision
+- 2026-12-02 18:26&nbsp;&nbsp; [优化器 SGD 与 Adam](/0915_LM_Basics_Optimizers)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Optimizers
+- 2026-12-02 18:26&nbsp;&nbsp; [反向传播与梯度](/0914_LM_Basics_Backprop)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Backprop
+- 2026-12-02 18:26&nbsp;&nbsp; [显存占用估算](/0913_LM_Basics_MemoryEstimate)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:MemoryEstimate
+- 2026-12-02 18:26&nbsp;&nbsp; [训练 FLOPs 估算](/0912_LM_Basics_TrainFLOPs)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TrainFLOPs
+- 2026-12-02 18:26&nbsp;&nbsp; [参数量计算公式](/0911_LM_Basics_ParamCount)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:ParamCount
+- 2026-12-02 18:26&nbsp;&nbsp; [BPE 与 SentencePiece](/0910_LM_Basics_BPE)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:BPE
+- 2026-12-02 18:26&nbsp;&nbsp; [词表与 Token 化概览](/0909_LM_Basics_Tokenization)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Tokenization
+- 2026-12-02 18:26&nbsp;&nbsp; [交叉熵损失](/0908_LM_Basics_CrossEntropy)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:CrossEntropy
+- 2026-12-02 18:26&nbsp;&nbsp; [语言模型的训练目标 CLM 与 MLM](/0907_LM_Basics_TrainingObjective)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TrainingObjective
+- 2026-12-02 18:26&nbsp;&nbsp; [Prompt 与上下文](/0906_LM_Basics_PromptContext)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:PromptContext
+- 2026-12-02 18:26&nbsp;&nbsp; [采样策略 Top-k Top-p](/0905_LM_Basics_Sampling)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Sampling
+- 2026-12-02 18:26&nbsp;&nbsp; [Softmax 与温度](/0904_LM_Basics_SoftmaxTemperature)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:SoftmaxTemperature
+- 2026-12-02 18:26&nbsp;&nbsp; [困惑度 Perplexity](/0903_LM_Basics_Perplexity)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Perplexity
+- 2026-12-02 18:26&nbsp;&nbsp; [自回归语言建模](/0902_LM_Basics_Autoregressive)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Autoregressive
 - 2026-12-02 18:18&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
 - 2026-12-02 18:18&nbsp;&nbsp; [KV 的内存占用计算](/0901_LM_Basics_KVMemory)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:KVMemory
 - 2026-12-02 18:18&nbsp;&nbsp; [注意力复杂度分析](/0900_LM_Basics_AttentionComplexity)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:AttentionComplexity

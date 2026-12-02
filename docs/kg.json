@@ -4744,6 +4744,177 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM Basics Autoregressive",
+      "group": 3,
+      "title": "自回归语言建模",
+      "url": "https://junxnone.github.io/aiwiki/#/0902_LM_Basics_Autoregressive",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics Perplexity",
+      "group": 3,
+      "title": "困惑度 Perplexity",
+      "url": "https://junxnone.github.io/aiwiki/#/0903_LM_Basics_Perplexity",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics SoftmaxTemperature",
+      "group": 3,
+      "title": "Softmax 与温度",
+      "url": "https://junxnone.github.io/aiwiki/#/0904_LM_Basics_SoftmaxTemperature",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics Sampling",
+      "group": 3,
+      "title": "采样策略 Top-k Top-p",
+      "url": "https://junxnone.github.io/aiwiki/#/0905_LM_Basics_Sampling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics PromptContext",
+      "group": 3,
+      "title": "Prompt 与上下文",
+      "url": "https://junxnone.github.io/aiwiki/#/0906_LM_Basics_PromptContext",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics TrainingObjective",
+      "group": 3,
+      "title": "语言模型的训练目标 CLM 与 MLM",
+      "url": "https://junxnone.github.io/aiwiki/#/0907_LM_Basics_TrainingObjective",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics CrossEntropy",
+      "group": 3,
+      "title": "交叉熵损失",
+      "url": "https://junxnone.github.io/aiwiki/#/0908_LM_Basics_CrossEntropy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics Tokenization",
+      "group": 3,
+      "title": "词表与 Token 化概览",
+      "url": "https://junxnone.github.io/aiwiki/#/0909_LM_Basics_Tokenization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics BPE",
+      "group": 3,
+      "title": "BPE 与 SentencePiece",
+      "url": "https://junxnone.github.io/aiwiki/#/0910_LM_Basics_BPE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics ParamCount",
+      "group": 3,
+      "title": "参数量计算公式",
+      "url": "https://junxnone.github.io/aiwiki/#/0911_LM_Basics_ParamCount",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics TrainFLOPs",
+      "group": 3,
+      "title": "训练 FLOPs 估算",
+      "url": "https://junxnone.github.io/aiwiki/#/0912_LM_Basics_TrainFLOPs",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics MemoryEstimate",
+      "group": 3,
+      "title": "显存占用估算",
+      "url": "https://junxnone.github.io/aiwiki/#/0913_LM_Basics_MemoryEstimate",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics Backprop",
+      "group": 3,
+      "title": "反向传播与梯度",
+      "url": "https://junxnone.github.io/aiwiki/#/0914_LM_Basics_Backprop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics Optimizers",
+      "group": 3,
+      "title": "优化器 SGD 与 Adam",
+      "url": "https://junxnone.github.io/aiwiki/#/0915_LM_Basics_Optimizers",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics MixedPrecision",
+      "group": 3,
+      "title": "混合精度 FP16 BF16",
+      "url": "https://junxnone.github.io/aiwiki/#/0916_LM_Basics_MixedPrecision",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics GPUBasics",
+      "group": 3,
+      "title": "GPU 显存与算力基础",
+      "url": "https://junxnone.github.io/aiwiki/#/0917_LM_Basics_GPUBasics",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics CUDA",
+      "group": 3,
+      "title": "CUDA 与 GPU 架构入门",
+      "url": "https://junxnone.github.io/aiwiki/#/0918_LM_Basics_CUDA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics TensorCore",
+      "group": 3,
+      "title": "Tensor Core 与算力单位",
+      "url": "https://junxnone.github.io/aiwiki/#/0919_LM_Basics_TensorCore",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics Roofline",
+      "group": 3,
+      "title": "HBM 带宽与 Roofline",
+      "url": "https://junxnone.github.io/aiwiki/#/0920_LM_Basics_Roofline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",

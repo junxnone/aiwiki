@@ -718,6 +718,25 @@
     - [滑动窗口注意力](/0899_LM_Basics_SlidingWindow)
     - [注意力复杂度分析](/0900_LM_Basics_AttentionComplexity)
     - [KV 的内存占用计算](/0901_LM_Basics_KVMemory)
+    - [自回归语言建模](/0902_LM_Basics_Autoregressive)
+    - [困惑度 Perplexity](/0903_LM_Basics_Perplexity)
+    - [Softmax 与温度](/0904_LM_Basics_SoftmaxTemperature)
+    - [采样策略 Top-k Top-p](/0905_LM_Basics_Sampling)
+    - [Prompt 与上下文](/0906_LM_Basics_PromptContext)
+    - [语言模型的训练目标 CLM 与 MLM](/0907_LM_Basics_TrainingObjective)
+    - [交叉熵损失](/0908_LM_Basics_CrossEntropy)
+    - [词表与 Token 化概览](/0909_LM_Basics_Tokenization)
+    - [BPE 与 SentencePiece](/0910_LM_Basics_BPE)
+    - [参数量计算公式](/0911_LM_Basics_ParamCount)
+    - [训练 FLOPs 估算](/0912_LM_Basics_TrainFLOPs)
+    - [显存占用估算](/0913_LM_Basics_MemoryEstimate)
+    - [反向传播与梯度](/0914_LM_Basics_Backprop)
+    - [优化器 SGD 与 Adam](/0915_LM_Basics_Optimizers)
+    - [混合精度 FP16 BF16](/0916_LM_Basics_MixedPrecision)
+    - [GPU 显存与算力基础](/0917_LM_Basics_GPUBasics)
+    - [CUDA 与 GPU 架构入门](/0918_LM_Basics_CUDA)
+    - [Tensor Core 与算力单位](/0919_LM_Basics_TensorCore)
+    - [HBM 带宽与 Roofline](/0920_LM_Basics_Roofline)
 - 生成模型
   - [Diffusion Model](/0512_x_DM)
     - [BLDM](/0514_x_DM_BLDM)
@@ -892,4 +911,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1819391202</sub></kbd>
+<kbd><sub>@1827591202</sub></kbd>
