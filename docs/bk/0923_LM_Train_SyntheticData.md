@@ -3,7 +3,7 @@
 | Title     | LM Train SyntheticData                                |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:31:46Z`                                |
-| Updated @ | `2026-12-02T10:31:46Z`                                |
+| Updated @ | `2026-12-02T13:21:47Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/923) |
 
@@ -35,9 +35,9 @@ Data](0821_LM_Train_Data.md)。
 | **拒绝采样 / 自举**                     | 模型多次采样，用验证器（单元测试、答案匹配、奖励模型）筛选正确样本再训练                                    | STaR、ReST、RFT                                                 |
 | **可验证领域的程序化生成**                   | 数学题模板、代码题 + 测试、形式化证明，答案可自动验证                                            | 数学 / 代码 RL 数据（RLVR）                                           |
 | **对话模拟 / 用户模拟**                   | 两个模型扮演用户与助手生成多轮对话                                                       | UltraChat                                                     |
-| **偏好数据合成**                        | 强模型 / 规则对回答排序（RLAIF），见 [RLAIF 与 Constitutional AI](0969_LM_FT_RLAIF.md) | UltraFeedback                                                 |
-| **多模态合成**                         | 用强 VLM 给图片写详细描述、生成图文指令                                                  | ShareGPT4V、LLaVA 数据，见 [多模态预训练数据](1110_LM_VLM_PretrainData.md) |
-| **检索增强合成**                        | 基于文档生成问答对（用于 RAG 评测 / 微调）                                               | 见 [评测集构建](1138_LM_Eval_DatasetConstruction.md)                |
+| **偏好数据合成**                        | 强模型 / 规则对回答排序（RLAIF），见 [RLAIF 与 Constitutional AI](0980_LM_FT_RLAIF.md) | UltraFeedback                                                 |
+| **多模态合成**                         | 用强 VLM 给图片写详细描述、生成图文指令                                                  | ShareGPT4V、LLaVA 数据，见 [多模态预训练数据](1121_LM_VLM_PretrainData.md) |
+| **检索增强合成**                        | 基于文档生成问答对（用于 RAG 评测 / 微调）                                               | 见 [评测集构建](1149_LM_Eval_DatasetConstruction.md)                |
 
 表中三列：范式、做法、例子。
 
@@ -60,7 +60,7 @@ flowchart LR
 | **风格单一 / 多样性不足**         | 教师模型口吻同质                                 | 多教师、多提示、温度与主题多样化                                    |
 | **能力上限受教师限制**            | 学生难超过教师                                  | 引入验证（RL）、搜索（MCTS）、更强来源                              |
 | **许可证与服务条款**             | 某些闭源 API 禁止用输出训练竞品                       | 审阅条款，见 [模型卡与许可证](0880_LM_Intro_ModelCardLicense.md) |
-| **评测污染**                 | 合成数据可能无意包含基准题                            | 去污染，见 [评测集污染](1142_LM_Eval_Contamination.md)        |
+| **评测污染**                 | 合成数据可能无意包含基准题                            | 去污染，见 [评测集污染](1153_LM_Eval_Contamination.md)        |
 | **偏见放大**                 | 继承教师偏见                                   | 审计与平衡                                               |
 
 表中三列：风险、说明、对策。
@@ -71,7 +71,7 @@ flowchart LR
 2.  **去重**：近重复指令很多，见 [数据清洗与去重](0921_LM_Train_DataCleaning.md)；
 3.  **验证器**：代码跑测试、数学对答案、事实对检索结果；
 4.  **模型打分**：奖励模型或 LLM-as-Judge 评分后保留高分，见
-    [LLM-as-Judge](1140_LM_Eval_LLMJudge.md)；
+    [LLM-as-Judge](1151_LM_Eval_LLMJudge.md)；
 5.  **多样性度量**：嵌入聚类、n-gram 多样性、话题覆盖；
 6.  **难度分层**：用学生模型通过率估计难度，保留"有挑战但可解"的样本；
 7.  **人工抽检**。
@@ -90,14 +90,14 @@ def gen_instructions(client, k=5):
 ```
 
 之后对每条指令生成回答，经过去重、打分、验证后得到 SFT 数据，见
-[微调数据构造](0950_LM_FT_DataConstruction.md)。
+[微调数据构造](0961_LM_FT_DataConstruction.md)。
 
 ## 在不同阶段的用法
 
   - **预训练**：重写网页、教科书式数据（Phi、Nemotron-CC、Cosmopedia），占比 10%–40%；
   - **SFT**：指令、对话、工具调用、推理链（占后训练的主体）；
   - **对齐**：偏好对、红队数据；
-  - **推理模型**：大规模可验证题上做 RL 与拒绝采样，见 [GRPO 与 RLVR](0966_LM_FT_GRPO.md)；
+  - **推理模型**：大规模可验证题上做 RL 与拒绝采样，见 [GRPO 与 RLVR](0977_LM_FT_GRPO.md)；
   - **评测**：合成测试集，需与真实分布校准。
 
 ## Reference
