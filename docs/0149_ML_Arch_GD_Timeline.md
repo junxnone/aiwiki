@@ -1,15 +1,15 @@
 ---
-Title | ML Arch GD History
+Title | ML Arch GD Timeline
 -- | --
 Created @ | `2021-04-06T06:21:52Z`
-Updated @| `2026-11-12T01:28:10Z`
+Updated @| `2026-12-02T03:32:39Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/149)
 
 ---
 # 梯度下降及其优化器的发展时间线
 
-> 梯度下降及其优化器的发展时间线。正文按 [timelinemd](https://github.com/junxnone/jstools/tree/main/timelinemd) 格式书写，可用 [timelinemd 在线工具](https://junxnone.github.io/jstools/timelinemd/?md=https://raw.githubusercontent.com/junxnone/aiwiki/main/docs/0149_ML_Arch_GD_History.md) 以交互式时间轴形式查看（页面顶部会多出同步脚本自动生成的 Title/Created/Updated 表格，不影响下方时间轴正常解析渲染）。原理与分类详见 [Gradient Descent & Optimizer](0147_ML_Arch_GD)、[BGD SGD MBGD](0148_ML_Arch_GD_xGD)、[Momentum](0150_ML_Arch_GD_Momentum)。
+> 梯度下降及其优化器的发展时间线。正文按 [timelinemd](https://github.com/junxnone/jstools/tree/main/timelinemd) 格式书写，可用 [timelinemd 在线工具](https://junxnone.github.io/jstools/timelinemd/?md=https://raw.githubusercontent.com/junxnone/aiwiki/main/docs/0149_ML_Arch_GD_Timeline.md) 以交互式时间轴形式查看（页面顶部会多出同步脚本自动生成的 Title/Created/Updated 表格，不影响下方时间轴正常解析渲染）。原理与分类详见 [Gradient Descent & Optimizer](0147_ML_Arch_GD)、[BGD SGD MBGD](0148_ML_Arch_GD_xGD)、[Momentum](0150_ML_Arch_GD_Momentum)。
 
 ### 1847  Cauchy 最速下降法
 
@@ -102,5 +102,6 @@ Moonshot AI（Kimi）团队发表《Muon is Scalable for LLM Training》（[arXi
 - [Muon: An optimizer for hidden layers in neural networks](https://kellerjordan.github.io/posts/muon/)
 - [Muon is Scalable for LLM Training](https://arxiv.org/abs/2502.16982)
 - [timelinemd 格式说明](https://github.com/junxnone/jstools/blob/main/timelinemd/README.md)
+
 
 
