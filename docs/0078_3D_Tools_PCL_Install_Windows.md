@@ -2,17 +2,14 @@
 Title | 3D Tools PCL Install Windows
 -- | --
 Created @ | `2021-05-19T02:16:51Z`
-Last Modify @| `2022-12-25T03:58:34Z`
+Updated @| `2026-12-02T09:26:29Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/78)
 
 ---
 # Build PCL with Windows
 
-## Reference
-- [Building PCL’s dependencies from source on Windows](https://pcl-tutorials.readthedocs.io/en/latest/compiling_pcl_dependencies_windows.html#compiling-pcl-dependencies-windows)
 
-## Brief
 - **Downloads Dependencies for pcl-1.11.1** `下载安装包安装或者源码编译安装`
   - [boost 1.74](https://www.boost.org/users/history/)
   - [Eigen 3.3.9](https://eigen.tuxfamily.org/index.php?title=Main_Page)
@@ -319,3 +316,7 @@ pcl_surfaced.lib
 pcl_trackingd.lib
 pcl_visualizationd.lib
 ```
+
+## Reference
+- [Building PCL’s dependencies from source on Windows](https://pcl-tutorials.readthedocs.io/en/latest/compiling_pcl_dependencies_windows.html#compiling-pcl-dependencies-windows)
+
