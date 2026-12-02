@@ -3,7 +3,7 @@
 | Title     | LM Train MultilingualCode                             |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:32:07Z`                                |
-| Updated @ | `2026-12-02T10:32:07Z`                                |
+| Updated @ | `2026-12-02T13:21:59Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/929) |
 
@@ -52,10 +52,10 @@ $$ p\_i=\\frac{n\_i^{,\\alpha}}{\\sum\_j n\_j^{,\\alpha}},\\qquad
 ### 经验
 
   - **中文**：词表需含常用汉字 / 词；继续预训练或词表扩展，见
-    [词表扩展与中文化](0957_LM_FT_VocabExtension.md)；
+    [词表扩展与中文化](0968_LM_FT_VocabExtension.md)；
   - LLaMA-3 约 5% 非英语数据（30+ 种语言），Qwen2.5 / DeepSeek 对中英更均衡；
   - 评测：C-Eval、CMMLU（中文）、MGSM、XCOPA、Flores（翻译）、Belebele，见 [基准测试 MMLU 与
-    C-Eval](1134_LM_Eval_MMLU.md)；
+    C-Eval](1145_LM_Eval_MMLU.md)；
   - 对齐阶段也需要多语言偏好数据，避免"只会用英文拒答 / 安全对齐"。
 
 ## 代码数据
@@ -101,7 +101,7 @@ $$ p\_i=\\frac{n\_i^{,\\alpha}}{\\sum\_j n\_j^{,\\alpha}},\\qquad
   - 数学网页（OpenWebMath、MathPile）、arXiv、教科书；
   - 解题数据：GSM8K、MATH 的训练集、NuminaMath、MetaMath 合成；
   - 形式化证明（Lean / Isabelle）；
-  - 通过验证器筛选的推理链，见 [GRPO 与 RLVR](0966_LM_FT_GRPO.md)。
+  - 通过验证器筛选的推理链，见 [GRPO 与 RLVR](0977_LM_FT_GRPO.md)。
 
 ## 评测
 
@@ -112,14 +112,14 @@ $$ p\_i=\\frac{n\_i^{,\\alpha}}{\\sum\_j n\_j^{,\\alpha}},\\qquad
 | 数学         | GSM8K、MATH、AIME                                                  |
 | 多语言        | MGSM、Flores、Belebele、C-Eval                                      |
 
-见 [代码与数学评测](1135_LM_Eval_CodeMath.md)。
+见 [代码与数学评测](1146_LM_Eval_CodeMath.md)。
 
 ## 实用建议
 
 1.  多语言先**保证主语言质量**，再扩展，避免平均稀释；
 2.  Tokenizer 在数据确定后**一次训练好**，覆盖代码缩进与中文；
 3.  代码数据**去重 + 许可证 + 执行验证**是三大关键；
-4.  用小模型消融验证配比：代码比例对非代码基准的影响，见 [小模型消融实验](0934_LM_Train_Ablation.md)。
+4.  用小模型消融验证配比：代码比例对非代码基准的影响，见 [小模型消融实验](0939_LM_Train_Ablation.md)。
 
 ## Reference
 
