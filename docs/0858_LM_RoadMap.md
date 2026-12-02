@@ -2,7 +2,7 @@
 Title | LM RoadMap
 -- | --
 Created @ | `2026-12-02T09:52:45Z`
-Updated @| `2026-12-02T11:49:00Z`
+Updated @| `2026-12-02T11:57:07Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
 
@@ -357,20 +357,20 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [RAG 常见问题排查](/1083_LM_RAG_Troubleshooting)
   - [x] [RAG 与微调的取舍](/1084_LM_RAG_VsFineTuning)
 - Agent
-  - [ ] Function Calling
-  - [ ] MCP 与工具协议
-  - [ ] Agent 架构与规划
-  - [ ] Agent 记忆
-  - [ ] 多 Agent 协作
-  - [ ] 工作流编排
-  - [ ] 计划与反思
-  - [ ] 代码解释器与沙箱
-  - [ ] 浏览器与电脑操控
-  - [ ] Agent 评测
-  - [ ] Agent 安全
-  - [ ] 长期记忆与个性化
-  - [ ] Multi-Agent 框架 AutoGen CrewAI
-  - [ ] A2A 协议
+  - [x] [Function Calling](/1085_LM_Agent_FunctionCalling)
+  - [x] [MCP 与工具协议](/1086_LM_Agent_MCP)
+  - [x] [Agent 架构与规划](/1087_LM_Agent_Architecture)
+  - [x] [Agent 记忆](/1088_LM_Agent_Memory)
+  - [x] [多 Agent 协作](/1089_LM_Agent_MultiAgent)
+  - [x] [工作流编排](/1090_LM_Agent_Workflow)
+  - [x] [计划与反思](/1091_LM_Agent_PlanReflect)
+  - [x] [代码解释器与沙箱](/1092_LM_Agent_CodeSandbox)
+  - [x] [浏览器与电脑操控](/1093_LM_Agent_ComputerUse)
+  - [x] [Agent 评测](/1094_LM_Agent_Evaluation)
+  - [x] [Agent 安全](/1095_LM_Agent_Security)
+  - [x] [长期记忆与个性化](/1096_LM_Agent_LongTermMemory)
+  - [x] [Multi-Agent 框架 AutoGen CrewAI](/1097_LM_Agent_Frameworks)
+  - [x] [A2A 协议](/1098_LM_Agent_A2A)
 - 工程框架
   - [ ] LangChain 与 LlamaIndex
   - [ ] 代码助手
@@ -517,6 +517,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
   - [x] [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap)
+
 
 
 
