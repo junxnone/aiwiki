@@ -2,14 +2,14 @@
 Title | Tools OV BenchmarkApp
 -- | --
 Created @ | `2026-12-02T10:45:42Z`
-Updated @| `2026-12-02T10:45:42Z`
+Updated @| `2026-12-02T10:46:56Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/937)
 
 ---
 # benchmark_app
 
-`benchmark_app` 是 OpenVINO 自带的基准测试命令行工具：给它一个模型和一个设备，它用随机数据（或你给的图片）反复推理一段时间，最后报告**延迟**和**吞吐量**。`pip install openvino` 之后就有 Python 版；C++ 版要自己编译，两者参数基本一致。官方示例（如 `hello_classification`）自己也说：只是 API 演示，**测性能请用这个工具**。测量方法和对比时的注意事项见 [基准与对比方法](0935_Tools_OV_Benchmark.md)。
+`benchmark_app` 是 OpenVINO 自带的基准测试命令行工具：给它一个模型和一个设备，它用随机数据（或你给的图片）反复推理一段时间，最后报告**延迟**和**吞吐量**。`pip install openvino` 之后就有 Python 版；C++ 版要自己编译，两者参数基本一致。官方示例（如 `hello_classification`）自己也说：只是 API 演示，**测性能请用这个工具**。测量方法和对比时的注意事项见 [基准与对比方法](0938_Tools_OV_Benchmark.md)。
 
 ## 最小用法
 
@@ -49,7 +49,7 @@ benchmark_app -m model.onnx -d AUTO              # ONNX 也能直接测，AUTO �
 
 其中：
 
-- `Compile model took`：编译到设备花的时间，包含图优化，是模型加载的冷启动成本，换成 `-cdir` 缓存后会明显缩短，见 [模型缓存](0938_Tools_OV_ModelCache.md)。
+- `Compile model took`：编译到设备花的时间，包含图优化，是模型加载的冷启动成本，换成 `-cdir` 缓存后会明显缩短，见 [模型缓存](0943_Tools_OV_ModelCache.md)。
 - `NUM_STREAMS`、`OPTIMAL_NUMBER_OF_INFER_REQUESTS`：性能提示（hint）为这个模型和设备选出的并行流数和推荐请求数。
 - `First inference took`：第一次推理耗时，通常比稳态慢（初始化、内存分配），所以它**不计入**后面的统计。
 - `Count` / `Duration`：实际完成的迭代数和总时长；`Throughput` ≈ 迭代数 × 批大小 ÷ 时长，单位 FPS。
@@ -75,7 +75,7 @@ benchmark_app -m model.onnx -d AUTO              # ONNX 也能直接测，AUTO �
 | `-exec_graph_path` | 导出编译后的执行图 | 看融合、重排之后真正执行的图，见 [算子融合](0563_Tools_OV_MO_Fusion.md) |
 | `-latency_percentile` | 延迟报告的百分位 | 范围 1 到 100，默认 50（中位数） |
 | `-dump_config` / `-load_config` | 保存 / 载入 JSON 配置 | 方便复现一次测试，命令行参数优先级更高 |
-| `-extensions` | 加载含自定义算子的库 | 见 [自定义算子](0941_Tools_OV_CustomOp.md) |
+| `-extensions` | 加载含自定义算子的库 | 见 [自定义算子](0948_Tools_OV_CustomOp.md) |
 
 表中：日常用得最多的是前五行；`-hint` 与 `-nstreams` 互斥使用，要先关掉提示再手动调。
 
@@ -90,7 +90,7 @@ benchmark_app -m model.xml -d CPU -hint none -nstreams 1   # 模拟没有提示�
 - **latency**：减少并行流数，让一个请求用尽可能多的资源，追求单次最快；适合自动驾驶、交互式应用。
 - **throughput**：把设备喂满，尽可能多的流和请求并行，追求每秒处理量；适合多路视频、批处理。GPU 上还会自动选批大小。
 - 注意：库里的默认值和工具的默认值**不同**。`compile_model` 不带提示时默认是延迟优先，而 `benchmark_app` 不写 `-hint` 时用吞吐量优先；做对比时务必显式写出 `-hint`。
-- 原理和更多参数见 [异步推理与多流](0937_Tools_OV_AsyncInfer.md)。
+- 原理和更多参数见 [异步推理与多流](0941_Tools_OV_AsyncInfer.md)。
 
 ## 逐层性能与执行图
 
@@ -116,7 +116,7 @@ benchmark_app -m model.xml -i test.jpg --mean_values [123.7,116.3,103.5] --scale
 ## 常见问题
 
 - **结果波动大**：关闭省电模式、避免热降频、测量时不要同时跑别的负载；多跑几次取中位数。
-- **GPU / NPU 不在列表里**：多半是驱动没装好，见 [安装与环境配置](0931_Tools_OV_Install.md)。
+- **GPU / NPU 不在列表里**：多半是驱动没装好，见 [安装与环境配置](0933_Tools_OV_Install.md)。
 - **MULTI 设备**：官方说明里 MULTI 现在只是 AUTO 的一个映射，要用多设备并行吞吐请用 `AUTO` 配合 `cumulative_throughput`。
 - **只想看编译时间**：加 `-cdir cache` 跑两次，第二次的 `Compile model took` 会明显变短。
 
