@@ -2,7 +2,7 @@
 Title | LM RoadMap
 -- | --
 Created @ | `2026-12-02T09:52:45Z`
-Updated @| `2026-12-02T13:02:06Z`
+Updated @| `2026-12-02T13:10:11Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
 
@@ -496,16 +496,16 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [科学发现与实验](/1183_LM_Frontier_ScientificDiscovery)
   - [x] [自动驾驶大模型](/1184_LM_Frontier_AutonomousDriving)
   - [x] [Computer Use](/1185_LM_Frontier_ComputerUse)
-  - [ ] 数字人与虚拟角色
+  - [x] [数字人与虚拟角色](/1186_LM_Frontier_DigitalHuman)
 - 时序与专用
   - [x] [GPT4TS](/0650_ML_Tasks_TimeSeries_Foundation_GPT4TS)
   - [x] [TimeLLM](/0651_ML_Tasks_TimeSeries_Foundation_TimeLLM)
   - [x] [TimeGPT-1](/0652_ML_Tasks_TimeSeries_Foundation_TimeGPT1)
-  - [ ] 代码模型与领域模型
-  - [ ] 时序基础模型
-  - [ ] 生物医药大模型
-  - [ ] 金融与法律大模型
-  - [ ] 大模型与知识图谱
+  - [x] [代码模型与领域模型](/1187_LM_Frontier_CodeModels)
+  - [x] [时序基础模型](/1188_LM_Frontier_TimeSeries)
+  - [x] [生物医药大模型](/1189_LM_Frontier_Biomedical)
+  - [x] [金融与法律大模型](/1190_LM_Frontier_FinanceLegal)
+  - [x] [大模型与知识图谱](/1191_LM_Frontier_KnowledgeGraph)
 
 ## 12 相关 RoadMap
 
@@ -517,6 +517,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
   - [x] [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap)
+
 
 
 
