@@ -2,7 +2,7 @@
 Title | LM Train DataPacking
 -- | --
 Created @ | `2026-12-02T10:32:11Z`
-Updated @| `2026-12-02T10:32:11Z`
+Updated @| `2026-12-02T13:22:01Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/930)
 
@@ -70,7 +70,7 @@ out = flash_attn_varlen_func(q, k, v, cu_seqlens_q=cu, cu_seqlens_k=cu,
 
 - `<bos>`：文档开头（LLaMA 系需要；GPT-2 系常只用 eos 分隔）；
 - `<eos>`：文档结尾，教模型"何时停止"；
-- **SFT 数据**用对话模板，损失只计算**回答部分**（mask 提示），见 [指令微调 SFT 实践](0951_LM_FT_SFT.md)；
+- **SFT 数据**用对话模板，损失只计算**回答部分**（mask 提示），见 [指令微调 SFT 实践](0962_LM_FT_SFT.md)；
 - **FIM 变换**在 Tokenize 前后完成，见 [语言模型的训练目标 CLM 与 MLM](0907_LM_Basics_TrainingObjective.md)。
 
 ## 长度与课程
@@ -109,4 +109,5 @@ assert max(max(x) for x in ds["input_ids"][:100]) < tok.vocab_size
 - [The Llama 3 Herd of Models（文档掩码）](https://arxiv.org/abs/2407.21783)
 - [FlashAttention varlen](https://github.com/Dao-AILab/flash-attention)
 - [HF - Group texts](https://huggingface.co/docs/transformers/tasks/language_modeling#preprocess)
+
 
