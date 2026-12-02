@@ -1161,6 +1161,48 @@
 
 #### **Updated**
 
+- 2026-12-02 21:22&nbsp;&nbsp; [学习率调度与预热](/0942_LM_Train_LRSchedule)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LRSchedule
+- 2026-12-02 21:22&nbsp;&nbsp; [小模型消融实验](/0939_LM_Train_Ablation)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Ablation
+- 2026-12-02 21:22&nbsp;&nbsp; [Epoch 与过训练](/0934_LM_Train_Overtraining)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Overtraining
+- 2026-12-02 21:22&nbsp;&nbsp; [Chinchilla 最优配比](/0932_LM_Train_Chinchilla)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Chinchilla
+- 2026-12-02 21:22&nbsp;&nbsp; [Scaling Law 与算力预算](/0931_LM_Train_ScalingLaw)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:ScalingLaw
+- 2026-12-02 21:22&nbsp;&nbsp; [数据 Tokenize 与打包](/0930_LM_Train_DataPacking)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataPacking
+- 2026-12-02 21:21&nbsp;&nbsp; [多语言与代码数据](/0929_LM_Train_MultilingualCode)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:MultilingualCode
+- 2026-12-02 21:21&nbsp;&nbsp; [数据去毒与过滤](/0928_LM_Train_DataFiltering)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataFiltering
+- 2026-12-02 21:21&nbsp;&nbsp; [语料格式与存储](/0927_LM_Train_CorpusFormat)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:CorpusFormat
+- 2026-12-02 21:21&nbsp;&nbsp; [版权与数据合规](/0925_LM_Train_DataCompliance)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataCompliance
+- 2026-12-02 21:21&nbsp;&nbsp; [数据质量评估](/0924_LM_Train_DataQuality)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataQuality
+- 2026-12-02 21:21&nbsp;&nbsp; [合成数据](/0923_LM_Train_SyntheticData)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:SyntheticData
+- 2026-12-02 21:21&nbsp;&nbsp; [数据配比与课程学习](/0922_LM_Train_DataMixing)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataMixing
+- 2026-12-02 21:21&nbsp;&nbsp; [数据清洗与去重](/0921_LM_Train_DataCleaning)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataCleaning
+- 2026-12-02 21:21&nbsp;&nbsp; [HBM 带宽与 Roofline](/0920_LM_Basics_Roofline)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Roofline
+- 2026-12-02 21:21&nbsp;&nbsp; [Tensor Core 与算力单位](/0919_LM_Basics_TensorCore)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TensorCore
+- 2026-12-02 21:21&nbsp;&nbsp; [CUDA 与 GPU 架构入门](/0918_LM_Basics_CUDA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:CUDA
+- 2026-12-02 21:21&nbsp;&nbsp; [GPU 显存与算力基础](/0917_LM_Basics_GPUBasics)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:GPUBasics
+- 2026-12-02 21:21&nbsp;&nbsp; [混合精度 FP16 BF16](/0916_LM_Basics_MixedPrecision)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:MixedPrecision
+- 2026-12-02 21:21&nbsp;&nbsp; [优化器 SGD 与 Adam](/0915_LM_Basics_Optimizers)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Optimizers
+- 2026-12-02 21:21&nbsp;&nbsp; [反向传播与梯度](/0914_LM_Basics_Backprop)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Backprop
+- 2026-12-02 21:21&nbsp;&nbsp; [显存占用估算](/0913_LM_Basics_MemoryEstimate)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:MemoryEstimate
+- 2026-12-02 21:21&nbsp;&nbsp; [训练 FLOPs 估算](/0912_LM_Basics_TrainFLOPs)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TrainFLOPs
+- 2026-12-02 21:21&nbsp;&nbsp; [词表与 Token 化概览](/0909_LM_Basics_Tokenization)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Tokenization
+- 2026-12-02 21:21&nbsp;&nbsp; [交叉熵损失](/0908_LM_Basics_CrossEntropy)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:CrossEntropy
+- 2026-12-02 21:21&nbsp;&nbsp; [语言模型的训练目标 CLM 与 MLM](/0907_LM_Basics_TrainingObjective)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TrainingObjective
+- 2026-12-02 21:21&nbsp;&nbsp; [Prompt 与上下文](/0906_LM_Basics_PromptContext)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:PromptContext
+- 2026-12-02 21:21&nbsp;&nbsp; [采样策略 Top-k Top-p](/0905_LM_Basics_Sampling)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Sampling
+- 2026-12-02 21:21&nbsp;&nbsp; [Softmax 与温度](/0904_LM_Basics_SoftmaxTemperature)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:SoftmaxTemperature
+- 2026-12-02 21:21&nbsp;&nbsp; [困惑度 Perplexity](/0903_LM_Basics_Perplexity)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Perplexity
+- 2026-12-02 21:21&nbsp;&nbsp; [自回归语言建模](/0902_LM_Basics_Autoregressive)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Autoregressive
+- 2026-12-02 21:21&nbsp;&nbsp; [KV 的内存占用计算](/0901_LM_Basics_KVMemory)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:KVMemory
+- 2026-12-02 21:20&nbsp;&nbsp; [注意力复杂度分析](/0900_LM_Basics_AttentionComplexity)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:AttentionComplexity
+- 2026-12-02 21:20&nbsp;&nbsp; [滑动窗口注意力](/0899_LM_Basics_SlidingWindow)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:SlidingWindow
+- 2026-12-02 21:20&nbsp;&nbsp; [MLA 多头潜在注意力](/0898_LM_Basics_MLA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:MLA
+- 2026-12-02 21:20&nbsp;&nbsp; [MQA 与 GQA](/0897_LM_Basics_GQA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:GQA
+- 2026-12-02 21:20&nbsp;&nbsp; [RoPE 与 ALiBi](/0896_LM_Basics_RoPE)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:RoPE
+- 2026-12-02 21:20&nbsp;&nbsp; [Encoder-Decoder T5](/0895_LM_Basics_T5)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:T5
+- 2026-12-02 21:20&nbsp;&nbsp; [Decoder-only GPT](/0894_LM_Basics_GPT)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:GPT
+- 2026-12-02 21:20&nbsp;&nbsp; [Encoder-only BERT](/0893_LM_Basics_BERT)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:BERT
+- 2026-12-02 21:20&nbsp;&nbsp; [GELU Swish 激活函数](/0892_LM_Basics_Activation)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Activation
+- 2026-12-02 21:20&nbsp;&nbsp; [RMSNorm](/0891_LM_Basics_RMSNorm)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:RMSNorm
 - 2026-12-02 21:20&nbsp;&nbsp; [Pre-LN 与 Post-LN](/0890_LM_Basics_PreLN)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:PreLN
 - 2026-12-02 21:20&nbsp;&nbsp; [FFN 与 SwiGLU](/0889_LM_Basics_FFNSwiGLU)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:FFNSwiGLU
 - 2026-12-02 21:20&nbsp;&nbsp; [残差连接与归一化](/0888_LM_Basics_ResidualNorm)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:ResidualNorm
@@ -1479,51 +1521,9 @@
 - 2026-12-02 18:45&nbsp;&nbsp; [数据并行与 ZeRO FSDP](/0949_LM_Train_ZeROFSDP)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:ZeROFSDP
 - 2026-12-02 18:45&nbsp;&nbsp; [损失曲线解读](/0947_LM_Train_LossCurve)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LossCurve
 - 2026-12-02 18:45&nbsp;&nbsp; [批大小与梯度累积](/0944_LM_Train_BatchSize)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:BatchSize
-- 2026-12-02 18:45&nbsp;&nbsp; [学习率调度与预热](/0942_LM_Train_LRSchedule)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LRSchedule
-- 2026-12-02 18:45&nbsp;&nbsp; [小模型消融实验](/0939_LM_Train_Ablation)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Ablation
-- 2026-12-02 18:45&nbsp;&nbsp; [Epoch 与过训练](/0934_LM_Train_Overtraining)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Overtraining
-- 2026-12-02 18:45&nbsp;&nbsp; [Chinchilla 最优配比](/0932_LM_Train_Chinchilla)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Chinchilla
-- 2026-12-02 18:45&nbsp;&nbsp; [Scaling Law 与算力预算](/0931_LM_Train_ScalingLaw)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:ScalingLaw
-- 2026-12-02 18:32&nbsp;&nbsp; [数据 Tokenize 与打包](/0930_LM_Train_DataPacking)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataPacking
-- 2026-12-02 18:32&nbsp;&nbsp; [多语言与代码数据](/0929_LM_Train_MultilingualCode)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:MultilingualCode
-- 2026-12-02 18:32&nbsp;&nbsp; [数据去毒与过滤](/0928_LM_Train_DataFiltering)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataFiltering
-- 2026-12-02 18:32&nbsp;&nbsp; [语料格式与存储](/0927_LM_Train_CorpusFormat)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:CorpusFormat
 - 2026-12-02 18:31&nbsp;&nbsp; [网页爬取与 Common Crawl](/0926_LM_Train_CommonCrawl)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:CommonCrawl
-- 2026-12-02 18:31&nbsp;&nbsp; [版权与数据合规](/0925_LM_Train_DataCompliance)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataCompliance
-- 2026-12-02 18:31&nbsp;&nbsp; [数据质量评估](/0924_LM_Train_DataQuality)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataQuality
-- 2026-12-02 18:31&nbsp;&nbsp; [合成数据](/0923_LM_Train_SyntheticData)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:SyntheticData
-- 2026-12-02 18:31&nbsp;&nbsp; [数据配比与课程学习](/0922_LM_Train_DataMixing)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataMixing
-- 2026-12-02 18:31&nbsp;&nbsp; [数据清洗与去重](/0921_LM_Train_DataCleaning)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataCleaning
-- 2026-12-02 18:27&nbsp;&nbsp; [HBM 带宽与 Roofline](/0920_LM_Basics_Roofline)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Roofline
-- 2026-12-02 18:27&nbsp;&nbsp; [Tensor Core 与算力单位](/0919_LM_Basics_TensorCore)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TensorCore
-- 2026-12-02 18:27&nbsp;&nbsp; [CUDA 与 GPU 架构入门](/0918_LM_Basics_CUDA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:CUDA
-- 2026-12-02 18:27&nbsp;&nbsp; [GPU 显存与算力基础](/0917_LM_Basics_GPUBasics)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:GPUBasics
-- 2026-12-02 18:27&nbsp;&nbsp; [混合精度 FP16 BF16](/0916_LM_Basics_MixedPrecision)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:MixedPrecision
-- 2026-12-02 18:26&nbsp;&nbsp; [优化器 SGD 与 Adam](/0915_LM_Basics_Optimizers)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Optimizers
-- 2026-12-02 18:26&nbsp;&nbsp; [反向传播与梯度](/0914_LM_Basics_Backprop)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Backprop
-- 2026-12-02 18:26&nbsp;&nbsp; [显存占用估算](/0913_LM_Basics_MemoryEstimate)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:MemoryEstimate
-- 2026-12-02 18:26&nbsp;&nbsp; [训练 FLOPs 估算](/0912_LM_Basics_TrainFLOPs)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TrainFLOPs
 - 2026-12-02 18:26&nbsp;&nbsp; [参数量计算公式](/0911_LM_Basics_ParamCount)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:ParamCount
 - 2026-12-02 18:26&nbsp;&nbsp; [BPE 与 SentencePiece](/0910_LM_Basics_BPE)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:BPE
-- 2026-12-02 18:26&nbsp;&nbsp; [词表与 Token 化概览](/0909_LM_Basics_Tokenization)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Tokenization
-- 2026-12-02 18:26&nbsp;&nbsp; [交叉熵损失](/0908_LM_Basics_CrossEntropy)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:CrossEntropy
-- 2026-12-02 18:26&nbsp;&nbsp; [语言模型的训练目标 CLM 与 MLM](/0907_LM_Basics_TrainingObjective)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TrainingObjective
-- 2026-12-02 18:26&nbsp;&nbsp; [Prompt 与上下文](/0906_LM_Basics_PromptContext)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:PromptContext
-- 2026-12-02 18:26&nbsp;&nbsp; [采样策略 Top-k Top-p](/0905_LM_Basics_Sampling)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Sampling
-- 2026-12-02 18:26&nbsp;&nbsp; [Softmax 与温度](/0904_LM_Basics_SoftmaxTemperature)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:SoftmaxTemperature
-- 2026-12-02 18:26&nbsp;&nbsp; [困惑度 Perplexity](/0903_LM_Basics_Perplexity)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Perplexity
-- 2026-12-02 18:26&nbsp;&nbsp; [自回归语言建模](/0902_LM_Basics_Autoregressive)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Autoregressive
-- 2026-12-02 18:18&nbsp;&nbsp; [KV 的内存占用计算](/0901_LM_Basics_KVMemory)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:KVMemory
-- 2026-12-02 18:18&nbsp;&nbsp; [注意力复杂度分析](/0900_LM_Basics_AttentionComplexity)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:AttentionComplexity
-- 2026-12-02 18:18&nbsp;&nbsp; [滑动窗口注意力](/0899_LM_Basics_SlidingWindow)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:SlidingWindow
-- 2026-12-02 18:18&nbsp;&nbsp; [MLA 多头潜在注意力](/0898_LM_Basics_MLA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:MLA
-- 2026-12-02 18:18&nbsp;&nbsp; [MQA 与 GQA](/0897_LM_Basics_GQA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:GQA
-- 2026-12-02 18:18&nbsp;&nbsp; [RoPE 与 ALiBi](/0896_LM_Basics_RoPE)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:RoPE
-- 2026-12-02 18:18&nbsp;&nbsp; [Encoder-Decoder T5](/0895_LM_Basics_T5)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:T5
-- 2026-12-02 18:18&nbsp;&nbsp; [Decoder-only GPT](/0894_LM_Basics_GPT)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:GPT
-- 2026-12-02 18:18&nbsp;&nbsp; [Encoder-only BERT](/0893_LM_Basics_BERT)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:BERT
-- 2026-12-02 18:17&nbsp;&nbsp; [GELU Swish 激活函数](/0892_LM_Basics_Activation)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Activation
-- 2026-12-02 18:17&nbsp;&nbsp; [RMSNorm](/0891_LM_Basics_RMSNorm)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:RMSNorm
 - 2026-12-02 18:05&nbsp;&nbsp; [大模型术语速查](/0863_LM_Intro_Glossary)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Glossary
 - 2026-12-02 18:05&nbsp;&nbsp; [大模型发展简史](/0860_LM_Intro_History)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:History
 - 2026-12-02 17:45&nbsp;&nbsp; [Stream-based Selective Sampling](/0273_ML_AL_QS_StreamBasedSelectiveSampling)&nbsp;&nbsp; :bookmark:ML :bookmark:AL :bookmark:QS :bookmark:StreamBasedSelectiveSampling
