@@ -2,7 +2,7 @@
 Title | LM Intro Capabilities
 -- | --
 Created @ | `2026-12-02T10:11:49Z`
-Updated @| `2026-12-02T10:11:49Z`
+Updated @| `2026-12-02T13:19:45Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/873)
 
@@ -54,13 +54,13 @@ flowchart LR
 
 - 要求**100% 确定与可复现**（财务计算、合规判定）→ 用规则 / 传统程序，大模型仅作辅助；
 - 需要**最新或私有事实**但未接入知识 → 先做 RAG，见 [RAG](0461_LM_RAG.md)；
-- 高风险决策（医疗、法律、安全）→ 必须人在回路，见 [内容安全与护栏](1153_LM_Safety_Guardrails.md)；
-- 精确的长数值计算 / 严格逻辑证明 → 借助工具（代码解释器）或形式化系统，见 [代码解释器与沙箱](1081_LM_Agent_CodeSandbox.md)；
+- 高风险决策（医疗、法律、安全）→ 必须人在回路，见 [内容安全与护栏](1164_LM_Safety_Guardrails.md)；
+- 精确的长数值计算 / 严格逻辑证明 → 借助工具（代码解释器）或形式化系统，见 [代码解释器与沙箱](1092_LM_Agent_CodeSandbox.md)；
 - 低延迟极致场景 → 小模型 / 传统模型。
 
 ## 评估能力的方法
 
-- 用**自有任务评测集**而非只看通用榜单，见 [评测集构建](1138_LM_Eval_DatasetConstruction.md)；
+- 用**自有任务评测集**而非只看通用榜单，见 [评测集构建](1149_LM_Eval_DatasetConstruction.md)；
 - 区分"会做"与"稳定地做"：同一任务多次采样的**一致率**；
 - 关注**失败模式**：幻觉、拒答、格式错误、提示注入。
 
@@ -68,4 +68,5 @@ flowchart LR
 
 - [Sparks of Artificial General Intelligence: Early experiments with GPT-4](https://arxiv.org/abs/2303.12712)
 - [Holistic Evaluation of Language Models (HELM)](https://crfm.stanford.edu/helm/)
+
 
