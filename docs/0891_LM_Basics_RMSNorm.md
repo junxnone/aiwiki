@@ -2,7 +2,7 @@
 Title | LM Basics RMSNorm
 -- | --
 Created @ | `2026-12-02T10:17:55Z`
-Updated @| `2026-12-02T10:17:55Z`
+Updated @| `2026-12-02T13:20:35Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/891)
 
@@ -53,7 +53,7 @@ class RMSNorm(nn.Module):
 实现细节：
 
 - **用 FP32 计算归一化**再转回低精度，是 LLaMA 实现的约定；Gemma 的 RMSNorm 缩放写成 `(1 + weight)`，注意区分；
-- 融合算子：`torch.compile` / Triton / FlashAttention 配套的 fused RMSNorm（如 `apex`、`flash-attn` 的实现）可减少显存读写，见 [算子融合与 Triton](1029_MO_Compile_Triton.md)；
+- 融合算子：`torch.compile` / Triton / FlashAttention 配套的 fused RMSNorm（如 `apex`、`flash-attn` 的实现）可减少显存读写，见 [算子融合与 Triton](1040_MO_Compile_Triton.md)；
 - RMSNorm 是**访存受限**算子，融合收益大。
 
 ## 与 LayerNorm 的对比
@@ -73,7 +73,7 @@ class RMSNorm(nn.Module):
 
 - **QK-Norm**：对 Q、K 做 RMSNorm，防止注意力 logits 过大，见 [Train Stability](0831_LM_Train_Stability.md)；
 - **Pre-Norm 位置**：与 Pre-LN 结合，见 [Pre-LN 与 Post-LN](0890_LM_Basics_PreLN.md)；
-- **量化友好性**：归一化权重常与相邻线性层**融合**（把 $\mathbf{g}$ 折叠进下一层权重）用于推理，减少算子；SmoothQuant、AWQ 利用此类融合，见 [SmoothQuant](1012_MO_Quantization_LLM_SmoothQuant.md)；
+- **量化友好性**：归一化权重常与相邻线性层**融合**（把 $\mathbf{g}$ 折叠进下一层权重）用于推理，减少算子；SmoothQuant、AWQ 利用此类融合，见 [SmoothQuant](1023_MO_Quantization_LLM_SmoothQuant.md)；
 - **OpenVINO / ONNX**：RMSNorm 往往被分解为若干基础算子，部署时融合成一个，见 [OpenVINO 算子融合](0563_Tools_OV_MO_Fusion.md)。
 
 ## Reference
@@ -81,4 +81,5 @@ class RMSNorm(nn.Module):
 - [Root Mean Square Layer Normalization](https://arxiv.org/abs/1910.07467)
 - [LLaMA](https://arxiv.org/abs/2302.13971)
 - [Gemma Technical Report](https://arxiv.org/abs/2403.08295)
+
 
