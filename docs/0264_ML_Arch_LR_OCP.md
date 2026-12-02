@@ -2,22 +2,14 @@
 Title | ML Arch LR OCP
 -- | --
 Created @ | `2019-09-03T09:39:35Z`
-Updated @| `2023-02-02T08:54:51Z`
+Updated @| `2026-12-02T09:44:54Z`
 Labels | `index`
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/264)
 
 ---
 # One Cycle Policy
 
-## Reference
 
-- [The 1cycle policy](https://sgugger.github.io/the-1cycle-policy.html)
-- [Cyclic Learning Rates和One Cycle Policy-Keras](https://blog.csdn.net/m0_37477175/article/details/89400436)
-- [1cycle策略：实践中的学习率设定应该是先增再降](https://www.jiqizhixin.com/articles/041905)
-- [paper - A disciplined approach to neural network hyper-parameters: Part 1 -- learning rate, batch size, momentum, and weight decay](https://arxiv.org/pdf/1803.09820.pdf)
-- [callbacks.one_cycle - fastai](https://docs.fast.ai/callbacks.one_cycle.html)
-
-## Brief
 - One Cycle Policy 动机是，在学习过程中，当学习速率较高时，学习速率作为正则化方法发挥作用，防止网络过度拟合。
 
 ## Steps
@@ -33,3 +25,12 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/264)
 
 - the batch size should be set to the highest possible value to fit in the available memory
 - never forget to re-run the Learning Rate Finder
+
+## Reference
+
+- [The 1cycle policy](https://sgugger.github.io/the-1cycle-policy.html)
+- [Cyclic Learning Rates和One Cycle Policy-Keras](https://blog.csdn.net/m0_37477175/article/details/89400436)
+- [1cycle策略：实践中的学习率设定应该是先增再降](https://www.jiqizhixin.com/articles/041905)
+- [paper - A disciplined approach to neural network hyper-parameters: Part 1 -- learning rate, batch size, momentum, and weight decay](https://arxiv.org/pdf/1803.09820.pdf)
+- [callbacks.one_cycle - fastai](https://docs.fast.ai/callbacks.one_cycle.html)
+
