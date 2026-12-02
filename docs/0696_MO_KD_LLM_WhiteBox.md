@@ -2,7 +2,7 @@
 Title | MO KD LLM WhiteBox
 -- | --
 Created @ | `2026-11-23T01:55:41Z`
-Updated @| `2026-11-23T02:42:57Z`
+Updated @| `2026-12-02T11:13:13Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/696)
 
@@ -15,7 +15,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/696)
 
 > 标注约定：未标注的内容来自上述论文原文；`[解读]` 是对论文的理解，`[经验]` 是一般经验，`[待核实]` 是未能确认的内容。
 
-本站相关：总览 [知识蒸馏](0207_MO_KD)；发展历史 [KD History](0336_MO_KD_History)；基础损失与温度 [响应蒸馏](/0689_MO_KD_Response)；特征、注意力对齐的思想 [特征蒸馏](/0690_MO_KD_Feature)；黑盒蒸馏与推理蒸馏 [LLM 黑盒蒸馏](/0697_MO_KD_LLM_BlackBox)；视觉 Transformer 中的蒸馏见 [检测/分割/ViT 蒸馏](/0695_MO_KD_CV)。
+本站相关：总览 [知识蒸馏](0207_MO_KD)；发展历史 [KD History](0336_MO_KD_Timeline)；基础损失与温度 [响应蒸馏](/0689_MO_KD_Response)；特征、注意力对齐的思想 [特征蒸馏](/0690_MO_KD_Feature)；黑盒蒸馏与推理蒸馏 [LLM 黑盒蒸馏](/0697_MO_KD_LLM_BlackBox)；视觉 Transformer 中的蒸馏见 [检测/分割/ViT 蒸馏](/0695_MO_KD_CV)。
 
 ## 1. 解决什么问题
 
@@ -222,5 +222,6 @@ $$
 - Gu Y, Dong L, Wei F, Huang M. MiniLLM: On-Policy Distillation of Large Language Models. ICLR 2024. arXiv:2306.08543
 - Agarwal R, Vieillard N, Zhou Y 等. On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes. ICLR 2024. arXiv:2306.13649 `[作者列表待核实]`
 - Ko J, Kim S, Chen T, Yun S-Y. DistiLLM: Towards Streamlined Distillation for Large Language Models. ICML 2024 `[会议待核实]`. arXiv:2402.03898
+
 
 
