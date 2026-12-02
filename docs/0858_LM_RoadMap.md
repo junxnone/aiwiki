@@ -2,7 +2,7 @@
 Title | LM RoadMap
 -- | --
 Created @ | `2026-12-02T09:52:45Z`
-Updated @| `2026-12-02T09:52:45Z`
+Updated @| `2026-12-02T10:00:49Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
 
@@ -148,7 +148,6 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
 - 评估
   - [x] [Train Eval](/0827_LM_Train_Eval)
   - [x] [LLMs Metrics](/0503_LM_LLMs_Metrics)
-  - [ ] 训练日志与可观测
   - [ ] 预训练复现与小模型实验
 
 ## 4 微调与对齐
@@ -235,7 +234,6 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [ ] Chunked Prefill
   - [ ] RadixAttention
   - [ ] KV Cache 卸载与分层
-  - [ ] MQA GQA 与 KV 压缩
   - [ ] LoRA 动态加载
   - [ ] 长序列调度与抢占
   - [ ] 投机解码 Medusa EAGLE
@@ -403,7 +401,6 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [ ] CLIP 对比学习
   - [ ] 视觉编码器与投影层
   - [ ] LLaVA 类架构
-  - [ ] 语音模型 Whisper 与 TTS
   - [ ] 视频理解
   - [ ] Qwen-VL 与 InternVL
   - [ ] 高分辨率与动态分辨率
@@ -448,7 +445,6 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [AIGC Tools](/0456_Hot_AIGC_Tools)
   - [x] [世界模型](/0566_Hot_WorldModel)
   - [ ] 生成内容检测
-  - [ ] AIGC 版权与伦理
 
 ## 10 评估与安全
 
@@ -457,8 +453,6 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [ ] 代码与数学评测
   - [ ] HELM 与 OpenCompass
   - [ ] 长上下文评测
-  - [ ] 多模态评测基准
-  - [ ] 推理与 Agent 评测
   - [ ] 评测集构建
   - [ ] 评测指标选取
   - [ ] LLM-as-Judge
@@ -503,7 +497,6 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [ ] 自动驾驶大模型
   - [ ] Computer Use
   - [ ] 数字人与虚拟角色
-  - [ ] 边缘与端侧模型
 - 时序与专用
   - [x] [GPT4TS](/0650_ML_Tasks_TimeSeries_Foundation_GPT4TS)
   - [x] [TimeLLM](/0651_ML_Tasks_TimeSeries_Foundation_TimeLLM)
@@ -523,4 +516,5 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
   - [x] [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap)
+
 
