@@ -3,7 +3,7 @@
 | Title     | LM Basics Autoregressive                              |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:26:14Z`                                |
-| Updated @ | `2026-12-02T10:26:14Z`                                |
+| Updated @ | `2026-12-02T13:21:02Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/902) |
 
@@ -76,8 +76,8 @@ KVCache](0838_LM_Infer_KVCache.md)。
 
 1.  **暴露偏差（Exposure Bias）**：训练时看到真实前缀，推理时看到自己生成的（可能有错）前缀，误差会累积；
 2.  **串行生成**：无法并行生成多个 token，延迟与长度成正比，这是推理优化（投机解码、多 Token 预测）的出发点，见 [投机解码
-    Medusa EAGLE](0998_LM_Infer_MedusaEAGLE.md)、[多 Token
-    预测](1164_LM_Frontier_MultiTokenPrediction.md)；
+    Medusa EAGLE](1009_LM_Infer_MedusaEAGLE.md)、[多 Token
+    预测](1175_LM_Frontier_MultiTokenPrediction.md)；
 3.  **单向**：只用左侧上下文，对"填空"任务不如双向模型，可用 FIM（Fill-in-the-Middle）训练补足（代码补全常用）；
 4.  **不保证事实**：学的是分布而非真值，见 [大模型的局限与幻觉](0874_LM_Intro_Limitations.md)；
 5.  **错误的"反转诅咒"**：学到"A 是 B 的 X"不一定能推出"B 的 X 是 A"。
