@@ -599,6 +599,7 @@ mode: tree
     - @0682  # Chronos2
   - @0610  # 时间序列模型评估指标
 - @0408  # 大模型
+  - @0858  # LM RoadMap
   - @0817  # Lifecycle
   - @0498  # 大模型分布图
   - @0446  # Large Language Models
