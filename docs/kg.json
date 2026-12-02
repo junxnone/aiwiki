@@ -5743,6 +5743,78 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM Infer CostEstimate",
+      "group": 3,
+      "title": "推理成本估算",
+      "url": "https://junxnone.github.io/aiwiki/#/1014_LM_Infer_CostEstimate",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer vLLM",
+      "group": 3,
+      "title": "vLLM",
+      "url": "https://junxnone.github.io/aiwiki/#/1015_LM_Infer_vLLM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer SGLang",
+      "group": 3,
+      "title": "SGLang",
+      "url": "https://junxnone.github.io/aiwiki/#/1016_LM_Infer_SGLang",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer TensorRTLLM",
+      "group": 3,
+      "title": "TensorRT-LLM",
+      "url": "https://junxnone.github.io/aiwiki/#/1017_LM_Infer_TensorRTLLM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer LlamaCpp",
+      "group": 3,
+      "title": "llama.cpp",
+      "url": "https://junxnone.github.io/aiwiki/#/1018_LM_Infer_LlamaCpp",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer OpenVINOGenAI",
+      "group": 3,
+      "title": "OpenVINO GenAI",
+      "url": "https://junxnone.github.io/aiwiki/#/1019_LM_Infer_OpenVINOGenAI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer MLCONNX",
+      "group": 3,
+      "title": "MLC LLM 与 ONNX Runtime",
+      "url": "https://junxnone.github.io/aiwiki/#/1020_LM_Infer_MLCONNX",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer EngineSelection",
+      "group": 3,
+      "title": "推理引擎选型",
+      "url": "https://junxnone.github.io/aiwiki/#/1021_LM_Infer_EngineSelection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -12683,6 +12755,62 @@
     {
       "source": "aiwiki LM Infer",
       "target": "aiwiki LM Infer LongContext",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer CostEstimate",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer vLLM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer SGLang",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer TensorRTLLM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer LlamaCpp",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer OpenVINOGenAI",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer MLCONNX",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer EngineSelection",
       "value": 3,
       "visible": true,
       "expand": true

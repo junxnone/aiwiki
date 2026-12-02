@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-12-02 19:13&nbsp;&nbsp; [推理引擎选型](/1021_LM_Infer_EngineSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:EngineSelection
+- 2026-12-02 19:13&nbsp;&nbsp; [MLC LLM 与 ONNX Runtime](/1020_LM_Infer_MLCONNX)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:MLCONNX
+- 2026-12-02 19:13&nbsp;&nbsp; [OpenVINO GenAI](/1019_LM_Infer_OpenVINOGenAI)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:OpenVINOGenAI
+- 2026-12-02 19:13&nbsp;&nbsp; [llama.cpp](/1018_LM_Infer_LlamaCpp)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:LlamaCpp
+- 2026-12-02 19:13&nbsp;&nbsp; [TensorRT-LLM](/1017_LM_Infer_TensorRTLLM)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:TensorRTLLM
+- 2026-12-02 19:13&nbsp;&nbsp; [SGLang](/1016_LM_Infer_SGLang)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:SGLang
+- 2026-12-02 19:13&nbsp;&nbsp; [vLLM](/1015_LM_Infer_vLLM)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:vLLM
+- 2026-12-02 19:13&nbsp;&nbsp; [推理成本估算](/1014_LM_Infer_CostEstimate)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:CostEstimate
 - 2026-12-02 19:09&nbsp;&nbsp; [长上下文推理](/1012_LM_Infer_LongContext)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:LongContext
 - 2026-12-02 19:09&nbsp;&nbsp; [Logprobs 与采样实现](/1011_LM_Infer_Logprobs)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:Logprobs
 - 2026-12-02 19:09&nbsp;&nbsp; [约束解码 Grammar](/1010_LM_Infer_GrammarDecoding)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:GrammarDecoding
@@ -983,7 +991,30 @@
 
 #### **Updated**
 
-- 2026-12-02 19:09&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 19:13&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
+- 2026-12-02 19:13&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 19:13&nbsp;&nbsp; [[AI RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0855_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0855_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
+- 2026-12-02 19:13&nbsp;&nbsp; [推理引擎选型](/1021_LM_Infer_EngineSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:EngineSelection
+- 2026-12-02 19:13&nbsp;&nbsp; [模型性能优化技术](/0471_MO)&nbsp;&nbsp; :bookmark:MO
+- 2026-12-02 19:13&nbsp;&nbsp; [MLC LLM 与 ONNX Runtime](/1020_LM_Infer_MLCONNX)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:MLCONNX
+- 2026-12-02 19:13&nbsp;&nbsp; [OpenVINO GenAI](/1019_LM_Infer_OpenVINOGenAI)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:OpenVINOGenAI
+- 2026-12-02 19:13&nbsp;&nbsp; [蒸馏理论与实践](/0698_MO_KD_Theory)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Theory
+- 2026-12-02 19:13&nbsp;&nbsp; [llama.cpp](/1018_LM_Infer_LlamaCpp)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:LlamaCpp
+- 2026-12-02 19:13&nbsp;&nbsp; [LLM 黑盒蒸馏](/0697_MO_KD_LLM_BlackBox)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:LLM :bookmark:BlackBox
+- 2026-12-02 19:13&nbsp;&nbsp; [TensorRT-LLM](/1017_LM_Infer_TensorRTLLM)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:TensorRTLLM
+- 2026-12-02 19:13&nbsp;&nbsp; [LLM 白盒蒸馏](/0696_MO_KD_LLM_WhiteBox)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:LLM :bookmark:WhiteBox
+- 2026-12-02 19:13&nbsp;&nbsp; [SGLang](/1016_LM_Infer_SGLang)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:SGLang
+- 2026-12-02 19:13&nbsp;&nbsp; [vLLM](/1015_LM_Infer_vLLM)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:vLLM
+- 2026-12-02 19:13&nbsp;&nbsp; [检测/分割/ViT 蒸馏](/0695_MO_KD_CV)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:CV
+- 2026-12-02 19:13&nbsp;&nbsp; [推理成本估算](/1014_LM_Infer_CostEstimate)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:CostEstimate
+- 2026-12-02 19:13&nbsp;&nbsp; [无数据蒸馏（Data-Free KD）](/0694_MO_KD_DataFree)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:DataFree
+- 2026-12-02 19:12&nbsp;&nbsp; [自蒸馏（Self-Distillation）](/0693_MO_KD_Self)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Self
+- 2026-12-02 19:12&nbsp;&nbsp; [在线蒸馏（Online KD）](/0692_MO_KD_Online)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Online
+- 2026-12-02 19:12&nbsp;&nbsp; [关系蒸馏（Relation-based KD）](/0691_MO_KD_Relation)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Relation
+- 2026-12-02 19:12&nbsp;&nbsp; [特征蒸馏（Feature-based KD）](/0690_MO_KD_Feature)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Feature
+- 2026-12-02 19:12&nbsp;&nbsp; [响应蒸馏（Response-based KD）](/0689_MO_KD_Response)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Response
+- 2026-12-02 19:12&nbsp;&nbsp; [量化](/0312_MO_Quantization)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization
+- 2026-12-02 19:12&nbsp;&nbsp; [知识蒸馏](/0207_MO_KD)&nbsp;&nbsp; :bookmark:MO :bookmark:KD
 - 2026-12-02 19:09&nbsp;&nbsp; [长上下文推理](/1012_LM_Infer_LongContext)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:LongContext
 - 2026-12-02 19:09&nbsp;&nbsp; [Logprobs 与采样实现](/1011_LM_Infer_Logprobs)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:Logprobs
 - 2026-12-02 19:09&nbsp;&nbsp; [约束解码 Grammar](/1010_LM_Infer_GrammarDecoding)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:GrammarDecoding
@@ -1175,8 +1206,6 @@
 - 2026-12-01 09:21&nbsp;&nbsp; [ANN 近似最近邻](/0103_ML_NNS_ANN)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:ANN
 - 2026-12-01 09:20&nbsp;&nbsp; [损失代价目标函数](/0378_ML_Arch_Func)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:Func
 - 2026-12-01 09:19&nbsp;&nbsp; [传统机器学习](/0367_ML_OML)&nbsp;&nbsp; :bookmark:ML :bookmark:OML
-- 2026-12-01 00:12&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
-- 2026-11-30 23:14&nbsp;&nbsp; [[AI RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0855_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0855_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-30 18:49&nbsp;&nbsp; [ResNet](/0051_ML_Tasks_Image_Classification_ResNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:ResNet
 - 2026-11-29 20:43&nbsp;&nbsp; [Transform](/0766_RL_Robot_Transform)&nbsp;&nbsp; :bookmark:RL :bookmark:Robot :bookmark:Transform
 - 2026-11-29 20:43&nbsp;&nbsp; [RL Tasks](/0457_RL_Taks)&nbsp;&nbsp; :bookmark:RL :bookmark:Taks
@@ -1208,7 +1237,6 @@
 - 2026-11-29 20:33&nbsp;&nbsp; [Tip-Adapter](/0475_paper_TipAdapter)&nbsp;&nbsp; :bookmark:paper :bookmark:TipAdapter
 - 2026-11-29 20:33&nbsp;&nbsp; [CoOP](/0474_paper_CoOP)&nbsp;&nbsp; :bookmark:paper :bookmark:CoOP
 - 2026-11-29 20:32&nbsp;&nbsp; [OpenCV Mat](/0473_OpenCV_IO_Mat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IO :bookmark:Mat
-- 2026-11-29 20:32&nbsp;&nbsp; [模型性能优化技术](/0471_MO)&nbsp;&nbsp; :bookmark:MO
 - 2026-11-29 20:32&nbsp;&nbsp; [Eureka](/0470_paper_Eureka)&nbsp;&nbsp; :bookmark:paper :bookmark:Eureka
 - 2026-11-29 20:31&nbsp;&nbsp; [GLIP](/0463_LM_VLM_GLIP)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:GLIP
 - 2026-11-29 20:31&nbsp;&nbsp; [有趣的工具](/0462_有趣的工具)&nbsp;&nbsp; :bookmark:有趣的工具
@@ -1411,7 +1439,6 @@
 - 2026-11-26 16:14&nbsp;&nbsp; [OpenVINO 算子融合](/0563_Tools_OV_MO_Fusion)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MO :bookmark:Fusion
 - 2026-11-26 11:29&nbsp;&nbsp; [LeNet](/0024_ML_Tasks_Image_Classification_LeNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:LeNet
 - 2026-11-26 09:48&nbsp;&nbsp; [时间序列模型发展时间线](/0611_ML_Tasks_TimeSeries_Timeline)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Timeline
-- 2026-11-26 09:48&nbsp;&nbsp; [量化](/0312_MO_Quantization)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization
 - 2026-11-26 09:30&nbsp;&nbsp; [Image 相关 Tasks](/0420_ML_Tasks_Image)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image
 - 2026-11-26 09:30&nbsp;&nbsp; [RetinaNet](/0804_ML_Tasks_Image_Detection_RetinaNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:RetinaNet
 - 2026-11-26 09:30&nbsp;&nbsp; [FPN](/0803_ML_Tasks_Image_Detection_FPN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:FPN
@@ -1589,7 +1616,6 @@
 - 2026-11-24 10:49&nbsp;&nbsp; [Dice Coefficient 骰子系数](/0714_ML_Metrics_Segmentation_Dice)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Segmentation :bookmark:Dice
 - 2026-11-24 10:49&nbsp;&nbsp; [Retrieval Metrics 检索指标](/0712_ML_Metrics_Retrieval)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Retrieval
 - 2026-11-24 09:04&nbsp;&nbsp; [Segmentation Metrics](/0231_ML_Metrics_Segmentation)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Segmentation
-- 2026-11-23 17:23&nbsp;&nbsp; [知识蒸馏](/0207_MO_KD)&nbsp;&nbsp; :bookmark:MO :bookmark:KD
 - 2026-11-23 14:17&nbsp;&nbsp; [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics
 - 2026-11-23 14:17&nbsp;&nbsp; [机器学习时间序列模型](/0605_ML_Tasks_TimeSeries_ML)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML
 - 2026-11-23 14:17&nbsp;&nbsp; [生成式时间序列模型](/0607_ML_Tasks_TimeSeries_Generative)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative
@@ -1610,16 +1636,6 @@
 - 2026-11-23 10:43&nbsp;&nbsp; [量化校准（Calibration）](/0701_MO_Quantization_Calibration)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:Calibration
 - 2026-11-23 10:43&nbsp;&nbsp; [量化数据类型（FP8/MX/NF4）](/0700_MO_Quantization_DataType)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:DataType
 - 2026-11-23 10:43&nbsp;&nbsp; [量化基础原理](/0699_MO_Quantization_Basics)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:Basics
-- 2026-11-23 10:43&nbsp;&nbsp; [蒸馏理论与实践](/0698_MO_KD_Theory)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Theory
-- 2026-11-23 10:43&nbsp;&nbsp; [LLM 黑盒蒸馏](/0697_MO_KD_LLM_BlackBox)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:LLM :bookmark:BlackBox
-- 2026-11-23 10:42&nbsp;&nbsp; [LLM 白盒蒸馏](/0696_MO_KD_LLM_WhiteBox)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:LLM :bookmark:WhiteBox
-- 2026-11-23 10:42&nbsp;&nbsp; [检测/分割/ViT 蒸馏](/0695_MO_KD_CV)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:CV
-- 2026-11-23 10:42&nbsp;&nbsp; [无数据蒸馏（Data-Free KD）](/0694_MO_KD_DataFree)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:DataFree
-- 2026-11-23 10:42&nbsp;&nbsp; [自蒸馏（Self-Distillation）](/0693_MO_KD_Self)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Self
-- 2026-11-23 10:42&nbsp;&nbsp; [在线蒸馏（Online KD）](/0692_MO_KD_Online)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Online
-- 2026-11-23 10:42&nbsp;&nbsp; [关系蒸馏（Relation-based KD）](/0691_MO_KD_Relation)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Relation
-- 2026-11-23 10:42&nbsp;&nbsp; [特征蒸馏（Feature-based KD）](/0690_MO_KD_Feature)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Feature
-- 2026-11-23 10:42&nbsp;&nbsp; [响应蒸馏（Response-based KD）](/0689_MO_KD_Response)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Response
 - 2026-11-23 10:01&nbsp;&nbsp; [Distilling the Knowledge in a Neural Network](/0208_MO_KD_s)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:s
 - 2026-11-20 17:27&nbsp;&nbsp; [MambaSingleLayer](/0687_ML_Tasks_TimeSeries_Deep_MambaSingleLayer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MambaSingleLayer
 - 2026-11-20 17:25&nbsp;&nbsp; [MultiPatchFormer](/0686_ML_Tasks_TimeSeries_Deep_MultiPatchFormer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MultiPatchFormer
