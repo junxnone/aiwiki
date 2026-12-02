@@ -3,7 +3,7 @@
 | Title     | LM Basics AttentionComplexity                         |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:18:26Z`                                |
-| Updated @ | `2026-12-02T10:18:26Z`                                |
+| Updated @ | `2026-12-02T13:20:57Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/900) |
 
@@ -50,12 +50,12 @@ $\\approx 16,T,d^2$（线性于 $T$）。
   - **朴素实现**要把 $T\\times T$ 的分数矩阵写入显存：每头每序列 $T^2$ 个元素，$h$ 头共
     $h,T^2$；$T=32768$、$h=32$、FP16 时约 $2\\times 32\\times
     32768^2\\approx 64\\ \\text{GB}$（单序列单层！），不可行；
-  - 这也是为什么需要 [FlashAttention](0988_LM_Infer_FlashAttention.md)：**分块计算 +
+  - 这也是为什么需要 [FlashAttention](0999_LM_Infer_FlashAttention.md)：**分块计算 +
     在线 softmax**，不实体化 $T\\times T$ 矩阵，显存降到 $O(T)$，并减少 HBM 读写；
   - **推理 Decode**：每步只有 1 个新 query，对 $T$ 个缓存的 K、V 做注意力，计算量仅
     $O(Td)$，但要读取全部 KV Cache —— **访存受限**，见 [KV
     的内存占用计算](0901_LM_Basics_KVMemory.md)、[Roofline
-    与访存瓶颈](0985_LM_Infer_MemoryBound.md)。
+    与访存瓶颈](0996_LM_Infer_MemoryBound.md)。
 
 ## 训练与推理两个阶段的差异
 
@@ -71,8 +71,8 @@ $\\approx 16,T,d^2$（线性于 $T$）。
 | **精确但高效**            | FlashAttention（IO 感知）                                          | 仍 $O(T^2)$ 计算，显存 $O(T)$  | 无精度损失                                                           |
 | **减少 KV**            | MQA / GQA / MLA，见 [MQA 与 GQA](0897_LM_Basics_GQA.md)           | 缓存变小                     | 轻微质量影响                                                          |
 | **局部 / 稀疏**          | 滑动窗口、块稀疏、全局 token，见 [滑动窗口注意力](0899_LM_Basics_SlidingWindow.md) | $O(TW)$ 或 $O(T\\sqrt T)$ | 长距离依赖受限                                                         |
-| **低秩 / 核方法 / 线性注意力** | Linformer、Performer、RWKV、Mamba                                 | $O(T)$                   | 表达能力与召回下降，见 [线性注意力](1160_LM_Frontier_LinearAttention.md)        |
-| **KV 压缩 / 驱逐**       | 量化、H2O、SnapKV                                                  | 降低访存                     | 信息损失，见 [KV Cache 压缩](1017_MO_Quantization_LLM_KVCompression.md) |
+| **低秩 / 核方法 / 线性注意力** | Linformer、Performer、RWKV、Mamba                                 | $O(T)$                   | 表达能力与召回下降，见 [线性注意力](1171_LM_Frontier_LinearAttention.md)        |
+| **KV 压缩 / 驱逐**       | 量化、H2O、SnapKV                                                  | 降低访存                     | 信息损失，见 [KV Cache 压缩](1028_MO_Quantization_LLM_KVCompression.md) |
 | **检索 / 分块**          | 先检索相关块再注意力（Memory、RAG）                                         | 次线性                      | 依赖检索质量                                                          |
 
 表中四列：路线、思路、复杂度、代价。
@@ -89,7 +89,7 @@ T*{\\text{decode per token}}\\approx
 其中：$\\text{FLOPs}*{\\text{layers}}(T)$ 是所有层的总计算量（含 $T^2$
 项）；$M*{\\text{weights}}$ 是权重字节数；$M\_{\\text{KV}}(T)$ 是当前 KV Cache
 字节数；两个公式分别说明 Prefill 受算力限制、Decode 受带宽限制。长上下文下 $M\_{\\text{KV}}(T)$
-可能超过权重，成为主导，见 [长上下文推理](1001_LM_Infer_LongContext.md)。
+可能超过权重，成为主导，见 [长上下文推理](1012_LM_Infer_LongContext.md)。
 
 ## 验证实验
 
