@@ -2,7 +2,7 @@
 Title | ML AL QS StreamBasedSelectiveSampling
 -- | --
 Created @ | `2020-10-23T02:23:33Z`
-Updated @| `2026-11-29T12:13:21Z`
+Updated @| `2026-12-02T09:45:28Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/273)
 
@@ -13,7 +13,6 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/273)
 
 主动学习中的一种查询场景：未标注样本像**数据流**一样一个一个到来，对每个样本**立刻决定**是否请求标注（要还是不要），不会回头。
 
-## Brief
 -  更接近真实分布
 - Mobile Device
 
