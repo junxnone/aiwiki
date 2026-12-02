@@ -2,7 +2,7 @@
 Title | LM Intro FoundationModel
 -- | --
 Created @ | `2026-12-02T10:12:02Z`
-Updated @| `2026-12-02T10:12:02Z`
+Updated @| `2026-12-02T13:19:52Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/876)
 
@@ -45,13 +45,13 @@ flowchart TB
 提示方式 | 需要精心设计续写式提示（few-shot） | 直接用自然语言下达指令
 输出风格 | 多样、可能跑题 | 稳定、礼貌、格式化
 
-表中三列：维度、Base 模型、Instruct / Chat 模型。做**领域微调**时，常从 Base 或 Instruct 起步：数据多且想完全控制行为选 Base；数据少想保留对话能力选 Instruct，见 [全参数微调与参数高效微调](0949_LM_FT_FullVsPEFT.md)。
+表中三列：维度、Base 模型、Instruct / Chat 模型。做**领域微调**时，常从 Base 或 Instruct 起步：数据多且想完全控制行为选 Base；数据少想保留对话能力选 Instruct，见 [全参数微调与参数高效微调](0960_LM_FT_FullVsPEFT.md)。
 
 ## 为什么叫"基础"
 
 1. **涌现与同质化**：一个模型适配许多任务，方法趋同（预训练 + 适配）；
 2. **规模**：需要大量算力与数据，少数机构训练，多数人在其上构建；
-3. **风险集中**：基础模型的偏见与缺陷会传递到所有下游应用，见 [偏见与公平性](1155_LM_Safety_Bias.md)。
+3. **风险集中**：基础模型的偏见与缺陷会传递到所有下游应用，见 [偏见与公平性](1166_LM_Safety_Bias.md)。
 
 ## 术语使用建议
 
@@ -63,4 +63,5 @@ flowchart TB
 
 - [On the Opportunities and Risks of Foundation Models](https://arxiv.org/abs/2108.07258)
 - [Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155)
+
 
