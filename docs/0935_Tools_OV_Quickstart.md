@@ -2,14 +2,14 @@
 Title | Tools OV Quickstart
 -- | --
 Created @ | `2026-12-02T10:45:38Z`
-Updated @| `2026-12-02T10:45:38Z`
+Updated @| `2026-12-02T10:46:50Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/935)
 
 ---
 # 第一个推理程序
 
-用一个小模型把 OpenVINO 的完整流程走一遍：**转换模型 → 读入 → 编译到设备 → 推理 → 取结果**，先用 Python，再用 C++。需要先按 [安装与环境配置](0931_Tools_OV_Install.md) 装好运行时。
+用一个小模型把 OpenVINO 的完整流程走一遍：**转换模型 → 读入 → 编译到设备 → 推理 → 取结果**，先用 Python，再用 C++。需要先按 [安装与环境配置](0933_Tools_OV_Install.md) 装好运行时。
 
 ## 流程概览
 
@@ -24,9 +24,9 @@ flowchart LR
 
 图中：
 
-- 左边是训练框架的模型，经 [ovc / convert_model](0936_Tools_OV_OVC.md) 变成 OpenVINO 自己的模型表示（`ov.Model`），可以保存成 IR（`.xml` 描述结构、`.bin` 存权重）。
+- 左边是训练框架的模型，经 [ovc / convert_model](0940_Tools_OV_OVC.md) 变成 OpenVINO 自己的模型表示（`ov.Model`），可以保存成 IR（`.xml` 描述结构、`.bin` 存权重）。
 - `compile_model` 是关键的一步：把和硬件无关的模型编译成**指定设备**上的可执行对象，融合、布局选择等硬件相关优化在这里发生，见 [算子融合](0563_Tools_OV_MO_Fusion.md)、[布局重排](0565_Tools_OV_MO_Layout.md)。
-- 推理请求（`InferRequest`）持有输入输出张量，`infer()` 是同步调用；要并行处理多路输入请看 [异步推理与多流](0937_Tools_OV_AsyncInfer.md)。
+- 推理请求（`InferRequest`）持有输入输出张量，`infer()` 是同步调用；要并行处理多路输入请看 [异步推理与多流](0941_Tools_OV_AsyncInfer.md)。
 
 ## Python 版
 
@@ -127,8 +127,8 @@ target_link_libraries(hello_ov PRIVATE openvino::runtime)
 
 - Python：`samples/python/hello_classification`（读图、预处理、推理、打印 Top-10）。
 - C++：`samples/cpp/hello_classification`，结构相同，另有 `hello_reshape_ssd`、`hello_query_device` 等。
-- 官方在示例末尾提醒：示例只是 API 演示，**测性能请用 [benchmark_app](0934_Tools_OV_BenchmarkApp.md)**。
-- 更多可运行的教程见 [OpenVINO Notebooks](0933_Tools_OV_Notebooks.md)。
+- 官方在示例末尾提醒：示例只是 API 演示，**测性能请用 [benchmark_app](0937_Tools_OV_BenchmarkApp.md)**。
+- 更多可运行的教程见 [OpenVINO Notebooks](0936_Tools_OV_Notebooks.md)。
 
 ## Reference
 
