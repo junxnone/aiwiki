@@ -3,7 +3,7 @@
 | Title     | Tools OV MO                                           |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2018-11-11T15:06:52Z`                                |
-| Updated @ | `2026-10-20T02:19:23Z`                                |
+| Updated @ | `2026-12-02T10:47:47Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/181) |
 
@@ -15,6 +15,9 @@
 > 2025.0 彻底移除，本章节作为"模型转换与优化"综述继续讲解 OpenVINO 在这部分做的工作，当前权威入口是 `ovc` CLI 和
 > `openvino.convert_model()`/`openvino.save_model()` Python API（2023.1
 > 引入）。
+
+> `ovc` 的参数、输入形状（静态 / 动态 / 带边界）、`example_input`、`compress_to_fp16`、从旧
+> `mo` 迁移的对照等用法细节，见 [ovc 与 convert\_model](0940_Tools_OV_OVC.md)。
 
 > 
 > 
@@ -102,3 +105,4 @@ ov.save_model(ov_model, "model.xml")   # 默认权重压缩为 FP16
   - [NNCF 总览（权重/训练后压缩）](0451_Tools_OV_NNCF)
   - [POT（已弃用，功能并入 NNCF）](0177_Tools_OV_POT)
   - [OpenVINO 总览](0185_Tools_OV)
+  - [ovc 与 convert\_model](0940_Tools_OV_OVC.md)
