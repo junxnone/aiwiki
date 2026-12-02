@@ -2,7 +2,7 @@
 Title | LM RoadMap
 -- | --
 Created @ | `2026-12-02T09:52:45Z`
-Updated @| `2026-12-02T11:24:51Z`
+Updated @| `2026-12-02T11:30:55Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
 
@@ -303,21 +303,21 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [Deploy Edge](/0854_LM_Deploy_Edge)
   - [x] [Deploy MultiModal](/0853_LM_Deploy_MultiModal)
   - [x] [Deploy ToolCalling](/0852_LM_Deploy_ToolCalling)
-  - [ ] GPU 选型与成本
-  - [ ] 端侧与手机部署
-  - [ ] GPU 云服务选择
-  - [ ] CPU 与 NPU 推理
-  - [ ] WebGPU 浏览器推理
-  - [ ] 模型文件格式 safetensors GGUF
-  - [ ] 模型热更新
-  - [ ] 容器镜像与依赖
-  - [ ] 私有化部署方案
+  - [x] [GPU 选型与成本](/1042_LM_Deploy_GPUSelection)
+  - [x] [端侧与手机部署](/1043_LM_Deploy_Mobile)
+  - [x] [GPU 云服务选择](/1044_LM_Deploy_CloudGPU)
+  - [x] [CPU 与 NPU 推理](/1045_LM_Deploy_CPUNPU)
+  - [x] [WebGPU 浏览器推理](/1046_LM_Deploy_WebGPU)
+  - [x] [模型文件格式 safetensors GGUF](/1047_LM_Deploy_FileFormats)
+  - [x] [模型热更新](/1048_LM_Deploy_HotReload)
+  - [x] [容器镜像与依赖](/1049_LM_Deploy_Container)
+  - [x] [私有化部署方案](/1050_LM_Deploy_OnPremise)
 - 运维
   - [x] [Deploy Ops](/0846_LM_Deploy_Ops)
   - [x] [Deploy Safety](/0847_LM_Deploy_Safety)
   - [x] [Deploy Benchmark](/0849_LM_Deploy_Benchmark)
-  - [ ] 弹性伸缩与排队
-  - [ ] 语义缓存
+  - [x] [弹性伸缩与排队](/1051_LM_Deploy_Autoscaling)
+  - [x] [语义缓存](/1052_LM_Deploy_SemanticCache)
   - [ ] 计费与限流
   - [ ] 灰度与回滚
   - [ ] 多模型路由
@@ -517,6 +517,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
   - [x] [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap)
+
 
 
 
