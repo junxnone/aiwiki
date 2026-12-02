@@ -3,7 +3,7 @@
 | Title     | LM Intro Ollama                                       |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:12:25Z`                                |
-| Updated @ | `2026-12-02T10:12:25Z`                                |
+| Updated @ | `2026-12-02T13:20:15Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/883) |
 
@@ -85,7 +85,7 @@ ollama run tech-helper
 | `OLLAMA_NUM_PARALLEL`                          | 并发请求数                                                                      |
 | `OLLAMA_MAX_LOADED_MODELS`                     | 同时加载的模型数                                                                   |
 | `OLLAMA_FLASH_ATTENTION=1`                     | 开启 FlashAttention                                                          |
-| `OLLAMA_KV_CACHE_TYPE=q8_0`                    | KV Cache 量化，省显存，见 [KV Cache 压缩](1017_MO_Quantization_LLM_KVCompression.md) |
+| `OLLAMA_KV_CACHE_TYPE=q8_0`                    | KV Cache 量化，省显存，见 [KV Cache 压缩](1028_MO_Quantization_LLM_KVCompression.md) |
 
 表中两列：参数 / 变量、作用。
 
@@ -93,9 +93,9 @@ ollama run tech-helper
 
   - **WebUI**：Open WebUI、LobeChat、AnythingLLM、Chatbox 等图形界面，连接 Ollama；
   - **开发框架**：LangChain、LlamaIndex、Dify 都有 Ollama 集成，见 [LangChain 与
-    LlamaIndex](1088_LM_App_LangChain.md)；
+    LlamaIndex](1099_LM_App_LangChain.md)；
   - **Embedding**：`ollama pull nomic-embed-text` / `bge-m3`，用于 RAG，见
-    [Embedding 模型选型](1067_LM_RAG_EmbeddingModels.md)；
+    [Embedding 模型选型](1078_LM_RAG_EmbeddingModels.md)；
   - **多模态**：`llava`、`qwen2.5vl`、`llama3.2-vision`；
   - **工具调用**：新版支持 `tools` 参数。
 
@@ -109,7 +109,7 @@ ollama run tech-helper
 | 部署 | 一键           | 需 GPU 与配置               |
 | 适合 | 本地体验、原型、小团队  | 线上服务                    |
 
-表中三列：维度、Ollama、vLLM / SGLang。生产高并发改用 [vLLM](1004_LM_Infer_vLLM.md)。
+表中三列：维度、Ollama、vLLM / SGLang。生产高并发改用 [vLLM](1015_LM_Infer_vLLM.md)。
 
 ## 常见问题
 
