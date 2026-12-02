@@ -4,6 +4,15 @@
 
 #### **Created**
 
+- 2026-12-02 20:39&nbsp;&nbsp; [幻觉检测与缓解](/1162_LM_Safety_Hallucination)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Hallucination
+- 2026-12-02 20:39&nbsp;&nbsp; [可解释性与可追溯](/1161_LM_Safety_Interpretability)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Interpretability
+- 2026-12-02 20:39&nbsp;&nbsp; [合规与监管概览](/1160_LM_Safety_Regulation)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Regulation
+- 2026-12-02 20:39&nbsp;&nbsp; [安全评测基准](/1159_LM_Safety_Benchmarks)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Benchmarks
+- 2026-12-02 20:39&nbsp;&nbsp; [对抗攻击与鲁棒性](/1158_LM_Safety_Adversarial)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Adversarial
+- 2026-12-02 20:39&nbsp;&nbsp; [输出过滤与审核](/1157_LM_Safety_OutputModeration)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:OutputModeration
+- 2026-12-02 20:39&nbsp;&nbsp; [模型窃取](/1156_LM_Safety_ModelStealing)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:ModelStealing
+- 2026-12-02 20:39&nbsp;&nbsp; [后门与投毒攻击](/1155_LM_Safety_Poisoning)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Poisoning
+- 2026-12-02 20:39&nbsp;&nbsp; [成员推断与数据抽取](/1154_LM_Safety_MembershipInference)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:MembershipInference
 - 2026-12-02 20:32&nbsp;&nbsp; [评测集污染](/1153_LM_Eval_Contamination)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:Contamination
 - 2026-12-02 20:32&nbsp;&nbsp; [人工评测与 Arena](/1152_LM_Eval_Arena)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:Arena
 - 2026-12-02 20:32&nbsp;&nbsp; [LLM-as-Judge](/1151_LM_Eval_LLMJudge)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:LLMJudge
@@ -1123,7 +1132,16 @@
 
 #### **Updated**
 
-- 2026-12-02 20:32&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 20:39&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 20:39&nbsp;&nbsp; [幻觉检测与缓解](/1162_LM_Safety_Hallucination)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Hallucination
+- 2026-12-02 20:39&nbsp;&nbsp; [可解释性与可追溯](/1161_LM_Safety_Interpretability)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Interpretability
+- 2026-12-02 20:39&nbsp;&nbsp; [合规与监管概览](/1160_LM_Safety_Regulation)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Regulation
+- 2026-12-02 20:39&nbsp;&nbsp; [安全评测基准](/1159_LM_Safety_Benchmarks)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Benchmarks
+- 2026-12-02 20:39&nbsp;&nbsp; [对抗攻击与鲁棒性](/1158_LM_Safety_Adversarial)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Adversarial
+- 2026-12-02 20:39&nbsp;&nbsp; [输出过滤与审核](/1157_LM_Safety_OutputModeration)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:OutputModeration
+- 2026-12-02 20:39&nbsp;&nbsp; [模型窃取](/1156_LM_Safety_ModelStealing)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:ModelStealing
+- 2026-12-02 20:39&nbsp;&nbsp; [后门与投毒攻击](/1155_LM_Safety_Poisoning)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Poisoning
+- 2026-12-02 20:39&nbsp;&nbsp; [成员推断与数据抽取](/1154_LM_Safety_MembershipInference)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:MembershipInference
 - 2026-12-02 20:32&nbsp;&nbsp; [评测集污染](/1153_LM_Eval_Contamination)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:Contamination
 - 2026-12-02 20:32&nbsp;&nbsp; [人工评测与 Arena](/1152_LM_Eval_Arena)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:Arena
 - 2026-12-02 20:32&nbsp;&nbsp; [LLM-as-Judge](/1151_LM_Eval_LLMJudge)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:LLMJudge
