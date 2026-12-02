@@ -5347,6 +5347,33 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM FT DomainModel",
+      "group": 3,
+      "title": "领域模型构建流程",
+      "url": "https://junxnone.github.io/aiwiki/#/0969_LM_FT_DomainModel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT PromptTuning",
+      "group": 3,
+      "title": "Prompt Tuning",
+      "url": "https://junxnone.github.io/aiwiki/#/0970_LM_FT_PromptTuning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT LoRARank",
+      "group": 3,
+      "title": "LoRA 秩与目标层选择",
+      "url": "https://junxnone.github.io/aiwiki/#/0972_LM_FT_LoRARank",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -11195,6 +11222,27 @@
     {
       "source": "aiwiki LM FT",
       "target": "aiwiki LM FT VocabExtension",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT DomainModel",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT PromptTuning",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT LoRARank",
       "value": 3,
       "visible": true,
       "expand": true

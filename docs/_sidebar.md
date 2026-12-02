@@ -668,10 +668,13 @@
     - [持续预训练](/0963_LM_FT_ContinualPretrain)
     - [微调数据构造](/0961_LM_FT_DataConstruction)
     - [数据混合与领域适配](/0965_LM_FT_DomainAdaptation)
+    - [领域模型构建流程](/0969_LM_FT_DomainModel)
     - [灾难性遗忘](/0964_LM_FT_Forgetting)
     - [全参数微调与参数高效微调](/0960_LM_FT_FullVsPEFT)
+    - [LoRA 秩与目标层选择](/0972_LM_FT_LoRARank)
     - [长上下文微调](/0967_LM_FT_LongContext)
     - [多任务微调](/0966_LM_FT_MultiTask)
+    - [Prompt Tuning](/0970_LM_FT_PromptTuning)
     - [指令微调 SFT 实践](/0962_LM_FT_SFT)
     - [词表扩展与中文化](/0968_LM_FT_VocabExtension)
   - [Infer](/0819_LM_Infer)
@@ -959,4 +962,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1853181202</sub></kbd>
+<kbd><sub>@1853411202</sub></kbd>

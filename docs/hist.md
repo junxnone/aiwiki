@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-02 18:53&nbsp;&nbsp; [LoRA 秩与目标层选择](/0972_LM_FT_LoRARank)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:LoRARank
+- 2026-12-02 18:52&nbsp;&nbsp; [Prompt Tuning](/0970_LM_FT_PromptTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PromptTuning
+- 2026-12-02 18:52&nbsp;&nbsp; [领域模型构建流程](/0969_LM_FT_DomainModel)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DomainModel
 - 2026-12-02 18:52&nbsp;&nbsp; [词表扩展与中文化](/0968_LM_FT_VocabExtension)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:VocabExtension
 - 2026-12-02 18:52&nbsp;&nbsp; [长上下文微调](/0967_LM_FT_LongContext)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:LongContext
 - 2026-12-02 18:52&nbsp;&nbsp; [多任务微调](/0966_LM_FT_MultiTask)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:MultiTask
@@ -939,6 +942,10 @@
 
 #### **Updated**
 
+- 2026-12-02 18:53&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 18:53&nbsp;&nbsp; [LoRA 秩与目标层选择](/0972_LM_FT_LoRARank)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:LoRARank
+- 2026-12-02 18:52&nbsp;&nbsp; [Prompt Tuning](/0970_LM_FT_PromptTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PromptTuning
+- 2026-12-02 18:52&nbsp;&nbsp; [领域模型构建流程](/0969_LM_FT_DomainModel)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DomainModel
 - 2026-12-02 18:52&nbsp;&nbsp; [词表扩展与中文化](/0968_LM_FT_VocabExtension)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:VocabExtension
 - 2026-12-02 18:52&nbsp;&nbsp; [长上下文微调](/0967_LM_FT_LongContext)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:LongContext
 - 2026-12-02 18:52&nbsp;&nbsp; [多任务微调](/0966_LM_FT_MultiTask)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:MultiTask
@@ -976,7 +983,6 @@
 - 2026-12-02 18:46&nbsp;&nbsp; [OpenVINO Notebooks](/0936_Tools_OV_Notebooks)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Notebooks
 - 2026-12-02 18:46&nbsp;&nbsp; [第一个推理程序](/0935_Tools_OV_Quickstart)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Quickstart
 - 2026-12-02 18:46&nbsp;&nbsp; [安装与环境配置](/0933_Tools_OV_Install)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Install
-- 2026-12-02 18:46&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
 - 2026-12-02 18:46&nbsp;&nbsp; [预训练复现与小模型实验](/0959_LM_Train_SmallPretrain)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:SmallPretrain
 - 2026-12-02 18:46&nbsp;&nbsp; [检查点格式转换](/0958_LM_Train_CheckpointConvert)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:CheckpointConvert
 - 2026-12-02 18:46&nbsp;&nbsp; [通信 NCCL 与拓扑](/0957_LM_Train_NCCL)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:NCCL
