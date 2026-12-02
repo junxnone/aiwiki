@@ -3,7 +3,7 @@
 | Title     | LM Train DataCleaning                                 |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:31:39Z`                                |
-| Updated @ | `2026-12-02T10:31:39Z`                                |
+| Updated @ | `2026-12-02T13:21:43Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/921) |
 
@@ -82,8 +82,8 @@ Curator**、**Dolma**、**RedPajama** 工具集，支持分布式。
   - **跨 dump 全局去重不一定更好**：FineWeb 发现过度全局去重可能反而降质，按**每个 snapshot
     内**去重效果更好；
   - 重复**多次**的高质量数据（书籍、维基）有时有益——多 epoch 训练高质量数据，见 [Epoch
-    与过训练](0933_LM_Train_Overtraining.md)；
-  - 要在**训练集与评测集之间**去重，防止污染，见 [评测集污染](1142_LM_Eval_Contamination.md)。
+    与过训练](0934_LM_Train_Overtraining.md)；
+  - 要在**训练集与评测集之间**去重，防止污染，见 [评测集污染](1153_LM_Eval_Contamination.md)。
 
 ## 其他清洗
 
@@ -99,7 +99,7 @@ Curator**、**Dolma**、**RedPajama** 工具集，支持分布式。
 
 1.  **每一步都抽样人工检查**，写下被删 / 保留的样本；
 2.  用**小模型消融**验证每个过滤器的价值：训 1B 模型 + 下游评测对比，见
-    [小模型消融实验](0934_LM_Train_Ablation.md)；
+    [小模型消融实验](0939_LM_Train_Ablation.md)；
 3.  记录**各阶段的保留率**，便于复现与调参；
 4.  过滤过严会损失**多样性**（长尾知识、方言、小众领域）；
 5.  **质量与数量权衡**：同样算力下，高质量数据 + 少量 epoch 往往优于大量噪声数据（Phi 系列、FineWeb-Edu
