@@ -3,20 +3,13 @@
 | Title     | ML Arch LR                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2019-12-05T09:03:55Z`                                |
-| Updated @ | `2023-02-02T08:54:16Z`                                |
+| Updated @ | `2026-12-02T09:20:28Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/265) |
 
 -----
 
 # Learning Rate 学习率
-
-## Reference
-
-  - [网络学习率变化策略](https://www.jianshu.com/p/67232264ffbd)
-  - [如何选择最适合你的学习率变更策略](https://www.jianshu.com/p/1f943de39582)
-
-## Brief
 
   - [Cyclical Learning Rate](/Cyclical_Learning_Rate)
   - [One Cycle Policy](/One_Cycle_Policy)
@@ -33,3 +26,8 @@
 | inv            | `new_lr = base_lr * ( 1 +gamma * iter ) ^ (-power)`                | ![image](media/45d511f8b815d5be1b6a3ba1a0cce75669fa7601.png) |                                    |
 | poly           | `new_lr = base_lr * ( 1 - iter / max_iter ) ^ power`               | ![image](media/edccad6fd47056d59e2ee175d5b832d5b64fc73b.png) |                                    |
 | signoid        | `new_lr = base_lr * ( 1 / ( 1 +exp(-gamma * ( iter - stepsize))))` | ![image](media/87ab41b052131c21c52f64d81734a8ce520c935a.png) |                                    |
+
+## Reference
+
+  - [网络学习率变化策略](https://www.jianshu.com/p/67232264ffbd)
+  - [如何选择最适合你的学习率变更策略](https://www.jianshu.com/p/1f943de39582)

@@ -2,19 +2,14 @@
 Title | ML Arch LR
 -- | --
 Created @ | `2019-12-05T09:03:55Z`
-Updated @| `2023-02-02T08:54:16Z`
+Updated @| `2026-12-02T09:20:28Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/265)
 
 ---
 
 # Learning Rate 学习率
-## Reference
 
-- [网络学习率变化策略](https://www.jianshu.com/p/67232264ffbd)
-- [如何选择最适合你的学习率变更策略](https://www.jianshu.com/p/1f943de39582)
-
-## Brief
 
 - [Cyclical Learning Rate](/Cyclical_Learning_Rate)
 - [One Cycle Policy](/One_Cycle_Policy)
@@ -32,4 +27,8 @@ inv | `new_lr = base_lr * ( 1 +gamma * iter ) ^ (-power)` |  ![image](https://us
 poly | `new_lr = base_lr * ( 1 - iter / max_iter ) ^ power` | ![image](https://user-images.githubusercontent.com/2216970/70220822-2c060200-1782-11ea-98c3-3c1a48b5be75.png)
 signoid | `new_lr = base_lr * ( 1 / ( 1 +exp(-gamma * ( iter - stepsize))))` | ![image](https://user-images.githubusercontent.com/2216970/70220829-2f00f280-1782-11ea-9ab0-25ec90677046.png)
 
+## Reference
+
+- [网络学习率变化策略](https://www.jianshu.com/p/67232264ffbd)
+- [如何选择最适合你的学习率变更策略](https://www.jianshu.com/p/1f943de39582)
 
