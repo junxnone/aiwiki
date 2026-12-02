@@ -3,7 +3,7 @@
 | Title     | LM Intro ModelSelection                               |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:05:45Z`                                |
-| Updated @ | `2026-12-02T10:05:45Z`                                |
+| Updated @ | `2026-12-02T13:19:23Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/864) |
 
@@ -26,7 +26,7 @@ RoadMap](0858_LM_RoadMap.md)；更结构化的流程见
     $p\_{\\text{in}}$、$p\_{\\text{out}}$ 分别是输入、输出的每 token 单价，见 [商业模式与
     API 计费](0870_LM_Intro_APIPricing.md)；
 4.  **延迟与吞吐**：实时对话要低首 token 延迟，批处理看吞吐，见 [TTFT 与
-    TPOT](0984_LM_Infer_TTFTTPOT.md)；
+    TPOT](0995_LM_Infer_TTFTTPOT.md)；
 5.  **隐私与合规**：数据能否出域？是否需要私有化？见 [开源与闭源模型对比](0862_LM_Intro_OpenClosed.md)；
 6.  **上下文长度与语言**：长文档、中文 / 多语言支持程度。
 
@@ -46,14 +46,14 @@ flowchart LR
 
 图中：先定义任务和指标，再用**自己的评测集**比较候选，而不是只看公开榜单；不达标先尝试 RAG
 或微调，达标后评估成本延迟并灰度上线。评测集构建见
-[评测集构建](1138_LM_Eval_DatasetConstruction.md)。
+[评测集构建](1149_LM_Eval_DatasetConstruction.md)。
 
 ## 常见经验
 
   - **先大后小**：用最强模型验证可行性，再尝试降级到小模型 / 蒸馏，对比质量损失；
   - **分层使用**：简单任务用小模型，困难任务路由到强模型，见
-    [多模型路由](1044_LM_Deploy_ModelRouting.md)；
-  - **榜单仅供参考**：公开基准可能被刷或污染，见 [评测集污染](1142_LM_Eval_Contamination.md)；
+    [多模型路由](1055_LM_Deploy_ModelRouting.md)；
+  - **榜单仅供参考**：公开基准可能被刷或污染，见 [评测集污染](1153_LM_Eval_Contamination.md)；
   - **别忽略系统因素**：提示词、检索质量、后处理对最终效果的影响常大于换模型；
   - **规模经验**：7B–14B 级别适合本地与端侧、简单任务；30B–70B 平衡；更大 / MoE 模型用于复杂推理；
   - **锁定风险**：对 API 模型保持抽象层，便于切换；
