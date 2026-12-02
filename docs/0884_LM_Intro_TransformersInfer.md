@@ -2,14 +2,14 @@
 Title | LM Intro TransformersInfer
 -- | --
 Created @ | `2026-12-02T10:12:28Z`
-Updated @| `2026-12-02T10:12:28Z`
+Updated @| `2026-12-02T13:20:18Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/884)
 
 ---
 # Transformers 推理入门
 
-Hugging Face **transformers** 是最通用的大模型推理与研究库。本文覆盖：加载模型、对话模板、`generate` 的常用参数、流式输出、批量推理、显存优化。属于 [LM RoadMap](0858_LM_RoadMap.md)，生态见 [Hugging Face 生态入门](0881_LM_Intro_HuggingFace.md)；生产服务建议用 [vLLM](1004_LM_Infer_vLLM.md) 等引擎。
+Hugging Face **transformers** 是最通用的大模型推理与研究库。本文覆盖：加载模型、对话模板、`generate` 的常用参数、流式输出、批量推理、显存优化。属于 [LM RoadMap](0858_LM_RoadMap.md)，生态见 [Hugging Face 生态入门](0881_LM_Intro_HuggingFace.md)；生产服务建议用 [vLLM](1015_LM_Infer_vLLM.md) 等引擎。
 
 ## 最小示例
 
@@ -65,7 +65,7 @@ print(tok.decode(out[0][inputs["input_ids"].shape[1]:], skip_special_tokens=True
 `eos_token_id` / `stop_strings` | 结束条件
 `use_cache` | 是否使用 KV Cache（默认 True），见 [Infer KVCache](0838_LM_Infer_KVCache.md)
 `streamer` | 流式输出
-`return_dict_in_generate` + `output_scores` | 返回每步 logits / 概率，见 [Logprobs 与采样实现](1000_LM_Infer_Logprobs.md)
+`return_dict_in_generate` + `output_scores` | 返回每步 logits / 概率，见 [Logprobs 与采样实现](1011_LM_Infer_Logprobs.md)
 
 表中两列：参数、含义。
 
@@ -94,7 +94,7 @@ outs = model.generate(**batch, max_new_tokens=128)
 for o in outs: print(tok.decode(o[batch["input_ids"].shape[1]:], skip_special_tokens=True))
 ```
 
-静态批处理在长度差异大时浪费算力；生产使用连续批处理，见 [Continuous Batching](0990_LM_Infer_ContinuousBatching.md)。
+静态批处理在长度差异大时浪费算力；生产使用连续批处理，见 [Continuous Batching](1001_LM_Infer_ContinuousBatching.md)。
 
 ## 省显存与加速
 
@@ -112,7 +112,7 @@ model.generation_config.cache_implementation = "static"
 model.forward = torch.compile(model.forward, mode="reduce-overhead")
 ```
 
-也可加载 AWQ / GPTQ 量化模型（`autoawq`、`auto-gptq`），见 [GPTQ 与 AWQ](1011_MO_Quantization_LLM_GPTQAWQ.md)。
+也可加载 AWQ / GPTQ 量化模型（`autoawq`、`auto-gptq`），见 [GPTQ 与 AWQ](1022_MO_Quantization_LLM_GPTQAWQ.md)。
 
 ## pipeline 快捷接口
 
@@ -129,7 +129,7 @@ print(pipe([{"role": "user", "content": "你好"}], max_new_tokens=64)[0]["gener
 1. **输出重复 / 乱码**：采样参数不当、对话模板错误、FP16 溢出（改 BF16）；
 2. **OOM**：减少 `max_new_tokens`、批大小，使用量化，见 [显存占用估算](0913_LM_Basics_MemoryEstimate.md)；
 3. **生成不停止**：没有设置正确的 `eos_token_id`（Instruct 模型的结束标记如 `<|im_end|>`）；
-4. **速度慢**：没用 GPU（`model.device`）、没开 `use_cache`、批次太小，见 [Prefill 与 Decode](0982_LM_Infer_PrefillDecode.md)；
+4. **速度慢**：没用 GPU（`model.device`）、没开 `use_cache`、批次太小，见 [Prefill 与 Decode](0993_LM_Infer_PrefillDecode.md)；
 5. **`pad_token` 警告**：设置 `pad_token = eos_token`。
 
 ## Reference
@@ -137,4 +137,5 @@ print(pipe([{"role": "user", "content": "你好"}], max_new_tokens=64)[0]["gener
 - [Transformers - Text generation](https://huggingface.co/docs/transformers/llm_tutorial)
 - [Generation strategies](https://huggingface.co/docs/transformers/generation_strategies)
 - [Chat templates](https://huggingface.co/docs/transformers/chat_templating)
+
 
