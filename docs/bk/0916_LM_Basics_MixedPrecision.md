@@ -3,7 +3,7 @@
 | Title     | LM Basics MixedPrecision                              |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:27:00Z`                                |
-| Updated @ | `2026-12-02T10:27:00Z`                                |
+| Updated @ | `2026-12-02T13:21:31Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/916) |
 
@@ -36,7 +36,7 @@ Precision 见 [Model Precision](0450_x_Model_Precision.md)。
   - **BF16**：**指数位与 FP32 相同**，范围一样大，只是精度更低（7 位尾数）。训练**几乎不需要 Loss
     Scaling**，因此成为大模型训练默认格式（A100 / H100 / TPU 支持）；
   - **FP8**：Hopper / Ada / Blackwell 支持；前向用 E4M3、梯度用 E5M2，需**逐张量缩放**，见
-    [FP8 与 FP4 推理](1014_MO_Quantization_LLM_FP8FP4.md)。
+    [FP8 与 FP4 推理](1025_MO_Quantization_LLM_FP8FP4.md)。
 
 ## 混合精度训练（AMP）
 

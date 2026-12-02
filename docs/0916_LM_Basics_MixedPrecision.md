@@ -2,7 +2,7 @@
 Title | LM Basics MixedPrecision
 -- | --
 Created @ | `2026-12-02T10:27:00Z`
-Updated @| `2026-12-02T10:27:00Z`
+Updated @| `2026-12-02T13:21:31Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/916)
 
@@ -28,7 +28,7 @@ FP32 | 32 | 1 | 8 | 23 | $\sim10^{\pm38}$ | 约 7
 
 - **FP16**：尾数多（精度高）但**指数只有 5 位，范围窄**——梯度很小会**下溢为 0**，激活很大会**上溢为 inf**，训练需要 **Loss Scaling**；
 - **BF16**：**指数位与 FP32 相同**，范围一样大，只是精度更低（7 位尾数）。训练**几乎不需要 Loss Scaling**，因此成为大模型训练默认格式（A100 / H100 / TPU 支持）；
-- **FP8**：Hopper / Ada / Blackwell 支持；前向用 E4M3、梯度用 E5M2，需**逐张量缩放**，见 [FP8 与 FP4 推理](1014_MO_Quantization_LLM_FP8FP4.md)。
+- **FP8**：Hopper / Ada / Blackwell 支持；前向用 E4M3、梯度用 E5M2，需**逐张量缩放**，见 [FP8 与 FP4 推理](1025_MO_Quantization_LLM_FP8FP4.md)。
 
 ## 混合精度训练（AMP）
 
@@ -109,4 +109,5 @@ scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); opt.zero_grad(
 - [A Study of BFLOAT16 for Deep Learning Training](https://arxiv.org/abs/1905.12322)
 - [FP8 Formats for Deep Learning](https://arxiv.org/abs/2209.05433)
 - [PyTorch AMP](https://pytorch.org/docs/stable/amp.html)
+
 
