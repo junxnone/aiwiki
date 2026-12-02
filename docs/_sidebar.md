@@ -598,6 +598,7 @@
     - [Chronos2](/0682_ML_Tasks_TimeSeries_Foundation_Chronos2)
   - [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)
 - [大模型](/0408_LM)
+  - [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)
   - [Lifecycle](/0817_LM_Lifecycle)
   - [大模型分布图](/0498_LM_map)
   - [Large Language Models](/0446_LM_LLMs)
@@ -846,4 +847,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1746241202</sub></kbd>
+<kbd><sub>@1753371202</sub></kbd>
