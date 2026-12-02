@@ -2,7 +2,7 @@
 Title | LM Intro Vendors
 -- | --
 Created @ | `2026-12-02T10:06:09Z`
-Updated @| `2026-12-02T10:06:09Z`
+Updated @| `2026-12-02T13:19:33Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/868)
 
@@ -39,11 +39,11 @@ DeepSeek | V3、R1 | 低成本训练与推理模型，MoE + MLA
 层次 | 代表
 -- | --
 算力芯片 | NVIDIA（H100 / B200）、AMD（MI300）、Intel（Gaudi）、Google TPU、华为昇腾、寒武纪
-训练框架 | PyTorch、JAX、DeepSpeed、Megatron-LM，见 [DeepSpeed 与 Megatron](0945_LM_Train_DeepSpeedMegatron.md)
-推理引擎 | vLLM、SGLang、TensorRT-LLM、llama.cpp，见 [推理引擎选型](1010_LM_Infer_EngineSelection.md)
-向量数据库 | Milvus、Qdrant、pgvector、Pinecone，见 [向量数据库](1063_LM_RAG_VectorDB.md)
-应用框架 | LangChain、LlamaIndex、Dify、AutoGen，见 [LangChain 与 LlamaIndex](1088_LM_App_LangChain.md)
-评测 | OpenCompass、lm-evaluation-harness、Arena，见 [HELM 与 OpenCompass](1136_LM_Eval_HELMOpenCompass.md)
+训练框架 | PyTorch、JAX、DeepSpeed、Megatron-LM，见 [DeepSpeed 与 Megatron](0956_LM_Train_DeepSpeedMegatron.md)
+推理引擎 | vLLM、SGLang、TensorRT-LLM、llama.cpp，见 [推理引擎选型](1021_LM_Infer_EngineSelection.md)
+向量数据库 | Milvus、Qdrant、pgvector、Pinecone，见 [向量数据库](1074_LM_RAG_VectorDB.md)
+应用框架 | LangChain、LlamaIndex、Dify、AutoGen，见 [LangChain 与 LlamaIndex](1099_LM_App_LangChain.md)
+评测 | OpenCompass、lm-evaluation-harness、Arena，见 [HELM 与 OpenCompass](1147_LM_Eval_HELMOpenCompass.md)
 
 表中两列：层次、代表。
 
@@ -59,4 +59,5 @@ DeepSeek | V3、R1 | 低成本训练与推理模型，MoE + MLA
 - [Hugging Face Models](https://huggingface.co/models)
 - [LMSYS Chatbot Arena](https://lmarena.ai/)
 - [OpenCompass Leaderboard](https://opencompass.org.cn/leaderboard-llm)
+
 
