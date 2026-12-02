@@ -3,7 +3,7 @@
 | Title     | LM RoadMap                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T09:52:45Z`                                |
-| Updated @ | `2026-12-02T10:32:15Z`                                |
+| Updated @ | `2026-12-02T10:46:36Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/858) |
 
@@ -125,13 +125,13 @@
       - [x] [多语言与代码数据](/0929_LM_Train_MultilingualCode)
       - [x] [数据 Tokenize 与打包](/0930_LM_Train_DataPacking)
   - 规模与效率
-      - [ ] Scaling Law 与算力预算
-      - [ ] Chinchilla 最优配比
-      - [ ] Epoch 与过训练
-      - [ ] 小模型消融实验
-      - [ ] 学习率调度与预热
-      - [ ] 批大小与梯度累积
-      - [ ] 损失曲线解读
+      - [x] [Scaling Law 与算力预算](/0931_LM_Train_ScalingLaw)
+      - [x] [Chinchilla 最优配比](/0932_LM_Train_Chinchilla)
+      - [x] [Epoch 与过训练](/0934_LM_Train_Overtraining)
+      - [x] [小模型消融实验](/0939_LM_Train_Ablation)
+      - [x] [学习率调度与预热](/0942_LM_Train_LRSchedule)
+      - [x] [批大小与梯度累积](/0944_LM_Train_BatchSize)
+      - [x] [损失曲线解读](/0947_LM_Train_LossCurve)
       - [x] [Train Optimizer](/0830_LM_Train_Optimizer)
       - [x] [Train Efficiency](/0826_LM_Train_Efficiency)
       - [x] [Train Stability](/0831_LM_Train_Stability)
@@ -139,20 +139,20 @@
   - 分布式训练
       - [x] [Train Distributed](/0825_LM_Train_Distributed)
       - [x] [Train Cluster](/0832_LM_Train_Cluster)
-      - [ ] 数据并行与 ZeRO FSDP
-      - [ ] 张量并行与流水线并行
-      - [ ] 断点续训与容错
-      - [ ] 训练监控与排错
-      - [ ] 梯度裁剪与溢出
-      - [ ] Loss Spike 排查
-      - [ ] 训练吞吐 MFU
-      - [ ] DeepSpeed 与 Megatron
-      - [ ] 通信 NCCL 与拓扑
-      - [ ] 检查点格式转换
+      - [x] [数据并行与 ZeRO FSDP](/0949_LM_Train_ZeROFSDP)
+      - [x] [张量并行与流水线并行](/0950_LM_Train_TPPP)
+      - [x] [断点续训与容错](/0951_LM_Train_Checkpoint)
+      - [x] [训练监控与排错](/0952_LM_Train_Monitoring)
+      - [x] [梯度裁剪与溢出](/0953_LM_Train_GradClip)
+      - [x] [Loss Spike 排查](/0954_LM_Train_LossSpike)
+      - [x] [训练吞吐 MFU](/0955_LM_Train_MFU)
+      - [x] [DeepSpeed 与 Megatron](/0956_LM_Train_DeepSpeedMegatron)
+      - [x] [通信 NCCL 与拓扑](/0957_LM_Train_NCCL)
+      - [x] [检查点格式转换](/0958_LM_Train_CheckpointConvert)
   - 评估
       - [x] [Train Eval](/0827_LM_Train_Eval)
       - [x] [LLMs Metrics](/0503_LM_LLMs_Metrics)
-      - [ ] 预训练复现与小模型实验
+      - [x] [预训练复现与小模型实验](/0959_LM_Train_SmallPretrain)
 
 ## 4 微调与对齐
 
