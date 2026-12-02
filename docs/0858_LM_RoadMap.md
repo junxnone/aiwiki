@@ -1,0 +1,526 @@
+---
+Title | LM RoadMap
+-- | --
+Created @ | `2026-12-02T09:52:45Z`
+Updated @| `2026-12-02T09:52:45Z`
+Labels | ``
+Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
+
+---
+# [LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)
+
+> 大模型（LLM / LMM / 生成模型）学习路线：从**基础与全局**，到**训练、微调与对齐、推理、压缩优化、部署服务**，再到**应用开发（RAG / Agent）、多模态与生成、评估与安全**。已有文章直接链接，`[ ]` 是规划中尚未成文的内容。
+
+## 1 入门与全局
+
+- 总览
+  - [x] [大模型](/0408_LM)
+  - [x] [LM Lifecycle](/0817_LM_Lifecycle)
+  - [x] [大模型分布图](/0498_LM_map)
+  - [x] [Large Language Models](/0446_LM_LLMs)
+  - [x] [大模型相关工具](/0497_LM_Tools)
+  - [ ] 大模型发展简史
+  - [ ] GPT 系列演进
+  - [ ] 开源与闭源模型对比
+  - [ ] 大模型术语速查
+  - [ ] 如何选择模型
+  - [ ] 模型选型决策树
+  - [ ] 模型与硬件匹配
+  - [ ] 大模型学习路径
+  - [ ] 主流厂商与模型生态
+  - [ ] 国产大模型概览
+  - [ ] 商业模式与 API 计费
+  - [ ] 大模型行业应用概览
+- 能力与边界
+  - [ ] 涌现能力与 Scaling Law
+  - [ ] 大模型能做什么
+  - [ ] 大模型的局限与幻觉
+  - [ ] 上下文窗口与记忆
+  - [ ] 语言模型 vs 基础模型
+  - [ ] 预训练 微调 对齐三阶段
+  - [ ] 大模型与传统 NLP 的区别
+- 模型规模
+  - [x] [LLM Parameters](/0502_LM_LLMs_Parameters)
+  - [x] [LLaMA](/0504_LM_LLMs_LLaMA)
+  - [ ] 主流开源模型家族
+  - [ ] 模型卡与许可证
+  - [ ] Hugging Face 生态入门
+  - [ ] 模型下载与缓存管理
+- 第一个大模型实践
+  - [ ] 本地运行大模型 Ollama
+  - [ ] Transformers 推理入门
+  - [ ] 调用在线 API 入门
+  - [ ] 入门项目 本地问答机器人
+
+## 2 基础知识
+
+- Transformer
+  - [x] [Transformer](/0229_ML_Transformer)
+  - [x] [Transformer Timeline](/0664_ML_Transformer_Timeline)
+  - [x] [Attention](/0210_ML_Attention)
+  - [x] [MHA 多头注意力](/0500_ML_Attention_MHA)
+  - [x] [SDPA](/0499_ML_Attention_SDPA)
+  - [x] [位置编码](/0213_ML_Attention_PE)
+  - [x] [Embedding](/0617_ML_Op_Embedding)
+  - [ ] Encoder 与 Decoder 架构
+  - [ ] 残差连接与归一化
+  - [ ] FFN 与 SwiGLU
+  - [ ] Pre-LN 与 Post-LN
+  - [ ] RMSNorm
+  - [ ] GELU Swish 激活函数
+  - [ ] Encoder-only BERT
+  - [ ] Decoder-only GPT
+  - [ ] Encoder-Decoder T5
+  - [ ] RoPE 与 ALiBi
+  - [ ] MQA 与 GQA
+  - [ ] MLA 多头潜在注意力
+  - [ ] 滑动窗口注意力
+  - [ ] 注意力复杂度分析
+  - [ ] KV 的内存占用计算
+- 语言建模
+  - [ ] 自回归语言建模
+  - [ ] 困惑度 Perplexity
+  - [ ] Softmax 与温度
+  - [ ] 采样策略 Top-k Top-p
+  - [ ] Prompt 与上下文
+  - [ ] 语言模型的训练目标 CLM 与 MLM
+  - [ ] 交叉熵损失
+  - [ ] 词表与 Token 化概览
+  - [ ] BPE 与 SentencePiece
+- 模型规模估算
+  - [ ] 参数量计算公式
+  - [ ] 训练 FLOPs 估算
+  - [ ] 显存占用估算
+- 深度学习前置
+  - [ ] 反向传播与梯度
+  - [ ] 优化器 SGD 与 Adam
+  - [ ] 混合精度 FP16 BF16
+  - [ ] GPU 显存与算力基础
+  - [ ] CUDA 与 GPU 架构入门
+  - [ ] Tensor Core 与算力单位
+  - [ ] HBM 带宽与 Roofline
+
+## 3 预训练
+
+- 总览
+  - [x] [LM Train](/0818_LM_Train)
+  - [x] [Train Data](/0821_LM_Train_Data)
+  - [x] [Train Tokenizer](/0822_LM_Train_Tokenizer)
+  - [x] [Train Architecture](/0823_LM_Train_Architecture)
+  - [x] [Train MoE](/0828_LM_Train_MoE)
+  - [x] [Train Pretrain](/0824_LM_Train_Pretrain)
+- 数据
+  - [ ] 数据清洗与去重
+  - [ ] 数据配比与课程学习
+  - [ ] 合成数据
+  - [ ] 数据质量评估
+  - [ ] 版权与数据合规
+  - [ ] 网页爬取与 Common Crawl
+  - [ ] 语料格式与存储
+  - [ ] 数据去毒与过滤
+  - [ ] 多语言与代码数据
+  - [ ] 数据 Tokenize 与打包
+- 规模与效率
+  - [ ] Scaling Law 与算力预算
+  - [ ] Chinchilla 最优配比
+  - [ ] Epoch 与过训练
+  - [ ] 小模型消融实验
+  - [ ] 学习率调度与预热
+  - [ ] 批大小与梯度累积
+  - [ ] 损失曲线解读
+  - [x] [Train Optimizer](/0830_LM_Train_Optimizer)
+  - [x] [Train Efficiency](/0826_LM_Train_Efficiency)
+  - [x] [Train Stability](/0831_LM_Train_Stability)
+  - [x] [Train LongContext](/0829_LM_Train_LongContext)
+- 分布式训练
+  - [x] [Train Distributed](/0825_LM_Train_Distributed)
+  - [x] [Train Cluster](/0832_LM_Train_Cluster)
+  - [ ] 数据并行与 ZeRO FSDP
+  - [ ] 张量并行与流水线并行
+  - [ ] 断点续训与容错
+  - [ ] 训练监控与排错
+  - [ ] 梯度裁剪与溢出
+  - [ ] Loss Spike 排查
+  - [ ] 训练吞吐 MFU
+  - [ ] DeepSpeed 与 Megatron
+  - [ ] 通信 NCCL 与拓扑
+  - [ ] 检查点格式转换
+- 评估
+  - [x] [Train Eval](/0827_LM_Train_Eval)
+  - [x] [LLMs Metrics](/0503_LM_LLMs_Metrics)
+  - [ ] 训练日志与可观测
+  - [ ] 预训练复现与小模型实验
+
+## 4 微调与对齐
+
+- 总览
+  - [x] [大模型微调](/0410_LM_FT)
+  - [ ] 全参数微调与参数高效微调
+  - [ ] 微调数据构造
+  - [ ] 指令微调 SFT 实践
+  - [ ] 持续预训练
+  - [ ] 灾难性遗忘
+  - [ ] 数据混合与领域适配
+  - [ ] 多任务微调
+  - [ ] 长上下文微调
+  - [ ] 词表扩展与中文化
+  - [ ] 领域模型构建流程
+- 参数高效微调
+  - [x] [Adapter](/0412_LM_FT_Adapter)
+  - [x] [AdapterFusion](/0571_LM_FT_AdapterFusion)
+  - [x] [Prefix Tuning](/0411_LM_FT_PrefixTuning)
+  - [x] [LoRA](/0406_LM_FT_LoRA)
+  - [x] [AdaLoRA](/0491_LM_FT_AdaLoRA)
+  - [x] [QLoRA](/0567_LM_FT_QLoRA)
+  - [x] [IA3](/0494_LM_FT_IA3)
+  - [x] [LoHa](/0492_LM_FT_LoHa)
+  - [x] [LoKr](/0493_LM_FT_LoKr)
+  - [x] [OFT](/0495_LM_FT_OFT)
+  - [x] [GaLore ReLoRA](/0569_LM_FT_GaLoreReLoRA)
+  - [ ] Prompt Tuning
+  - [ ] P-Tuning
+  - [ ] LoRA 秩与目标层选择
+  - [ ] DoRA 与 LoRA+
+  - [ ] 量化感知微调
+- 对齐与推理
+  - [x] [大模型对齐](/0568_LM_FT_Alignment)
+  - [x] [Reasoning](/0833_LM_FT_Reasoning)
+  - [ ] RLHF 与 PPO
+  - [ ] DPO 与偏好优化
+  - [ ] GRPO 与 RLVR
+  - [ ] 奖励模型
+  - [ ] 偏好数据采集与标注
+  - [ ] RLAIF 与 Constitutional AI
+  - [ ] KTO ORPO SimPO
+  - [ ] PPO 实现细节
+  - [ ] 奖励黑客与过优化
+  - [ ] 过程奖励 PRM
+  - [ ] 蒸馏式对齐
+- 工程
+  - [x] [模型合并](/0573_LM_FT_ModelMerging)
+  - [x] [多 LoRA 部署](/0572_LM_FT_MultiLoRAServing)
+  - [x] [微调评估](/0574_LM_FT_Evaluation)
+  - [ ] 微调框架对比
+  - [ ] 微调显存估算
+  - [ ] LLaMA-Factory 与 Unsloth
+  - [ ] TRL 与 Axolotl
+  - [ ] 多卡微调 DeepSpeed
+  - [ ] 微调失败排查
+  - [ ] 微调后的合并与导出
+
+## 5 推理
+
+- 基础
+  - [x] [LM Infer](/0819_LM_Infer)
+  - [x] [Infer Basics](/0834_LM_Infer_Basics)
+  - [x] [Infer Optimization](/0835_LM_Infer_Optimization)
+  - [ ] Prefill 与 Decode
+  - [ ] 推理延迟与吞吐指标
+  - [ ] TTFT 与 TPOT
+  - [ ] Roofline 与访存瓶颈
+  - [ ] 批处理与吞吐
+  - [ ] GPU 利用率分析
+- 关键技术
+  - [x] [Infer KVCache](/0838_LM_Infer_KVCache)
+  - [x] [Infer Attention](/0839_LM_Infer_Attention)
+  - [x] [Infer Parallel](/0836_LM_Infer_Parallel)
+  - [x] [Infer Speculative](/0837_LM_Infer_Speculative)
+  - [x] [Infer StructuredOutput](/0840_LM_Infer_StructuredOutput)
+  - [x] [Infer CPU](/0841_LM_Infer_CPU)
+  - [ ] FlashAttention
+  - [ ] PagedAttention 与 vLLM
+  - [ ] Continuous Batching
+  - [ ] Prefix Cache
+  - [ ] Prefill Decode 分离
+  - [ ] Chunked Prefill
+  - [ ] RadixAttention
+  - [ ] KV Cache 卸载与分层
+  - [ ] MQA GQA 与 KV 压缩
+  - [ ] LoRA 动态加载
+  - [ ] 长序列调度与抢占
+  - [ ] 投机解码 Medusa EAGLE
+  - [ ] 约束解码 Grammar
+  - [ ] Logprobs 与采样实现
+- 长上下文
+  - [ ] 长上下文推理
+  - [ ] 上下文压缩
+  - [ ] 推理成本估算
+- 推理引擎
+  - [ ] vLLM
+  - [ ] SGLang
+  - [ ] TensorRT-LLM
+  - [ ] llama.cpp
+  - [ ] OpenVINO GenAI
+  - [ ] MLC LLM 与 ONNX Runtime
+  - [ ] 推理引擎选型
+
+## 6 压缩与优化
+
+- 总览
+  - [x] [模型性能优化技术](/0471_MO)
+  - [x] [Model Precision](/0450_x_Model_Precision)
+  - [x] [FLOPs Parameters 计算](/0026_Tools_FPCalculate)
+- 量化
+  - [x] [量化](/0312_MO_Quantization)
+  - [x] [LLM 权重量化](/0706_MO_Quantization_LLM_Weight)
+  - [x] [LLM 权重激活量化](/0707_MO_Quantization_LLM_WA)
+  - [x] [KV Cache 量化](/0708_MO_Quantization_KVCache)
+  - [ ] GPTQ 与 AWQ
+  - [ ] SmoothQuant
+  - [ ] GGUF 与 llama.cpp
+  - [ ] FP8 与 FP4 推理
+  - [ ] LLM.int8 与 NF4
+  - [ ] AQLM 与 QuIP 低比特
+  - [ ] KV Cache 压缩
+  - [ ] 量化精度评估
+  - [ ] 量化与吞吐实测
+- 剪枝与蒸馏
+  - [x] [LLM 剪枝](/0814_MO_Pruning_LLM)
+  - [x] [LLM 白盒蒸馏](/0696_MO_KD_LLM_WhiteBox)
+  - [x] [LLM 黑盒蒸馏](/0697_MO_KD_LLM_BlackBox)
+  - [ ] 小模型 SLM
+  - [ ] 稀疏注意力
+  - [ ] 2:4 稀疏推理
+  - [ ] SparseGPT 与 Wanda
+  - [ ] 层剪枝与深度压缩
+  - [ ] 蒸馏小模型实战
+  - [ ] 早退出与动态计算
+  - [ ] MoE 压缩
+  - [ ] 编译优化 torch.compile
+  - [ ] 算子融合与 Triton
+  - [ ] 推理图优化
+
+## 7 部署与服务
+
+- 部署
+  - [x] [LM Deploy](/0820_LM_Deploy)
+  - [x] [Deploy Sizing](/0844_LM_Deploy_Sizing)
+  - [x] [Deploy Format](/0843_LM_Deploy_Format)
+  - [x] [Deploy Frameworks](/0842_LM_Deploy_Frameworks)
+  - [x] [Deploy Service](/0845_LM_Deploy_Service)
+  - [x] [Deploy Gateway](/0851_LM_Deploy_Gateway)
+  - [x] [Deploy Kubernetes](/0850_LM_Deploy_Kubernetes)
+- 平台与场景
+  - [x] [Deploy OpenVINO](/0848_LM_Deploy_OpenVINO)
+  - [x] [Deploy Edge](/0854_LM_Deploy_Edge)
+  - [x] [Deploy MultiModal](/0853_LM_Deploy_MultiModal)
+  - [x] [Deploy ToolCalling](/0852_LM_Deploy_ToolCalling)
+  - [ ] GPU 选型与成本
+  - [ ] 端侧与手机部署
+  - [ ] GPU 云服务选择
+  - [ ] CPU 与 NPU 推理
+  - [ ] WebGPU 浏览器推理
+  - [ ] 模型文件格式 safetensors GGUF
+  - [ ] 模型热更新
+  - [ ] 容器镜像与依赖
+  - [ ] 私有化部署方案
+- 运维
+  - [x] [Deploy Ops](/0846_LM_Deploy_Ops)
+  - [x] [Deploy Safety](/0847_LM_Deploy_Safety)
+  - [x] [Deploy Benchmark](/0849_LM_Deploy_Benchmark)
+  - [ ] 弹性伸缩与排队
+  - [ ] 语义缓存
+  - [ ] 计费与限流
+  - [ ] 灰度与回滚
+  - [ ] 多模型路由
+  - [ ] A/B 测试
+  - [ ] SLA 与容量规划
+  - [ ] 可观测 日志指标追踪
+  - [ ] 成本优化与削峰
+  - [ ] API 兼容 OpenAI 接口
+  - [ ] 流式输出 SSE
+  - [ ] 长任务与异步队列
+
+## 8 应用开发
+
+- Prompt
+  - [ ] Prompt 工程基础
+  - [ ] Few-shot 与 CoT
+  - [ ] 提示词模板与版本管理
+  - [ ] 提示注入与防护
+  - [ ] 系统提示与角色设定
+  - [ ] 输出格式 JSON 与结构化
+  - [ ] 自我一致性与反思
+  - [ ] ReAct 与思维树
+  - [ ] 提示压缩与长文本
+  - [ ] 提示词评测与回归
+- RAG
+  - [x] [RAG](/0461_LM_RAG)
+  - [ ] 文档切分与 Embedding
+  - [ ] 向量数据库
+  - [ ] 检索与重排序
+  - [ ] RAG 评估
+  - [ ] GraphRAG
+  - [ ] Embedding 模型选型
+  - [ ] 混合检索 BM25 加向量
+  - [ ] 查询改写与扩展
+  - [ ] 多模态 RAG
+  - [ ] 知识库构建流程
+  - [ ] RAG 常见问题排查
+  - [ ] RAG 与微调的取舍
+- Agent
+  - [ ] Function Calling
+  - [ ] MCP 与工具协议
+  - [ ] Agent 架构与规划
+  - [ ] Agent 记忆
+  - [ ] 多 Agent 协作
+  - [ ] 工作流编排
+  - [ ] 计划与反思
+  - [ ] 代码解释器与沙箱
+  - [ ] 浏览器与电脑操控
+  - [ ] Agent 评测
+  - [ ] Agent 安全
+  - [ ] 长期记忆与个性化
+  - [ ] Multi-Agent 框架 AutoGen CrewAI
+  - [ ] A2A 协议
+- 工程框架
+  - [ ] LangChain 与 LlamaIndex
+  - [ ] 代码助手
+  - [ ] 对话系统设计
+  - [ ] 应用评测与观测
+- 应用形态
+  - [ ] 聊天机器人与客服
+  - [ ] 智能搜索与问答
+  - [ ] 文档处理与摘要
+  - [ ] 数据分析与 Text2SQL
+  - [ ] 写作与翻译
+  - [ ] 办公助手
+  - [ ] 教育与医疗等行业应用
+- 工程化
+  - [ ] LLMOps 概览
+  - [ ] 提示词与模型管理
+  - [ ] 成本与延迟优化
+  - [ ] 测试与持续评估
+  - [ ] 日志与用户反馈闭环
+
+## 9 多模态与生成
+
+- 多模态
+  - [x] [多模态大模型](/0505_LM_LMMs)
+  - [x] [VLM](/0506_LM_VLM)
+  - [x] [GLIP](/0463_LM_VLM_GLIP)
+  - [x] [SAM](/0414_LM_VLM_SAM)
+  - [ ] CLIP 对比学习
+  - [ ] 视觉编码器与投影层
+  - [ ] LLaVA 类架构
+  - [ ] 语音模型 Whisper 与 TTS
+  - [ ] 视频理解
+  - [ ] Qwen-VL 与 InternVL
+  - [ ] 高分辨率与动态分辨率
+  - [ ] 多模态预训练数据
+  - [ ] 多模态对齐与指令
+  - [ ] 文档与 OCR 理解
+  - [ ] GUI 与屏幕理解
+  - [ ] 多模态评测
+  - [ ] 语音识别 ASR
+  - [ ] 语音合成 TTS
+  - [ ] 全模态与实时语音
+- 图像生成
+  - [x] [Diffusion Model](/0512_x_DM)
+  - [x] [BLDM](/0514_x_DM_BLDM)
+  - [x] [Stable Diffusion](/0402_LM_VLM_StableDiffusion)
+  - [x] [Stable Diffusion 原理](/0445_LM_VLM_StableDiffusion_Algos)
+  - [x] [SD 应用 webui](/0440_LM_VLM_StableDiffusion_WebUI)
+  - [x] [Latent Space](/0455_LM_VLM_LatentSpace)
+  - [x] [Imagen](/0413_LM_VLM_Imagen)
+  - [x] [LaMa](/0404_LM_VLM_LaMa)
+  - [x] [DragGAN](/0429_LM_VLM_DragGAN)
+  - [x] [DreamBooth](/0405_LM_FT_DreamBooth)
+  - [x] [Textual Inversion](/0570_LM_FT_TextualInversion)
+  - [ ] ControlNet
+  - [ ] DiT 与 Flux
+  - [ ] 视频生成 Sora
+  - [ ] 3D 生成
+  - [ ] LoRA 在 SD 中的使用
+  - [ ] IP-Adapter
+  - [ ] SDXL 与 SD3
+  - [ ] VAE 与 Latent 压缩
+  - [ ] 采样器与步数
+  - [ ] 图像编辑 InstructPix2Pix
+  - [ ] 图像超分与修复
+  - [ ] 扩散模型加速 LCM
+  - [ ] 音乐与音频生成
+  - [ ] 提示词与负向提示
+  - [ ] 训练自己的扩散模型
+- AIGC
+  - [x] [AIGC](/0374_Hot_AIGC)
+  - [x] [ChatGPT](/0373_Hot_AIGC_ChatGPT)
+  - [x] [AIGC Tools](/0456_Hot_AIGC_Tools)
+  - [x] [世界模型](/0566_Hot_WorldModel)
+  - [ ] 生成内容检测
+  - [ ] AIGC 版权与伦理
+
+## 10 评估与安全
+
+- 评估
+  - [ ] 基准测试 MMLU 与 C-Eval
+  - [ ] 代码与数学评测
+  - [ ] HELM 与 OpenCompass
+  - [ ] 长上下文评测
+  - [ ] 多模态评测基准
+  - [ ] 推理与 Agent 评测
+  - [ ] 评测集构建
+  - [ ] 评测指标选取
+  - [ ] LLM-as-Judge
+  - [ ] 人工评测与 Arena
+  - [ ] 评测集污染
+  - [ ] 成员推理与数据抽取
+  - [ ] 后门与投毒攻击
+  - [ ] 模型窃取
+  - [ ] 输出过滤与审核
+  - [ ] 对抗攻击与鲁棒性
+  - [ ] 安全评测基准
+  - [ ] 合规与监管概览
+  - [ ] 可解释性与可追溯
+- 安全与合规
+  - [ ] 幻觉检测与缓解
+  - [ ] 红队测试与越狱
+  - [ ] 内容安全与护栏
+  - [ ] 隐私与数据泄露
+  - [ ] 偏见与公平性
+  - [ ] 水印与生成内容检测
+  - [ ] 版权与合规
+
+## 11 前沿
+
+- 架构
+  - [ ] Mamba 与状态空间模型
+  - [ ] MoE 新进展
+  - [ ] 线性注意力
+  - [ ] 扩散语言模型
+  - [ ] RWKV 与 RetNet
+  - [ ] 长上下文新方法
+  - [ ] 多 Token 预测
+  - [ ] 小模型新进展
+  - [ ] 混合架构 Jamba
+- 能力
+  - [ ] 推理模型 o1 与 R1
+  - [ ] 长思维链与测试时计算
+  - [ ] 具身智能与机器人
+  - [ ] AI for Science
+  - [ ] 数学证明与形式化
+  - [ ] 科学发现与实验
+  - [ ] 自动驾驶大模型
+  - [ ] Computer Use
+  - [ ] 数字人与虚拟角色
+  - [ ] 边缘与端侧模型
+- 时序与专用
+  - [x] [GPT4TS](/0650_ML_Tasks_TimeSeries_Foundation_GPT4TS)
+  - [x] [TimeLLM](/0651_ML_Tasks_TimeSeries_Foundation_TimeLLM)
+  - [x] [TimeGPT-1](/0652_ML_Tasks_TimeSeries_Foundation_TimeGPT1)
+  - [ ] 代码模型与领域模型
+  - [ ] 时序基础模型
+  - [ ] 生物医药大模型
+  - [ ] 金融与法律大模型
+  - [ ] 大模型与知识图谱
+
+## 12 相关 RoadMap
+
+- 相关路线
+  - [x] [AI RoadMap](/0855_RoadMap)
+  - [x] [CV RoadMap](/0857_CV_RoadMap)
+  - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
+  - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
+  - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
+  - [x] [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap)
+
