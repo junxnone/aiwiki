@@ -3,7 +3,7 @@
 | Title     | LM Basics RoPE                                        |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:18:12Z`                                |
-| Updated @ | `2026-12-02T10:18:12Z`                                |
+| Updated @ | `2026-12-02T13:20:48Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/896) |
 
@@ -108,7 +108,7 @@ RoPE，因此主流 LLM 选了 RoPE（BLOOM、MPT 用过 ALiBi）。
   - **相对位置偏置（T5）**：可学习的分桶偏置，见 [Encoder-Decoder
     T5](0895_LM_Basics_T5.md)；
   - **多模态位置编码**：视觉的 2D / 3D RoPE（Qwen-VL 的 M-RoPE），见 [Qwen-VL 与
-    InternVL](1108_LM_VLM_QwenVLInternVL.md)。
+    InternVL](1119_LM_VLM_QwenVLInternVL.md)。
 
 ## Reference
 

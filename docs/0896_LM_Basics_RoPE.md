@@ -2,7 +2,7 @@
 Title | LM Basics RoPE
 -- | --
 Created @ | `2026-12-02T10:18:12Z`
-Updated @| `2026-12-02T10:18:12Z`
+Updated @| `2026-12-02T13:20:48Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/896)
 
@@ -93,11 +93,12 @@ $$
 
 - **NoPE**（无位置编码）：仅靠因果掩码也能隐式学到位置，在某些设置下有长度泛化优势；
 - **相对位置偏置（T5）**：可学习的分桶偏置，见 [Encoder-Decoder T5](0895_LM_Basics_T5.md)；
-- **多模态位置编码**：视觉的 2D / 3D RoPE（Qwen-VL 的 M-RoPE），见 [Qwen-VL 与 InternVL](1108_LM_VLM_QwenVLInternVL.md)。
+- **多模态位置编码**：视觉的 2D / 3D RoPE（Qwen-VL 的 M-RoPE），见 [Qwen-VL 与 InternVL](1119_LM_VLM_QwenVLInternVL.md)。
 
 ## Reference
 
 - [RoFormer: Enhanced Transformer with Rotary Position Embedding](https://arxiv.org/abs/2104.09864)
 - [Train Short, Test Long: Attention with Linear Biases (ALiBi)](https://arxiv.org/abs/2108.12409)
 - [YaRN: Efficient Context Window Extension of LLMs](https://arxiv.org/abs/2309.00071)
+
 
