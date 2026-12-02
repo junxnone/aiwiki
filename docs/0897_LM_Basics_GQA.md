@@ -2,7 +2,7 @@
 Title | LM Basics GQA
 -- | --
 Created @ | `2026-12-02T10:18:15Z`
-Updated @| `2026-12-02T10:18:15Z`
+Updated @| `2026-12-02T13:20:50Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/897)
 
@@ -72,7 +72,7 @@ def gqa(q, k, v, n_rep):
     return F.scaled_dot_product_attention(q, k, v, is_causal=True)     # 见 [SDPA]
 ```
 
-实际高性能实现（FlashAttention、vLLM）**不会真的复制** K/V，而是在 kernel 内按索引共享，节省带宽，见 [FlashAttention](0988_LM_Infer_FlashAttention.md)。
+实际高性能实现（FlashAttention、vLLM）**不会真的复制** K/V，而是在 kernel 内按索引共享，节省带宽，见 [FlashAttention](0999_LM_Infer_FlashAttention.md)。
 
 ## 从 MHA 转换为 GQA（Uptraining）
 
@@ -85,9 +85,9 @@ def gqa(q, k, v, n_rep):
 ## 对推理的好处
 
 - **显存**：KV Cache 缩小，同卡可支持更长上下文或更大批量；
-- **带宽**：Decode 阶段是访存受限，读取的 KV 更少，**延迟下降、吞吐上升**，见 [Roofline 与访存瓶颈](0985_LM_Infer_MemoryBound.md)；
+- **带宽**：Decode 阶段是访存受限，读取的 KV 更少，**延迟下降、吞吐上升**，见 [Roofline 与访存瓶颈](0996_LM_Infer_MemoryBound.md)；
 - **张量并行**：KV 头数需能被并行度整除，或需复制 KV 头，注意 $n_{kv}\ge \text{TP}$ 的限制，见 [Infer Parallel](0836_LM_Infer_Parallel.md)；
-- 与 [KV Cache 压缩](1017_MO_Quantization_LLM_KVCompression.md)、[Prefix Cache](0991_LM_Infer_PrefixCache.md) 等技术可叠加。
+- 与 [KV Cache 压缩](1028_MO_Quantization_LLM_KVCompression.md)、[Prefix Cache](1002_LM_Infer_PrefixCache.md) 等技术可叠加。
 
 ## 设计经验
 
@@ -100,4 +100,5 @@ def gqa(q, k, v, n_rep):
 - [Fast Transformer Decoding: One Write-Head is All You Need (MQA)](https://arxiv.org/abs/1911.02150)
 - [GQA: Training Generalized Multi-Query Transformer Models](https://arxiv.org/abs/2305.13245)
 - [DeepSeek-V2 (MLA)](https://arxiv.org/abs/2405.04434)
+
 
