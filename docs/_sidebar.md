@@ -687,6 +687,21 @@
     - [国产大模型概览](/0869_LM_Intro_ChineseLLMs)
     - [商业模式与 API 计费](/0870_LM_Intro_APIPricing)
     - [大模型行业应用概览](/0871_LM_Intro_Industries)
+    - [涌现能力与 Scaling Law](/0872_LM_Intro_Emergence)
+    - [大模型能做什么](/0873_LM_Intro_Capabilities)
+    - [大模型的局限与幻觉](/0874_LM_Intro_Limitations)
+    - [上下文窗口与记忆](/0875_LM_Intro_ContextWindow)
+    - [语言模型 vs 基础模型](/0876_LM_Intro_FoundationModel)
+    - [预训练 微调 对齐三阶段](/0877_LM_Intro_ThreeStages)
+    - [大模型与传统 NLP 的区别](/0878_LM_Intro_VsNLP)
+    - [主流开源模型家族](/0879_LM_Intro_OpenModels)
+    - [模型卡与许可证](/0880_LM_Intro_ModelCardLicense)
+    - [Hugging Face 生态入门](/0881_LM_Intro_HuggingFace)
+    - [模型下载与缓存管理](/0882_LM_Intro_ModelDownload)
+    - [本地运行大模型 Ollama](/0883_LM_Intro_Ollama)
+    - [Transformers 推理入门](/0884_LM_Intro_TransformersInfer)
+    - [调用在线 API 入门](/0885_LM_Intro_OnlineAPI)
+    - [入门项目 本地问答机器人](/0886_LM_Intro_QAProject)
 - 生成模型
   - [Diffusion Model](/0512_x_DM)
     - [BLDM](/0514_x_DM_BLDM)
@@ -861,4 +876,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1807331202</sub></kbd>
+<kbd><sub>@1813231202</sub></kbd>

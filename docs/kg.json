@@ -4474,6 +4474,141 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM Intro Emergence",
+      "group": 3,
+      "title": "涌现能力与 Scaling Law",
+      "url": "https://junxnone.github.io/aiwiki/#/0872_LM_Intro_Emergence",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro Capabilities",
+      "group": 3,
+      "title": "大模型能做什么",
+      "url": "https://junxnone.github.io/aiwiki/#/0873_LM_Intro_Capabilities",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro Limitations",
+      "group": 3,
+      "title": "大模型的局限与幻觉",
+      "url": "https://junxnone.github.io/aiwiki/#/0874_LM_Intro_Limitations",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro ContextWindow",
+      "group": 3,
+      "title": "上下文窗口与记忆",
+      "url": "https://junxnone.github.io/aiwiki/#/0875_LM_Intro_ContextWindow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro FoundationModel",
+      "group": 3,
+      "title": "语言模型 vs 基础模型",
+      "url": "https://junxnone.github.io/aiwiki/#/0876_LM_Intro_FoundationModel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro ThreeStages",
+      "group": 3,
+      "title": "预训练 微调 对齐三阶段",
+      "url": "https://junxnone.github.io/aiwiki/#/0877_LM_Intro_ThreeStages",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro VsNLP",
+      "group": 3,
+      "title": "大模型与传统 NLP 的区别",
+      "url": "https://junxnone.github.io/aiwiki/#/0878_LM_Intro_VsNLP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro OpenModels",
+      "group": 3,
+      "title": "主流开源模型家族",
+      "url": "https://junxnone.github.io/aiwiki/#/0879_LM_Intro_OpenModels",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro ModelCardLicense",
+      "group": 3,
+      "title": "模型卡与许可证",
+      "url": "https://junxnone.github.io/aiwiki/#/0880_LM_Intro_ModelCardLicense",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro HuggingFace",
+      "group": 3,
+      "title": "Hugging Face 生态入门",
+      "url": "https://junxnone.github.io/aiwiki/#/0881_LM_Intro_HuggingFace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro ModelDownload",
+      "group": 3,
+      "title": "模型下载与缓存管理",
+      "url": "https://junxnone.github.io/aiwiki/#/0882_LM_Intro_ModelDownload",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro Ollama",
+      "group": 3,
+      "title": "本地运行大模型 Ollama",
+      "url": "https://junxnone.github.io/aiwiki/#/0883_LM_Intro_Ollama",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro TransformersInfer",
+      "group": 3,
+      "title": "Transformers 推理入门",
+      "url": "https://junxnone.github.io/aiwiki/#/0884_LM_Intro_TransformersInfer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro OnlineAPI",
+      "group": 3,
+      "title": "调用在线 API 入门",
+      "url": "https://junxnone.github.io/aiwiki/#/0885_LM_Intro_OnlineAPI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro QAProject",
+      "group": 3,
+      "title": "入门项目 本地问答机器人",
+      "url": "https://junxnone.github.io/aiwiki/#/0886_LM_Intro_QAProject",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
