@@ -1,8 +1,8 @@
 ---
-Title | Hot
+Title | Hot Timeline
 -- | --
 Created @ | `2023-02-03T07:47:44Z`
-Updated @| `2026-10-13T06:45:58Z`
+Updated @| `2026-12-02T03:33:22Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/375)
 
