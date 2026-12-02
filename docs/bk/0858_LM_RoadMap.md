@@ -3,7 +3,7 @@
 | Title     | LM RoadMap                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T09:52:45Z`                                |
-| Updated @ | `2026-12-02T11:14:07Z`                                |
+| Updated @ | `2026-12-02T11:18:56Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/858) |
 
@@ -267,15 +267,15 @@
       - [x] [LLM 权重量化](/0706_MO_Quantization_LLM_Weight)
       - [x] [LLM 权重激活量化](/0707_MO_Quantization_LLM_WA)
       - [x] [KV Cache 量化](/0708_MO_Quantization_KVCache)
-      - [ ] GPTQ 与 AWQ
-      - [ ] SmoothQuant
-      - [ ] GGUF 与 llama.cpp
-      - [ ] FP8 与 FP4 推理
-      - [ ] LLM.int8 与 NF4
-      - [ ] AQLM 与 QuIP 低比特
-      - [ ] KV Cache 压缩
-      - [ ] 量化精度评估
-      - [ ] 量化与吞吐实测
+      - [x] [GPTQ 与 AWQ](/1022_MO_Quantization_LLM_GPTQAWQ)
+      - [x] [SmoothQuant](/1023_MO_Quantization_LLM_SmoothQuant)
+      - [x] [GGUF 与 llama.cpp](/1024_MO_Quantization_LLM_GGUF)
+      - [x] [FP8 与 FP4 推理](/1025_MO_Quantization_LLM_FP8FP4)
+      - [x] [LLM.int8 与 NF4](/1026_MO_Quantization_LLM_Int8NF4)
+      - [x] [AQLM 与 QuIP 低比特](/1027_MO_Quantization_LLM_AQLMQuIP)
+      - [x] [KV Cache 压缩](/1028_MO_Quantization_LLM_KVCompression)
+      - [x] [量化精度评估](/1029_MO_Quantization_LLM_Evaluation)
+      - [x] [量化与吞吐实测](/1030_MO_Quantization_LLM_Benchmark)
   - 剪枝与蒸馏
       - [x] [LLM 剪枝](/0814_MO_Pruning_LLM)
       - [x] [LLM 白盒蒸馏](/0696_MO_KD_LLM_WhiteBox)
