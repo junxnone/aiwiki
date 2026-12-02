@@ -4,6 +4,18 @@
 
 #### **Created**
 
+- 2026-12-02 19:48&nbsp;&nbsp; [RAG 与微调的取舍](/1084_LM_RAG_VsFineTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:VsFineTuning
+- 2026-12-02 19:48&nbsp;&nbsp; [RAG 常见问题排查](/1083_LM_RAG_Troubleshooting)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Troubleshooting
+- 2026-12-02 19:48&nbsp;&nbsp; [知识库构建流程](/1082_LM_RAG_KnowledgeBase)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:KnowledgeBase
+- 2026-12-02 19:48&nbsp;&nbsp; [多模态 RAG](/1081_LM_RAG_Multimodal)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Multimodal
+- 2026-12-02 19:48&nbsp;&nbsp; [查询改写与扩展](/1080_LM_RAG_QueryRewrite)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:QueryRewrite
+- 2026-12-02 19:48&nbsp;&nbsp; [混合检索 BM25 加向量](/1079_LM_RAG_HybridSearch)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:HybridSearch
+- 2026-12-02 19:48&nbsp;&nbsp; [Embedding 模型选型](/1078_LM_RAG_EmbeddingModels)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:EmbeddingModels
+- 2026-12-02 19:48&nbsp;&nbsp; [GraphRAG](/1077_LM_RAG_GraphRAG)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:GraphRAG
+- 2026-12-02 19:48&nbsp;&nbsp; [RAG 评估](/1076_LM_RAG_Evaluation)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Evaluation
+- 2026-12-02 19:48&nbsp;&nbsp; [检索与重排序](/1075_LM_RAG_Rerank)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Rerank
+- 2026-12-02 19:48&nbsp;&nbsp; [向量数据库](/1074_LM_RAG_VectorDB)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:VectorDB
+- 2026-12-02 19:48&nbsp;&nbsp; [文档切分与 Embedding](/1073_LM_RAG_Chunking)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Chunking
 - 2026-12-02 19:42&nbsp;&nbsp; [提示词评测与回归](/1072_LM_Prompt_Evaluation)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Evaluation
 - 2026-12-02 19:42&nbsp;&nbsp; [提示压缩与长文本](/1071_LM_Prompt_Compression)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Compression
 - 2026-12-02 19:42&nbsp;&nbsp; [ReAct 与思维树](/1070_LM_Prompt_ReActToT)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:ReActToT
@@ -1042,8 +1054,20 @@
 
 #### **Updated**
 
+- 2026-12-02 19:49&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 19:48&nbsp;&nbsp; [RAG 与微调的取舍](/1084_LM_RAG_VsFineTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:VsFineTuning
+- 2026-12-02 19:48&nbsp;&nbsp; [RAG 常见问题排查](/1083_LM_RAG_Troubleshooting)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Troubleshooting
+- 2026-12-02 19:48&nbsp;&nbsp; [知识库构建流程](/1082_LM_RAG_KnowledgeBase)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:KnowledgeBase
+- 2026-12-02 19:48&nbsp;&nbsp; [多模态 RAG](/1081_LM_RAG_Multimodal)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Multimodal
+- 2026-12-02 19:48&nbsp;&nbsp; [查询改写与扩展](/1080_LM_RAG_QueryRewrite)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:QueryRewrite
+- 2026-12-02 19:48&nbsp;&nbsp; [混合检索 BM25 加向量](/1079_LM_RAG_HybridSearch)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:HybridSearch
+- 2026-12-02 19:48&nbsp;&nbsp; [Embedding 模型选型](/1078_LM_RAG_EmbeddingModels)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:EmbeddingModels
+- 2026-12-02 19:48&nbsp;&nbsp; [GraphRAG](/1077_LM_RAG_GraphRAG)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:GraphRAG
+- 2026-12-02 19:48&nbsp;&nbsp; [RAG 评估](/1076_LM_RAG_Evaluation)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Evaluation
+- 2026-12-02 19:48&nbsp;&nbsp; [检索与重排序](/1075_LM_RAG_Rerank)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Rerank
+- 2026-12-02 19:48&nbsp;&nbsp; [向量数据库](/1074_LM_RAG_VectorDB)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:VectorDB
+- 2026-12-02 19:48&nbsp;&nbsp; [文档切分与 Embedding](/1073_LM_RAG_Chunking)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Chunking
 - 2026-12-02 19:45&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
-- 2026-12-02 19:42&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
 - 2026-12-02 19:42&nbsp;&nbsp; [提示词评测与回归](/1072_LM_Prompt_Evaluation)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Evaluation
 - 2026-12-02 19:42&nbsp;&nbsp; [提示压缩与长文本](/1071_LM_Prompt_Compression)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Compression
 - 2026-12-02 19:42&nbsp;&nbsp; [ReAct 与思维树](/1070_LM_Prompt_ReActToT)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:ReActToT

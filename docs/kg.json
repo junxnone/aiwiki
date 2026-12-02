@@ -6157,6 +6157,114 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM RAG Chunking",
+      "group": 3,
+      "title": "文档切分与 Embedding",
+      "url": "https://junxnone.github.io/aiwiki/#/1073_LM_RAG_Chunking",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG VectorDB",
+      "group": 3,
+      "title": "向量数据库",
+      "url": "https://junxnone.github.io/aiwiki/#/1074_LM_RAG_VectorDB",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG Rerank",
+      "group": 3,
+      "title": "检索与重排序",
+      "url": "https://junxnone.github.io/aiwiki/#/1075_LM_RAG_Rerank",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG Evaluation",
+      "group": 3,
+      "title": "RAG 评估",
+      "url": "https://junxnone.github.io/aiwiki/#/1076_LM_RAG_Evaluation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG GraphRAG",
+      "group": 3,
+      "title": "GraphRAG",
+      "url": "https://junxnone.github.io/aiwiki/#/1077_LM_RAG_GraphRAG",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG EmbeddingModels",
+      "group": 3,
+      "title": "Embedding 模型选型",
+      "url": "https://junxnone.github.io/aiwiki/#/1078_LM_RAG_EmbeddingModels",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG HybridSearch",
+      "group": 3,
+      "title": "混合检索 BM25 加向量",
+      "url": "https://junxnone.github.io/aiwiki/#/1079_LM_RAG_HybridSearch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG QueryRewrite",
+      "group": 3,
+      "title": "查询改写与扩展",
+      "url": "https://junxnone.github.io/aiwiki/#/1080_LM_RAG_QueryRewrite",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG Multimodal",
+      "group": 3,
+      "title": "多模态 RAG",
+      "url": "https://junxnone.github.io/aiwiki/#/1081_LM_RAG_Multimodal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG KnowledgeBase",
+      "group": 3,
+      "title": "知识库构建流程",
+      "url": "https://junxnone.github.io/aiwiki/#/1082_LM_RAG_KnowledgeBase",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG Troubleshooting",
+      "group": 3,
+      "title": "RAG 常见问题排查",
+      "url": "https://junxnone.github.io/aiwiki/#/1083_LM_RAG_Troubleshooting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG VsFineTuning",
+      "group": 3,
+      "title": "RAG 与微调的取舍",
+      "url": "https://junxnone.github.io/aiwiki/#/1084_LM_RAG_VsFineTuning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -12500,6 +12608,90 @@
     {
       "source": "aiwiki RL Robot",
       "target": "aiwiki RL Robot Sim2Real",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG Chunking",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG VectorDB",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG Rerank",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG Evaluation",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG GraphRAG",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG EmbeddingModels",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG HybridSearch",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG QueryRewrite",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG Multimodal",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG KnowledgeBase",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG Troubleshooting",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG VsFineTuning",
       "value": 3,
       "visible": true,
       "expand": true
