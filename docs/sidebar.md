@@ -868,7 +868,12 @@ mode: tree
         - @0697  # LLM 黑盒蒸馏
         - @0696  # LLM 白盒蒸馏
   - @0185  # OpenVINO
+    - @0859  # OpenVINO RoadMap
+    - @0933  # 安装与环境配置
+    - @0935  # 第一个推理程序
+    - @0936  # OpenVINO Notebooks
     - @0181  # Model Optimizer (Converter)
+      - @0940  # ovc 与 convert_model
       - @0564  # OpenVINO BatchNorm 折叠（BN Folding）
       - @0563  # OpenVINO 算子融合
       - @0565  # OpenVINO 布局重排（Layout Transformation）
@@ -879,8 +884,10 @@ mode: tree
       - @0562  # NNCF Training-time Optimization
     - @0579  # LPT（Low Precision Transformations，低精度转换）
     - @0180  # Inference Engine
+      - @0941  # 异步推理与多流
     - @0581  # 静态 Shape vs 动态 Shape
     - @0183  # OpenVINO Blob
+      - @0943  # 模型缓存
     - @0528  # OpenVINO Ops
       - @0533  # OpenVINO Ops Impl
       - @0534  # OPs CPU Impl
@@ -891,11 +898,16 @@ mode: tree
         - @0529  # GPU Impl Reorder
       - @0575  # OPs NPU Impl
       - @0578  # AUTO / HETERO / MULTI 插件调度
+      - @0948  # 自定义算子
     - OneDNN
       - @0577  # oneDNN Post-ops
     - @0509  # OpenVINO 优化
     - @0580  # OpenVINO 性能分析工具合集
+      - @0937  # benchmark_app
+      - @0938  # 基准与对比方法
     - @0527  # OpenVINO Debug
+    - @0945  # OpenVINO Model Server
+    - @0946  # OpenVINO GenAI
     - @0176  # Security
     - @0184  # Tips
     - @0178  # Workbench
