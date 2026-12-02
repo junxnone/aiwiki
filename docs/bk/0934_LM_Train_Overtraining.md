@@ -3,7 +3,7 @@
 | Title     | LM Train Overtraining                                 |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:45:09Z`                                |
-| Updated @ | `2026-12-02T10:45:09Z`                                |
+| Updated @ | `2026-12-02T13:22:09Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/934) |
 
@@ -64,7 +64,7 @@ L\_{\\text{target}} $$
 | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **收益**   | 同等质量下推理成本更低、可端侧部署；小模型的损失随 $D$ 继续下降（LLaMA-3-8B 在 15T token 后仍未饱和）                                                                                          |
 | **代价**   | 训练算力超出"训练最优"；对数据量与质量要求高；回报递减（损失随 $D$ 按幂律缓慢下降）                                                                                                             |
-| **风险**   | 超大 epoch 导致记忆（隐私与版权，见 [成员推理与数据抽取](1143_LM_Safety_MembershipInference.md)）；**后训练 / 量化变难**（Kumar 等 2024 "Scaling Laws for Precision"：过训练的模型对量化更敏感）；微调时更容易遗忘 |
+| **风险**   | 超大 epoch 导致记忆（隐私与版权，见 [成员推理与数据抽取](1154_LM_Safety_MembershipInference.md)）；**后训练 / 量化变难**（Kumar 等 2024 "Scaling Laws for Precision"：过训练的模型对量化更敏感）；微调时更容易遗忘 |
 | **数据来源** | 需要新数据：合成、多语言、代码、多模态，见 [合成数据](0923_LM_Train_SyntheticData.md)                                                                                              |
 
 表中两列：方面、说明。
@@ -78,12 +78,12 @@ L\_{\\text{target}} $$
 4.  使用**去重**（重复文档本身会造成隐性多 epoch）与**去污染**，见
     [数据清洗与去重](0921_LM_Train_DataCleaning.md)；
 5.  学习率调度要**匹配总步数**：WSD / 余弦衰减到总步数，见
-    [学习率调度与预热](0935_LM_Train_LRSchedule.md)；
+    [学习率调度与预热](0942_LM_Train_LRSchedule.md)；
 6.  **Dropout 在多 epoch 下有帮助**（现代单 epoch 训练一般不用）；
 7.  大 epoch 的 **SFT**：1–3 个 epoch 常见，超过 3 个易过拟合，见 [指令微调 SFT
-    实践](0951_LM_FT_SFT.md)；
+    实践](0962_LM_FT_SFT.md)；
 8.  过训练模型之后**量化**要重新评估，见
-    [量化精度评估](1018_MO_Quantization_LLM_Evaluation.md)。
+    [量化精度评估](1029_MO_Quantization_LLM_Evaluation.md)。
 
 ## 观察示例
 
