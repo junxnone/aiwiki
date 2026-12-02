@@ -749,17 +749,17 @@
     - [Ops](/0846_LM_Deploy_Ops)
     - [Safety](/0847_LM_Deploy_Safety)
     - [Benchmark](/0849_LM_Deploy_Benchmark)
-    - [弹性伸缩与排队](/1051_LM_Deploy_Autoscaling)
-    - [CPU 与 NPU 推理](/1045_LM_Deploy_CPUNPU)
-    - [GPU 云服务选择](/1044_LM_Deploy_CloudGPU)
-    - [容器镜像与依赖](/1049_LM_Deploy_Container)
-    - [模型文件格式 safetensors GGUF](/1047_LM_Deploy_FileFormats)
     - [GPU 选型与成本](/1042_LM_Deploy_GPUSelection)
-    - [模型热更新](/1048_LM_Deploy_HotReload)
     - [端侧与手机部署](/1043_LM_Deploy_Mobile)
-    - [私有化部署方案](/1050_LM_Deploy_OnPremise)
-    - [语义缓存](/1052_LM_Deploy_SemanticCache)
+    - [GPU 云服务选择](/1044_LM_Deploy_CloudGPU)
+    - [CPU 与 NPU 推理](/1045_LM_Deploy_CPUNPU)
     - [WebGPU 浏览器推理](/1046_LM_Deploy_WebGPU)
+    - [模型文件格式 safetensors GGUF](/1047_LM_Deploy_FileFormats)
+    - [模型热更新](/1048_LM_Deploy_HotReload)
+    - [容器镜像与依赖](/1049_LM_Deploy_Container)
+    - [私有化部署方案](/1050_LM_Deploy_OnPremise)
+    - [弹性伸缩与排队](/1051_LM_Deploy_Autoscaling)
+    - [语义缓存](/1052_LM_Deploy_SemanticCache)
   - [RAG](/0461_LM_RAG)
   - [多模态大模型](/0505_LM_LMMs)
   - [VLM](/0506_LM_VLM)
@@ -1042,4 +1042,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1931381202</sub></kbd>
+<kbd><sub>@1932051202</sub></kbd>
