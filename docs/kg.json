@@ -7228,6 +7228,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM Eval Overview",
+      "group": 3,
+      "title": "大模型评估总览",
+      "url": "https://junxnone.github.io/aiwiki/#/1192_LM_Eval_Overview",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",

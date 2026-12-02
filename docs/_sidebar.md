@@ -915,6 +915,7 @@
     - [测试与持续评估](/1113_LM_App_ContinuousEval)
     - [日志与用户反馈闭环](/1114_LM_App_FeedbackLoop)
   - 评估与安全
+    - [大模型评估总览](/1192_LM_Eval_Overview)
     - [基准测试 MMLU 与 C-Eval](/1145_LM_Eval_MMLU)
     - [代码与数学评测](/1146_LM_Eval_CodeMath)
     - [HELM 与 OpenCompass](/1147_LM_Eval_HELMOpenCompass)
@@ -1184,4 +1185,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2124581202</sub></kbd>
+<kbd><sub>@2257081202</sub></kbd>
