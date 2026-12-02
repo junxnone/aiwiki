@@ -786,6 +786,9 @@ mode: tree
     - @1083  # RAG 常见问题排查
     - @1084  # RAG 与微调的取舍
   - @0505  # 多模态大模型
+    - @1126  # 语音识别 ASR
+    - @1127  # 语音合成 TTS
+    - @1128  # 全模态与实时语音
   - @0506  # VLM
     - @0429  # DragGAN
     - @0463  # GLIP
@@ -916,6 +919,13 @@ mode: tree
 - 生成模型
   - @0512  # Diffusion Model
     - @0514  # BLDM
+    - @1129  # ControlNet
+    - @1130  # DiT 与 Flux
+    - @1131  # 视频生成 Sora
+    - @1132  # 3D 生成
+    - @1133  # LoRA 在 SD 中的使用
+    - @1134  # IP-Adapter
+    - @1135  # SDXL 与 SD3
   - @0374  # AIGC
     - @0373  # ChatGPT
     - @0456  # AIGC Tools
