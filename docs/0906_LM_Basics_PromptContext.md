@@ -2,14 +2,14 @@
 Title | LM Basics PromptContext
 -- | --
 Created @ | `2026-12-02T10:26:27Z`
-Updated @| `2026-12-02T10:26:27Z`
+Updated @| `2026-12-02T13:21:11Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/906)
 
 ---
 # Prompt 与上下文
 
-在大模型里，**提示（Prompt）就是输入给模型的全部上下文**：模型除了权重之外，唯一能"看到"的信息就是它。理解提示由哪些部分构成、如何被拼接成 token 序列，是做好提示工程与调试的基础。属于 [LM RoadMap](0858_LM_RoadMap.md)，写作技巧见 [Prompt 工程基础](1052_LM_Prompt_Basics.md)。
+在大模型里，**提示（Prompt）就是输入给模型的全部上下文**：模型除了权重之外，唯一能"看到"的信息就是它。理解提示由哪些部分构成、如何被拼接成 token 序列，是做好提示工程与调试的基础。属于 [LM RoadMap](0858_LM_RoadMap.md)，写作技巧见 [Prompt 工程基础](1063_LM_Prompt_Basics.md)。
 
 ## 提示的组成
 
@@ -48,22 +48,22 @@ flowchart LR
 `assistant` | 模型之前的回答（多轮历史、也可预填开头引导格式）
 `tool` / `function` | 工具调用结果
 
-**模型被训练为"系统提示优先于用户提示"**，但这是**统计倾向而非强制保证**：用户输入、检索文档里的恶意指令仍可能覆盖系统规则，见 [提示注入与防护](1055_LM_Prompt_Injection.md)。
+**模型被训练为"系统提示优先于用户提示"**，但这是**统计倾向而非强制保证**：用户输入、检索文档里的恶意指令仍可能覆盖系统规则，见 [提示注入与防护](1066_LM_Prompt_Injection.md)。
 
 ## 上下文即"工作内存"
 
 - 模型**无状态**：每次请求都要把需要的信息放进上下文；
 - 容量由窗口限制，见 [上下文窗口与记忆](0875_LM_Intro_ContextWindow.md)；
 - 位置效应：开头与结尾的信息影响更大，中间容易被忽略；
-- **提示中的示例**可以教模型新任务（In-context Learning），见 [Few-shot 与 CoT](1053_LM_Prompt_FewShotCoT.md)；
+- **提示中的示例**可以教模型新任务（In-context Learning），见 [Few-shot 与 CoT](1064_LM_Prompt_FewShotCoT.md)；
 - 提示也影响**成本与延迟**：输入 token 计费、Prefill 时间，见 [商业模式与 API 计费](0870_LM_Intro_APIPricing.md)。
 
 ## 提示在推理中的处理
 
 1. 文本经模板拼接 → **Tokenize** 为 id 序列，见 [词表与 Token 化概览](0909_LM_Basics_Tokenization.md)；
-2. **Prefill**：并行处理整个提示，生成并缓存 KV，见 [Prefill 与 Decode](0982_LM_Infer_PrefillDecode.md)；
+2. **Prefill**：并行处理整个提示，生成并缓存 KV，见 [Prefill 与 Decode](0993_LM_Infer_PrefillDecode.md)；
 3. **Decode**：逐 token 生成回答；
-4. **前缀缓存**：相同的提示前缀（系统提示、固定文档）的 KV 可以复用，见 [Prefix Cache](0991_LM_Infer_PrefixCache.md)——所以把**稳定内容放前面、变化内容放后面**。
+4. **前缀缓存**：相同的提示前缀（系统提示、固定文档）的 KV 可以复用，见 [Prefix Cache](1002_LM_Infer_PrefixCache.md)——所以把**稳定内容放前面、变化内容放后面**。
 
 ## 设计提示的原则
 
@@ -72,8 +72,8 @@ flowchart LR
 3. **提供材料**：把需要的事实放进上下文，而不是指望模型记忆；
 4. **给示例**：难格式用 1–3 个高质量示例；
 5. **留思考空间**：复杂任务让模型先推理再回答；
-6. **控制长度**：只放必要信息，见 [提示压缩与长文本](1060_LM_Prompt_Compression.md)；
-7. **版本管理与回归测试**：见 [提示词模板与版本管理](1054_LM_Prompt_Templates.md)、[提示词评测与回归](1061_LM_Prompt_Evaluation.md)。
+6. **控制长度**：只放必要信息，见 [提示压缩与长文本](1071_LM_Prompt_Compression.md)；
+7. **版本管理与回归测试**：见 [提示词模板与版本管理](1065_LM_Prompt_Templates.md)、[提示词评测与回归](1072_LM_Prompt_Evaluation.md)。
 
 ## 调试方法
 
@@ -88,4 +88,5 @@ flowchart LR
 - [Chat Templates - Hugging Face](https://huggingface.co/docs/transformers/chat_templating)
 - [Prompt engineering overview - Anthropic](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview)
 - [Prompt Engineering Guide](https://www.promptingguide.ai/)
+
 
