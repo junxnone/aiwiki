@@ -2,7 +2,7 @@
 Title | LM Basics KVMemory
 -- | --
 Created @ | `2026-12-02T10:18:29Z`
-Updated @| `2026-12-02T10:18:29Z`
+Updated @| `2026-12-02T13:21:00Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/901)
 
@@ -75,11 +75,11 @@ $$
 -- | -- | --
 GQA / MQA / MLA | 减少 KV 头或压缩 | [MQA 与 GQA](0897_LM_Basics_GQA.md)、[MLA 多头潜在注意力](0898_LM_Basics_MLA.md)
 **KV Cache 量化**（FP8 / INT8 / INT4） | 字节数 $b$ 减半或更多 | [KV Cache 量化](0708_MO_Quantization_KVCache.md)
-**PagedAttention** | 分页管理，消除碎片，利用率从 ~40% 到近 100% | [PagedAttention 与 vLLM](0989_LM_Infer_PagedAttention.md)
-**Prefix Cache** | 共享相同前缀的 KV | [Prefix Cache](0991_LM_Infer_PrefixCache.md)
+**PagedAttention** | 分页管理，消除碎片，利用率从 ~40% 到近 100% | [PagedAttention 与 vLLM](1000_LM_Infer_PagedAttention.md)
+**Prefix Cache** | 共享相同前缀的 KV | [Prefix Cache](1002_LM_Infer_PrefixCache.md)
 滑动窗口 / 驱逐 | 只保留部分 token | [滑动窗口注意力](0899_LM_Basics_SlidingWindow.md)
-卸载到 CPU / SSD | 用容量换带宽 | [KV Cache 卸载与分层](0995_LM_Infer_KVOffload.md)
-缩短上下文 | 摘要 / RAG | [上下文压缩](1002_LM_Infer_ContextCompression.md)
+卸载到 CPU / SSD | 用容量换带宽 | [KV Cache 卸载与分层](1006_LM_Infer_KVOffload.md)
+缩短上下文 | 摘要 / RAG | [上下文压缩](1013_LM_Infer_ContextCompression.md)
 
 表中三列：方法、效果、相关。
 
@@ -104,11 +104,12 @@ print(kv_total_gb(32, 8, 128, 8192 * 32), "GB for 32×8K")
 - 总长度包含**提示与已生成**的 token；
 - 推理框架还有**块碎片**与预留，实际占用略高于公式；
 - 张量并行下，KV 按头切分到各卡，每卡占用约为总量 / TP（KV 头数少于 TP 时会复制）；
-- 多模态模型的**图像 token** 同样占用 KV Cache，高分辨率图像可达数千 token，见 [高分辨率与动态分辨率](1109_LM_VLM_HighResolution.md)。
+- 多模态模型的**图像 token** 同样占用 KV Cache，高分辨率图像可达数千 token，见 [高分辨率与动态分辨率](1120_LM_VLM_HighResolution.md)。
 
 ## Reference
 
 - [Efficient Memory Management for LLM Serving with PagedAttention](https://arxiv.org/abs/2309.06180)
 - [Transformer Inference Arithmetic](https://kipp.ly/transformer-inference-arithmetic/)
 - [vLLM Documentation](https://docs.vllm.ai/)
+
 
