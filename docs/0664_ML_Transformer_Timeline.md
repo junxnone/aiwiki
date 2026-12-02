@@ -1,15 +1,15 @@
 ---
-Title | ML Transformer History
+Title | ML Transformer Timeline
 -- | --
 Created @ | `2026-11-19T05:16:38Z`
-Updated @| `2026-11-29T12:36:35Z`
+Updated @| `2026-12-02T03:32:52Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/664)
 
 ---
 # Transformer History
 
-> [Transformer 发展时间线](https://junxnone.github.io/jstools/timelinemd/?md=https://raw.githubusercontent.com/junxnone/aiwiki/main/docs/0664_ML_Transformer_History.md)
+> [Transformer 发展时间线](https://junxnone.github.io/jstools/timelinemd/?md=https://raw.githubusercontent.com/junxnone/aiwiki/main/docs/0664_ML_Transformer_Timeline.md)
 
 ## NLP
 
@@ -398,4 +398,5 @@ OpenAI 发布基于 Diffusion Transformer 的文生视频模型 Sora。
 ## Reference
 - [Transformer](/ML_Transformer)
 - [原始笔记 wht#9](https://github.com/junxnone/wht/issues/9)
+
 
