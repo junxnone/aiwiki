@@ -644,6 +644,9 @@ mode: tree
     - @0957  # 通信 NCCL 与拓扑
     - @0958  # 检查点格式转换
     - @0959  # 预训练复现与小模型实验
+    - @0931  # Scaling Law 与算力预算
+    - @0932  # Chinchilla 最优配比
+    - @0934  # Epoch 与过训练
   - @0410  # 大模型微调
     - @0412  # Adapter FineTuning
     - @0571  # AdapterFusion
