@@ -2,7 +2,7 @@
 Title | LM Basics CrossEntropy
 -- | --
 Created @ | `2026-12-02T10:26:33Z`
-Updated @| `2026-12-02T10:26:33Z`
+Updated @| `2026-12-02T13:21:15Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/908)
 
@@ -60,8 +60,8 @@ loss = F.cross_entropy(
 要点：
 
 1. **错位对齐**：位置 $t$ 的输出对应 $x_{t+1}$；
-2. **`ignore_index=-100`**：SFT 时提示部分和 padding 不参与损失，见 [指令微调 SFT 实践](0951_LM_FT_SFT.md)；
-3. **归一化方式**：按有效 token 数平均，而非按序列平均；**梯度累积**时要对总 token 数归一化，否则长序列权重失衡，见 [批大小与梯度累积](0936_LM_Train_BatchSize.md)；
+2. **`ignore_index=-100`**：SFT 时提示部分和 padding 不参与损失，见 [指令微调 SFT 实践](0962_LM_FT_SFT.md)；
+3. **归一化方式**：按有效 token 数平均，而非按序列平均；**梯度累积**时要对总 token 数归一化，否则长序列权重失衡，见 [批大小与梯度累积](0944_LM_Train_BatchSize.md)；
 4. **FP32 计算损失**：logits 在 BF16 下 `logsumexp` 精度不足，通常转 FP32；
 5. **大词表显存**：$B\times T\times V$ 的 logits 很大（如 8×4096×152K×4B ≈ 20 GB），可用**分块 / 融合交叉熵**（Liger Kernel、`torch.compile`、Cut Cross-Entropy）避免实体化；
 6. **Label Smoothing**：把 one-hot 稍微"软化"，在大模型预训练中一般不用；
@@ -77,14 +77,14 @@ $\ln V\approx 10.9$（$V=5$万） | 约 $V$ | 随机猜测，训练初始值（�
 1.5 | 约 4.5 | 强模型（英文文本）
 1.0 | 约 2.7 | 非常强
 
-表中三列：交叉熵、对应 PPL、说明。**训练起点的损失应接近 $\ln V$**，这是快速排查初始化与数据管线 bug 的常用检查，见 [损失曲线解读](0937_LM_Train_LossCurve.md)。
+表中三列：交叉熵、对应 PPL、说明。**训练起点的损失应接近 $\ln V$**，这是快速排查初始化与数据管线 bug 的常用检查，见 [损失曲线解读](0947_LM_Train_LossCurve.md)。
 
 ## 其他损失（对比）
 
 损失 | 用于
 -- | --
 交叉熵 | 预训练、SFT
-DPO / 偏好损失 | 对齐，见 [DPO 与偏好优化](0965_LM_FT_DPO.md)
+DPO / 偏好损失 | 对齐，见 [DPO 与偏好优化](0976_LM_FT_DPO.md)
 KL 散度 | 蒸馏、RLHF 中的参考约束，见 [LLM 白盒蒸馏](0696_MO_KD_LLM_WhiteBox.md)
 对比损失（InfoNCE） | Embedding / CLIP
 MSE | 回归、扩散模型噪声预测
@@ -94,4 +94,5 @@ MSE | 回归、扩散模型噪声预测
 - [Deep Learning Book - Chapter 3 Information Theory](https://www.deeplearningbook.org/contents/prob.html)
 - [PyTorch CrossEntropyLoss](https://pytorch.org/docs/stable/generated/torch.nn.CrossEntropyLoss.html)
 - [Cut Your Losses in Large-Vocabulary Language Models](https://arxiv.org/abs/2411.09009)
+
 
