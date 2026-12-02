@@ -8947,6 +8947,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki MO KD LLM Adversarial",
+      "group": 4,
+      "title": "对抗蒸馏",
+      "url": "https://junxnone.github.io/aiwiki/#/1193_MO_KD_LLM_Adversarial",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification LeNet",
       "group": 5,
       "title": "LeNet",

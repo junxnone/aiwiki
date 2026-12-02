@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-02 23:06&nbsp;&nbsp; [对抗蒸馏](/1193_MO_KD_LLM_Adversarial)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:LLM :bookmark:Adversarial
 - 2026-12-02 22:55&nbsp;&nbsp; [大模型评估总览](/1192_LM_Eval_Overview)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:Overview
 - 2026-12-02 21:10&nbsp;&nbsp; [大模型与知识图谱](/1191_LM_Frontier_KnowledgeGraph)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:KnowledgeGraph
 - 2026-12-02 21:10&nbsp;&nbsp; [金融与法律大模型](/1190_LM_Frontier_FinanceLegal)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:FinanceLegal
@@ -1162,7 +1163,8 @@
 
 #### **Updated**
 
-- 2026-12-02 22:56&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 23:06&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 23:06&nbsp;&nbsp; [对抗蒸馏](/1193_MO_KD_LLM_Adversarial)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:LLM :bookmark:Adversarial
 - 2026-12-02 22:55&nbsp;&nbsp; [大模型评估总览](/1192_LM_Eval_Overview)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:Overview
 - 2026-12-02 21:22&nbsp;&nbsp; [损失曲线解读](/0947_LM_Train_LossCurve)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LossCurve
 - 2026-12-02 21:22&nbsp;&nbsp; [批大小与梯度累积](/0944_LM_Train_BatchSize)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:BatchSize

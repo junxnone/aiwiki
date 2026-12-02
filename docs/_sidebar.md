@@ -1041,6 +1041,7 @@
         - [LLM 黑盒蒸馏](/0697_MO_KD_LLM_BlackBox)
         - [LLM 白盒蒸馏](/0696_MO_KD_LLM_WhiteBox)
       - [蒸馏小模型实战](/1036_MO_KD_LLM_Practice)
+      - [对抗蒸馏](/1193_MO_KD_LLM_Adversarial)
     - [小模型 SLM](/1031_LM_Compress_SLM)
     - [稀疏注意力](/1032_LM_Compress_SparseAttention)
     - [早退出与动态计算](/1037_LM_Compress_EarlyExit)
@@ -1185,4 +1186,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2257081202</sub></kbd>
+<kbd><sub>@2307341202</sub></kbd>
