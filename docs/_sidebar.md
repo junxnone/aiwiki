@@ -939,16 +939,16 @@
     - [偏见与公平性](/1166_LM_Safety_Bias)
     - [水印与生成内容检测](/1167_LM_Safety_Watermark)
     - [版权与合规](/1168_LM_Safety_Copyright)
-  - Frontier
-    - [扩散语言模型](/1172_LM_Frontier_DiffusionLM)
-    - [混合架构 Jamba](/1177_LM_Frontier_HybridArchitecture)
-    - [线性注意力](/1171_LM_Frontier_LinearAttention)
-    - [长上下文新方法](/1174_LM_Frontier_LongContext)
+  - 前沿
     - [Mamba 与状态空间模型](/1169_LM_Frontier_Mamba)
     - [MoE 新进展](/1170_LM_Frontier_MoE)
-    - [多 Token 预测](/1175_LM_Frontier_MultiTokenPrediction)
+    - [线性注意力](/1171_LM_Frontier_LinearAttention)
+    - [扩散语言模型](/1172_LM_Frontier_DiffusionLM)
     - [RWKV 与 RetNet](/1173_LM_Frontier_RWKV)
+    - [长上下文新方法](/1174_LM_Frontier_LongContext)
+    - [多 Token 预测](/1175_LM_Frontier_MultiTokenPrediction)
     - [小模型新进展](/1176_LM_Frontier_SmallModels)
+    - [混合架构 Jamba](/1177_LM_Frontier_HybridArchitecture)
 - 生成模型
   - [Diffusion Model](/0512_x_DM)
     - [BLDM](/0514_x_DM_BLDM)
@@ -1170,4 +1170,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2053431202</sub></kbd>
+<kbd><sub>@2054381202</sub></kbd>
