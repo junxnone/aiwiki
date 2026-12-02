@@ -3,7 +3,7 @@
 | Title     | LM Basics Tokenization                                |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:26:37Z`                                |
-| Updated @ | `2026-12-02T10:26:37Z`                                |
+| Updated @ | `2026-12-02T13:21:18Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/909) |
 
@@ -107,12 +107,12 @@ print(tok.tokenize("Hello, 世界！"), tok("Hello")["input_ids"], tok.vocab_siz
 ## 与其他环节的关系
 
   - **模型更换 Tokenizer** 需要重新训练 Embedding；**词表扩展**（加中文词）见
-    [词表扩展与中文化](0957_LM_FT_VocabExtension.md)；
+    [词表扩展与中文化](0968_LM_FT_VocabExtension.md)；
   - **蒸馏**：教师 / 学生词表不同要做对齐，见 [LLM 白盒蒸馏](0696_MO_KD_LLM_WhiteBox.md)；
   - **PPL 比较**必须同一 Tokenizer，见 [困惑度
     Perplexity](0903_LM_Basics_Perplexity.md)；
   - **多模态**：图像 / 音频被编码为离散或连续 token，见
-    [视觉编码器与投影层](1105_LM_VLM_VisionEncoder.md)。
+    [视觉编码器与投影层](1116_LM_VLM_VisionEncoder.md)。
 
 ## Reference
 
