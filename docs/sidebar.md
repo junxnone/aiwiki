@@ -703,6 +703,22 @@ mode: tree
     - @0884  # Transformers 推理入门
     - @0885  # 调用在线 API 入门
     - @0886  # 入门项目 本地问答机器人
+  - 基础知识
+    - @0887  # Encoder 与 Decoder 架构
+    - @0888  # 残差连接与归一化
+    - @0889  # FFN 与 SwiGLU
+    - @0890  # Pre-LN 与 Post-LN
+    - @0891  # RMSNorm
+    - @0892  # GELU Swish 激活函数
+    - @0893  # Encoder-only BERT
+    - @0894  # Decoder-only GPT
+    - @0895  # Encoder-Decoder T5
+    - @0896  # RoPE 与 ALiBi
+    - @0897  # MQA 与 GQA
+    - @0898  # MLA 多头潜在注意力
+    - @0899  # 滑动窗口注意力
+    - @0900  # 注意力复杂度分析
+    - @0901  # KV 的内存占用计算
 - 生成模型
   - @0512  # Diffusion Model
     - @0514  # BLDM
