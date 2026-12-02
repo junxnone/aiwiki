@@ -2,7 +2,7 @@
 Title | LM Intro GPTEvolution
 -- | --
 Created @ | `2026-12-02T10:05:34Z`
-Updated @| `2026-12-02T10:05:34Z`
+Updated @| `2026-12-02T13:19:17Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/861)
 
@@ -43,7 +43,7 @@ flowchart LR
 
 1. **自回归语言建模**：用前面的 token 预测下一个 token，目标简单、数据无需标注，见 [自回归语言建模](0902_LM_Basics_Autoregressive.md)；
 2. **规模带来能力**：参数、数据、算力同步放大，损失按幂律下降，见 [Scaling Law](0931_LM_Train_ScalingLaw.md)；
-3. **对齐把能力变成产品**：RLHF 让模型遵循指令，见 [RLHF 与 PPO](0964_LM_FT_RLHF.md)。
+3. **对齐把能力变成产品**：RLHF 让模型遵循指令，见 [RLHF 与 PPO](0975_LM_FT_RLHF.md)。
 
 ## 对其他模型的影响
 
@@ -55,4 +55,5 @@ LLaMA、Qwen、DeepSeek、Mistral 等开源模型大多沿用 GPT 式 **Decoder-
 - [Language Models are Unsupervised Multitask Learners (GPT-2)](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)
 - [Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155)
 - [GPT-4 Technical Report](https://arxiv.org/abs/2303.08774)
+
 

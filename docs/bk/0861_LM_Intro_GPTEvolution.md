@@ -3,7 +3,7 @@
 | Title     | LM Intro GPTEvolution                                 |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:05:34Z`                                |
-| Updated @ | `2026-12-02T10:05:34Z`                                |
+| Updated @ | `2026-12-02T13:19:17Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/861) |
 
@@ -50,7 +50,7 @@ ChatGPT），最后靠**强化学习与测试时计算**获得推理能力（o �
     [自回归语言建模](0902_LM_Basics_Autoregressive.md)；
 2.  **规模带来能力**：参数、数据、算力同步放大，损失按幂律下降，见 [Scaling
     Law](0931_LM_Train_ScalingLaw.md)；
-3.  **对齐把能力变成产品**：RLHF 让模型遵循指令，见 [RLHF 与 PPO](0964_LM_FT_RLHF.md)。
+3.  **对齐把能力变成产品**：RLHF 让模型遵循指令，见 [RLHF 与 PPO](0975_LM_FT_RLHF.md)。
 
 ## 对其他模型的影响
 
