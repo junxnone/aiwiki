@@ -2,7 +2,7 @@
 Title | LM Basics SoftmaxTemperature
 -- | --
 Created @ | `2026-12-02T10:26:20Z`
-Updated @| `2026-12-02T10:26:20Z`
+Updated @| `2026-12-02T13:21:06Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/904)
 
@@ -69,12 +69,12 @@ flowchart LR
 - 温度与 **Top-p / Top-k** 同时使用，通常**先温度、再截断、再采样**，见 [采样策略 Top-k Top-p](0905_LM_Basics_Sampling.md)；
 - 许多 API 建议**只调温度或 top_p 其一**；
 - **推理模型**（o1 / R1 类）往往固定或建议特定温度（如 0.6），不要随意调高；
-- $T=0$ 在 API 中常实现为贪心，但仍可能因并行计算的浮点非确定性而输出不完全一致，见 [Logprobs 与采样实现](1000_LM_Infer_Logprobs.md)。
+- $T=0$ 在 API 中常实现为贪心，但仍可能因并行计算的浮点非确定性而输出不完全一致，见 [Logprobs 与采样实现](1011_LM_Infer_Logprobs.md)。
 
 ## 温度在其他场景
 
 1. **知识蒸馏**：用高温 $T$ 让教师输出软标签，暴露类间相似性，学生再用同温度匹配，见 [知识蒸馏](0207_MO_KD.md)；
-2. **对比学习（CLIP）**：可学习的温度控制相似度分布的锐度，见 [CLIP 对比学习](1104_LM_VLM_CLIP.md)；
+2. **对比学习（CLIP）**：可学习的温度控制相似度分布的锐度，见 [CLIP 对比学习](1115_LM_VLM_CLIP.md)；
 3. **注意力**：缩放 $1/\sqrt{d_k}$ 本质上就是一个温度，防止点积过大使 softmax 饱和，见 [SDPA](0499_ML_Attention_SDPA.md)；
 4. **校准**：Temperature Scaling 用一个标量温度校正分类器过度自信；
 5. **MoE 门控**：路由 softmax 的温度影响专家选择的均衡性，见 [Train MoE](0828_LM_Train_MoE.md)。
@@ -91,4 +91,5 @@ flowchart LR
 - [The Curious Case of Neural Text Degeneration](https://arxiv.org/abs/1904.09751)
 - [Distilling the Knowledge in a Neural Network](https://arxiv.org/abs/1503.02531)
 - [On Calibration of Modern Neural Networks](https://arxiv.org/abs/1706.04599)
+
 
