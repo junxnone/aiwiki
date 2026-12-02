@@ -1161,11 +1161,16 @@
 
 #### **Updated**
 
+- 2026-12-02 21:20&nbsp;&nbsp; [Encoder 与 Decoder 架构](/0887_LM_Basics_EncoderDecoder)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:EncoderDecoder
+- 2026-12-02 21:20&nbsp;&nbsp; [入门项目 本地问答机器人](/0886_LM_Intro_QAProject)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:QAProject
+- 2026-12-02 21:20&nbsp;&nbsp; [调用在线 API 入门](/0885_LM_Intro_OnlineAPI)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OnlineAPI
+- 2026-12-02 21:20&nbsp;&nbsp; [Transformers 推理入门](/0884_LM_Intro_TransformersInfer)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:TransformersInfer
 - 2026-12-02 21:20&nbsp;&nbsp; [本地运行大模型 Ollama](/0883_LM_Intro_Ollama)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Ollama
 - 2026-12-02 21:20&nbsp;&nbsp; [模型下载与缓存管理](/0882_LM_Intro_ModelDownload)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ModelDownload
 - 2026-12-02 21:20&nbsp;&nbsp; [Hugging Face 生态入门](/0881_LM_Intro_HuggingFace)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:HuggingFace
 - 2026-12-02 21:20&nbsp;&nbsp; [模型卡与许可证](/0880_LM_Intro_ModelCardLicense)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ModelCardLicense
 - 2026-12-02 21:20&nbsp;&nbsp; [主流开源模型家族](/0879_LM_Intro_OpenModels)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OpenModels
+- 2026-12-02 21:19&nbsp;&nbsp; [大模型与传统 NLP 的区别](/0878_LM_Intro_VsNLP)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:VsNLP
 - 2026-12-02 21:19&nbsp;&nbsp; [预训练 微调 对齐三阶段](/0877_LM_Intro_ThreeStages)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ThreeStages
 - 2026-12-02 21:19&nbsp;&nbsp; [语言模型 vs 基础模型](/0876_LM_Intro_FoundationModel)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:FoundationModel
 - 2026-12-02 21:19&nbsp;&nbsp; [上下文窗口与记忆](/0875_LM_Intro_ContextWindow)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ContextWindow
@@ -1519,11 +1524,6 @@
 - 2026-12-02 18:17&nbsp;&nbsp; [Pre-LN 与 Post-LN](/0890_LM_Basics_PreLN)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:PreLN
 - 2026-12-02 18:17&nbsp;&nbsp; [FFN 与 SwiGLU](/0889_LM_Basics_FFNSwiGLU)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:FFNSwiGLU
 - 2026-12-02 18:17&nbsp;&nbsp; [残差连接与归一化](/0888_LM_Basics_ResidualNorm)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:ResidualNorm
-- 2026-12-02 18:17&nbsp;&nbsp; [Encoder 与 Decoder 架构](/0887_LM_Basics_EncoderDecoder)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:EncoderDecoder
-- 2026-12-02 18:12&nbsp;&nbsp; [入门项目 本地问答机器人](/0886_LM_Intro_QAProject)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:QAProject
-- 2026-12-02 18:12&nbsp;&nbsp; [调用在线 API 入门](/0885_LM_Intro_OnlineAPI)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OnlineAPI
-- 2026-12-02 18:12&nbsp;&nbsp; [Transformers 推理入门](/0884_LM_Intro_TransformersInfer)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:TransformersInfer
-- 2026-12-02 18:12&nbsp;&nbsp; [大模型与传统 NLP 的区别](/0878_LM_Intro_VsNLP)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:VsNLP
 - 2026-12-02 18:05&nbsp;&nbsp; [大模型术语速查](/0863_LM_Intro_Glossary)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Glossary
 - 2026-12-02 18:05&nbsp;&nbsp; [大模型发展简史](/0860_LM_Intro_History)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:History
 - 2026-12-02 17:45&nbsp;&nbsp; [Stream-based Selective Sampling](/0273_ML_AL_QS_StreamBasedSelectiveSampling)&nbsp;&nbsp; :bookmark:ML :bookmark:AL :bookmark:QS :bookmark:StreamBasedSelectiveSampling
