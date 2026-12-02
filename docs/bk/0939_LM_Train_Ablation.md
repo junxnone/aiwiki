@@ -3,7 +3,7 @@
 | Title     | LM Train Ablation                                     |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:45:45Z`                                |
-| Updated @ | `2026-12-02T10:45:45Z`                                |
+| Updated @ | `2026-12-02T13:22:12Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/939) |
 
@@ -67,9 +67,9 @@ flowchart LR
     使用）；
   - **学习率与批大小经验律**：最优学习率随模型增大而减小（约 $\\propto
     N^{-0.2\\ldots-0.5}$）；最优批大小随损失下降而增大（临界批大小），见
-    [批大小与梯度累积](0940_LM_Train_BatchSize.md)；
+    [批大小与梯度累积](0944_LM_Train_BatchSize.md)；
   - **WSD 调度**可复用稳定阶段的检查点做多次退火实验，见
-    [学习率调度与预热](0939_LM_Train_LRSchedule.md)；
+    [学习率调度与预热](0942_LM_Train_LRSchedule.md)；
   - **MiniCPM、DeepSeek** 公布了他们的"风洞实验（model wind
     tunnel）"流程：用小模型确定超参、再扩到大模型。
 
@@ -101,8 +101,8 @@ flowchart LR
 2.  定义**决策表**：每个设计点的候选、结论、证据；
 3.  **分阶段**：先粗筛（很小模型 / 少 token），再细验（中等模型）；
 4.  在大模型预训练中保留**小规模并行"哨兵"实验**，对异常快速定位，见
-    [训练监控与排错](0945_LM_Train_Monitoring.md)；
-5.  与 [预训练复现与小模型实验](0952_LM_Train_SmallPretrain.md)
+    [训练监控与排错](0952_LM_Train_Monitoring.md)；
+5.  与 [预训练复现与小模型实验](0959_LM_Train_SmallPretrain.md)
     结合：自己从头训一个小模型是最好的学习方式。
 
 ## Reference

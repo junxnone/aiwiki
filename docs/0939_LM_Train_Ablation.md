@@ -2,7 +2,7 @@
 Title | LM Train Ablation
 -- | --
 Created @ | `2026-12-02T10:45:45Z`
-Updated @| `2026-12-02T10:45:45Z`
+Updated @| `2026-12-02T13:22:12Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/939)
 
@@ -56,8 +56,8 @@ flowchart LR
 ## 超参随规模的外推
 
 - **μP（Maximal Update Parametrization）**：调整初始化与学习率的宽度缩放规则，使**最优学习率在不同宽度下保持不变**，可以在小模型上调参直接迁移到大模型（Cerebras、微软、xAI 使用）；
-- **学习率与批大小经验律**：最优学习率随模型增大而减小（约 $\propto N^{-0.2\ldots-0.5}$）；最优批大小随损失下降而增大（临界批大小），见 [批大小与梯度累积](0940_LM_Train_BatchSize.md)；
-- **WSD 调度**可复用稳定阶段的检查点做多次退火实验，见 [学习率调度与预热](0939_LM_Train_LRSchedule.md)；
+- **学习率与批大小经验律**：最优学习率随模型增大而减小（约 $\propto N^{-0.2\ldots-0.5}$）；最优批大小随损失下降而增大（临界批大小），见 [批大小与梯度累积](0944_LM_Train_BatchSize.md)；
+- **WSD 调度**可复用稳定阶段的检查点做多次退火实验，见 [学习率调度与预热](0942_LM_Train_LRSchedule.md)；
 - **MiniCPM、DeepSeek** 公布了他们的"风洞实验（model wind tunnel）"流程：用小模型确定超参、再扩到大模型。
 
 ## 示例：数据过滤消融（FineWeb 风格）
@@ -87,8 +87,8 @@ flowchart LR
 1. 建立**标准化小模型实验平台**（固定训练脚本、评测套件、日志）；
 2. 定义**决策表**：每个设计点的候选、结论、证据；
 3. **分阶段**：先粗筛（很小模型 / 少 token），再细验（中等模型）；
-4. 在大模型预训练中保留**小规模并行"哨兵"实验**，对异常快速定位，见 [训练监控与排错](0945_LM_Train_Monitoring.md)；
-5. 与 [预训练复现与小模型实验](0952_LM_Train_SmallPretrain.md) 结合：自己从头训一个小模型是最好的学习方式。
+4. 在大模型预训练中保留**小规模并行"哨兵"实验**，对异常快速定位，见 [训练监控与排错](0952_LM_Train_Monitoring.md)；
+5. 与 [预训练复现与小模型实验](0959_LM_Train_SmallPretrain.md) 结合：自己从头训一个小模型是最好的学习方式。
 
 ## Reference
 
@@ -96,4 +96,5 @@ flowchart LR
 - [DataComp-LM](https://arxiv.org/abs/2406.11794)
 - [Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer (μP)](https://arxiv.org/abs/2203.03466)
 - [MiniCPM: Unveiling the Potential of Small Language Models](https://arxiv.org/abs/2404.06395)
+
 
