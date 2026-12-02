@@ -847,17 +847,17 @@
     - [CUDA 与 GPU 架构入门](/0918_LM_Basics_CUDA)
     - [Tensor Core 与算力单位](/0919_LM_Basics_TensorCore)
     - [HBM 带宽与 Roofline](/0920_LM_Basics_Roofline)
-  - Prompt
+  - 应用开发
     - [Prompt 工程基础](/1063_LM_Prompt_Basics)
+    - [Few-shot 与 CoT](/1064_LM_Prompt_FewShotCoT)
+    - [提示词模板与版本管理](/1065_LM_Prompt_Templates)
+    - [提示注入与防护](/1066_LM_Prompt_Injection)
+    - [系统提示与角色设定](/1067_LM_Prompt_SystemPrompt)
+    - [输出格式 JSON 与结构化](/1068_LM_Prompt_StructuredOutput)
+    - [自我一致性与反思](/1069_LM_Prompt_SelfConsistency)
+    - [ReAct 与思维树](/1070_LM_Prompt_ReActToT)
     - [提示压缩与长文本](/1071_LM_Prompt_Compression)
     - [提示词评测与回归](/1072_LM_Prompt_Evaluation)
-    - [Few-shot 与 CoT](/1064_LM_Prompt_FewShotCoT)
-    - [提示注入与防护](/1066_LM_Prompt_Injection)
-    - [ReAct 与思维树](/1070_LM_Prompt_ReActToT)
-    - [自我一致性与反思](/1069_LM_Prompt_SelfConsistency)
-    - [输出格式 JSON 与结构化](/1068_LM_Prompt_StructuredOutput)
-    - [系统提示与角色设定](/1067_LM_Prompt_SystemPrompt)
-    - [提示词模板与版本管理](/1065_LM_Prompt_Templates)
 - 生成模型
   - [Diffusion Model](/0512_x_DM)
     - [BLDM](/0514_x_DM_BLDM)
@@ -1063,4 +1063,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1943071202</sub></kbd>
+<kbd><sub>@1943291202</sub></kbd>
