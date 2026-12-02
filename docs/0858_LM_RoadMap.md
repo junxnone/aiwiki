@@ -2,7 +2,7 @@
 Title | LM RoadMap
 -- | --
 Created @ | `2026-12-02T09:52:45Z`
-Updated @| `2026-12-02T10:12:40Z`
+Updated @| `2026-12-02T10:18:33Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
 
@@ -62,21 +62,21 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [SDPA](/0499_ML_Attention_SDPA)
   - [x] [位置编码](/0213_ML_Attention_PE)
   - [x] [Embedding](/0617_ML_Op_Embedding)
-  - [ ] Encoder 与 Decoder 架构
-  - [ ] 残差连接与归一化
-  - [ ] FFN 与 SwiGLU
-  - [ ] Pre-LN 与 Post-LN
-  - [ ] RMSNorm
-  - [ ] GELU Swish 激活函数
-  - [ ] Encoder-only BERT
-  - [ ] Decoder-only GPT
-  - [ ] Encoder-Decoder T5
-  - [ ] RoPE 与 ALiBi
-  - [ ] MQA 与 GQA
-  - [ ] MLA 多头潜在注意力
-  - [ ] 滑动窗口注意力
-  - [ ] 注意力复杂度分析
-  - [ ] KV 的内存占用计算
+  - [x] [Encoder 与 Decoder 架构](/0887_LM_Basics_EncoderDecoder)
+  - [x] [残差连接与归一化](/0888_LM_Basics_ResidualNorm)
+  - [x] [FFN 与 SwiGLU](/0889_LM_Basics_FFNSwiGLU)
+  - [x] [Pre-LN 与 Post-LN](/0890_LM_Basics_PreLN)
+  - [x] [RMSNorm](/0891_LM_Basics_RMSNorm)
+  - [x] [GELU Swish 激活函数](/0892_LM_Basics_Activation)
+  - [x] [Encoder-only BERT](/0893_LM_Basics_BERT)
+  - [x] [Decoder-only GPT](/0894_LM_Basics_GPT)
+  - [x] [Encoder-Decoder T5](/0895_LM_Basics_T5)
+  - [x] [RoPE 与 ALiBi](/0896_LM_Basics_RoPE)
+  - [x] [MQA 与 GQA](/0897_LM_Basics_GQA)
+  - [x] [MLA 多头潜在注意力](/0898_LM_Basics_MLA)
+  - [x] [滑动窗口注意力](/0899_LM_Basics_SlidingWindow)
+  - [x] [注意力复杂度分析](/0900_LM_Basics_AttentionComplexity)
+  - [x] [KV 的内存占用计算](/0901_LM_Basics_KVMemory)
 - 语言建模
   - [ ] 自回归语言建模
   - [ ] 困惑度 Perplexity
@@ -516,6 +516,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
   - [x] [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap)
+
 
 
 
