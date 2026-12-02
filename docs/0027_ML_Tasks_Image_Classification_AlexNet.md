@@ -2,12 +2,13 @@
 Title | ML Tasks Image Classification AlexNet
 -- | --
 Created @ | `2019-06-20T02:42:36Z`
-Updated @| `2026-11-26T01:26:16Z`
+Updated @| `2026-12-02T02:08:47Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/27)
 
 ---
-## Brief
+# AlexNet
+
 - 2012 ImageNet 图像识别挑战赛冠军，以一作 `Alex Krizhevsky` 命名 `AlexNet`
 - `Conv Layer` x 8 + `FC Layer` x 2
 - +`Max Pooling`
