@@ -6067,6 +6067,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM Prompt Basics",
+      "group": 3,
+      "title": "Prompt 工程基础",
+      "url": "https://junxnone.github.io/aiwiki/#/1063_LM_Prompt_Basics",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Prompt FewShotCoT",
+      "group": 3,
+      "title": "Few-shot 与 CoT",
+      "url": "https://junxnone.github.io/aiwiki/#/1064_LM_Prompt_FewShotCoT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Prompt Templates",
+      "group": 3,
+      "title": "提示词模板与版本管理",
+      "url": "https://junxnone.github.io/aiwiki/#/1065_LM_Prompt_Templates",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Prompt Injection",
+      "group": 3,
+      "title": "提示注入与防护",
+      "url": "https://junxnone.github.io/aiwiki/#/1066_LM_Prompt_Injection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Prompt SystemPrompt",
+      "group": 3,
+      "title": "系统提示与角色设定",
+      "url": "https://junxnone.github.io/aiwiki/#/1067_LM_Prompt_SystemPrompt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Prompt StructuredOutput",
+      "group": 3,
+      "title": "输出格式 JSON 与结构化",
+      "url": "https://junxnone.github.io/aiwiki/#/1068_LM_Prompt_StructuredOutput",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Prompt SelfConsistency",
+      "group": 3,
+      "title": "自我一致性与反思",
+      "url": "https://junxnone.github.io/aiwiki/#/1069_LM_Prompt_SelfConsistency",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Prompt ReActToT",
+      "group": 3,
+      "title": "ReAct 与思维树",
+      "url": "https://junxnone.github.io/aiwiki/#/1070_LM_Prompt_ReActToT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Prompt Compression",
+      "group": 3,
+      "title": "提示压缩与长文本",
+      "url": "https://junxnone.github.io/aiwiki/#/1071_LM_Prompt_Compression",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Prompt Evaluation",
+      "group": 3,
+      "title": "提示词评测与回归",
+      "url": "https://junxnone.github.io/aiwiki/#/1072_LM_Prompt_Evaluation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",

@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-02 19:42&nbsp;&nbsp; [提示词评测与回归](/1072_LM_Prompt_Evaluation)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Evaluation
+- 2026-12-02 19:42&nbsp;&nbsp; [提示压缩与长文本](/1071_LM_Prompt_Compression)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Compression
+- 2026-12-02 19:42&nbsp;&nbsp; [ReAct 与思维树](/1070_LM_Prompt_ReActToT)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:ReActToT
+- 2026-12-02 19:42&nbsp;&nbsp; [自我一致性与反思](/1069_LM_Prompt_SelfConsistency)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:SelfConsistency
+- 2026-12-02 19:42&nbsp;&nbsp; [输出格式 JSON 与结构化](/1068_LM_Prompt_StructuredOutput)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:StructuredOutput
+- 2026-12-02 19:42&nbsp;&nbsp; [系统提示与角色设定](/1067_LM_Prompt_SystemPrompt)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:SystemPrompt
+- 2026-12-02 19:42&nbsp;&nbsp; [提示注入与防护](/1066_LM_Prompt_Injection)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Injection
+- 2026-12-02 19:42&nbsp;&nbsp; [提示词模板与版本管理](/1065_LM_Prompt_Templates)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Templates
+- 2026-12-02 19:41&nbsp;&nbsp; [Few-shot 与 CoT](/1064_LM_Prompt_FewShotCoT)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:FewShotCoT
+- 2026-12-02 19:41&nbsp;&nbsp; [Prompt 工程基础](/1063_LM_Prompt_Basics)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Basics
 - 2026-12-02 19:36&nbsp;&nbsp; [长任务与异步队列](/1062_LM_Deploy_AsyncQueue)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:AsyncQueue
 - 2026-12-02 19:36&nbsp;&nbsp; [流式输出 SSE](/1061_LM_Deploy_Streaming)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Streaming
 - 2026-12-02 19:36&nbsp;&nbsp; [API 兼容 OpenAI 接口](/1060_LM_Deploy_OpenAIAPI)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:OpenAIAPI
@@ -1032,7 +1042,17 @@
 
 #### **Updated**
 
-- 2026-12-02 19:36&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 19:42&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 19:42&nbsp;&nbsp; [提示词评测与回归](/1072_LM_Prompt_Evaluation)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Evaluation
+- 2026-12-02 19:42&nbsp;&nbsp; [提示压缩与长文本](/1071_LM_Prompt_Compression)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Compression
+- 2026-12-02 19:42&nbsp;&nbsp; [ReAct 与思维树](/1070_LM_Prompt_ReActToT)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:ReActToT
+- 2026-12-02 19:42&nbsp;&nbsp; [自我一致性与反思](/1069_LM_Prompt_SelfConsistency)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:SelfConsistency
+- 2026-12-02 19:42&nbsp;&nbsp; [输出格式 JSON 与结构化](/1068_LM_Prompt_StructuredOutput)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:StructuredOutput
+- 2026-12-02 19:42&nbsp;&nbsp; [系统提示与角色设定](/1067_LM_Prompt_SystemPrompt)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:SystemPrompt
+- 2026-12-02 19:42&nbsp;&nbsp; [提示注入与防护](/1066_LM_Prompt_Injection)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Injection
+- 2026-12-02 19:42&nbsp;&nbsp; [提示词模板与版本管理](/1065_LM_Prompt_Templates)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Templates
+- 2026-12-02 19:41&nbsp;&nbsp; [Few-shot 与 CoT](/1064_LM_Prompt_FewShotCoT)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:FewShotCoT
+- 2026-12-02 19:41&nbsp;&nbsp; [Prompt 工程基础](/1063_LM_Prompt_Basics)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Basics
 - 2026-12-02 19:36&nbsp;&nbsp; [长任务与异步队列](/1062_LM_Deploy_AsyncQueue)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:AsyncQueue
 - 2026-12-02 19:36&nbsp;&nbsp; [流式输出 SSE](/1061_LM_Deploy_Streaming)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Streaming
 - 2026-12-02 19:36&nbsp;&nbsp; [API 兼容 OpenAI 接口](/1060_LM_Deploy_OpenAIAPI)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:OpenAIAPI
