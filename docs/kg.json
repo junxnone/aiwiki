@@ -5383,6 +5383,186 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM FT DoRA",
+      "group": 3,
+      "title": "DoRA 与 LoRA+",
+      "url": "https://junxnone.github.io/aiwiki/#/0973_LM_FT_DoRA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT QAT",
+      "group": 3,
+      "title": "量化感知微调",
+      "url": "https://junxnone.github.io/aiwiki/#/0974_LM_FT_QAT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT RLHF",
+      "group": 3,
+      "title": "RLHF 与 PPO",
+      "url": "https://junxnone.github.io/aiwiki/#/0975_LM_FT_RLHF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT DPO",
+      "group": 3,
+      "title": "DPO 与偏好优化",
+      "url": "https://junxnone.github.io/aiwiki/#/0976_LM_FT_DPO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT GRPO",
+      "group": 3,
+      "title": "GRPO 与 RLVR",
+      "url": "https://junxnone.github.io/aiwiki/#/0977_LM_FT_GRPO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT RewardModel",
+      "group": 3,
+      "title": "奖励模型",
+      "url": "https://junxnone.github.io/aiwiki/#/0978_LM_FT_RewardModel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT PreferenceData",
+      "group": 3,
+      "title": "偏好数据采集与标注",
+      "url": "https://junxnone.github.io/aiwiki/#/0979_LM_FT_PreferenceData",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT RLAIF",
+      "group": 3,
+      "title": "RLAIF 与 Constitutional AI",
+      "url": "https://junxnone.github.io/aiwiki/#/0980_LM_FT_RLAIF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT KTOORPO",
+      "group": 3,
+      "title": "KTO ORPO SimPO",
+      "url": "https://junxnone.github.io/aiwiki/#/0981_LM_FT_KTOORPO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT PPODetails",
+      "group": 3,
+      "title": "PPO 实现细节",
+      "url": "https://junxnone.github.io/aiwiki/#/0982_LM_FT_PPODetails",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT RewardHacking",
+      "group": 3,
+      "title": "奖励黑客与过优化",
+      "url": "https://junxnone.github.io/aiwiki/#/0983_LM_FT_RewardHacking",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT PRM",
+      "group": 3,
+      "title": "过程奖励 PRM",
+      "url": "https://junxnone.github.io/aiwiki/#/0984_LM_FT_PRM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT DistillAlignment",
+      "group": 3,
+      "title": "蒸馏式对齐",
+      "url": "https://junxnone.github.io/aiwiki/#/0985_LM_FT_DistillAlignment",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT Frameworks",
+      "group": 3,
+      "title": "微调框架对比",
+      "url": "https://junxnone.github.io/aiwiki/#/0986_LM_FT_Frameworks",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT MemoryEstimate",
+      "group": 3,
+      "title": "微调显存估算",
+      "url": "https://junxnone.github.io/aiwiki/#/0987_LM_FT_MemoryEstimate",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT LLaMAFactory",
+      "group": 3,
+      "title": "LLaMA-Factory 与 Unsloth",
+      "url": "https://junxnone.github.io/aiwiki/#/0988_LM_FT_LLaMAFactory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT TRL",
+      "group": 3,
+      "title": "TRL 与 Axolotl",
+      "url": "https://junxnone.github.io/aiwiki/#/0989_LM_FT_TRL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT MultiGPU",
+      "group": 3,
+      "title": "多卡微调 DeepSpeed",
+      "url": "https://junxnone.github.io/aiwiki/#/0990_LM_FT_MultiGPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT Troubleshooting",
+      "group": 3,
+      "title": "微调失败排查",
+      "url": "https://junxnone.github.io/aiwiki/#/0991_LM_FT_Troubleshooting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT ExportMerge",
+      "group": 3,
+      "title": "微调后的合并与导出",
+      "url": "https://junxnone.github.io/aiwiki/#/0992_LM_FT_ExportMerge",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -11259,6 +11439,146 @@
     {
       "source": "aiwiki LM FT",
       "target": "aiwiki LM FT LoRARank",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT DoRA",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT QAT",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT RLHF",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT DPO",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT GRPO",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT RewardModel",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT PreferenceData",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT RLAIF",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT KTOORPO",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT PPODetails",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT RewardHacking",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT PRM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT DistillAlignment",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT Frameworks",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT MemoryEstimate",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT LLaMAFactory",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT TRL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT MultiGPU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT Troubleshooting",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT ExportMerge",
       "value": 3,
       "visible": true,
       "expand": true

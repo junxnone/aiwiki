@@ -4,6 +4,26 @@
 
 #### **Created**
 
+- 2026-12-02 19:01&nbsp;&nbsp; [微调后的合并与导出](/0992_LM_FT_ExportMerge)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:ExportMerge
+- 2026-12-02 19:00&nbsp;&nbsp; [微调失败排查](/0991_LM_FT_Troubleshooting)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:Troubleshooting
+- 2026-12-02 19:00&nbsp;&nbsp; [多卡微调 DeepSpeed](/0990_LM_FT_MultiGPU)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:MultiGPU
+- 2026-12-02 19:00&nbsp;&nbsp; [TRL 与 Axolotl](/0989_LM_FT_TRL)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:TRL
+- 2026-12-02 19:00&nbsp;&nbsp; [LLaMA-Factory 与 Unsloth](/0988_LM_FT_LLaMAFactory)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:LLaMAFactory
+- 2026-12-02 19:00&nbsp;&nbsp; [微调显存估算](/0987_LM_FT_MemoryEstimate)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:MemoryEstimate
+- 2026-12-02 19:00&nbsp;&nbsp; [微调框架对比](/0986_LM_FT_Frameworks)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:Frameworks
+- 2026-12-02 19:00&nbsp;&nbsp; [蒸馏式对齐](/0985_LM_FT_DistillAlignment)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DistillAlignment
+- 2026-12-02 19:00&nbsp;&nbsp; [过程奖励 PRM](/0984_LM_FT_PRM)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PRM
+- 2026-12-02 19:00&nbsp;&nbsp; [奖励黑客与过优化](/0983_LM_FT_RewardHacking)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:RewardHacking
+- 2026-12-02 19:00&nbsp;&nbsp; [PPO 实现细节](/0982_LM_FT_PPODetails)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PPODetails
+- 2026-12-02 19:00&nbsp;&nbsp; [KTO ORPO SimPO](/0981_LM_FT_KTOORPO)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:KTOORPO
+- 2026-12-02 19:00&nbsp;&nbsp; [RLAIF 与 Constitutional AI](/0980_LM_FT_RLAIF)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:RLAIF
+- 2026-12-02 19:00&nbsp;&nbsp; [偏好数据采集与标注](/0979_LM_FT_PreferenceData)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PreferenceData
+- 2026-12-02 19:00&nbsp;&nbsp; [奖励模型](/0978_LM_FT_RewardModel)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:RewardModel
+- 2026-12-02 19:00&nbsp;&nbsp; [GRPO 与 RLVR](/0977_LM_FT_GRPO)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:GRPO
+- 2026-12-02 19:00&nbsp;&nbsp; [DPO 与偏好优化](/0976_LM_FT_DPO)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DPO
+- 2026-12-02 19:00&nbsp;&nbsp; [RLHF 与 PPO](/0975_LM_FT_RLHF)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:RLHF
+- 2026-12-02 18:59&nbsp;&nbsp; [量化感知微调](/0974_LM_FT_QAT)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:QAT
+- 2026-12-02 18:59&nbsp;&nbsp; [DoRA 与 LoRA+](/0973_LM_FT_DoRA)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DoRA
 - 2026-12-02 18:53&nbsp;&nbsp; [LoRA 秩与目标层选择](/0972_LM_FT_LoRARank)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:LoRARank
 - 2026-12-02 18:52&nbsp;&nbsp; [P-Tuning](/0971_LM_FT_PTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PTuning
 - 2026-12-02 18:52&nbsp;&nbsp; [Prompt Tuning](/0970_LM_FT_PromptTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PromptTuning
@@ -943,7 +963,27 @@
 
 #### **Updated**
 
-- 2026-12-02 18:53&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 19:01&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 19:01&nbsp;&nbsp; [微调后的合并与导出](/0992_LM_FT_ExportMerge)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:ExportMerge
+- 2026-12-02 19:00&nbsp;&nbsp; [微调失败排查](/0991_LM_FT_Troubleshooting)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:Troubleshooting
+- 2026-12-02 19:00&nbsp;&nbsp; [多卡微调 DeepSpeed](/0990_LM_FT_MultiGPU)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:MultiGPU
+- 2026-12-02 19:00&nbsp;&nbsp; [TRL 与 Axolotl](/0989_LM_FT_TRL)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:TRL
+- 2026-12-02 19:00&nbsp;&nbsp; [LLaMA-Factory 与 Unsloth](/0988_LM_FT_LLaMAFactory)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:LLaMAFactory
+- 2026-12-02 19:00&nbsp;&nbsp; [微调显存估算](/0987_LM_FT_MemoryEstimate)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:MemoryEstimate
+- 2026-12-02 19:00&nbsp;&nbsp; [微调框架对比](/0986_LM_FT_Frameworks)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:Frameworks
+- 2026-12-02 19:00&nbsp;&nbsp; [蒸馏式对齐](/0985_LM_FT_DistillAlignment)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DistillAlignment
+- 2026-12-02 19:00&nbsp;&nbsp; [过程奖励 PRM](/0984_LM_FT_PRM)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PRM
+- 2026-12-02 19:00&nbsp;&nbsp; [奖励黑客与过优化](/0983_LM_FT_RewardHacking)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:RewardHacking
+- 2026-12-02 19:00&nbsp;&nbsp; [PPO 实现细节](/0982_LM_FT_PPODetails)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PPODetails
+- 2026-12-02 19:00&nbsp;&nbsp; [KTO ORPO SimPO](/0981_LM_FT_KTOORPO)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:KTOORPO
+- 2026-12-02 19:00&nbsp;&nbsp; [RLAIF 与 Constitutional AI](/0980_LM_FT_RLAIF)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:RLAIF
+- 2026-12-02 19:00&nbsp;&nbsp; [偏好数据采集与标注](/0979_LM_FT_PreferenceData)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PreferenceData
+- 2026-12-02 19:00&nbsp;&nbsp; [奖励模型](/0978_LM_FT_RewardModel)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:RewardModel
+- 2026-12-02 19:00&nbsp;&nbsp; [GRPO 与 RLVR](/0977_LM_FT_GRPO)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:GRPO
+- 2026-12-02 19:00&nbsp;&nbsp; [DPO 与偏好优化](/0976_LM_FT_DPO)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DPO
+- 2026-12-02 19:00&nbsp;&nbsp; [RLHF 与 PPO](/0975_LM_FT_RLHF)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:RLHF
+- 2026-12-02 18:59&nbsp;&nbsp; [量化感知微调](/0974_LM_FT_QAT)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:QAT
+- 2026-12-02 18:59&nbsp;&nbsp; [DoRA 与 LoRA+](/0973_LM_FT_DoRA)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DoRA
 - 2026-12-02 18:53&nbsp;&nbsp; [LoRA 秩与目标层选择](/0972_LM_FT_LoRARank)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:LoRARank
 - 2026-12-02 18:52&nbsp;&nbsp; [P-Tuning](/0971_LM_FT_PTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PTuning
 - 2026-12-02 18:52&nbsp;&nbsp; [Prompt Tuning](/0970_LM_FT_PromptTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PromptTuning

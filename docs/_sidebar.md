@@ -678,6 +678,26 @@
     - [Prompt Tuning](/0970_LM_FT_PromptTuning)
     - [P-Tuning](/0971_LM_FT_PTuning)
     - [LoRA 秩与目标层选择](/0972_LM_FT_LoRARank)
+    - [DoRA 与 LoRA+](/0973_LM_FT_DoRA)
+    - [量化感知微调](/0974_LM_FT_QAT)
+    - [RLHF 与 PPO](/0975_LM_FT_RLHF)
+    - [DPO 与偏好优化](/0976_LM_FT_DPO)
+    - [GRPO 与 RLVR](/0977_LM_FT_GRPO)
+    - [奖励模型](/0978_LM_FT_RewardModel)
+    - [偏好数据采集与标注](/0979_LM_FT_PreferenceData)
+    - [RLAIF 与 Constitutional AI](/0980_LM_FT_RLAIF)
+    - [KTO ORPO SimPO](/0981_LM_FT_KTOORPO)
+    - [PPO 实现细节](/0982_LM_FT_PPODetails)
+    - [奖励黑客与过优化](/0983_LM_FT_RewardHacking)
+    - [过程奖励 PRM](/0984_LM_FT_PRM)
+    - [蒸馏式对齐](/0985_LM_FT_DistillAlignment)
+    - [微调框架对比](/0986_LM_FT_Frameworks)
+    - [微调显存估算](/0987_LM_FT_MemoryEstimate)
+    - [LLaMA-Factory 与 Unsloth](/0988_LM_FT_LLaMAFactory)
+    - [TRL 与 Axolotl](/0989_LM_FT_TRL)
+    - [多卡微调 DeepSpeed](/0990_LM_FT_MultiGPU)
+    - [微调失败排查](/0991_LM_FT_Troubleshooting)
+    - [微调后的合并与导出](/0992_LM_FT_ExportMerge)
   - [Infer](/0819_LM_Infer)
     - [Basics](/0834_LM_Infer_Basics)
     - [KVCache](/0838_LM_Infer_KVCache)
@@ -963,4 +983,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1857311202</sub></kbd>
+<kbd><sub>@1901591202</sub></kbd>
