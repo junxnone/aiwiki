@@ -2,7 +2,7 @@
 Title | Tools OV AsyncInfer
 -- | --
 Created @ | `2026-12-02T10:45:48Z`
-Updated @| `2026-12-02T10:45:48Z`
+Updated @| `2026-12-02T10:47:06Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/941)
 
@@ -172,8 +172,8 @@ compiled = core.compile_model(model, "GPU", {"PERFORMANCE_HINT": "THROUGHPUT", "
 
 - `PERFORMANCE_HINT_NUM_REQUESTS` 是可选的应用提示，告诉运行时应用最多能并行多少个请求（比如处理 4 路视频就写 4），GPU 据此限制批大小，CPU 据此限制流数。
 - 提示可以和单个底层参数组合：先用 `THROUGHPUT` 得到总体配置，再覆盖其中某一项，但会牺牲部分可移植性。
-- 用 `benchmark_app -hint latency` 与 `-hint throughput` 对比实测，调参前可以先用 `-hint none -nstreams 1` 模拟没有提示的旧行为，见 [benchmark_app](0934_Tools_OV_BenchmarkApp.md)。
-- 吞吐量模式下，模型可能加载更慢、占内存更多；吞吐量和延迟的关系见 [基准与对比方法](0935_Tools_OV_Benchmark.md)。
+- 用 `benchmark_app -hint latency` 与 `-hint throughput` 对比实测，调参前可以先用 `-hint none -nstreams 1` 模拟没有提示的旧行为，见 [benchmark_app](0937_Tools_OV_BenchmarkApp.md)。
+- 吞吐量模式下，模型可能加载更慢、占内存更多；吞吐量和延迟的关系见 [基准与对比方法](0938_Tools_OV_Benchmark.md)。
 
 ## 一个选择流程
 
