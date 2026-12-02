@@ -618,16 +618,16 @@
     - [Stability](/0831_LM_Train_Stability)
     - [LongContext](/0829_LM_Train_LongContext)
     - [Eval](/0827_LM_Train_Eval)
+    - [数据清洗与去重](/0921_LM_Train_DataCleaning)
+    - [数据配比与课程学习](/0922_LM_Train_DataMixing)
+    - [合成数据](/0923_LM_Train_SyntheticData)
+    - [数据质量评估](/0924_LM_Train_DataQuality)
+    - [版权与数据合规](/0925_LM_Train_DataCompliance)
     - [网页爬取与 Common Crawl](/0926_LM_Train_CommonCrawl)
     - [语料格式与存储](/0927_LM_Train_CorpusFormat)
-    - [数据清洗与去重](/0921_LM_Train_DataCleaning)
-    - [版权与数据合规](/0925_LM_Train_DataCompliance)
     - [数据去毒与过滤](/0928_LM_Train_DataFiltering)
-    - [数据配比与课程学习](/0922_LM_Train_DataMixing)
-    - [数据 Tokenize 与打包](/0930_LM_Train_DataPacking)
-    - [数据质量评估](/0924_LM_Train_DataQuality)
     - [多语言与代码数据](/0929_LM_Train_MultilingualCode)
-    - [合成数据](/0923_LM_Train_SyntheticData)
+    - [数据 Tokenize 与打包](/0930_LM_Train_DataPacking)
   - [大模型微调](/0410_LM_FT)
     - [Adapter FineTuning](/0412_LM_FT_Adapter)
     - [AdapterFusion](/0571_LM_FT_AdapterFusion)
@@ -921,4 +921,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1832581202</sub></kbd>
+<kbd><sub>@1833251202</sub></kbd>
