@@ -2,14 +2,14 @@
 Title | Tools OV OVMS
 -- | --
 Created @ | `2026-12-02T10:45:52Z`
-Updated @| `2026-12-02T10:45:52Z`
+Updated @| `2026-12-02T10:47:13Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/945)
 
 ---
 # OpenVINO Model Server
 
-OpenVINO Model Server（OVMS）是用 C++ 写的模型服务器：把 OpenVINO 模型通过标准的网络接口提供出去，客户端不用安装 OpenVINO，发请求就能推理。它既能服务**传统深度学习模型**（分类、检测、OCR 等），也能服务**生成式 AI**（LLM、VLM、文生图、语音、嵌入、重排）。当前版本是 2026.5（2026-11-30 发布），支持 Linux 和 Windows，可在 Docker、裸机、Kubernetes / OpenShift 上运行。想直接在 Python 里调用大模型，不需要服务，见 [OpenVINO GenAI](0940_Tools_OV_GenAI.md)；OVMS 的生成式能力正是基于 GenAI 库。
+OpenVINO Model Server（OVMS）是用 C++ 写的模型服务器：把 OpenVINO 模型通过标准的网络接口提供出去，客户端不用安装 OpenVINO，发请求就能推理。它既能服务**传统深度学习模型**（分类、检测、OCR 等），也能服务**生成式 AI**（LLM、VLM、文生图、语音、嵌入、重排）。当前版本是 2026.5（2026-11-30 发布），支持 Linux 和 Windows，可在 Docker、裸机、Kubernetes / OpenShift 上运行。想直接在 Python 里调用大模型，不需要服务，见 [OpenVINO GenAI](0946_Tools_OV_GenAI.md)；OVMS 的生成式能力正是基于 GenAI 库。
 
 ## 架构和接口
 
@@ -125,10 +125,10 @@ models/
 | --- | --- |
 | `--target_device` | `CPU`、`GPU`、`NPU`、`HETERO`、`AUTO`；不指定时按 独立 GPU、集成 GPU、CPU 的顺序选 |
 | `--batch_size` / `--shape` | 改批大小或输入形状；`shape` 优先；动态维度可用，见 [静态 Shape vs 动态 Shape](0581_Tools_OV_InputShape.md) |
-| `--nireq` | 内部请求队列大小；0 或不设则按资源自动计算，见 [异步推理与多流](0937_Tools_OV_AsyncInfer.md) |
+| `--nireq` | 内部请求队列大小；0 或不设则按资源自动计算，见 [异步推理与多流](0941_Tools_OV_AsyncInfer.md) |
 | `--plugin_config` | 设备插件参数，如性能提示、流数 |
-| `--cache_dir` | 模型缓存目录，加速启动和重新加载，见 [模型缓存](0938_Tools_OV_ModelCache.md) |
-| `--cpu_extension` | 含自定义算子的库，见 [自定义算子](0941_Tools_OV_CustomOp.md) |
+| `--cache_dir` | 模型缓存目录，加速启动和重新加载，见 [模型缓存](0943_Tools_OV_ModelCache.md) |
+| `--cpu_extension` | 含自定义算子的库，见 [自定义算子](0948_Tools_OV_CustomOp.md) |
 | `--metrics_enable` | 在 REST 端口开 Prometheus 兼容的 `/metrics` |
 | `--idle_unload_timeout_seconds` | 一段时间没有推理请求就卸载模型释放内存，下次请求自动重新加载；建议配合缓存，让重新加载只是导入缓存 |
 | `--rest_workers`、`--grpc_workers` | HTTP 线程数、gRPC 实例数 |
@@ -146,7 +146,7 @@ ovms --configure --model_path /models/my_llm --task text_generation --target_dev
 ```
 
 - `--task` 取值：`text_generation`、`embeddings`、`rerank`、`image_generation`、`text2speech`、`speech2text`；不写则根据模型元数据自动判断。
-- 文本生成底层是 [GenAI](0940_Tools_OV_GenAI.md) 的 LLM 管线，用 continuous batching 并发处理多个请求；常用参数如 `--max_num_seqs`（并发序列数）、`--cache_size`（KV cache 大小，单位 GB）。
+- 文本生成底层是 [GenAI](0946_Tools_OV_GenAI.md) 的 LLM 管线，用 continuous batching 并发处理多个请求；常用参数如 `--max_num_seqs`（并发序列数）、`--cache_size`（KV cache 大小，单位 GB）。
 - 2026.5 的新增：多 token 预测（MTP）、DFlash、DSpark 等投机解码支持前缀缓存和并发；VLM 端点支持视频输入、音频输入；Qwen3-ASR 支持 continuous batching；有 LLM 专用指标（TTFT、TPOT、输入输出 token 数、KV cache 使用量）。
 - 图片和视频等媒体输入要在服务器端显式放行：`--allowed_local_media_path` 指定可读的本地目录，`--allowed_media_domains` 指定允许的 URL 域名，不设则不支持本地文件或远程 URL。
 
@@ -163,9 +163,9 @@ ovms --configure --model_path /models/my_llm --task text_generation --target_dev
 | 需求 | 建议 |
 | --- | --- |
 | 多个客户端、多种语言访问同一个模型，要隔离、扩缩容、监控 | OVMS |
-| 一个 Python 应用里直接跑，延迟最低，不想引入网络 | 直接用 OpenVINO API，见 [第一个推理程序](0932_Tools_OV_Quickstart.md) |
-| 大模型本地对话、脚本 | [OpenVINO GenAI](0940_Tools_OV_GenAI.md) |
-| 想先看性能 | 用 [benchmark_app](0934_Tools_OV_BenchmarkApp.md) 测模型本身，再用 OVMS 自带的 benchmark 应用测服务 |
+| 一个 Python 应用里直接跑，延迟最低，不想引入网络 | 直接用 OpenVINO API，见 [第一个推理程序](0935_Tools_OV_Quickstart.md) |
+| 大模型本地对话、脚本 | [OpenVINO GenAI](0946_Tools_OV_GenAI.md) |
+| 想先看性能 | 用 [benchmark_app](0937_Tools_OV_BenchmarkApp.md) 测模型本身，再用 OVMS 自带的 benchmark 应用测服务 |
 
 表中：服务化多一层网络和序列化开销，但换来标准接口、多模型管理和横向扩展。
 
