@@ -2,7 +2,7 @@
 Title | Tools OV OPs PluginScheduling
 -- | --
 Created @ | `2026-10-21T01:12:55Z`
-Updated @| `2026-10-21T01:31:13Z`
+Updated @| `2026-12-02T10:48:32Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/578)
 
@@ -26,11 +26,14 @@ HETERO 解决的是"一张计算图里，不同算子分别在不同设备上执
 
 - **拆分依据**：按算子对每个设备的支持情况自动拆分计算图，重活交给加速器，加速器不支持的算子自动回退（fallback）到 CPU 执行；
 - **配置方式**：`"HETERO:GPU,CPU"` 这样指定设备优先级顺序——GPU 是主执行设备，CPU 是兜底设备；
-- **和 NPU 的典型配合**：NPU 支持的算子集合是三者里最窄的（见 [OPs NPU Impl](0575_Tools_OV_OPs_NPUImpl)），遇到 NPU 不支持的算子，常见做法就是用 HETERO 把这部分自动分流给 CPU 或 GPU，而不是整个模型都放弃用 NPU。
+- **和 NPU 的配合**：NPU 支持的算子集合是三者里最窄的（见 [OPs NPU Impl](0575_Tools_OV_OPs_NPUImpl)），遇到 NPU 不支持的算子，思路是用 HETERO 把这部分分流给 CPU 或 GPU。但要注意官方的设备文档写的是：NPU 目前支持 AUTO 模式，**HETERO 只对部分模型提供部分支持**（功能矩阵里异构执行一栏 NPU 为否），所以先用 `core.query_model(model, "NPU")` 看清楚哪些层不支持，再决定拆分方案；
+- **流水线并行**：HETERO 还支持用 `ov::hint::model_distribution_policy`（取值 `PIPELINE_PARALLEL`）把模型切成多个阶段，每个阶段放在不同设备上，前一阶段的输出作为后一阶段的输入，适合在多个设备上跑放不下一个设备的大模型；
 
-## MULTI：同一个模型多设备并行跑
+## MULTI：旧的多设备模式（已被 AUTO 取代）
 
-MULTI 和 HETERO 的核心区别是："拆图"还是"复制"——MULTI **不拆分**计算图，而是把**完整的同一份模型**同时部署到多个设备上，让它们并行处理不同的推理请求，目标是提升总吞吐量（单位时间能处理的请求数），而不是加速单次推理的延迟。
+MULTI 和 HETERO 的核心区别是："拆图"还是"复制"——MULTI **不拆分**计算图，而是把**完整的同一份模型**同时部署到多个设备上，让它们并行处理不同的推理请求，目标是提升总吞吐量，而不是加速单次推理的延迟。
+
+**现状**：MULTI 在官方文档里已列为遗留（legacy）功能，现在只是 AUTO 的一个映射。它的行为和效果由 AUTO 的 `CUMULATIVE_THROUGHPUT` 性能提示覆盖，区别是 AUTO 使用自己筛选出的候选设备，不必像 MULTI 那样事先手工列出全部设备。新代码请写 `"AUTO"` 加 `CUMULATIVE_THROUGHPUT`，旧代码里的 `"MULTI:GPU,CPU"` 仍能运行，但写法已不推荐。`benchmark_app` 里也是同样的说明。
 
 ## 三者总结对比
 
@@ -38,13 +41,14 @@ MULTI 和 HETERO 的核心区别是："拆图"还是"复制"——MULTI **不拆
 |---|---|---|---|
 | AUTO | 不想在代码里写死用哪个设备 | 不拆（用一个设备，或 CUMULATIVE_THROUGHPUT 模式下复制到多个设备） | 简化设备选择逻辑，兼顾启动延迟和长期性能 |
 | HETERO | 模型里有算子目标设备不支持 | **拆**，按算子支持情况分配给不同设备 | 让不支持的算子有地方可去，不必放弃使用加速器 |
-| MULTI | 单设备吞吐量不够 | 不拆，整份模型复制到多个设备 | 并行处理更多请求，提升总吞吐量 |
+| MULTI（遗留） | 单设备吞吐量不够 | 不拆，整份模型复制到多个设备 | 并行处理更多请求，提升总吞吐量；现由 AUTO 的 `CUMULATIVE_THROUGHPUT` 提示取代 |
 
 三者可以组合使用（比如 AUTO 内部用 CUMULATIVE_THROUGHPUT 模式时的行为就类似 MULTI；HETERO 拆分出来的子图也可能分别用 AUTO 再去选具体设备），但分别理解清楚各自解决的问题是前提。
 
 ## Reference
-- [Automatic Device Selection（AUTO）- OpenVINO 官方文档](https://docs.openvino.ai/2025/openvino-workflow/running-inference/inference-devices-and-modes/auto-device-selection.html)
-- [Inference Devices and Modes - OpenVINO 官方文档](https://docs.openvino.ai/2025/openvino-workflow/running-inference/inference-devices-and-modes.html)
+- [Automatic Device Selection（AUTO）- OpenVINO 官方文档](https://docs.openvino.ai/2026/openvino-workflow/running-inference/inference-devices-and-modes/auto-device-selection.html)
+- [Inference Devices and Modes - OpenVINO 官方文档](https://docs.openvino.ai/2026/openvino-workflow/running-inference/inference-devices-and-modes.html)
 - [OPs GPU Impl](0531_Tools_OV_OPs_GPUImpl)
 - [OpenVINO Ops](0528_Tools_OV_OPs)
+
 
