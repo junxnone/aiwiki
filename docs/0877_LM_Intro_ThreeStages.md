@@ -2,7 +2,7 @@
 Title | LM Intro ThreeStages
 -- | --
 Created @ | `2026-12-02T10:12:05Z`
-Updated @| `2026-12-02T10:12:05Z`
+Updated @| `2026-12-02T13:19:54Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/877)
 
@@ -49,7 +49,7 @@ $$
 - 数据形如 `{指令, 输入, 期望输出}`，经过**对话模板**拼接；
 - 只对**输出部分计算损失**（指令部分 mask）；
 - "少而精"：LIMA 等研究表明约千条高质量数据即可激发已有能力（**表面对齐假说**：能力来自预训练，SFT 学格式和风格）；
-- 详见 [指令微调 SFT 实践](0951_LM_FT_SFT.md)、[微调数据构造](0950_LM_FT_DataConstruction.md)。
+- 详见 [指令微调 SFT 实践](0962_LM_FT_SFT.md)、[微调数据构造](0961_LM_FT_DataConstruction.md)。
 
 ## 阶段 3：对齐
 
@@ -57,7 +57,7 @@ $$
 - 方法：RLHF（先训练奖励模型再用 PPO）、DPO（直接用偏好对）、RLAIF、GRPO；
 - 数据：成对偏好 $(x, y_w, y_l)$：同一提示下更好和更差的回答；
 - 注意：对齐也会带来**对齐税**（部分能力下降）、过度拒答、奉承（sycophancy）；
-- 详见 [大模型对齐](0568_LM_FT_Alignment.md)、[RLHF 与 PPO](0964_LM_FT_RLHF.md)、[DPO 与偏好优化](0965_LM_FT_DPO.md)。
+- 详见 [大模型对齐](0568_LM_FT_Alignment.md)、[RLHF 与 PPO](0975_LM_FT_RLHF.md)、[DPO 与偏好优化](0976_LM_FT_DPO.md)。
 
 ## 在应用中的位置
 
@@ -66,7 +66,7 @@ $$
 需求 | 起点
 -- | --
 只想用 | 直接用 Chat / Instruct 模型 + 提示 / RAG
-让模型学会领域知识 | 继续预训练（数据大）或 RAG（数据小 / 常变），见 [持续预训练](0952_LM_FT_ContinualPretrain.md)
+让模型学会领域知识 | 继续预训练（数据大）或 RAG（数据小 / 常变），见 [持续预训练](0963_LM_FT_ContinualPretrain.md)
 让模型学会格式 / 风格 / 任务 | SFT / LoRA，见 [LoRA](0406_LM_FT_LoRA.md)
 让模型偏好某种行为 | 偏好优化（DPO 等）
 让模型推理更强 | 推理 RL / 蒸馏推理模型，见 [Reasoning](0833_LM_FT_Reasoning.md)
@@ -78,4 +78,5 @@ $$
 - [Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155)
 - [LIMA: Less Is More for Alignment](https://arxiv.org/abs/2305.11206)
 - [Direct Preference Optimization](https://arxiv.org/abs/2305.18290)
+
 
