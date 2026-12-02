@@ -4,6 +4,17 @@
 
 #### **Created**
 
+- 2026-12-02 19:24&nbsp;&nbsp; [推理图优化](/1041_MO_Compile_GraphOptimization)&nbsp;&nbsp; :bookmark:MO :bookmark:Compile :bookmark:GraphOptimization
+- 2026-12-02 19:24&nbsp;&nbsp; [算子融合与 Triton](/1040_MO_Compile_Triton)&nbsp;&nbsp; :bookmark:MO :bookmark:Compile :bookmark:Triton
+- 2026-12-02 19:24&nbsp;&nbsp; [编译优化 torch.compile](/1039_MO_Compile_TorchCompile)&nbsp;&nbsp; :bookmark:MO :bookmark:Compile :bookmark:TorchCompile
+- 2026-12-02 19:24&nbsp;&nbsp; [MoE 压缩](/1038_LM_Compress_MoE)&nbsp;&nbsp; :bookmark:LM :bookmark:Compress :bookmark:MoE
+- 2026-12-02 19:24&nbsp;&nbsp; [早退出与动态计算](/1037_LM_Compress_EarlyExit)&nbsp;&nbsp; :bookmark:LM :bookmark:Compress :bookmark:EarlyExit
+- 2026-12-02 19:24&nbsp;&nbsp; [蒸馏小模型实战](/1036_MO_KD_LLM_Practice)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:LLM :bookmark:Practice
+- 2026-12-02 19:24&nbsp;&nbsp; [层剪枝与深度压缩](/1035_MO_Pruning_LLM_LayerPruning)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:LLM :bookmark:LayerPruning
+- 2026-12-02 19:24&nbsp;&nbsp; [SparseGPT 与 Wanda](/1034_MO_Pruning_LLM_SparseGPTWanda)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:LLM :bookmark:SparseGPTWanda
+- 2026-12-02 19:24&nbsp;&nbsp; [2:4 稀疏推理](/1033_MO_Pruning_LLM_Sparse24)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:LLM :bookmark:Sparse24
+- 2026-12-02 19:24&nbsp;&nbsp; [稀疏注意力](/1032_LM_Compress_SparseAttention)&nbsp;&nbsp; :bookmark:LM :bookmark:Compress :bookmark:SparseAttention
+- 2026-12-02 19:24&nbsp;&nbsp; [小模型 SLM](/1031_LM_Compress_SLM)&nbsp;&nbsp; :bookmark:LM :bookmark:Compress :bookmark:SLM
 - 2026-12-02 19:18&nbsp;&nbsp; [量化与吞吐实测](/1030_MO_Quantization_LLM_Benchmark)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:Benchmark
 - 2026-12-02 19:18&nbsp;&nbsp; [量化精度评估](/1029_MO_Quantization_LLM_Evaluation)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:Evaluation
 - 2026-12-02 19:18&nbsp;&nbsp; [KV Cache 压缩](/1028_MO_Quantization_LLM_KVCompression)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:KVCompression
@@ -1000,7 +1011,18 @@
 
 #### **Updated**
 
-- 2026-12-02 19:18&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 19:24&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 19:24&nbsp;&nbsp; [推理图优化](/1041_MO_Compile_GraphOptimization)&nbsp;&nbsp; :bookmark:MO :bookmark:Compile :bookmark:GraphOptimization
+- 2026-12-02 19:24&nbsp;&nbsp; [算子融合与 Triton](/1040_MO_Compile_Triton)&nbsp;&nbsp; :bookmark:MO :bookmark:Compile :bookmark:Triton
+- 2026-12-02 19:24&nbsp;&nbsp; [编译优化 torch.compile](/1039_MO_Compile_TorchCompile)&nbsp;&nbsp; :bookmark:MO :bookmark:Compile :bookmark:TorchCompile
+- 2026-12-02 19:24&nbsp;&nbsp; [MoE 压缩](/1038_LM_Compress_MoE)&nbsp;&nbsp; :bookmark:LM :bookmark:Compress :bookmark:MoE
+- 2026-12-02 19:24&nbsp;&nbsp; [早退出与动态计算](/1037_LM_Compress_EarlyExit)&nbsp;&nbsp; :bookmark:LM :bookmark:Compress :bookmark:EarlyExit
+- 2026-12-02 19:24&nbsp;&nbsp; [蒸馏小模型实战](/1036_MO_KD_LLM_Practice)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:LLM :bookmark:Practice
+- 2026-12-02 19:24&nbsp;&nbsp; [层剪枝与深度压缩](/1035_MO_Pruning_LLM_LayerPruning)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:LLM :bookmark:LayerPruning
+- 2026-12-02 19:24&nbsp;&nbsp; [SparseGPT 与 Wanda](/1034_MO_Pruning_LLM_SparseGPTWanda)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:LLM :bookmark:SparseGPTWanda
+- 2026-12-02 19:24&nbsp;&nbsp; [2:4 稀疏推理](/1033_MO_Pruning_LLM_Sparse24)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:LLM :bookmark:Sparse24
+- 2026-12-02 19:24&nbsp;&nbsp; [稀疏注意力](/1032_LM_Compress_SparseAttention)&nbsp;&nbsp; :bookmark:LM :bookmark:Compress :bookmark:SparseAttention
+- 2026-12-02 19:24&nbsp;&nbsp; [小模型 SLM](/1031_LM_Compress_SLM)&nbsp;&nbsp; :bookmark:LM :bookmark:Compress :bookmark:SLM
 - 2026-12-02 19:18&nbsp;&nbsp; [量化与吞吐实测](/1030_MO_Quantization_LLM_Benchmark)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:Benchmark
 - 2026-12-02 19:18&nbsp;&nbsp; [量化精度评估](/1029_MO_Quantization_LLM_Evaluation)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:Evaluation
 - 2026-12-02 19:18&nbsp;&nbsp; [KV Cache 压缩](/1028_MO_Quantization_LLM_KVCompression)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:KVCompression

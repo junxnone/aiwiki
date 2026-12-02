@@ -869,6 +869,9 @@
       - [N:M 半结构化稀疏](/0813_MO_Pruning_Sparse24)
       - [LLM 剪枝](/0814_MO_Pruning_LLM)
       - [工具](/0815_MO_Pruning_Tools)
+      - [2:4 稀疏推理](/1033_MO_Pruning_LLM_Sparse24)
+      - [SparseGPT 与 Wanda](/1034_MO_Pruning_LLM_SparseGPTWanda)
+      - [层剪枝与深度压缩](/1035_MO_Pruning_LLM_LayerPruning)
     - [知识蒸馏](/0207_MO_KD)
       - [知识蒸馏发展历史](/0336_MO_KD_Timeline)
       - [Distilling the Knowledge in a Neural Network](/0208_MO_KD_s)
@@ -883,6 +886,14 @@
       - LLM
         - [LLM 黑盒蒸馏](/0697_MO_KD_LLM_BlackBox)
         - [LLM 白盒蒸馏](/0696_MO_KD_LLM_WhiteBox)
+      - [蒸馏小模型实战](/1036_MO_KD_LLM_Practice)
+    - [小模型 SLM](/1031_LM_Compress_SLM)
+    - [稀疏注意力](/1032_LM_Compress_SparseAttention)
+    - [早退出与动态计算](/1037_LM_Compress_EarlyExit)
+    - [MoE 压缩](/1038_LM_Compress_MoE)
+    - [编译优化 torch.compile](/1039_MO_Compile_TorchCompile)
+    - [算子融合与 Triton](/1040_MO_Compile_Triton)
+    - [推理图优化](/1041_MO_Compile_GraphOptimization)
   - [OpenVINO](/0185_Tools_OV)
     - [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)
     - [安装与环境配置](/0933_Tools_OV_Install)
@@ -1020,4 +1031,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1920081202</sub></kbd>
+<kbd><sub>@1925431202</sub></kbd>

@@ -5815,6 +5815,69 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM Compress SLM",
+      "group": 3,
+      "title": "小模型 SLM",
+      "url": "https://junxnone.github.io/aiwiki/#/1031_LM_Compress_SLM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Compress SparseAttention",
+      "group": 3,
+      "title": "稀疏注意力",
+      "url": "https://junxnone.github.io/aiwiki/#/1032_LM_Compress_SparseAttention",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Compress EarlyExit",
+      "group": 3,
+      "title": "早退出与动态计算",
+      "url": "https://junxnone.github.io/aiwiki/#/1037_LM_Compress_EarlyExit",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Compress MoE",
+      "group": 3,
+      "title": "MoE 压缩",
+      "url": "https://junxnone.github.io/aiwiki/#/1038_LM_Compress_MoE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Compile TorchCompile",
+      "group": 3,
+      "title": "编译优化 torch.compile",
+      "url": "https://junxnone.github.io/aiwiki/#/1039_MO_Compile_TorchCompile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Compile Triton",
+      "group": 3,
+      "title": "算子融合与 Triton",
+      "url": "https://junxnone.github.io/aiwiki/#/1040_MO_Compile_Triton",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Compile GraphOptimization",
+      "group": 3,
+      "title": "推理图优化",
+      "url": "https://junxnone.github.io/aiwiki/#/1041_MO_Compile_GraphOptimization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -7484,6 +7547,42 @@
       "group": 4,
       "title": "量化与吞吐实测",
       "url": "https://junxnone.github.io/aiwiki/#/1030_MO_Quantization_LLM_Benchmark",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Pruning LLM Sparse24",
+      "group": 4,
+      "title": "2:4 稀疏推理",
+      "url": "https://junxnone.github.io/aiwiki/#/1033_MO_Pruning_LLM_Sparse24",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Pruning LLM SparseGPTWanda",
+      "group": 4,
+      "title": "SparseGPT 与 Wanda",
+      "url": "https://junxnone.github.io/aiwiki/#/1034_MO_Pruning_LLM_SparseGPTWanda",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Pruning LLM LayerPruning",
+      "group": 4,
+      "title": "层剪枝与深度压缩",
+      "url": "https://junxnone.github.io/aiwiki/#/1035_MO_Pruning_LLM_LayerPruning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO KD LLM Practice",
+      "group": 4,
+      "title": "蒸馏小模型实战",
+      "url": "https://junxnone.github.io/aiwiki/#/1036_MO_KD_LLM_Practice",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -14159,6 +14258,27 @@
     {
       "source": "aiwiki ML OML Ensemble",
       "target": "aiwiki ML OML Ensemble XGBoost",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki MO Pruning LLM",
+      "target": "aiwiki MO Pruning LLM Sparse24",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki MO Pruning LLM",
+      "target": "aiwiki MO Pruning LLM SparseGPTWanda",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki MO Pruning LLM",
+      "target": "aiwiki MO Pruning LLM LayerPruning",
       "value": 4,
       "visible": true,
       "expand": true
