@@ -3,24 +3,13 @@
 | Title     | ML Arch Func LossFunction                             |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2019-04-08T06:11:14Z`                                |
-| Updated @ | `2023-02-06T01:58:29Z`                                |
+| Updated @ | `2026-12-02T09:25:24Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/281) |
 
 -----
 
-# Loss Function 损失函数
-
-## Reference
-
-  - [常见回归和分类损失函数比较](https://www.cnblogs.com/massquantity/p/8964029.html)
-  - [L1 vs. L2 Loss
-    function](http://rishy.github.io/ml/2015/07/28/l1-vs-l2-loss/)
-  - [Hinge loss](https://www.wikiwand.com/en/Hinge_loss)
-  - [Zero one loss -
-    scikit-learn](https://scikit-learn.org/stable/modules/model_evaluation.html#zero-one-loss)
-
-## Brief
+# Loss Function
 
   - Loss Function/损失函数 - 用于计算 `Predict Result` 与 `Ground Truth` 误差
   - 分类问题
@@ -135,3 +124,12 @@
 ![image](media/1d4312c5804a44a3bf6e4b492dd9605f5611c143.png)
 
 ### 分位数损失
+
+## Reference
+
+  - [常见回归和分类损失函数比较](https://www.cnblogs.com/massquantity/p/8964029.html)
+  - [L1 vs. L2 Loss
+    function](http://rishy.github.io/ml/2015/07/28/l1-vs-l2-loss/)
+  - [Hinge loss](https://www.wikiwand.com/en/Hinge_loss)
+  - [Zero one loss -
+    scikit-learn](https://scikit-learn.org/stable/modules/model_evaluation.html#zero-one-loss)
