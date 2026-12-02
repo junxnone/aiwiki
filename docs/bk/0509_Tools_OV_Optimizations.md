@@ -3,7 +3,7 @@
 | Title     | Tools OV Optimizations                                |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2025-03-31T08:15:29Z`                                |
-| Updated @ | `2026-11-29T12:35:19Z`                                |
+| Updated @ | `2026-12-02T10:48:13Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/509) |
 
@@ -93,8 +93,9 @@ infer_queue.wait_all()                                # 等全部完成
 ```
 
 其中：`AsyncInferQueue` 管理多个并行的推理请求；`start_async`
-立即返回；回调函数在每个请求完成后处理结果。吞吐与延迟的关系见
-[DevCloud](0179_Tools_OV_DevCloud.md)。
+立即返回；回调函数在每个请求完成后处理结果。吞吐与延迟的关系、流（streams）和批处理、性能提示等见
+[异步推理与多流](0941_Tools_OV_AsyncInfer.md)，测量方法见
+[基准与对比方法](0938_Tools_OV_Benchmark.md)。
 
 | 方式 | 延迟     | 吞吐 | 适合         |
 | -- | ------ | -- | ---------- |
