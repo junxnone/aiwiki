@@ -3,7 +3,7 @@
 | Title     | CV RoadMap                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-30T06:37:44Z`                                |
-| Updated @ | `2026-11-30T16:12:45Z`                                |
+| Updated @ | `2026-12-02T11:13:37Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/857) |
 
@@ -629,6 +629,7 @@
 
   - 相关路线
       - [x] [AI RoadMap](/0855_RoadMap)
+      - [x] [OpenVINO RoadMap](/0859_Tools_OV_RoadMap)
       - [x] [硬件
         RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
       - [x] [性能优化
