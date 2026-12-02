@@ -772,16 +772,16 @@
     - [长任务与异步队列](/1062_LM_Deploy_AsyncQueue)
   - [RAG](/0461_LM_RAG)
     - [文档切分与 Embedding](/1073_LM_RAG_Chunking)
-    - [Embedding 模型选型](/1078_LM_RAG_EmbeddingModels)
+    - [向量数据库](/1074_LM_RAG_VectorDB)
+    - [检索与重排序](/1075_LM_RAG_Rerank)
     - [RAG 评估](/1076_LM_RAG_Evaluation)
     - [GraphRAG](/1077_LM_RAG_GraphRAG)
+    - [Embedding 模型选型](/1078_LM_RAG_EmbeddingModels)
     - [混合检索 BM25 加向量](/1079_LM_RAG_HybridSearch)
-    - [知识库构建流程](/1082_LM_RAG_KnowledgeBase)
-    - [多模态 RAG](/1081_LM_RAG_Multimodal)
     - [查询改写与扩展](/1080_LM_RAG_QueryRewrite)
-    - [检索与重排序](/1075_LM_RAG_Rerank)
+    - [多模态 RAG](/1081_LM_RAG_Multimodal)
+    - [知识库构建流程](/1082_LM_RAG_KnowledgeBase)
     - [RAG 常见问题排查](/1083_LM_RAG_Troubleshooting)
-    - [向量数据库](/1074_LM_RAG_VectorDB)
     - [RAG 与微调的取舍](/1084_LM_RAG_VsFineTuning)
   - [多模态大模型](/0505_LM_LMMs)
   - [VLM](/0506_LM_VLM)
@@ -1075,4 +1075,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1949361202</sub></kbd>
+<kbd><sub>@1950231202</sub></kbd>
