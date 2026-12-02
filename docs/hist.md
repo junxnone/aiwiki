@@ -828,6 +828,7 @@
 
 #### **Updated**
 
+- 2026-12-02 17:20&nbsp;&nbsp; [Learning Rate 学习率](/0265_ML_Arch_LR)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:LR
 - 2026-12-02 11:55&nbsp;&nbsp; [AI 热点](/0375_Hot_Timeline)&nbsp;&nbsp; :bookmark:Hot :bookmark:Timeline
 - 2026-12-02 11:32&nbsp;&nbsp; [量化发展历史](/0688_MO_Quantization_Timeline)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:Timeline
 - 2026-12-02 11:32&nbsp;&nbsp; [Transformer History](/0664_ML_Transformer_Timeline)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:Timeline
@@ -1610,7 +1611,6 @@
 - 2023-02-02 17:32&nbsp;&nbsp; [BGD SGD MBGD](/0148_ML_Arch_GD_xGD)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:GD :bookmark:xGD
 - 2023-02-02 17:14&nbsp;&nbsp; [Data Augmentation 数据增强](/0255_ML_PreP_DataAug)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug
 - 2023-02-02 16:54&nbsp;&nbsp; [One Cycle Policy](/0264_ML_Arch_LR_OCP)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:LR :bookmark:OCP
-- 2023-02-02 16:54&nbsp;&nbsp; [Learning Rate 学习率](/0265_ML_Arch_LR)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:LR
 - 2023-01-05 14:53&nbsp;&nbsp; [Image](/0361_OpenCV_IO_Image)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IO :bookmark:Image
 - 2022-11-29 11:17&nbsp;&nbsp; [boxFilter](/0319_OpenCV_IP_Filter_boxFilter)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IP :bookmark:Filter :bookmark:boxFilter
 - 2022-11-28 15:25&nbsp;&nbsp; [Bilateral Filtering for Gray and Color Images](/0318_OpenCV_IP_Filter_bilateralFilter_BF)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IP :bookmark:Filter :bookmark:bilateralFilter :bookmark:BF
