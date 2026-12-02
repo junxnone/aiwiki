@@ -2,7 +2,7 @@
 Title | Tools OV ModelCache
 -- | --
 Created @ | `2026-12-02T10:45:50Z`
-Updated @| `2026-12-02T10:45:50Z`
+Updated @| `2026-12-02T10:47:10Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/943)
 
@@ -123,7 +123,7 @@ benchmark_app -m model.xml -d GPU -cdir cache    # 第一次：编译并写缓�
 benchmark_app -m model.xml -d GPU -cdir cache    # 第二次：看 Compile model took 是否明显变短
 ```
 
-两次对比 `Compile model took`，就能直观看到缓存的收益，见 [benchmark_app](0934_Tools_OV_BenchmarkApp.md)。
+两次对比 `Compile model took`，就能直观看到缓存的收益，见 [benchmark_app](0937_Tools_OV_BenchmarkApp.md)。
 
 ## Reference
 
