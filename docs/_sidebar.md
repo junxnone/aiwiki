@@ -643,9 +643,9 @@
     - [通信 NCCL 与拓扑](/0957_LM_Train_NCCL)
     - [检查点格式转换](/0958_LM_Train_CheckpointConvert)
     - [预训练复现与小模型实验](/0959_LM_Train_SmallPretrain)
+    - [Scaling Law 与算力预算](/0931_LM_Train_ScalingLaw)
     - [Chinchilla 最优配比](/0932_LM_Train_Chinchilla)
     - [Epoch 与过训练](/0934_LM_Train_Overtraining)
-    - [Scaling Law 与算力预算](/0931_LM_Train_ScalingLaw)
   - [大模型微调](/0410_LM_FT)
     - [Adapter FineTuning](/0412_LM_FT_Adapter)
     - [AdapterFusion](/0571_LM_FT_AdapterFusion)
@@ -855,9 +855,10 @@
     - [安装与环境配置](/0933_Tools_OV_Install)
     - [模型缓存](/0943_Tools_OV_ModelCache)
     - [OpenVINO Notebooks](/0936_Tools_OV_Notebooks)
+    - [ovc 与 convert_model](/0940_Tools_OV_OVC)
     - [OpenVINO Model Server](/0945_Tools_OV_OVMS)
     - [第一个推理程序](/0935_Tools_OV_Quickstart)
-    - [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/NNNN_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)
+    - [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)
 - [工具与框架](/0415_Tools)
   - [Numpy](/0328_Tools_Numpy)
   - [Eigen](/0303_Tools_Eigen)
@@ -949,4 +950,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1847511202</sub></kbd>
+<kbd><sub>@1850101202</sub></kbd>

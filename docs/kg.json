@@ -4359,7 +4359,7 @@
     {
       "id": "aiwiki Tools OV RoadMap",
       "group": 3,
-      "title": "[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/NNNN_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)",
+      "title": "[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)",
       "url": "https://junxnone.github.io/aiwiki/#/",
       "visible": true,
       "expand": true,
@@ -5081,6 +5081,15 @@
       "group": 3,
       "title": "小模型消融实验",
       "url": "https://junxnone.github.io/aiwiki/#/0939_LM_Train_Ablation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV OVC",
+      "group": 3,
+      "title": "ovc 与 convert_model",
+      "url": "https://junxnone.github.io/aiwiki/#/0940_Tools_OV_OVC",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -10279,6 +10288,13 @@
     {
       "source": "aiwiki Tools OV",
       "target": "aiwiki Tools OV Benchmark",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OVC",
       "value": 3,
       "visible": true,
       "expand": true

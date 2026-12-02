@@ -23,6 +23,7 @@
 - 2026-12-02 18:45&nbsp;&nbsp; [模型缓存](/0943_Tools_OV_ModelCache)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ModelCache
 - 2026-12-02 18:45&nbsp;&nbsp; [学习率调度与预热](/0942_LM_Train_LRSchedule)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LRSchedule
 - 2026-12-02 18:45&nbsp;&nbsp; [异步推理与多流](/0941_Tools_OV_AsyncInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AsyncInfer
+- 2026-12-02 18:45&nbsp;&nbsp; [ovc 与 convert_model](/0940_Tools_OV_OVC)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVC
 - 2026-12-02 18:45&nbsp;&nbsp; [小模型消融实验](/0939_LM_Train_Ablation)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Ablation
 - 2026-12-02 18:45&nbsp;&nbsp; [基准与对比方法](/0938_Tools_OV_Benchmark)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Benchmark
 - 2026-12-02 18:45&nbsp;&nbsp; [benchmark_app](/0937_Tools_OV_BenchmarkApp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:BenchmarkApp
@@ -103,7 +104,7 @@
 - 2026-12-02 18:05&nbsp;&nbsp; [开源与闭源模型对比](/0862_LM_Intro_OpenClosed)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OpenClosed
 - 2026-12-02 18:05&nbsp;&nbsp; [GPT 系列演进](/0861_LM_Intro_GPTEvolution)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:GPTEvolution
 - 2026-12-02 18:05&nbsp;&nbsp; [大模型发展简史](/0860_LM_Intro_History)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:History
-- 2026-12-02 17:59&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/NNNN_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
+- 2026-12-02 17:59&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
 - 2026-12-02 17:52&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
 - 2026-11-30 14:37&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [[AI RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0855_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0855_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
@@ -929,6 +930,33 @@
 
 #### **Updated**
 
+- 2026-12-02 18:48&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
+- 2026-12-02 18:48&nbsp;&nbsp; [OpenVINO 性能分析工具合集](/0580_Tools_OV_Profiling)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Profiling
+- 2026-12-02 18:48&nbsp;&nbsp; [AUTO / HETERO / MULTI 插件调度](/0578_Tools_OV_OPs_PluginScheduling)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:PluginScheduling
+- 2026-12-02 18:48&nbsp;&nbsp; [OPs NPU Impl](/0575_Tools_OV_OPs_NPUImpl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:NPUImpl
+- 2026-12-02 18:48&nbsp;&nbsp; [OPs CPU Impl](/0534_Tools_OV_OPs_CPUImpl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:CPUImpl
+- 2026-12-02 18:48&nbsp;&nbsp; [OpenVINO Debug](/0527_Tools_OV_Debug)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Debug
+- 2026-12-02 18:48&nbsp;&nbsp; [OpenVINO 优化](/0509_Tools_OV_Optimizations)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Optimizations
+- 2026-12-02 18:48&nbsp;&nbsp; [NNCF](/0451_Tools_OV_NNCF)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NNCF
+- 2026-12-02 18:48&nbsp;&nbsp; [OpenVINO](/0185_Tools_OV)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV
+- 2026-12-02 18:48&nbsp;&nbsp; [Tips](/0184_Tools_OV_Tips)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Tips
+- 2026-12-02 18:47&nbsp;&nbsp; [OpenVINO Blob](/0183_Tools_OV_CompileTool)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CompileTool
+- 2026-12-02 18:47&nbsp;&nbsp; [OpenVINO INT8 Model](/0182_Tools_OV_INT8Model)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:INT8Model
+- 2026-12-02 18:47&nbsp;&nbsp; [Model Optimizer (Converter)](/0181_Tools_OV_MO)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MO
+- 2026-12-02 18:47&nbsp;&nbsp; [Inference Engine](/0180_Tools_OV_IE)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:IE
+- 2026-12-02 18:47&nbsp;&nbsp; [DevCloud](/0179_Tools_OV_DevCloud)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DevCloud
+- 2026-12-02 18:47&nbsp;&nbsp; [Workbench](/0178_Tools_OV_Workbench)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Workbench
+- 2026-12-02 18:47&nbsp;&nbsp; [~~POT~~](/0177_Tools_OV_POT)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:POT
+- 2026-12-02 18:47&nbsp;&nbsp; [Security](/0176_Tools_OV_Security)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Security
+- 2026-12-02 18:47&nbsp;&nbsp; [自定义算子](/0948_Tools_OV_CustomOp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CustomOp
+- 2026-12-02 18:47&nbsp;&nbsp; [OpenVINO GenAI](/0946_Tools_OV_GenAI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenAI
+- 2026-12-02 18:47&nbsp;&nbsp; [OpenVINO Model Server](/0945_Tools_OV_OVMS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMS
+- 2026-12-02 18:47&nbsp;&nbsp; [模型缓存](/0943_Tools_OV_ModelCache)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ModelCache
+- 2026-12-02 18:47&nbsp;&nbsp; [异步推理与多流](/0941_Tools_OV_AsyncInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AsyncInfer
+- 2026-12-02 18:47&nbsp;&nbsp; [ovc 与 convert_model](/0940_Tools_OV_OVC)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVC
+- 2026-12-02 18:47&nbsp;&nbsp; [基准与对比方法](/0938_Tools_OV_Benchmark)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Benchmark
+- 2026-12-02 18:46&nbsp;&nbsp; [OpenVINO Notebooks](/0936_Tools_OV_Notebooks)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Notebooks
+- 2026-12-02 18:46&nbsp;&nbsp; [第一个推理程序](/0935_Tools_OV_Quickstart)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Quickstart
 - 2026-12-02 18:46&nbsp;&nbsp; [安装与环境配置](/0933_Tools_OV_Install)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Install
 - 2026-12-02 18:46&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
 - 2026-12-02 18:46&nbsp;&nbsp; [预训练复现与小模型实验](/0959_LM_Train_SmallPretrain)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:SmallPretrain
@@ -942,19 +970,11 @@
 - 2026-12-02 18:46&nbsp;&nbsp; [断点续训与容错](/0951_LM_Train_Checkpoint)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Checkpoint
 - 2026-12-02 18:46&nbsp;&nbsp; [张量并行与流水线并行](/0950_LM_Train_TPPP)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:TPPP
 - 2026-12-02 18:45&nbsp;&nbsp; [数据并行与 ZeRO FSDP](/0949_LM_Train_ZeROFSDP)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:ZeROFSDP
-- 2026-12-02 18:45&nbsp;&nbsp; [自定义算子](/0948_Tools_OV_CustomOp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CustomOp
 - 2026-12-02 18:45&nbsp;&nbsp; [损失曲线解读](/0947_LM_Train_LossCurve)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LossCurve
-- 2026-12-02 18:45&nbsp;&nbsp; [OpenVINO GenAI](/0946_Tools_OV_GenAI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenAI
-- 2026-12-02 18:45&nbsp;&nbsp; [OpenVINO Model Server](/0945_Tools_OV_OVMS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMS
 - 2026-12-02 18:45&nbsp;&nbsp; [批大小与梯度累积](/0944_LM_Train_BatchSize)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:BatchSize
-- 2026-12-02 18:45&nbsp;&nbsp; [模型缓存](/0943_Tools_OV_ModelCache)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ModelCache
 - 2026-12-02 18:45&nbsp;&nbsp; [学习率调度与预热](/0942_LM_Train_LRSchedule)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LRSchedule
-- 2026-12-02 18:45&nbsp;&nbsp; [异步推理与多流](/0941_Tools_OV_AsyncInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AsyncInfer
 - 2026-12-02 18:45&nbsp;&nbsp; [小模型消融实验](/0939_LM_Train_Ablation)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Ablation
-- 2026-12-02 18:45&nbsp;&nbsp; [基准与对比方法](/0938_Tools_OV_Benchmark)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Benchmark
 - 2026-12-02 18:45&nbsp;&nbsp; [benchmark_app](/0937_Tools_OV_BenchmarkApp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:BenchmarkApp
-- 2026-12-02 18:45&nbsp;&nbsp; [OpenVINO Notebooks](/0936_Tools_OV_Notebooks)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Notebooks
-- 2026-12-02 18:45&nbsp;&nbsp; [第一个推理程序](/0935_Tools_OV_Quickstart)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Quickstart
 - 2026-12-02 18:45&nbsp;&nbsp; [Epoch 与过训练](/0934_LM_Train_Overtraining)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Overtraining
 - 2026-12-02 18:45&nbsp;&nbsp; [Chinchilla 最优配比](/0932_LM_Train_Chinchilla)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Chinchilla
 - 2026-12-02 18:45&nbsp;&nbsp; [Scaling Law 与算力预算](/0931_LM_Train_ScalingLaw)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:ScalingLaw
@@ -1029,7 +1049,6 @@
 - 2026-12-02 18:05&nbsp;&nbsp; [开源与闭源模型对比](/0862_LM_Intro_OpenClosed)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OpenClosed
 - 2026-12-02 18:05&nbsp;&nbsp; [GPT 系列演进](/0861_LM_Intro_GPTEvolution)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:GPTEvolution
 - 2026-12-02 18:05&nbsp;&nbsp; [大模型发展简史](/0860_LM_Intro_History)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:History
-- 2026-12-02 17:59&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/NNNN_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
 - 2026-12-02 17:45&nbsp;&nbsp; [Stream-based Selective Sampling](/0273_ML_AL_QS_StreamBasedSelectiveSampling)&nbsp;&nbsp; :bookmark:ML :bookmark:AL :bookmark:QS :bookmark:StreamBasedSelectiveSampling
 - 2026-12-02 17:44&nbsp;&nbsp; [One Cycle Policy](/0264_ML_Arch_LR_OCP)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:LR :bookmark:OCP
 - 2026-12-02 17:38&nbsp;&nbsp; [TextRecognitionDataGenerator](/0187_ML_Tasks_Image_OCR_Tools_TextRecognitionDataGenerator)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Tools :bookmark:TextRecognitionDataGenerator
@@ -1048,7 +1067,6 @@
 - 2026-12-01 09:25&nbsp;&nbsp; [NNS 最近邻搜索](/0102_ML_NNS)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS
 - 2026-12-01 09:23&nbsp;&nbsp; [点云特征描述子](/0424_3D_Cloud_Features)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Features
 - 2026-12-01 09:21&nbsp;&nbsp; [ANN 近似最近邻](/0103_ML_NNS_ANN)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:ANN
-- 2026-12-01 09:21&nbsp;&nbsp; [NNCF](/0451_Tools_OV_NNCF)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NNCF
 - 2026-12-01 09:20&nbsp;&nbsp; [损失代价目标函数](/0378_ML_Arch_Func)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:Func
 - 2026-12-01 09:19&nbsp;&nbsp; [传统机器学习](/0367_ML_OML)&nbsp;&nbsp; :bookmark:ML :bookmark:OML
 - 2026-12-01 00:12&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
@@ -1075,7 +1093,6 @@
 - 2026-11-29 20:36&nbsp;&nbsp; [AdaBLDM 环境设置](/0524_paper_AdaBLDM_envs)&nbsp;&nbsp; :bookmark:paper :bookmark:AdaBLDM :bookmark:envs
 - 2026-11-29 20:36&nbsp;&nbsp; [DualAnoDiff](/0522_paper_DualAnoDiff)&nbsp;&nbsp; :bookmark:paper :bookmark:DualAnoDiff
 - 2026-11-29 20:35&nbsp;&nbsp; [AnomalyDiffusion](/0513_paper_AnomalyDiffusion)&nbsp;&nbsp; :bookmark:paper :bookmark:AnomalyDiffusion
-- 2026-11-29 20:35&nbsp;&nbsp; [OpenVINO 优化](/0509_Tools_OV_Optimizations)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Optimizations
 - 2026-11-29 20:35&nbsp;&nbsp; [多模态大模型](/0505_LM_LMMs)&nbsp;&nbsp; :bookmark:LM :bookmark:LMMs
 - 2026-11-29 20:34&nbsp;&nbsp; [LLaMA](/0504_LM_LLMs_LLaMA)&nbsp;&nbsp; :bookmark:LM :bookmark:LLMs :bookmark:LLaMA
 - 2026-11-29 20:34&nbsp;&nbsp; [OPEA](/0501_LM_Tools_OPEA)&nbsp;&nbsp; :bookmark:LM :bookmark:Tools :bookmark:OPEA
@@ -1160,9 +1177,6 @@
 - 2026-11-29 20:10&nbsp;&nbsp; [Position Encoding](/0213_ML_Attention_PE)&nbsp;&nbsp; :bookmark:ML :bookmark:Attention :bookmark:PE
 - 2026-11-29 20:10&nbsp;&nbsp; [Grid Search](/0205_ML_AutoML_HPO_GridSearch)&nbsp;&nbsp; :bookmark:ML :bookmark:AutoML :bookmark:HPO :bookmark:GridSearch
 - 2026-11-29 20:10&nbsp;&nbsp; [Random Search](/0204_ML_AutoML_HPO_RandomSearch)&nbsp;&nbsp; :bookmark:ML :bookmark:AutoML :bookmark:HPO :bookmark:RandomSearch
-- 2026-11-29 20:09&nbsp;&nbsp; [OpenVINO](/0185_Tools_OV)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV
-- 2026-11-29 20:09&nbsp;&nbsp; [OpenVINO INT8 Model](/0182_Tools_OV_INT8Model)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:INT8Model
-- 2026-11-29 20:09&nbsp;&nbsp; [Workbench](/0178_Tools_OV_Workbench)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Workbench
 - 2026-11-29 20:08&nbsp;&nbsp; [Tools](/0175_ML_AL_Tools)&nbsp;&nbsp; :bookmark:ML :bookmark:AL :bookmark:Tools
 - 2026-11-29 20:08&nbsp;&nbsp; [Early Stopping](/0172_Tools_Pytorch_ES)&nbsp;&nbsp; :bookmark:Tools :bookmark:Pytorch :bookmark:ES
 - 2026-11-29 20:08&nbsp;&nbsp; [Traditional Image Segmentation 传统图像分割](/0158_CV_TIS)&nbsp;&nbsp; :bookmark:CV :bookmark:TIS
@@ -1240,7 +1254,6 @@
 - 2026-11-26 23:41&nbsp;&nbsp; [Train](/0818_LM_Train)&nbsp;&nbsp; :bookmark:LM :bookmark:Train
 - 2026-11-26 23:41&nbsp;&nbsp; [Lifecycle](/0817_LM_Lifecycle)&nbsp;&nbsp; :bookmark:LM :bookmark:Lifecycle
 - 2026-11-26 23:16&nbsp;&nbsp; [像素格式](/0119_Media_Image_Camera_PixelFormat)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:PixelFormat
-- 2026-11-26 18:24&nbsp;&nbsp; [Security](/0176_Tools_OV_Security)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Security
 - 2026-11-26 18:18&nbsp;&nbsp; [Blob Detection](/0068_CV_Blob)&nbsp;&nbsp; :bookmark:CV :bookmark:Blob
 - 2026-11-26 18:15&nbsp;&nbsp; [Question](/0447_x_Q)&nbsp;&nbsp; :bookmark:x :bookmark:Q
 - 2026-11-26 18:11&nbsp;&nbsp; [Inference Code 分析](/0516_paper_AdaBLDM_InferenceCode)&nbsp;&nbsp; :bookmark:paper :bookmark:AdaBLDM :bookmark:InferenceCode
@@ -1253,9 +1266,6 @@
 - 2026-11-26 18:07&nbsp;&nbsp; [OpenCV parallel_for_](/0437_OpenCV_ParallelFor)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor
 - 2026-11-26 18:07&nbsp;&nbsp; [OpenCV js](/0339_OpenCV_js)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:js
 - 2026-11-26 17:54&nbsp;&nbsp; [Numpy](/0328_Tools_Numpy)&nbsp;&nbsp; :bookmark:Tools :bookmark:Numpy
-- 2026-11-26 17:54&nbsp;&nbsp; [DevCloud](/0179_Tools_OV_DevCloud)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DevCloud
-- 2026-11-26 17:54&nbsp;&nbsp; [Tips](/0184_Tools_OV_Tips)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Tips
-- 2026-11-26 17:54&nbsp;&nbsp; [~~POT~~](/0177_Tools_OV_POT)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:POT
 - 2026-11-26 17:28&nbsp;&nbsp; [BSTree 二叉排序树](/0332_ML_NNS_BSTree)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:BSTree
 - 2026-11-26 17:16&nbsp;&nbsp; [低延迟](/0037_Media_Image_Camera_LowLatency)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:LowLatency
 - 2026-11-26 17:16&nbsp;&nbsp; [GenICam Aravis](/0108_Media_Image_Camera_GenICam_Aravis)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:GenICam :bookmark:Aravis
@@ -1681,14 +1691,9 @@
 - 2026-10-21 13:10&nbsp;&nbsp; [3D Cloud 点云](/0423_3D_Cloud)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud
 - 2026-10-21 11:21&nbsp;&nbsp; [3D 深度学习技术综述](/0233_3D_DL)&nbsp;&nbsp; :bookmark:3D :bookmark:DL
 - 2026-10-21 10:41&nbsp;&nbsp; [静态 Shape vs 动态 Shape](/0581_Tools_OV_InputShape)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:InputShape
-- 2026-10-21 10:30&nbsp;&nbsp; [OpenVINO Blob](/0183_Tools_OV_CompileTool)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CompileTool
-- 2026-10-21 09:31&nbsp;&nbsp; [AUTO / HETERO / MULTI 插件调度](/0578_Tools_OV_OPs_PluginScheduling)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:PluginScheduling
 - 2026-10-21 09:29&nbsp;&nbsp; [oneDNN Post-ops](/0577_Tools_OV_OneDNN_PostOps)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OneDNN :bookmark:PostOps
-- 2026-10-21 09:27&nbsp;&nbsp; [OPs NPU Impl](/0575_Tools_OV_OPs_NPUImpl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:NPUImpl
-- 2026-10-21 09:25&nbsp;&nbsp; [OPs CPU Impl](/0534_Tools_OV_OPs_CPUImpl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:CPUImpl
 - 2026-10-21 09:22&nbsp;&nbsp; [OPs GPU Impl](/0531_Tools_OV_OPs_GPUImpl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:GPUImpl
 - 2026-10-21 09:20&nbsp;&nbsp; [OpenVINO Ops](/0528_Tools_OV_OPs)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs
-- 2026-10-21 09:16&nbsp;&nbsp; [OpenVINO 性能分析工具合集](/0580_Tools_OV_Profiling)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Profiling
 - 2026-10-21 09:14&nbsp;&nbsp; [LPT（Low Precision Transformations，低精度转换）](/0579_Tools_OV_LPT)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LPT
 - 2026-10-21 09:08&nbsp;&nbsp; [Snippets（CPU 子图 JIT 编译器）](/0576_Tools_OV_OPs_CPUImpl_Snippets)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:CPUImpl :bookmark:Snippets
 - 2026-10-20 16:15&nbsp;&nbsp; [LoRA](/0406_LM_FT_LoRA)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:LoRA
@@ -1703,7 +1708,6 @@
 - 2026-10-20 15:06&nbsp;&nbsp; [GaLore / ReLoRA：用低秩技巧做全参数训练](/0569_LM_FT_GaLoreReLoRA)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:GaLoreReLoRA
 - 2026-10-20 15:00&nbsp;&nbsp; [QLoRA](/0567_LM_FT_QLoRA)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:QLoRA
 - 2026-10-20 11:03&nbsp;&nbsp; [世界模型（World Model）](/0566_Hot_WorldModel)&nbsp;&nbsp; :bookmark:Hot :bookmark:WorldModel
-- 2026-10-20 10:19&nbsp;&nbsp; [Model Optimizer (Converter)](/0181_Tools_OV_MO)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MO
 - 2026-10-20 10:07&nbsp;&nbsp; [GPU Impl Reorder](/0529_Tools_OV_OPs_GPUImpl_Reorder)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:GPUImpl :bookmark:Reorder
 - 2026-10-20 10:06&nbsp;&nbsp; [OpenVINO 布局重排（Layout Transformation）](/0565_Tools_OV_MO_Layout)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MO :bookmark:Layout
 - 2026-10-20 09:53&nbsp;&nbsp; [NNCF Post-training Quantization](/0561_Tools_OV_NNCF_PTQ)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NNCF :bookmark:PTQ
@@ -1747,7 +1751,6 @@
 - 2026-03-20 09:54&nbsp;&nbsp; [GPU Impl Permute](/0532_Tools_OV_OPs_GPUImpl_Permute)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:GPUImpl :bookmark:Permute
 - 2026-03-20 09:54&nbsp;&nbsp; [GPU Impl Crop](/0530_Tools_OV_OPs_GPUImpl_Crop)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:GPUImpl :bookmark:Crop
 - 2026-03-20 09:49&nbsp;&nbsp; [OpenVINO Ops Impl](/0533_Tools_OV_OPs_Impl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:Impl
-- 2026-03-02 13:54&nbsp;&nbsp; [OpenVINO Debug](/0527_Tools_OV_Debug)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Debug
 - 2026-02-27 13:32&nbsp;&nbsp; [Deformable DETR](/0484_paper_DeformableDETR)&nbsp;&nbsp; :bookmark:paper :bookmark:DeformableDETR
 - 2025-06-10 15:01&nbsp;&nbsp; [DualAnoDiff CN](/0523_paper_DualAnoDiff_cn)&nbsp;&nbsp; :bookmark:paper :bookmark:DualAnoDiff :bookmark:cn
 - 2025-06-05 16:22&nbsp;&nbsp; [AnomalyAny CN](/0520_paper_AnomalyAny_cn)&nbsp;&nbsp; :bookmark:paper :bookmark:AnomalyAny :bookmark:cn
@@ -1849,7 +1852,6 @@
 - 2018-12-20 16:46&nbsp;&nbsp; [膨胀腐蚀](/0344_OpenCV_IP_Filter_morphology)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IP :bookmark:Filter :bookmark:morphology
 - 2018-12-13 21:39&nbsp;&nbsp; [CVAT](/0073_Tools_Label_CVAT)&nbsp;&nbsp; :bookmark:Tools :bookmark:Label :bookmark:CVAT
 - 2018-12-12 16:00&nbsp;&nbsp; [Quiver](/0136_Tools_VIS_Quiver)&nbsp;&nbsp; :bookmark:Tools :bookmark:VIS :bookmark:Quiver
-- 2018-11-11 23:07&nbsp;&nbsp; [Inference Engine](/0180_Tools_OV_IE)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:IE
 - 2018-10-22 01:11&nbsp;&nbsp; [Brisk  特征点匹配](/0348_OpenCV_Brisk)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Brisk
 
 <!-- tabs:end -->
