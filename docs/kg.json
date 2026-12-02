@@ -64,15 +64,6 @@
       "childLinks": []
     },
     {
-      "id": "aiwiki Hot",
-      "group": 1,
-      "title": "AI 热点",
-      "url": "https://junxnone.github.io/aiwiki/#/0375_Hot",
-      "visible": true,
-      "expand": true,
-      "childLinks": []
-    },
-    {
       "id": "aiwiki Reference",
       "group": 1,
       "title": "资源参考",
@@ -671,6 +662,15 @@
       "group": 2,
       "title": "AIGC",
       "url": "https://junxnone.github.io/aiwiki/#/0374_Hot_AIGC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Hot Timeline",
+      "group": 2,
+      "title": "AI 热点",
+      "url": "https://junxnone.github.io/aiwiki/#/0375_Hot_Timeline",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -2611,10 +2611,10 @@
       "childLinks": []
     },
     {
-      "id": "aiwiki MO KD History",
+      "id": "aiwiki MO KD Timeline",
       "group": 3,
       "title": "知识蒸馏发展历史",
-      "url": "https://junxnone.github.io/aiwiki/#/0336_MO_KD_History",
+      "url": "https://junxnone.github.io/aiwiki/#/0336_MO_KD_Timeline",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -3457,19 +3457,19 @@
       "childLinks": []
     },
     {
-      "id": "aiwiki ML Transformer History",
+      "id": "aiwiki ML Transformer Timeline",
       "group": 3,
       "title": "Transformer History",
-      "url": "https://junxnone.github.io/aiwiki/#/0664_ML_Transformer_History",
+      "url": "https://junxnone.github.io/aiwiki/#/0664_ML_Transformer_Timeline",
       "visible": true,
       "expand": true,
       "childLinks": []
     },
     {
-      "id": "aiwiki MO Quantization History",
+      "id": "aiwiki MO Quantization Timeline",
       "group": 3,
       "title": "量化发展历史",
-      "url": "https://junxnone.github.io/aiwiki/#/0688_MO_Quantization_History",
+      "url": "https://junxnone.github.io/aiwiki/#/0688_MO_Quantization_Timeline",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -4735,10 +4735,10 @@
       "childLinks": []
     },
     {
-      "id": "aiwiki ML Arch GD History",
+      "id": "aiwiki ML Arch GD Timeline",
       "group": 4,
       "title": "梯度下降及其优化器的发展时间线",
-      "url": "https://junxnone.github.io/aiwiki/#/0149_ML_Arch_GD_History",
+      "url": "https://junxnone.github.io/aiwiki/#/0149_ML_Arch_GD_Timeline",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -7444,13 +7444,6 @@
     },
     {
       "source": "aiwiki",
-      "target": "aiwiki Hot",
-      "value": 1,
-      "visible": true,
-      "expand": true
-    },
-    {
-      "source": "aiwiki",
       "target": "aiwiki Reference",
       "value": 1,
       "visible": true,
@@ -7851,41 +7844,6 @@
     {
       "source": "aiwiki CV",
       "target": "aiwiki CV RoadMap",
-      "value": 2,
-      "visible": true,
-      "expand": true
-    },
-    {
-      "source": "aiwiki Hot",
-      "target": "aiwiki Hot AIGC",
-      "value": 2,
-      "visible": true,
-      "expand": true
-    },
-    {
-      "source": "aiwiki Hot",
-      "target": "aiwiki Hot DeepSeek",
-      "value": 2,
-      "visible": true,
-      "expand": true
-    },
-    {
-      "source": "aiwiki Hot",
-      "target": "aiwiki Hot Harness",
-      "value": 2,
-      "visible": true,
-      "expand": true
-    },
-    {
-      "source": "aiwiki Hot",
-      "target": "aiwiki Hot Interpretability",
-      "value": 2,
-      "visible": true,
-      "expand": true
-    },
-    {
-      "source": "aiwiki Hot",
-      "target": "aiwiki Hot WorldModel",
       "value": 2,
       "visible": true,
       "expand": true
@@ -9376,7 +9334,7 @@
     },
     {
       "source": "aiwiki MO KD",
-      "target": "aiwiki MO KD History",
+      "target": "aiwiki MO KD Timeline",
       "value": 3,
       "visible": true,
       "expand": true
@@ -9537,7 +9495,7 @@
     },
     {
       "source": "aiwiki ML Transformer",
-      "target": "aiwiki ML Transformer History",
+      "target": "aiwiki ML Transformer Timeline",
       "value": 3,
       "visible": true,
       "expand": true
@@ -9558,7 +9516,7 @@
     },
     {
       "source": "aiwiki MO Quantization",
-      "target": "aiwiki MO Quantization History",
+      "target": "aiwiki MO Quantization Timeline",
       "value": 3,
       "visible": true,
       "expand": true
@@ -11196,7 +11154,7 @@
     },
     {
       "source": "aiwiki ML Arch GD",
-      "target": "aiwiki ML Arch GD History",
+      "target": "aiwiki ML Arch GD Timeline",
       "value": 4,
       "visible": true,
       "expand": true

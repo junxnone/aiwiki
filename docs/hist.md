@@ -172,7 +172,7 @@
 - 2026-11-23 09:46&nbsp;&nbsp; [关系蒸馏（Relation-based KD）](/0691_MO_KD_Relation)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Relation
 - 2026-11-23 09:45&nbsp;&nbsp; [特征蒸馏（Feature-based KD）](/0690_MO_KD_Feature)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Feature
 - 2026-11-23 09:43&nbsp;&nbsp; [响应蒸馏（Response-based KD）](/0689_MO_KD_Response)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Response
-- 2026-11-20 17:44&nbsp;&nbsp; [量化发展历史](/0688_MO_Quantization_History)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:History
+- 2026-11-20 17:44&nbsp;&nbsp; [量化发展历史](/0688_MO_Quantization_Timeline)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:Timeline
 - 2026-11-20 17:27&nbsp;&nbsp; [MambaSingleLayer](/0687_ML_Tasks_TimeSeries_Deep_MambaSingleLayer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MambaSingleLayer
 - 2026-11-20 17:25&nbsp;&nbsp; [MultiPatchFormer](/0686_ML_Tasks_TimeSeries_Deep_MultiPatchFormer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MultiPatchFormer
 - 2026-11-20 17:23&nbsp;&nbsp; [Crossformer](/0685_ML_Tasks_TimeSeries_Deep_Crossformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Crossformer
@@ -196,7 +196,7 @@
 - 2026-11-20 16:59&nbsp;&nbsp; [LightTS](/0667_ML_Tasks_TimeSeries_Deep_LightTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LightTS
 - 2026-11-20 16:58&nbsp;&nbsp; [SegRNN](/0666_ML_Tasks_TimeSeries_Deep_SegRNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SegRNN
 - 2026-11-19 17:35&nbsp;&nbsp; [Needle](/0665_x_needle)&nbsp;&nbsp; :bookmark:x :bookmark:needle
-- 2026-11-19 13:16&nbsp;&nbsp; [Transformer History](/0664_ML_Transformer_History)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:History
+- 2026-11-19 13:16&nbsp;&nbsp; [Transformer History](/0664_ML_Transformer_Timeline)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:Timeline
 - 2026-11-19 11:24&nbsp;&nbsp; [Sundial](/0663_ML_Tasks_TimeSeries_Foundation_Sundial)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:Sundial
 - 2026-11-19 11:24&nbsp;&nbsp; [Time-MoE](/0662_ML_Tasks_TimeSeries_Foundation_TimeMoE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:TimeMoE
 - 2026-11-19 11:24&nbsp;&nbsp; [LLM 对时序预测有用吗](/0661_ML_Tasks_TimeSeries_Foundation_LLMUseful)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:LLMUseful
@@ -469,7 +469,7 @@
 - 2023-02-14 21:27&nbsp;&nbsp; [YOLO V5](/0379_ML_Tasks_Image_Detection_YOLO_V5)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:YOLO :bookmark:V5
 - 2023-02-06 09:58&nbsp;&nbsp; [损失代价目标函数](/0378_ML_Arch_Func)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:Func
 - 2023-02-03 16:24&nbsp;&nbsp; [ML 架构](/0376_ML_Arch)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch
-- 2023-02-03 15:47&nbsp;&nbsp; [AI 热点](/0375_Hot)&nbsp;&nbsp; :bookmark:Hot
+- 2023-02-03 15:47&nbsp;&nbsp; [AI 热点](/0375_Hot_Timeline)&nbsp;&nbsp; :bookmark:Hot :bookmark:Timeline
 - 2023-02-03 15:46&nbsp;&nbsp; [AIGC](/0374_Hot_AIGC)&nbsp;&nbsp; :bookmark:Hot :bookmark:AIGC
 - 2023-02-03 15:43&nbsp;&nbsp; [ChatGPT](/0373_Hot_AIGC_ChatGPT)&nbsp;&nbsp; :bookmark:Hot :bookmark:AIGC :bookmark:ChatGPT
 - 2023-02-03 11:08&nbsp;&nbsp; [AnnealingLR 退火学习率](/0372_ML_Arch_LR_AnnealingLR)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:LR :bookmark:AnnealingLR
@@ -592,10 +592,10 @@
 - 2021-04-25 13:42&nbsp;&nbsp; [Distilling the Knowledge in a Neural Network](/0208_MO_KD_s)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:s
 - 2021-04-13 15:54&nbsp;&nbsp; [Pytorch Tips](/0170_Tools_Pytorch_Tips)&nbsp;&nbsp; :bookmark:Tools :bookmark:Pytorch :bookmark:Tips
 - 2021-04-13 14:40&nbsp;&nbsp; [Traditional Image Segmentation 传统图像分割](/0158_CV_TIS)&nbsp;&nbsp; :bookmark:CV :bookmark:TIS
-- 2021-04-12 14:23&nbsp;&nbsp; [知识蒸馏发展历史](/0336_MO_KD_History)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:History
+- 2021-04-12 14:23&nbsp;&nbsp; [知识蒸馏发展历史](/0336_MO_KD_Timeline)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Timeline
 - 2021-04-12 10:03&nbsp;&nbsp; [知识蒸馏](/0207_MO_KD)&nbsp;&nbsp; :bookmark:MO :bookmark:KD
 - 2021-04-06 14:57&nbsp;&nbsp; [GD 原理推导](/0151_ML_Arch_GD_原理)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:GD :bookmark:原理
-- 2021-04-06 14:21&nbsp;&nbsp; [梯度下降及其优化器的发展时间线](/0149_ML_Arch_GD_History)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:GD :bookmark:History
+- 2021-04-06 14:21&nbsp;&nbsp; [梯度下降及其优化器的发展时间线](/0149_ML_Arch_GD_Timeline)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:GD :bookmark:Timeline
 - 2021-03-30 15:53&nbsp;&nbsp; [Decision Tree 决策树](/0113_ML_OML_DecisionTree)&nbsp;&nbsp; :bookmark:ML :bookmark:OML :bookmark:DecisionTree
 - 2021-03-30 15:49&nbsp;&nbsp; [Random Forest 随机森林](/0114_ML_OML_RandomForest)&nbsp;&nbsp; :bookmark:ML :bookmark:OML :bookmark:RandomForest
 - 2021-03-30 15:40&nbsp;&nbsp; [BOHB](/0219_ML_AutoML_HPO_BO_BOHB)&nbsp;&nbsp; :bookmark:ML :bookmark:AutoML :bookmark:HPO :bookmark:BO :bookmark:BOHB
@@ -828,6 +828,11 @@
 
 #### **Updated**
 
+- 2026-12-02 11:33&nbsp;&nbsp; [AI 热点](/0375_Hot_Timeline)&nbsp;&nbsp; :bookmark:Hot :bookmark:Timeline
+- 2026-12-02 11:32&nbsp;&nbsp; [量化发展历史](/0688_MO_Quantization_Timeline)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:Timeline
+- 2026-12-02 11:32&nbsp;&nbsp; [Transformer History](/0664_ML_Transformer_Timeline)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:Timeline
+- 2026-12-02 11:32&nbsp;&nbsp; [知识蒸馏发展历史](/0336_MO_KD_Timeline)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Timeline
+- 2026-12-02 11:32&nbsp;&nbsp; [梯度下降及其优化器的发展时间线](/0149_ML_Arch_GD_Timeline)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:GD :bookmark:Timeline
 - 2026-12-02 10:08&nbsp;&nbsp; [AlexNet](/0027_ML_Tasks_Image_Classification_AlexNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:AlexNet
 - 2026-12-01 09:25&nbsp;&nbsp; [NNS 最近邻搜索](/0102_ML_NNS)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS
 - 2026-12-01 09:23&nbsp;&nbsp; [点云特征描述子](/0424_3D_Cloud_Features)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Features
@@ -856,7 +861,6 @@
 - 2026-11-29 20:37&nbsp;&nbsp; [CSpace](/0794_RL_Robot_CSpace)&nbsp;&nbsp; :bookmark:RL :bookmark:Robot :bookmark:CSpace
 - 2026-11-29 20:37&nbsp;&nbsp; [Rotation](/0777_RL_Robot_Rotation)&nbsp;&nbsp; :bookmark:RL :bookmark:Robot :bookmark:Rotation
 - 2026-11-29 20:37&nbsp;&nbsp; [Kinematics](/0768_RL_Robot_Kinematics)&nbsp;&nbsp; :bookmark:RL :bookmark:Robot :bookmark:Kinematics
-- 2026-11-29 20:36&nbsp;&nbsp; [Transformer History](/0664_ML_Transformer_History)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:History
 - 2026-11-29 20:36&nbsp;&nbsp; [AdaBLDM 环境设置](/0524_paper_AdaBLDM_envs)&nbsp;&nbsp; :bookmark:paper :bookmark:AdaBLDM :bookmark:envs
 - 2026-11-29 20:36&nbsp;&nbsp; [DualAnoDiff](/0522_paper_DualAnoDiff)&nbsp;&nbsp; :bookmark:paper :bookmark:DualAnoDiff
 - 2026-11-29 20:35&nbsp;&nbsp; [AnomalyDiffusion](/0513_paper_AnomalyDiffusion)&nbsp;&nbsp; :bookmark:paper :bookmark:AnomalyDiffusion
@@ -1292,9 +1296,7 @@
 - 2026-11-23 10:42&nbsp;&nbsp; [关系蒸馏（Relation-based KD）](/0691_MO_KD_Relation)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Relation
 - 2026-11-23 10:42&nbsp;&nbsp; [特征蒸馏（Feature-based KD）](/0690_MO_KD_Feature)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Feature
 - 2026-11-23 10:42&nbsp;&nbsp; [响应蒸馏（Response-based KD）](/0689_MO_KD_Response)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Response
-- 2026-11-23 10:25&nbsp;&nbsp; [量化发展历史](/0688_MO_Quantization_History)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:History
 - 2026-11-23 10:01&nbsp;&nbsp; [Distilling the Knowledge in a Neural Network](/0208_MO_KD_s)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:s
-- 2026-11-23 09:59&nbsp;&nbsp; [知识蒸馏发展历史](/0336_MO_KD_History)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:History
 - 2026-11-20 17:27&nbsp;&nbsp; [MambaSingleLayer](/0687_ML_Tasks_TimeSeries_Deep_MambaSingleLayer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MambaSingleLayer
 - 2026-11-20 17:25&nbsp;&nbsp; [MultiPatchFormer](/0686_ML_Tasks_TimeSeries_Deep_MultiPatchFormer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MultiPatchFormer
 - 2026-11-20 17:23&nbsp;&nbsp; [Crossformer](/0685_ML_Tasks_TimeSeries_Deep_Crossformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Crossformer
@@ -1366,7 +1368,6 @@
 - 2026-11-19 17:38&nbsp;&nbsp; [Efficient Attention](/0225_ML_Transformer_EfficientAttention)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:EfficientAttention
 - 2026-11-19 17:38&nbsp;&nbsp; [ViT](/0223_ML_Transformer_ViT)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:ViT
 - 2026-11-12 14:21&nbsp;&nbsp; [TimesNet](/0622_paper_TimesNet)&nbsp;&nbsp; :bookmark:paper :bookmark:TimesNet
-- 2026-11-12 09:28&nbsp;&nbsp; [梯度下降及其优化器的发展时间线](/0149_ML_Arch_GD_History)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:GD :bookmark:History
 - 2026-11-11 17:39&nbsp;&nbsp; [3D Camera](/0040_3D_Camera)&nbsp;&nbsp; :bookmark:3D :bookmark:Camera
 - 2026-11-11 17:37&nbsp;&nbsp; [图像数据集](/0018_Datasets_Image2D)&nbsp;&nbsp; :bookmark:Datasets :bookmark:Image2D
 - 2026-11-11 17:37&nbsp;&nbsp; [CPPE-5](/0489_Datasets_Image2D_Detection_CPPE5)&nbsp;&nbsp; :bookmark:Datasets :bookmark:Image2D :bookmark:Detection :bookmark:CPPE5
@@ -1521,7 +1522,6 @@
 - 2026-10-15 17:17&nbsp;&nbsp; [Harness Skills](/0553_Hot_Harness_Skills)&nbsp;&nbsp; :bookmark:Hot :bookmark:Harness :bookmark:Skills
 - 2026-10-15 17:17&nbsp;&nbsp; [Harness Context Engineering](/0552_Hot_Harness_Context)&nbsp;&nbsp; :bookmark:Hot :bookmark:Harness :bookmark:Context
 - 2026-10-13 15:41&nbsp;&nbsp; [DeepSeek](/0496_Hot_DeepSeek)&nbsp;&nbsp; :bookmark:Hot :bookmark:DeepSeek
-- 2026-10-13 14:45&nbsp;&nbsp; [AI 热点](/0375_Hot)&nbsp;&nbsp; :bookmark:Hot
 - 2026-08-12 14:15&nbsp;&nbsp; [3D Pin Picking 完整解析](/0550_应用_3DPinPicking)&nbsp;&nbsp; :bookmark:应用 :bookmark:3DPinPicking
 - 2026-07-27 11:28&nbsp;&nbsp; [FoundationPose](/0549_paper_FoundationPose)&nbsp;&nbsp; :bookmark:paper :bookmark:FoundationPose
 - 2026-07-10 15:10&nbsp;&nbsp; [相机坐标系](/0548_Media_Image_Camera_相机坐标系)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:相机坐标系

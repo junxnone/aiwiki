@@ -11,7 +11,7 @@
       - [GD 原理推导](/0151_ML_Arch_GD_原理)
       - [BGD SGD MBGD](/0148_ML_Arch_GD_xGD)
       - [Momentum](/0150_ML_Arch_GD_Momentum)
-      - [梯度下降及其优化器的发展时间线](/0149_ML_Arch_GD_History)
+      - [梯度下降及其优化器的发展时间线](/0149_ML_Arch_GD_Timeline)
     - [Learning Rate 学习率](/0265_ML_Arch_LR)
       - [学习率选择](/0263_ML_Arch_LR_LRFinder)
       - [AnnealingLR 退火学习率](/0372_ML_Arch_LR_AnnealingLR)
@@ -104,7 +104,7 @@
     - [Position Encoding](/0213_ML_Attention_PE)
     - [Attention Is All You Need](/0212_ML_Attention_S)
   - [Transformer](/0229_ML_Transformer)
-    - [Transformer History](/0664_ML_Transformer_History)
+    - [Transformer History](/0664_ML_Transformer_Timeline)
     - [Vision](/0226_ML_Transformer_Vision)
     - [ViT](/0223_ML_Transformer_ViT)
     - [DeiT](/0253_ML_Transformer_DeiT)
@@ -685,7 +685,7 @@
   - [模型性能优化技术](/0471_MO)
     - [Model Precision](/0450_x_Model_Precision)
     - [量化](/0312_MO_Quantization)
-      - [量化发展历史](/0688_MO_Quantization_History)
+      - [量化发展历史](/0688_MO_Quantization_Timeline)
       - [量化基础原理](/0699_MO_Quantization_Basics)
       - [量化数据类型（FP8/MX/NF4）](/0700_MO_Quantization_DataType)
       - [量化校准（Calibration）](/0701_MO_Quantization_Calibration)
@@ -708,7 +708,7 @@
       - [LLM 剪枝](/0814_MO_Pruning_LLM)
       - [工具](/0815_MO_Pruning_Tools)
     - [知识蒸馏](/0207_MO_KD)
-      - [知识蒸馏发展历史](/0336_MO_KD_History)
+      - [知识蒸馏发展历史](/0336_MO_KD_Timeline)
       - [Distilling the Knowledge in a Neural Network](/0208_MO_KD_s)
       - [蒸馏理论与实践](/0698_MO_KD_Theory)
       - [响应蒸馏（Response-based KD）](/0689_MO_KD_Response)
@@ -824,7 +824,7 @@
     - [ControlNet](/0407_paper_ControlNet)
     - [TimesNet](/0622_paper_TimesNet)
 - 专题与应用
-  - [AI 热点](/0375_Hot)
+  - [AI 热点](/0375_Hot_Timeline)
     - [DeepSeek](/0496_Hot_DeepSeek)
     - [Agent Harness](/0551_Hot_Harness)
       - [Harness Context Engineering](/0552_Hot_Harness_Context)
@@ -846,4 +846,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1009431202</sub></kbd>
+<kbd><sub>@1134031202</sub></kbd>
