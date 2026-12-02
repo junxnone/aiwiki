@@ -3,7 +3,7 @@
 | Title     | LM Intro HuggingFace                                  |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:12:18Z`                                |
-| Updated @ | `2026-12-02T10:12:18Z`                                |
+| Updated @ | `2026-12-02T13:20:10Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/881) |
 
@@ -26,7 +26,7 @@ RoadMap](0858_LM_RoadMap.md)，下载细节见
 | **tokenizers**                     | 高性能 Tokenizer（Rust 实现），见 [BPE 与 SentencePiece](0910_LM_Basics_BPE.md) |
 | **accelerate**                     | 多 GPU / 混合精度 / 分布式训练抽象                                                |
 | **peft**                           | 参数高效微调（LoRA、Prefix Tuning 等），见 [LoRA](0406_LM_FT_LoRA.md)             |
-| **trl**                            | RLHF / DPO / SFT 训练器，见 [TRL 与 Axolotl](0978_LM_FT_TRL.md)             |
+| **trl**                            | RLHF / DPO / SFT 训练器，见 [TRL 与 Axolotl](0989_LM_FT_TRL.md)             |
 | **diffusers**                      | 扩散模型管线，见 [Diffusion Model](0512_x_DM.md)                              |
 | **text-generation-inference（TGI）** | 生产推理服务                                                                |
 | **evaluate / lighteval**           | 评测工具                                                                  |
@@ -50,7 +50,7 @@ Qwen2.5-7B-Instruct/
 ```
 
 权重格式用 **safetensors**（安全、零拷贝加载，取代存在反序列化风险的 `pickle` / `.bin`），见 [模型文件格式
-safetensors GGUF](1036_LM_Deploy_FileFormats.md)。
+safetensors GGUF](1047_LM_Deploy_FileFormats.md)。
 
 ## 常用代码
 
@@ -91,7 +91,7 @@ huggingface-cli scan-cache                           # 查看缓存占用
   - **Open LLM Leaderboard / Arena** 帮助筛选，但要结合自有评测，见
     [如何选择模型](0864_LM_Intro_ModelSelection.md)；
   - **量化版本**：搜索 `AWQ`、`GPTQ`、`GGUF`（如 `bartowski`、`TheBloke` 等维护者），见
-    [GGUF 与 llama.cpp](1013_MO_Quantization_LLM_GGUF.md)；
+    [GGUF 与 llama.cpp](1024_MO_Quantization_LLM_GGUF.md)；
   - **国内访问**：使用镜像（如 `HF_ENDPOINT=https://hf-mirror.com`）或 ModelScope；
   - **Revision 固定**：生产中指定 `revision`（commit hash）保证可复现；
   - **`trust_remote_code=True`** 会执行仓库里的自定义代码，**只对可信来源开启**；
@@ -101,9 +101,9 @@ huggingface-cli scan-cache                           # 查看缓存占用
 
   - 本地运行：Ollama、llama.cpp 使用 GGUF，可从 HF 下载，见 [本地运行大模型
     Ollama](0883_LM_Intro_Ollama.md)；
-  - 高吞吐服务：vLLM / SGLang 直接加载 HF 格式权重，见 [vLLM](1004_LM_Infer_vLLM.md)；
+  - 高吞吐服务：vLLM / SGLang 直接加载 HF 格式权重，见 [vLLM](1015_LM_Infer_vLLM.md)；
   - 训练：Axolotl、LLaMA-Factory 构建在 transformers + peft 之上，见 [LLaMA-Factory
-    与 Unsloth](0977_LM_FT_LLaMAFactory.md)。
+    与 Unsloth](0988_LM_FT_LLaMAFactory.md)。
 
 ## Reference
 
