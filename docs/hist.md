@@ -4,6 +4,21 @@
 
 #### **Created**
 
+- 2026-12-02 18:18&nbsp;&nbsp; [KV 的内存占用计算](/0901_LM_Basics_KVMemory)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:KVMemory
+- 2026-12-02 18:18&nbsp;&nbsp; [注意力复杂度分析](/0900_LM_Basics_AttentionComplexity)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:AttentionComplexity
+- 2026-12-02 18:18&nbsp;&nbsp; [滑动窗口注意力](/0899_LM_Basics_SlidingWindow)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:SlidingWindow
+- 2026-12-02 18:18&nbsp;&nbsp; [MLA 多头潜在注意力](/0898_LM_Basics_MLA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:MLA
+- 2026-12-02 18:18&nbsp;&nbsp; [MQA 与 GQA](/0897_LM_Basics_GQA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:GQA
+- 2026-12-02 18:18&nbsp;&nbsp; [RoPE 与 ALiBi](/0896_LM_Basics_RoPE)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:RoPE
+- 2026-12-02 18:18&nbsp;&nbsp; [Encoder-Decoder T5](/0895_LM_Basics_T5)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:T5
+- 2026-12-02 18:18&nbsp;&nbsp; [Decoder-only GPT](/0894_LM_Basics_GPT)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:GPT
+- 2026-12-02 18:18&nbsp;&nbsp; [Encoder-only BERT](/0893_LM_Basics_BERT)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:BERT
+- 2026-12-02 18:17&nbsp;&nbsp; [GELU Swish 激活函数](/0892_LM_Basics_Activation)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Activation
+- 2026-12-02 18:17&nbsp;&nbsp; [RMSNorm](/0891_LM_Basics_RMSNorm)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:RMSNorm
+- 2026-12-02 18:17&nbsp;&nbsp; [Pre-LN 与 Post-LN](/0890_LM_Basics_PreLN)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:PreLN
+- 2026-12-02 18:17&nbsp;&nbsp; [FFN 与 SwiGLU](/0889_LM_Basics_FFNSwiGLU)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:FFNSwiGLU
+- 2026-12-02 18:17&nbsp;&nbsp; [残差连接与归一化](/0888_LM_Basics_ResidualNorm)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:ResidualNorm
+- 2026-12-02 18:17&nbsp;&nbsp; [Encoder 与 Decoder 架构](/0887_LM_Basics_EncoderDecoder)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:EncoderDecoder
 - 2026-12-02 18:12&nbsp;&nbsp; [入门项目 本地问答机器人](/0886_LM_Intro_QAProject)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:QAProject
 - 2026-12-02 18:12&nbsp;&nbsp; [调用在线 API 入门](/0885_LM_Intro_OnlineAPI)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OnlineAPI
 - 2026-12-02 18:12&nbsp;&nbsp; [Transformers 推理入门](/0884_LM_Intro_TransformersInfer)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:TransformersInfer
@@ -857,7 +872,22 @@
 
 #### **Updated**
 
-- 2026-12-02 18:12&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 18:18&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 18:18&nbsp;&nbsp; [KV 的内存占用计算](/0901_LM_Basics_KVMemory)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:KVMemory
+- 2026-12-02 18:18&nbsp;&nbsp; [注意力复杂度分析](/0900_LM_Basics_AttentionComplexity)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:AttentionComplexity
+- 2026-12-02 18:18&nbsp;&nbsp; [滑动窗口注意力](/0899_LM_Basics_SlidingWindow)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:SlidingWindow
+- 2026-12-02 18:18&nbsp;&nbsp; [MLA 多头潜在注意力](/0898_LM_Basics_MLA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:MLA
+- 2026-12-02 18:18&nbsp;&nbsp; [MQA 与 GQA](/0897_LM_Basics_GQA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:GQA
+- 2026-12-02 18:18&nbsp;&nbsp; [RoPE 与 ALiBi](/0896_LM_Basics_RoPE)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:RoPE
+- 2026-12-02 18:18&nbsp;&nbsp; [Encoder-Decoder T5](/0895_LM_Basics_T5)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:T5
+- 2026-12-02 18:18&nbsp;&nbsp; [Decoder-only GPT](/0894_LM_Basics_GPT)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:GPT
+- 2026-12-02 18:18&nbsp;&nbsp; [Encoder-only BERT](/0893_LM_Basics_BERT)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:BERT
+- 2026-12-02 18:17&nbsp;&nbsp; [GELU Swish 激活函数](/0892_LM_Basics_Activation)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Activation
+- 2026-12-02 18:17&nbsp;&nbsp; [RMSNorm](/0891_LM_Basics_RMSNorm)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:RMSNorm
+- 2026-12-02 18:17&nbsp;&nbsp; [Pre-LN 与 Post-LN](/0890_LM_Basics_PreLN)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:PreLN
+- 2026-12-02 18:17&nbsp;&nbsp; [FFN 与 SwiGLU](/0889_LM_Basics_FFNSwiGLU)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:FFNSwiGLU
+- 2026-12-02 18:17&nbsp;&nbsp; [残差连接与归一化](/0888_LM_Basics_ResidualNorm)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:ResidualNorm
+- 2026-12-02 18:17&nbsp;&nbsp; [Encoder 与 Decoder 架构](/0887_LM_Basics_EncoderDecoder)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:EncoderDecoder
 - 2026-12-02 18:12&nbsp;&nbsp; [入门项目 本地问答机器人](/0886_LM_Intro_QAProject)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:QAProject
 - 2026-12-02 18:12&nbsp;&nbsp; [调用在线 API 入门](/0885_LM_Intro_OnlineAPI)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OnlineAPI
 - 2026-12-02 18:12&nbsp;&nbsp; [Transformers 推理入门](/0884_LM_Intro_TransformersInfer)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:TransformersInfer

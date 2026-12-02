@@ -4609,6 +4609,141 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM Basics EncoderDecoder",
+      "group": 3,
+      "title": "Encoder 与 Decoder 架构",
+      "url": "https://junxnone.github.io/aiwiki/#/0887_LM_Basics_EncoderDecoder",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics ResidualNorm",
+      "group": 3,
+      "title": "残差连接与归一化",
+      "url": "https://junxnone.github.io/aiwiki/#/0888_LM_Basics_ResidualNorm",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics FFNSwiGLU",
+      "group": 3,
+      "title": "FFN 与 SwiGLU",
+      "url": "https://junxnone.github.io/aiwiki/#/0889_LM_Basics_FFNSwiGLU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics PreLN",
+      "group": 3,
+      "title": "Pre-LN 与 Post-LN",
+      "url": "https://junxnone.github.io/aiwiki/#/0890_LM_Basics_PreLN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics RMSNorm",
+      "group": 3,
+      "title": "RMSNorm",
+      "url": "https://junxnone.github.io/aiwiki/#/0891_LM_Basics_RMSNorm",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics Activation",
+      "group": 3,
+      "title": "GELU Swish 激活函数",
+      "url": "https://junxnone.github.io/aiwiki/#/0892_LM_Basics_Activation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics BERT",
+      "group": 3,
+      "title": "Encoder-only BERT",
+      "url": "https://junxnone.github.io/aiwiki/#/0893_LM_Basics_BERT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics GPT",
+      "group": 3,
+      "title": "Decoder-only GPT",
+      "url": "https://junxnone.github.io/aiwiki/#/0894_LM_Basics_GPT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics T5",
+      "group": 3,
+      "title": "Encoder-Decoder T5",
+      "url": "https://junxnone.github.io/aiwiki/#/0895_LM_Basics_T5",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics RoPE",
+      "group": 3,
+      "title": "RoPE 与 ALiBi",
+      "url": "https://junxnone.github.io/aiwiki/#/0896_LM_Basics_RoPE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics GQA",
+      "group": 3,
+      "title": "MQA 与 GQA",
+      "url": "https://junxnone.github.io/aiwiki/#/0897_LM_Basics_GQA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics MLA",
+      "group": 3,
+      "title": "MLA 多头潜在注意力",
+      "url": "https://junxnone.github.io/aiwiki/#/0898_LM_Basics_MLA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics SlidingWindow",
+      "group": 3,
+      "title": "滑动窗口注意力",
+      "url": "https://junxnone.github.io/aiwiki/#/0899_LM_Basics_SlidingWindow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics AttentionComplexity",
+      "group": 3,
+      "title": "注意力复杂度分析",
+      "url": "https://junxnone.github.io/aiwiki/#/0900_LM_Basics_AttentionComplexity",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics KVMemory",
+      "group": 3,
+      "title": "KV 的内存占用计算",
+      "url": "https://junxnone.github.io/aiwiki/#/0901_LM_Basics_KVMemory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
