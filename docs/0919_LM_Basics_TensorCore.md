@@ -2,7 +2,7 @@
 Title | LM Basics TensorCore
 -- | --
 Created @ | `2026-12-02T10:27:10Z`
-Updated @| `2026-12-02T10:27:10Z`
+Updated @| `2026-12-02T13:21:38Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/919)
 
@@ -45,7 +45,7 @@ FLOPS | 每秒浮点运算次数
 TFLOPS / PFLOPS | $10^{12}$ / $10^{15}$ FLOPS
 **TOPS** | 每秒整数运算（INT8 / INT4），NPU 常用；"INT8 TOPS" 与 "FP16 TFLOPS" 不能直接比
 **稠密 vs 稀疏** | 厂商常标"稀疏 2:4"算力，是稠密的 **2 倍**，需模型满足结构化稀疏；规格表要看清标注
-**峰值 vs 实际** | 峰值是理论上限；实际用 MFU 衡量，见 [训练吞吐 MFU](0944_LM_Train_MFU.md)
+**峰值 vs 实际** | 峰值是理论上限；实际用 MFU 衡量，见 [训练吞吐 MFU](0955_LM_Train_MFU.md)
 
 表中两列：单位、含义。**比较算力要同精度、同稀疏口径**。
 
@@ -67,7 +67,7 @@ INT8 | 1980（TOPS）
 2. **维度对齐**：矩阵维度取 **8 的倍数（FP16/BF16）或 16 的倍数（FP8 / INT8）**，最好 64/128 的倍数，否则回退到慢路径或浪费；这也是为什么词表常设成 64 / 128 的倍数（如 32064、128256）；
 3. **足够大的矩阵**：小矩阵无法填满，利用率低；批处理合并；
 4. **用库**：cuBLAS / CUTLASS / cuDNN / FlashAttention / Transformer Engine 已充分利用；
-5. **避免频繁精度转换**与小算子，见 [算子融合与 Triton](1029_MO_Compile_Triton.md)。
+5. **避免频繁精度转换**与小算子，见 [算子融合与 Triton](1040_MO_Compile_Triton.md)。
 
 ```python
 import torch
@@ -83,7 +83,7 @@ print(f"{2 * 8192**3 / dt / 1e12:.0f} TFLOPS")           # 2·m·n·k / 时间�
 
 - **Prefill**（大矩阵乘）能吃满 Tensor Core，算力受限；
 - **Decode**（小批矩阵向量乘）算力远用不满，**访存受限**，所以 FP8 / INT4 的收益主要来自**读更少的数据**，见 [HBM 带宽与 Roofline](0920_LM_Basics_Roofline.md)；
-- **结构化稀疏 2:4**：Ampere 起支持 2:4 稀疏 Tensor Core，理论 2×，见 [2:4 稀疏推理](1022_MO_Pruning_LLM_Sparse24.md)。
+- **结构化稀疏 2:4**：Ampere 起支持 2:4 稀疏 Tensor Core，理论 2×，见 [2:4 稀疏推理](1033_MO_Pruning_LLM_Sparse24.md)。
 
 ## 其他厂商
 
@@ -97,4 +97,5 @@ print(f"{2 * 8192**3 / dt / 1e12:.0f} TFLOPS")           # 2·m·n·k / 时间�
 - [NVIDIA Tensor Cores](https://www.nvidia.com/en-us/data-center/tensor-cores/)
 - [NVIDIA H100 Whitepaper](https://resources.nvidia.com/en-us-tensor-core)
 - [Tensor Core Programming - CUTLASS](https://github.com/NVIDIA/cutlass)
+
 
