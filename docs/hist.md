@@ -1042,6 +1042,7 @@
 
 #### **Updated**
 
+- 2026-12-02 19:45&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
 - 2026-12-02 19:42&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
 - 2026-12-02 19:42&nbsp;&nbsp; [提示词评测与回归](/1072_LM_Prompt_Evaluation)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Evaluation
 - 2026-12-02 19:42&nbsp;&nbsp; [提示压缩与长文本](/1071_LM_Prompt_Compression)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Compression
@@ -1170,7 +1171,6 @@
 - 2026-12-02 18:52&nbsp;&nbsp; [指令微调 SFT 实践](/0962_LM_FT_SFT)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:SFT
 - 2026-12-02 18:52&nbsp;&nbsp; [微调数据构造](/0961_LM_FT_DataConstruction)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DataConstruction
 - 2026-12-02 18:52&nbsp;&nbsp; [全参数微调与参数高效微调](/0960_LM_FT_FullVsPEFT)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:FullVsPEFT
-- 2026-12-02 18:48&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
 - 2026-12-02 18:48&nbsp;&nbsp; [OpenVINO 性能分析工具合集](/0580_Tools_OV_Profiling)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Profiling
 - 2026-12-02 18:48&nbsp;&nbsp; [AUTO / HETERO / MULTI 插件调度](/0578_Tools_OV_OPs_PluginScheduling)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:PluginScheduling
 - 2026-12-02 18:48&nbsp;&nbsp; [OPs NPU Impl](/0575_Tools_OV_OPs_NPUImpl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:NPUImpl
