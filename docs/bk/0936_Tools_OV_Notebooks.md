@@ -3,7 +3,7 @@
 | Title     | Tools OV Notebooks                                    |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:45:40Z`                                |
-| Updated @ | `2026-12-02T10:45:40Z`                                |
+| Updated @ | `2026-12-02T10:46:53Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/936) |
 
@@ -61,12 +61,12 @@ Steps → API Overview → Convert → Optimize。
 
 | 想了解         | 先读本 wiki                                                                                              | 再跑笔记本                                                   |
 | ----------- | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
-| 装环境、跑通第一个例子 | [安装与环境配置](0931_Tools_OV_Install.md)、[第一个推理程序](0932_Tools_OV_Quickstart.md)                            | `hello-world`                                           |
-| 模型转换        | [ovc 与 convert\_model](0936_Tools_OV_OVC.md)                                                          | `convert-to-openvino`、`pytorch-to-openvino`             |
-| 异步与多设备      | [异步推理与多流](0937_Tools_OV_AsyncInfer.md)、[AUTO / HETERO / MULTI](0578_Tools_OV_OPs_PluginScheduling.md) | `async-api`、`auto-device`                               |
+| 装环境、跑通第一个例子 | [安装与环境配置](0933_Tools_OV_Install.md)、[第一个推理程序](0935_Tools_OV_Quickstart.md)                            | `hello-world`                                           |
+| 模型转换        | [ovc 与 convert\_model](0940_Tools_OV_OVC.md)                                                          | `convert-to-openvino`、`pytorch-to-openvino`             |
+| 异步与多设备      | [异步推理与多流](0941_Tools_OV_AsyncInfer.md)、[AUTO / HETERO / MULTI](0578_Tools_OV_OPs_PluginScheduling.md) | `async-api`、`auto-device`                               |
 | 预处理         | [OpenVINO 优化](0509_Tools_OV_Optimizations.md)                                                         | `optimize-preprocessing`                                |
 | 量化          | [NNCF](0451_Tools_OV_NNCF.md)、[训练后量化](0561_Tools_OV_NNCF_PTQ.md)、[权重压缩](0560_Tools_OV_NNCF_WC.md)     | `pytorch-post-training-quantization-nncf`、`llm-chatbot` |
-| 大模型         | [OpenVINO GenAI](0940_Tools_OV_GenAI.md)                                                              | `llm-chatbot`、`text-to-image-genai`、`whisper-asr-genai` |
+| 大模型         | [OpenVINO GenAI](0946_Tools_OV_GenAI.md)                                                              | `llm-chatbot`、`text-to-image-genai`、`whisper-asr-genai` |
 
 表中：左列是想解决的问题，中间是本 wiki 里的原理文章，右列是官方笔记本里的可运行示例，两者配合着看。
 
@@ -77,8 +77,8 @@ Steps → API Overview → Convert → Optimize。
     和 Issues。
   - 大模型相关笔记本需要较大的磁盘和内存，转换和量化也很耗时，建议先在 First Steps 里确认环境没问题。
   - 笔记本里的性能数字只能说明用法，不要当作基准；测性能请用
-    [benchmark\_app](0934_Tools_OV_BenchmarkApp.md)，方法见
-    [基准与对比方法](0935_Tools_OV_Benchmark.md)。
+    [benchmark\_app](0937_Tools_OV_BenchmarkApp.md)，方法见
+    [基准与对比方法](0938_Tools_OV_Benchmark.md)。
   - 笔记本里有 `collect_telemetry()`
     调用，默认会发送「某个单元被执行了」的匿名统计（不含个人信息）；不想发送，可以注释掉这一行，或把环境变量
     `SCARF_NO_ANALYTICS` / `DO_NOT_TRACK` 设为 `1`。
