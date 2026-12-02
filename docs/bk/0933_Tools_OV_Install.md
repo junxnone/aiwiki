@@ -3,7 +3,7 @@
 | Title     | Tools OV Install                                      |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:45:09Z`                                |
-| Updated @ | `2026-12-02T10:45:09Z`                                |
+| Updated @ | `2026-12-02T10:46:47Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/933) |
 
@@ -45,7 +45,7 @@ flowchart TD
 | conda / brew / vcpkg / conan / winget / Yocto | 视渠道而定          | 视渠道而定                                                   | 视渠道而定 | 已有这类包管理体系的项目          |
 
 表中：「附带示例」指安装包里是否带有 samples 目录；PyPI 包的示例要到 GitHub 仓库或
-[Notebooks](0933_Tools_OV_Notebooks) 里找。
+[Notebooks](0936_Tools_OV_Notebooks) 里找。
 
 ## Python：pip 安装（最常用）
 
@@ -63,8 +63,8 @@ python -c "from openvino import Core; print(Core().available_devices)"
 
   - `pip install openvino` 已经包含 `ovc`（模型转换）和
     `benchmark_app`（基准测试）命令行工具，见
-    [ovc](0936_Tools_OV_OVC) 和
-    [benchmark\_app](0934_Tools_OV_BenchmarkApp)。
+    [ovc](0940_Tools_OV_OVC) 和
+    [benchmark\_app](0937_Tools_OV_BenchmarkApp)。
   - 独立的 `openvino-dev` 开发工具包在 2025 年起不再发布，`mo`、`pot` 等旧工具也随之消失，见 [Model
     Optimizer](0181_Tools_OV_MO) 和 [POT](0177_Tools_OV_POT)。
   - PyPI 包里带有 CMake 配置和静态库，需要时可用 `from openvino.utils import
@@ -98,7 +98,7 @@ npm install openvino-genai-node           # Node.js，会自动装版本匹配�
 
 GenAI 的压缩包同样包含运行时和
 [tokenizers](https://docs.openvino.ai/2026/openvino-workflow-generative/ov-tokenizers.html)。详见
-[OpenVINO GenAI](0940_Tools_OV_GenAI)。
+[OpenVINO GenAI](0946_Tools_OV_GenAI)。
 
 ## 设备驱动：GPU 和 NPU
 
@@ -135,7 +135,7 @@ GenAI 的压缩包同样包含运行时和
 1.  `python -c "import openvino; print(openvino.__version__)"`：确认版本。
 2.  `python -c "from openvino import Core;
     print(Core().available_devices)"`：确认设备。
-3.  跑一个最小示例，见 [第一个推理程序](0932_Tools_OV_Quickstart)。
+3.  跑一个最小示例，见 [第一个推理程序](0935_Tools_OV_Quickstart)。
 4.  找不到 GPU / NPU：回到上面的驱动表，逐项核对；容器里还要把设备文件挂进去，参见 Docker CI 的
     [accelerators](https://github.com/openvinotoolkit/docker_ci/blob/master/docs/accelerators.md)
     说明。
