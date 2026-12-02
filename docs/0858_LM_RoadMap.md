@@ -2,7 +2,7 @@
 Title | LM RoadMap
 -- | --
 Created @ | `2026-12-02T09:52:45Z`
-Updated @| `2026-12-02T11:57:07Z`
+Updated @| `2026-12-02T12:06:22Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
 
@@ -372,24 +372,24 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [Multi-Agent 框架 AutoGen CrewAI](/1097_LM_Agent_Frameworks)
   - [x] [A2A 协议](/1098_LM_Agent_A2A)
 - 工程框架
-  - [ ] LangChain 与 LlamaIndex
-  - [ ] 代码助手
-  - [ ] 对话系统设计
-  - [ ] 应用评测与观测
+  - [x] [LangChain 与 LlamaIndex](/1099_LM_App_LangChain)
+  - [x] [代码助手](/1100_LM_App_CodeAssistant)
+  - [x] [对话系统设计](/1101_LM_App_Chatbot)
+  - [x] [应用评测与观测](/1102_LM_App_Observability)
 - 应用形态
-  - [ ] 聊天机器人与客服
-  - [ ] 智能搜索与问答
-  - [ ] 文档处理与摘要
-  - [ ] 数据分析与 Text2SQL
-  - [ ] 写作与翻译
-  - [ ] 办公助手
-  - [ ] 教育与医疗等行业应用
+  - [x] [聊天机器人与客服](/1103_LM_App_CustomerService)
+  - [x] [智能搜索与问答](/1104_LM_App_SmartSearch)
+  - [x] [文档处理与摘要](/1105_LM_App_Summarization)
+  - [x] [数据分析与 Text2SQL](/1106_LM_App_Text2SQL)
+  - [x] [写作与翻译](/1107_LM_App_WritingTranslation)
+  - [x] [办公助手](/1108_LM_App_Copilot)
+  - [x] [教育与医疗等行业应用](/1109_LM_App_VerticalDomains)
 - 工程化
-  - [ ] LLMOps 概览
-  - [ ] 提示词与模型管理
-  - [ ] 成本与延迟优化
-  - [ ] 测试与持续评估
-  - [ ] 日志与用户反馈闭环
+  - [x] [LLMOps 概览](/1110_LM_App_LLMOps)
+  - [x] [提示词与模型管理](/1111_LM_App_PromptModelManagement)
+  - [x] [成本与延迟优化](/1112_LM_App_CostLatency)
+  - [x] [测试与持续评估](/1113_LM_App_ContinuousEval)
+  - [x] [日志与用户反馈闭环](/1114_LM_App_FeedbackLoop)
 
 ## 9 多模态与生成
 
@@ -517,6 +517,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
   - [x] [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap)
+
 
 
 
