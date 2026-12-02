@@ -2,7 +2,7 @@
 Title | LM RoadMap
 -- | --
 Created @ | `2026-12-02T09:52:45Z`
-Updated @| `2026-12-02T12:13:25Z`
+Updated @| `2026-12-02T12:19:58Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
 
@@ -409,9 +409,9 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [文档与 OCR 理解](/1123_LM_VLM_DocumentOCR)
   - [x] [GUI 与屏幕理解](/1124_LM_VLM_GUIUnderstanding)
   - [x] [多模态评测](/1125_LM_VLM_Benchmarks)
-  - [ ] 语音识别 ASR
-  - [ ] 语音合成 TTS
-  - [ ] 全模态与实时语音
+  - [x] [语音识别 ASR](/1126_LM_Speech_ASR)
+  - [x] [语音合成 TTS](/1127_LM_Speech_TTS)
+  - [x] [全模态与实时语音](/1128_LM_Speech_Omni)
 - 图像生成
   - [x] [Diffusion Model](/0512_x_DM)
   - [x] [BLDM](/0514_x_DM_BLDM)
@@ -424,13 +424,13 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [DragGAN](/0429_LM_VLM_DragGAN)
   - [x] [DreamBooth](/0405_LM_FT_DreamBooth)
   - [x] [Textual Inversion](/0570_LM_FT_TextualInversion)
-  - [ ] ControlNet
-  - [ ] DiT 与 Flux
-  - [ ] 视频生成 Sora
-  - [ ] 3D 生成
-  - [ ] LoRA 在 SD 中的使用
-  - [ ] IP-Adapter
-  - [ ] SDXL 与 SD3
+  - [x] [ControlNet](/1129_LM_Diffusion_ControlNet)
+  - [x] [DiT 与 Flux](/1130_LM_Diffusion_DiTFlux)
+  - [x] [视频生成 Sora](/1131_LM_Diffusion_VideoGeneration)
+  - [x] [3D 生成](/1132_LM_Diffusion_3DGeneration)
+  - [x] [LoRA 在 SD 中的使用](/1133_LM_Diffusion_LoRA)
+  - [x] [IP-Adapter](/1134_LM_Diffusion_IPAdapter)
+  - [x] [SDXL 与 SD3](/1135_LM_Diffusion_SDXLSD3)
   - [ ] VAE 与 Latent 压缩
   - [ ] 采样器与步数
   - [ ] 图像编辑 InstructPix2Pix
@@ -517,6 +517,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
   - [x] [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap)
+
 
 
 
