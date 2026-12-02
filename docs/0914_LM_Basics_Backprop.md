@@ -2,7 +2,7 @@
 Title | LM Basics Backprop
 -- | --
 Created @ | `2026-12-02T10:26:53Z`
-Updated @| `2026-12-02T10:26:53Z`
+Updated @| `2026-12-02T13:21:25Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/914)
 
@@ -56,7 +56,7 @@ with torch.no_grad(): w -= 0.01 * w.grad  # 手动梯度下降一步
 w.grad = None                             # 清零；优化器里用 optimizer.zero_grad()
 ```
 
-要点：`backward()` 会**累加**梯度，每步前要清零（或有意利用累加实现梯度累积，见 [批大小与梯度累积](0936_LM_Train_BatchSize.md)）；推理时用 `torch.no_grad()` 不建图，节省显存。
+要点：`backward()` 会**累加**梯度，每步前要清零（或有意利用累加实现梯度累积，见 [批大小与梯度累积](0944_LM_Train_BatchSize.md)）；推理时用 `torch.no_grad()` 不建图，节省显存。
 
 ## 梯度消失与爆炸
 
@@ -72,9 +72,9 @@ w.grad = None                             # 清零；优化器里用 optimizer.z
 **残差连接** | 提供恒等梯度路径 | [残差连接与归一化](0888_LM_Basics_ResidualNorm.md)
 **归一化** | 稳定各层激活尺度 | [RMSNorm](0891_LM_Basics_RMSNorm.md)
 **合理初始化** | 保持前向 / 反向方差（Xavier / He / GPT-2 缩放） | [Train Stability](0831_LM_Train_Stability.md)
-**梯度裁剪** | 限制全局范数，如 1.0 | [梯度裁剪与溢出](0942_LM_Train_GradClip.md)
+**梯度裁剪** | 限制全局范数，如 1.0 | [梯度裁剪与溢出](0953_LM_Train_GradClip.md)
 **平滑激活** | 避免饱和 | [GELU Swish 激活函数](0892_LM_Basics_Activation.md)
-**学习率预热** | 初期小步长 | [学习率调度与预热](0935_LM_Train_LRSchedule.md)
+**学习率预热** | 初期小步长 | [学习率调度与预热](0942_LM_Train_LRSchedule.md)
 **混合精度 + Loss Scaling** | 防止 FP16 梯度下溢 | [混合精度 FP16 BF16](0916_LM_Basics_MixedPrecision.md)
 
 表中三列：方法、作用、参见。
@@ -91,7 +91,7 @@ y = checkpoint(block, x, use_reentrant=False)       # 该 block 的激活不保�
 
 ## 梯度的实用诊断
 
-- **全局梯度范数**随训练的曲线：突然尖峰往往预示 loss spike，见 [Loss Spike 排查](0943_LM_Train_LossSpike.md)；
+- **全局梯度范数**随训练的曲线：突然尖峰往往预示 loss spike，见 [Loss Spike 排查](0954_LM_Train_LossSpike.md)；
 - **逐层梯度范数**：看哪层梯度异常大 / 小；
 - **梯度为 NaN / Inf**：学习率过大、除零、`log(0)`、FP16 溢出；
 - 数值检查：`torch.autograd.gradcheck` 对比数值梯度；`torch.autograd.set_detect_anomaly(True)` 定位 NaN 来源。
@@ -100,7 +100,7 @@ y = checkpoint(block, x, use_reentrant=False)       # 该 block 的激活不保�
 
 - 所有预训练、SFT、RLHF 的更新都基于反向传播；
 - 参数高效微调（LoRA）只对少量参数求梯度，**冻结的权重仍参与梯度传播**（输入梯度），见 [LoRA](0406_LM_FT_LoRA.md)；
-- RL 中的策略梯度用 REINFORCE 类估计器，梯度通过 $\log\pi$ 回传，见 [RLHF 与 PPO](0964_LM_FT_RLHF.md)。
+- RL 中的策略梯度用 REINFORCE 类估计器，梯度通过 $\log\pi$ 回传，见 [RLHF 与 PPO](0975_LM_FT_RLHF.md)。
 
 ## Reference
 
@@ -108,4 +108,5 @@ y = checkpoint(block, x, use_reentrant=False)       # 该 block 的激活不保�
 - [Deep Learning Book - Chapter 6.5 Back-Propagation](https://www.deeplearningbook.org/contents/mlp.html)
 - [Andrej Karpathy - micrograd](https://github.com/karpathy/micrograd)
 - [PyTorch Autograd](https://pytorch.org/docs/stable/autograd.html)
+
 
