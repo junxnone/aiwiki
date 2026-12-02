@@ -2,7 +2,7 @@
 Title | LM Train DataQuality
 -- | --
 Created @ | `2026-12-02T10:31:50Z`
-Updated @| `2026-12-02T10:31:50Z`
+Updated @| `2026-12-02T13:21:49Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/924)
 
@@ -21,7 +21,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/924)
 **多样性** | 主题、风格、长度覆盖 | 嵌入聚类、n-gram 多样性、类型 / 词汇比
 **准确性** | 事实正确、答案正确（SFT） | 验证器、校对、一致性检查
 **安全性** | 无毒、无隐私、无版权风险 | 分类器、关键词、PII 检测，见 [数据去毒与过滤](0928_LM_Train_DataFiltering.md)
-**去污染** | 与评测集无重叠 | n-gram 重叠，见 [评测集污染](1142_LM_Eval_Contamination.md)
+**去污染** | 与评测集无重叠 | n-gram 重叠，见 [评测集污染](1153_LM_Eval_Contamination.md)
 **一致性（SFT）** | 指令与回答匹配、格式统一 | 规则 + LLM 评审
 
 表中三列：维度、含义、常见度量。
@@ -62,7 +62,7 @@ flowchart LR
     E2 --> C
 ```
 
-图中：控制变量，只改变数据，比较训练出的小模型在下游基准上的差异。FineWeb、DCLM、RefinedWeb 的所有决策都靠这种消融。注意要看**早期信号**（在大约 10% 训练量时的排序）并挑选对噪声不敏感的基准，见 [小模型消融实验](0934_LM_Train_Ablation.md)。
+图中：控制变量，只改变数据，比较训练出的小模型在下游基准上的差异。FineWeb、DCLM、RefinedWeb 的所有决策都靠这种消融。注意要看**早期信号**（在大约 10% 训练量时的排序）并挑选对噪声不敏感的基准，见 [小模型消融实验](0939_LM_Train_Ablation.md)。
 
 ## 方法四：人工审查
 
@@ -74,11 +74,11 @@ flowchart LR
 ## SFT / 偏好数据的质量评估
 
 - **指令质量**：清晰、可执行、难度合适；
-- **回答质量**：正确、完整、格式规范、无废话；用强模型 / 奖励模型打分筛选，见 [LLM-as-Judge](1140_LM_Eval_LLMJudge.md)；
+- **回答质量**：正确、完整、格式规范、无废话；用强模型 / 奖励模型打分筛选，见 [LLM-as-Judge](1151_LM_Eval_LLMJudge.md)；
 - **多样性**：指令的主题 / 类型覆盖，嵌入去重；
 - **一致性**：同类问题的回答风格统一，避免矛盾；
-- **数据"少而精"**：LIMA 表明千条高质量胜过万条低质，见 [指令微调 SFT 实践](0951_LM_FT_SFT.md)；
-- 偏好数据：标注一致性、偏好强度，见 [偏好数据采集与标注](0968_LM_FT_PreferenceData.md)；
+- **数据"少而精"**：LIMA 表明千条高质量胜过万条低质，见 [指令微调 SFT 实践](0962_LM_FT_SFT.md)；
+- 偏好数据：标注一致性、偏好强度，见 [偏好数据采集与标注](0979_LM_FT_PreferenceData.md)；
 - 常用工具：IFD（指令跟随难度）、Deita、AlpaGasus 筛选高价值样本。
 
 ## 工程化：数据质量看板
@@ -110,4 +110,5 @@ flowchart LR
 - [DataComp-LM](https://arxiv.org/abs/2406.11794)
 - [LIMA: Less Is More for Alignment](https://arxiv.org/abs/2305.11206)
 - [What Makes Good Data for Alignment? (Deita)](https://arxiv.org/abs/2312.15685)
+
 
