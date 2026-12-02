@@ -870,6 +870,21 @@
     - [ReAct 与思维树](/1070_LM_Prompt_ReActToT)
     - [提示压缩与长文本](/1071_LM_Prompt_Compression)
     - [提示词评测与回归](/1072_LM_Prompt_Evaluation)
+  - Agent
+    - [A2A 协议](/1098_LM_Agent_A2A)
+    - [Agent 架构与规划](/1087_LM_Agent_Architecture)
+    - [代码解释器与沙箱](/1092_LM_Agent_CodeSandbox)
+    - [浏览器与电脑操控](/1093_LM_Agent_ComputerUse)
+    - [Agent 评测](/1094_LM_Agent_Evaluation)
+    - [Multi-Agent 框架 AutoGen CrewAI](/1097_LM_Agent_Frameworks)
+    - [Function Calling](/1085_LM_Agent_FunctionCalling)
+    - [长期记忆与个性化](/1096_LM_Agent_LongTermMemory)
+    - [MCP 与工具协议](/1086_LM_Agent_MCP)
+    - [Agent 记忆](/1088_LM_Agent_Memory)
+    - [多 Agent 协作](/1089_LM_Agent_MultiAgent)
+    - [计划与反思](/1091_LM_Agent_PlanReflect)
+    - [Agent 安全](/1095_LM_Agent_Security)
+    - [工作流编排](/1090_LM_Agent_Workflow)
 - 生成模型
   - [Diffusion Model](/0512_x_DM)
     - [BLDM](/0514_x_DM_BLDM)
@@ -1075,4 +1090,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1950231202</sub></kbd>
+<kbd><sub>@1957511202</sub></kbd>

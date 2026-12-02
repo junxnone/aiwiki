@@ -4,6 +4,20 @@
 
 #### **Created**
 
+- 2026-12-02 19:57&nbsp;&nbsp; [A2A 协议](/1098_LM_Agent_A2A)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:A2A
+- 2026-12-02 19:56&nbsp;&nbsp; [Multi-Agent 框架 AutoGen CrewAI](/1097_LM_Agent_Frameworks)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Frameworks
+- 2026-12-02 19:56&nbsp;&nbsp; [长期记忆与个性化](/1096_LM_Agent_LongTermMemory)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:LongTermMemory
+- 2026-12-02 19:56&nbsp;&nbsp; [Agent 安全](/1095_LM_Agent_Security)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Security
+- 2026-12-02 19:56&nbsp;&nbsp; [Agent 评测](/1094_LM_Agent_Evaluation)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Evaluation
+- 2026-12-02 19:56&nbsp;&nbsp; [浏览器与电脑操控](/1093_LM_Agent_ComputerUse)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:ComputerUse
+- 2026-12-02 19:56&nbsp;&nbsp; [代码解释器与沙箱](/1092_LM_Agent_CodeSandbox)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:CodeSandbox
+- 2026-12-02 19:56&nbsp;&nbsp; [计划与反思](/1091_LM_Agent_PlanReflect)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:PlanReflect
+- 2026-12-02 19:56&nbsp;&nbsp; [工作流编排](/1090_LM_Agent_Workflow)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Workflow
+- 2026-12-02 19:56&nbsp;&nbsp; [多 Agent 协作](/1089_LM_Agent_MultiAgent)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:MultiAgent
+- 2026-12-02 19:56&nbsp;&nbsp; [Agent 记忆](/1088_LM_Agent_Memory)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Memory
+- 2026-12-02 19:56&nbsp;&nbsp; [Agent 架构与规划](/1087_LM_Agent_Architecture)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Architecture
+- 2026-12-02 19:56&nbsp;&nbsp; [MCP 与工具协议](/1086_LM_Agent_MCP)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:MCP
+- 2026-12-02 19:56&nbsp;&nbsp; [Function Calling](/1085_LM_Agent_FunctionCalling)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:FunctionCalling
 - 2026-12-02 19:48&nbsp;&nbsp; [RAG 与微调的取舍](/1084_LM_RAG_VsFineTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:VsFineTuning
 - 2026-12-02 19:48&nbsp;&nbsp; [RAG 常见问题排查](/1083_LM_RAG_Troubleshooting)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Troubleshooting
 - 2026-12-02 19:48&nbsp;&nbsp; [知识库构建流程](/1082_LM_RAG_KnowledgeBase)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:KnowledgeBase
@@ -1054,7 +1068,21 @@
 
 #### **Updated**
 
-- 2026-12-02 19:49&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 19:57&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 19:57&nbsp;&nbsp; [A2A 协议](/1098_LM_Agent_A2A)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:A2A
+- 2026-12-02 19:56&nbsp;&nbsp; [Multi-Agent 框架 AutoGen CrewAI](/1097_LM_Agent_Frameworks)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Frameworks
+- 2026-12-02 19:56&nbsp;&nbsp; [长期记忆与个性化](/1096_LM_Agent_LongTermMemory)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:LongTermMemory
+- 2026-12-02 19:56&nbsp;&nbsp; [Agent 安全](/1095_LM_Agent_Security)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Security
+- 2026-12-02 19:56&nbsp;&nbsp; [Agent 评测](/1094_LM_Agent_Evaluation)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Evaluation
+- 2026-12-02 19:56&nbsp;&nbsp; [浏览器与电脑操控](/1093_LM_Agent_ComputerUse)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:ComputerUse
+- 2026-12-02 19:56&nbsp;&nbsp; [代码解释器与沙箱](/1092_LM_Agent_CodeSandbox)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:CodeSandbox
+- 2026-12-02 19:56&nbsp;&nbsp; [计划与反思](/1091_LM_Agent_PlanReflect)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:PlanReflect
+- 2026-12-02 19:56&nbsp;&nbsp; [工作流编排](/1090_LM_Agent_Workflow)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Workflow
+- 2026-12-02 19:56&nbsp;&nbsp; [多 Agent 协作](/1089_LM_Agent_MultiAgent)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:MultiAgent
+- 2026-12-02 19:56&nbsp;&nbsp; [Agent 记忆](/1088_LM_Agent_Memory)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Memory
+- 2026-12-02 19:56&nbsp;&nbsp; [Agent 架构与规划](/1087_LM_Agent_Architecture)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Architecture
+- 2026-12-02 19:56&nbsp;&nbsp; [MCP 与工具协议](/1086_LM_Agent_MCP)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:MCP
+- 2026-12-02 19:56&nbsp;&nbsp; [Function Calling](/1085_LM_Agent_FunctionCalling)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:FunctionCalling
 - 2026-12-02 19:48&nbsp;&nbsp; [RAG 与微调的取舍](/1084_LM_RAG_VsFineTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:VsFineTuning
 - 2026-12-02 19:48&nbsp;&nbsp; [RAG 常见问题排查](/1083_LM_RAG_Troubleshooting)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Troubleshooting
 - 2026-12-02 19:48&nbsp;&nbsp; [知识库构建流程](/1082_LM_RAG_KnowledgeBase)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:KnowledgeBase
