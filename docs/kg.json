@@ -5878,6 +5878,105 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM Deploy GPUSelection",
+      "group": 3,
+      "title": "GPU 选型与成本",
+      "url": "https://junxnone.github.io/aiwiki/#/1042_LM_Deploy_GPUSelection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy Mobile",
+      "group": 3,
+      "title": "端侧与手机部署",
+      "url": "https://junxnone.github.io/aiwiki/#/1043_LM_Deploy_Mobile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy CloudGPU",
+      "group": 3,
+      "title": "GPU 云服务选择",
+      "url": "https://junxnone.github.io/aiwiki/#/1044_LM_Deploy_CloudGPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy CPUNPU",
+      "group": 3,
+      "title": "CPU 与 NPU 推理",
+      "url": "https://junxnone.github.io/aiwiki/#/1045_LM_Deploy_CPUNPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy WebGPU",
+      "group": 3,
+      "title": "WebGPU 浏览器推理",
+      "url": "https://junxnone.github.io/aiwiki/#/1046_LM_Deploy_WebGPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy FileFormats",
+      "group": 3,
+      "title": "模型文件格式 safetensors GGUF",
+      "url": "https://junxnone.github.io/aiwiki/#/1047_LM_Deploy_FileFormats",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy HotReload",
+      "group": 3,
+      "title": "模型热更新",
+      "url": "https://junxnone.github.io/aiwiki/#/1048_LM_Deploy_HotReload",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy Container",
+      "group": 3,
+      "title": "容器镜像与依赖",
+      "url": "https://junxnone.github.io/aiwiki/#/1049_LM_Deploy_Container",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy OnPremise",
+      "group": 3,
+      "title": "私有化部署方案",
+      "url": "https://junxnone.github.io/aiwiki/#/1050_LM_Deploy_OnPremise",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy Autoscaling",
+      "group": 3,
+      "title": "弹性伸缩与排队",
+      "url": "https://junxnone.github.io/aiwiki/#/1051_LM_Deploy_Autoscaling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy SemanticCache",
+      "group": 3,
+      "title": "语义缓存",
+      "url": "https://junxnone.github.io/aiwiki/#/1052_LM_Deploy_SemanticCache",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -13082,6 +13181,83 @@
     {
       "source": "aiwiki LM Deploy",
       "target": "aiwiki LM Deploy Edge",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy GPUSelection",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy Mobile",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy CloudGPU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy CPUNPU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy WebGPU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy FileFormats",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy HotReload",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy Container",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy OnPremise",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy Autoscaling",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy SemanticCache",
       "value": 3,
       "visible": true,
       "expand": true

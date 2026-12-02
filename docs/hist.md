@@ -4,6 +4,17 @@
 
 #### **Created**
 
+- 2026-12-02 19:30&nbsp;&nbsp; [语义缓存](/1052_LM_Deploy_SemanticCache)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:SemanticCache
+- 2026-12-02 19:30&nbsp;&nbsp; [弹性伸缩与排队](/1051_LM_Deploy_Autoscaling)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Autoscaling
+- 2026-12-02 19:30&nbsp;&nbsp; [私有化部署方案](/1050_LM_Deploy_OnPremise)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:OnPremise
+- 2026-12-02 19:30&nbsp;&nbsp; [容器镜像与依赖](/1049_LM_Deploy_Container)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Container
+- 2026-12-02 19:30&nbsp;&nbsp; [模型热更新](/1048_LM_Deploy_HotReload)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:HotReload
+- 2026-12-02 19:30&nbsp;&nbsp; [模型文件格式 safetensors GGUF](/1047_LM_Deploy_FileFormats)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:FileFormats
+- 2026-12-02 19:30&nbsp;&nbsp; [WebGPU 浏览器推理](/1046_LM_Deploy_WebGPU)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:WebGPU
+- 2026-12-02 19:30&nbsp;&nbsp; [CPU 与 NPU 推理](/1045_LM_Deploy_CPUNPU)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:CPUNPU
+- 2026-12-02 19:30&nbsp;&nbsp; [GPU 云服务选择](/1044_LM_Deploy_CloudGPU)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:CloudGPU
+- 2026-12-02 19:30&nbsp;&nbsp; [端侧与手机部署](/1043_LM_Deploy_Mobile)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Mobile
+- 2026-12-02 19:30&nbsp;&nbsp; [GPU 选型与成本](/1042_LM_Deploy_GPUSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:GPUSelection
 - 2026-12-02 19:24&nbsp;&nbsp; [推理图优化](/1041_MO_Compile_GraphOptimization)&nbsp;&nbsp; :bookmark:MO :bookmark:Compile :bookmark:GraphOptimization
 - 2026-12-02 19:24&nbsp;&nbsp; [算子融合与 Triton](/1040_MO_Compile_Triton)&nbsp;&nbsp; :bookmark:MO :bookmark:Compile :bookmark:Triton
 - 2026-12-02 19:24&nbsp;&nbsp; [编译优化 torch.compile](/1039_MO_Compile_TorchCompile)&nbsp;&nbsp; :bookmark:MO :bookmark:Compile :bookmark:TorchCompile
@@ -1011,7 +1022,18 @@
 
 #### **Updated**
 
-- 2026-12-02 19:24&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 19:30&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 19:30&nbsp;&nbsp; [语义缓存](/1052_LM_Deploy_SemanticCache)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:SemanticCache
+- 2026-12-02 19:30&nbsp;&nbsp; [弹性伸缩与排队](/1051_LM_Deploy_Autoscaling)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Autoscaling
+- 2026-12-02 19:30&nbsp;&nbsp; [私有化部署方案](/1050_LM_Deploy_OnPremise)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:OnPremise
+- 2026-12-02 19:30&nbsp;&nbsp; [容器镜像与依赖](/1049_LM_Deploy_Container)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Container
+- 2026-12-02 19:30&nbsp;&nbsp; [模型热更新](/1048_LM_Deploy_HotReload)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:HotReload
+- 2026-12-02 19:30&nbsp;&nbsp; [模型文件格式 safetensors GGUF](/1047_LM_Deploy_FileFormats)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:FileFormats
+- 2026-12-02 19:30&nbsp;&nbsp; [WebGPU 浏览器推理](/1046_LM_Deploy_WebGPU)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:WebGPU
+- 2026-12-02 19:30&nbsp;&nbsp; [CPU 与 NPU 推理](/1045_LM_Deploy_CPUNPU)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:CPUNPU
+- 2026-12-02 19:30&nbsp;&nbsp; [GPU 云服务选择](/1044_LM_Deploy_CloudGPU)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:CloudGPU
+- 2026-12-02 19:30&nbsp;&nbsp; [端侧与手机部署](/1043_LM_Deploy_Mobile)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Mobile
+- 2026-12-02 19:30&nbsp;&nbsp; [GPU 选型与成本](/1042_LM_Deploy_GPUSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:GPUSelection
 - 2026-12-02 19:24&nbsp;&nbsp; [推理图优化](/1041_MO_Compile_GraphOptimization)&nbsp;&nbsp; :bookmark:MO :bookmark:Compile :bookmark:GraphOptimization
 - 2026-12-02 19:24&nbsp;&nbsp; [算子融合与 Triton](/1040_MO_Compile_Triton)&nbsp;&nbsp; :bookmark:MO :bookmark:Compile :bookmark:Triton
 - 2026-12-02 19:24&nbsp;&nbsp; [编译优化 torch.compile](/1039_MO_Compile_TorchCompile)&nbsp;&nbsp; :bookmark:MO :bookmark:Compile :bookmark:TorchCompile
