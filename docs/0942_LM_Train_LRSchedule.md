@@ -2,7 +2,7 @@
 Title | LM Train LRSchedule
 -- | --
 Created @ | `2026-12-02T10:45:48Z`
-Updated @| `2026-12-02T10:45:48Z`
+Updated @| `2026-12-02T13:22:14Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/942)
 
@@ -73,7 +73,7 @@ flowchart LR
 约 70B | $1.5\times10^{-4}$ ~ $2\times10^{-4}$（LLaMA-2-70B 为 $1.5\times10^{-4}$）
 400B+ | $\sim8\times10^{-5}$（LLaMA-3-405B）
 
-表中两列：模型规模、峰值 LR；随规模增大，最优 LR 下降。**批大小增大时 LR 也应适当增大**（平方根或线性缩放规则），见 [批大小与梯度累积](0942_LM_Train_BatchSize.md)。μP 可使 LR 在不同宽度间迁移，见 [小模型消融实验](0939_LM_Train_Ablation.md)。
+表中两列：模型规模、峰值 LR；随规模增大，最优 LR 下降。**批大小增大时 LR 也应适当增大**（平方根或线性缩放规则），见 [批大小与梯度累积](0944_LM_Train_BatchSize.md)。μP 可使 LR 在不同宽度间迁移，见 [小模型消融实验](0939_LM_Train_Ablation.md)。
 
 最终学习率 $\eta_{\min}$：常为峰值的 **10%**（LLaMA）或 0（部分线性衰减 / WSD 退火）。
 
@@ -103,10 +103,10 @@ Hugging Face：`get_cosine_schedule_with_warmup(opt, num_warmup_steps, num_train
 阶段 | 常见 LR
 -- | --
 全参数 SFT | $1\times10^{-5}$ ~ $2\times10^{-5}$，预热 3%
-LoRA / QLoRA | $1\times10^{-4}$ ~ $3\times10^{-4}$，见 [LoRA 秩与目标层选择](0967_LM_FT_LoRARank.md)
-DPO | $5\times10^{-7}$ ~ $5\times10^{-6}$（非常小），见 [DPO 与偏好优化](0971_LM_FT_DPO.md)
+LoRA / QLoRA | $1\times10^{-4}$ ~ $3\times10^{-4}$，见 [LoRA 秩与目标层选择](0972_LM_FT_LoRARank.md)
+DPO | $5\times10^{-7}$ ~ $5\times10^{-6}$（非常小），见 [DPO 与偏好优化](0976_LM_FT_DPO.md)
 RLHF（PPO） | 策略 $1\times10^{-6}$ 量级
-继续预训练 | 峰值的 1/10–1/3，重新预热，见 [持续预训练](0958_LM_FT_ContinualPretrain.md)
+继续预训练 | 峰值的 1/10–1/3，重新预热，见 [持续预训练](0963_LM_FT_ContinualPretrain.md)
 
 表中两列：阶段、常见 LR。
 
@@ -116,12 +116,12 @@ RLHF（PPO） | 策略 $1\times10^{-6}$ 量级
 2. **损失下降缓慢**：LR 过小；
 3. **后期损失抖动、不收敛**：衰减不足；
 4. **曲线出现"悬崖"**：调度切换点附近，检查 WSD 的衰减阶段；
-5. **loss spike**：见 [Loss Spike 排查](0949_LM_Train_LossSpike.md)；
-6. 在 W&B 上同时画 **LR、梯度范数、loss**，判断三者关系，见 [损失曲线解读](0943_LM_Train_LossCurve.md)。
+5. **loss spike**：见 [Loss Spike 排查](0954_LM_Train_LossSpike.md)；
+6. 在 W&B 上同时画 **LR、梯度范数、loss**，判断三者关系，见 [损失曲线解读](0947_LM_Train_LossCurve.md)。
 
 ## 续训与调度
 
-断点续训要保存并恢复**调度器状态与全局步数**，否则 LR 跳变，见 [断点续训与容错](0946_LM_Train_Checkpoint.md)。
+断点续训要保存并恢复**调度器状态与全局步数**，否则 LR 跳变，见 [断点续训与容错](0951_LM_Train_Checkpoint.md)。
 
 ## Reference
 
@@ -129,4 +129,5 @@ RLHF（PPO） | 策略 $1\times10^{-6}$ 量级
 - [SGDR: Stochastic Gradient Descent with Warm Restarts](https://arxiv.org/abs/1608.03983)
 - [MiniCPM (WSD)](https://arxiv.org/abs/2404.06395)
 - [Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations](https://arxiv.org/abs/2405.18392)
+
 
