@@ -2,7 +2,7 @@
 Title | LM RoadMap
 -- | --
 Created @ | `2026-12-02T09:52:45Z`
-Updated @| `2026-12-02T12:52:53Z`
+Updated @| `2026-12-02T13:02:06Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
 
@@ -488,14 +488,14 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [小模型新进展](/1176_LM_Frontier_SmallModels)
   - [x] [混合架构 Jamba](/1177_LM_Frontier_HybridArchitecture)
 - 能力
-  - [ ] 推理模型 o1 与 R1
-  - [ ] 长思维链与测试时计算
-  - [ ] 具身智能与机器人
-  - [ ] AI for Science
-  - [ ] 数学证明与形式化
-  - [ ] 科学发现与实验
-  - [ ] 自动驾驶大模型
-  - [ ] Computer Use
+  - [x] [推理模型 o1 与 R1](/1178_LM_Frontier_ReasoningModels)
+  - [x] [长思维链与测试时计算](/1179_LM_Frontier_TestTimeCompute)
+  - [x] [具身智能与机器人](/1180_LM_Frontier_Embodied)
+  - [x] [AI for Science](/1181_LM_Frontier_AIForScience)
+  - [x] [数学证明与形式化](/1182_LM_Frontier_FormalMath)
+  - [x] [科学发现与实验](/1183_LM_Frontier_ScientificDiscovery)
+  - [x] [自动驾驶大模型](/1184_LM_Frontier_AutonomousDriving)
+  - [x] [Computer Use](/1185_LM_Frontier_ComputerUse)
   - [ ] 数字人与虚拟角色
 - 时序与专用
   - [x] [GPT4TS](/0650_ML_Tasks_TimeSeries_Foundation_GPT4TS)
@@ -517,6 +517,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
   - [x] [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap)
+
 
 
 
