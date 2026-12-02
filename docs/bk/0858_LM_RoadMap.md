@@ -3,7 +3,7 @@
 | Title     | LM RoadMap                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T09:52:45Z`                                |
-| Updated @ | `2026-12-02T10:18:33Z`                                |
+| Updated @ | `2026-12-02T10:27:18Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/858) |
 
@@ -82,27 +82,27 @@
       - [x] [注意力复杂度分析](/0900_LM_Basics_AttentionComplexity)
       - [x] [KV 的内存占用计算](/0901_LM_Basics_KVMemory)
   - 语言建模
-      - [ ] 自回归语言建模
-      - [ ] 困惑度 Perplexity
-      - [ ] Softmax 与温度
-      - [ ] 采样策略 Top-k Top-p
-      - [ ] Prompt 与上下文
-      - [ ] 语言模型的训练目标 CLM 与 MLM
-      - [ ] 交叉熵损失
-      - [ ] 词表与 Token 化概览
-      - [ ] BPE 与 SentencePiece
+      - [x] [自回归语言建模](/0902_LM_Basics_Autoregressive)
+      - [x] [困惑度 Perplexity](/0903_LM_Basics_Perplexity)
+      - [x] [Softmax 与温度](/0904_LM_Basics_SoftmaxTemperature)
+      - [x] [采样策略 Top-k Top-p](/0905_LM_Basics_Sampling)
+      - [x] [Prompt 与上下文](/0906_LM_Basics_PromptContext)
+      - [x] [语言模型的训练目标 CLM 与 MLM](/0907_LM_Basics_TrainingObjective)
+      - [x] [交叉熵损失](/0908_LM_Basics_CrossEntropy)
+      - [x] [词表与 Token 化概览](/0909_LM_Basics_Tokenization)
+      - [x] [BPE 与 SentencePiece](/0910_LM_Basics_BPE)
   - 模型规模估算
-      - [ ] 参数量计算公式
-      - [ ] 训练 FLOPs 估算
-      - [ ] 显存占用估算
+      - [x] [参数量计算公式](/0911_LM_Basics_ParamCount)
+      - [x] [训练 FLOPs 估算](/0912_LM_Basics_TrainFLOPs)
+      - [x] [显存占用估算](/0913_LM_Basics_MemoryEstimate)
   - 深度学习前置
-      - [ ] 反向传播与梯度
-      - [ ] 优化器 SGD 与 Adam
-      - [ ] 混合精度 FP16 BF16
-      - [ ] GPU 显存与算力基础
-      - [ ] CUDA 与 GPU 架构入门
-      - [ ] Tensor Core 与算力单位
-      - [ ] HBM 带宽与 Roofline
+      - [x] [反向传播与梯度](/0914_LM_Basics_Backprop)
+      - [x] [优化器 SGD 与 Adam](/0915_LM_Basics_Optimizers)
+      - [x] [混合精度 FP16 BF16](/0916_LM_Basics_MixedPrecision)
+      - [x] [GPU 显存与算力基础](/0917_LM_Basics_GPUBasics)
+      - [x] [CUDA 与 GPU 架构入门](/0918_LM_Basics_CUDA)
+      - [x] [Tensor Core 与算力单位](/0919_LM_Basics_TensorCore)
+      - [x] [HBM 带宽与 Roofline](/0920_LM_Basics_Roofline)
 
 ## 3 预训练
 
