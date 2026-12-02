@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-02 18:32&nbsp;&nbsp; [数据 Tokenize 与打包](/0930_LM_Train_DataPacking)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataPacking
+- 2026-12-02 18:32&nbsp;&nbsp; [多语言与代码数据](/0929_LM_Train_MultilingualCode)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:MultilingualCode
+- 2026-12-02 18:32&nbsp;&nbsp; [数据去毒与过滤](/0928_LM_Train_DataFiltering)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataFiltering
+- 2026-12-02 18:32&nbsp;&nbsp; [语料格式与存储](/0927_LM_Train_CorpusFormat)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:CorpusFormat
+- 2026-12-02 18:31&nbsp;&nbsp; [网页爬取与 Common Crawl](/0926_LM_Train_CommonCrawl)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:CommonCrawl
+- 2026-12-02 18:31&nbsp;&nbsp; [版权与数据合规](/0925_LM_Train_DataCompliance)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataCompliance
+- 2026-12-02 18:31&nbsp;&nbsp; [数据质量评估](/0924_LM_Train_DataQuality)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataQuality
+- 2026-12-02 18:31&nbsp;&nbsp; [合成数据](/0923_LM_Train_SyntheticData)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:SyntheticData
+- 2026-12-02 18:31&nbsp;&nbsp; [数据配比与课程学习](/0922_LM_Train_DataMixing)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataMixing
+- 2026-12-02 18:31&nbsp;&nbsp; [数据清洗与去重](/0921_LM_Train_DataCleaning)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataCleaning
 - 2026-12-02 18:27&nbsp;&nbsp; [HBM 带宽与 Roofline](/0920_LM_Basics_Roofline)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Roofline
 - 2026-12-02 18:27&nbsp;&nbsp; [Tensor Core 与算力单位](/0919_LM_Basics_TensorCore)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TensorCore
 - 2026-12-02 18:27&nbsp;&nbsp; [CUDA 与 GPU 架构入门](/0918_LM_Basics_CUDA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:CUDA
@@ -891,7 +901,17 @@
 
 #### **Updated**
 
-- 2026-12-02 18:27&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 18:32&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 18:32&nbsp;&nbsp; [数据 Tokenize 与打包](/0930_LM_Train_DataPacking)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataPacking
+- 2026-12-02 18:32&nbsp;&nbsp; [多语言与代码数据](/0929_LM_Train_MultilingualCode)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:MultilingualCode
+- 2026-12-02 18:32&nbsp;&nbsp; [数据去毒与过滤](/0928_LM_Train_DataFiltering)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataFiltering
+- 2026-12-02 18:32&nbsp;&nbsp; [语料格式与存储](/0927_LM_Train_CorpusFormat)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:CorpusFormat
+- 2026-12-02 18:31&nbsp;&nbsp; [网页爬取与 Common Crawl](/0926_LM_Train_CommonCrawl)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:CommonCrawl
+- 2026-12-02 18:31&nbsp;&nbsp; [版权与数据合规](/0925_LM_Train_DataCompliance)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataCompliance
+- 2026-12-02 18:31&nbsp;&nbsp; [数据质量评估](/0924_LM_Train_DataQuality)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataQuality
+- 2026-12-02 18:31&nbsp;&nbsp; [合成数据](/0923_LM_Train_SyntheticData)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:SyntheticData
+- 2026-12-02 18:31&nbsp;&nbsp; [数据配比与课程学习](/0922_LM_Train_DataMixing)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataMixing
+- 2026-12-02 18:31&nbsp;&nbsp; [数据清洗与去重](/0921_LM_Train_DataCleaning)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataCleaning
 - 2026-12-02 18:27&nbsp;&nbsp; [HBM 带宽与 Roofline](/0920_LM_Basics_Roofline)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Roofline
 - 2026-12-02 18:27&nbsp;&nbsp; [Tensor Core 与算力单位](/0919_LM_Basics_TensorCore)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TensorCore
 - 2026-12-02 18:27&nbsp;&nbsp; [CUDA 与 GPU 架构入门](/0918_LM_Basics_CUDA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:CUDA
