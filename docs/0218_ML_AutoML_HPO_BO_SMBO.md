@@ -2,16 +2,14 @@
 Title | ML AutoML HPO BO SMBO
 -- | --
 Created @ | `2021-03-22T06:58:23Z`
-Last Modify @| `2022-12-24T13:20:42Z`
+Updated @| `2026-12-02T09:27:47Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/218)
 
 ---
-## Reference
-- [Sequential Model-Based Optimization for General Algorithm Conﬁguration](https://www.cs.ubc.ca/~hutter/papers/10-TR-SMAC.pdf)
-- [Demo - Maximize  Target Function ](https://nbviewer.jupyter.org/github/junxnone/examples/blob/master/BayesianOptimization/BayesianOptimization_visualization.ipynb)
 
-## Brief
+# SMBO
+
 - SMBO - Sequential model-based optimization
 - 类似于 Active Learning
 - 顺序模型
@@ -57,5 +55,8 @@ Next Step | ![image](https://user-images.githubusercontent.com/2216970/113120786
 
 
 
+## Reference
+- [Sequential Model-Based Optimization for General Algorithm Conﬁguration](https://www.cs.ubc.ca/~hutter/papers/10-TR-SMAC.pdf)
+- [Demo - Maximize  Target Function ](https://nbviewer.jupyter.org/github/junxnone/examples/blob/master/BayesianOptimization/BayesianOptimization_visualization.ipynb)
 
 
