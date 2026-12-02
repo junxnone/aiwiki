@@ -3,7 +3,7 @@
 | Title     | LM Intro OnlineAPI                                    |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:12:32Z`                                |
-| Updated @ | `2026-12-02T10:12:32Z`                                |
+| Updated @ | `2026-12-02T13:20:20Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/885) |
 
@@ -51,10 +51,10 @@ curl https://api.openai.com/v1/chat/completions \
 
 | 字段                | 说明                                                              |
 | ----------------- | --------------------------------------------------------------- |
-| `role: system`    | 系统提示：设定角色、规则、输出格式，见 [系统提示与角色设定](1056_LM_Prompt_SystemPrompt.md) |
+| `role: system`    | 系统提示：设定角色、规则、输出格式，见 [系统提示与角色设定](1067_LM_Prompt_SystemPrompt.md) |
 | `role: user`      | 用户输入                                                            |
 | `role: assistant` | 模型之前的回复（多轮对话需要把历史带上）                                            |
-| `role: tool`      | 工具调用结果，见 [Function Calling](1074_LM_Agent_FunctionCalling.md)   |
+| `role: tool`      | 工具调用结果，见 [Function Calling](1085_LM_Agent_FunctionCalling.md)   |
 
 表中两列：字段、说明。**API 是无状态的**：多轮对话要在每次请求里带上完整历史，历史越长越贵，见
 [上下文窗口与记忆](0875_LM_Intro_ContextWindow.md)。
@@ -66,13 +66,13 @@ curl https://api.openai.com/v1/chat/completions \
 | `model`                 | 模型名                                                                          |
 | `temperature` / `top_p` | 随机性，见 [Softmax 与温度](0904_LM_Basics_SoftmaxTemperature.md)                    |
 | `max_tokens`            | 最多生成 token（控制成本与长度）                                                          |
-| `stream`                | 流式返回，见 [流式输出 SSE](1050_LM_Deploy_Streaming.md)                               |
+| `stream`                | 流式返回，见 [流式输出 SSE](1061_LM_Deploy_Streaming.md)                               |
 | `stop`                  | 停止词                                                                          |
 | `n`                     | 一次生成多个候选                                                                     |
-| `response_format`       | JSON 模式 / JSON Schema，见 [输出格式 JSON 与结构化](1057_LM_Prompt_StructuredOutput.md) |
+| `response_format`       | JSON 模式 / JSON Schema，见 [输出格式 JSON 与结构化](1068_LM_Prompt_StructuredOutput.md) |
 | `tools` / `tool_choice` | 函数调用                                                                         |
 | `seed`                  | 尽量可复现                                                                        |
-| `logprobs`              | 返回 token 概率，见 [Logprobs 与采样实现](1000_LM_Infer_Logprobs.md)                    |
+| `logprobs`              | 返回 token 概率，见 [Logprobs 与采样实现](1011_LM_Infer_Logprobs.md)                    |
 
 表中两列：参数、作用。
 
@@ -114,19 +114,19 @@ print(call.function.name, call.function.arguments)
   - **Anthropic（Claude）**：Messages API，`system` 是独立字段，`max_tokens` 必填；
   - **Google Gemini**：`generateContent`，也提供 OpenAI 兼容端点；
   - **聚合网关**：LiteLLM / OpenRouter 用统一接口调用多厂商，见
-    [多模型路由](1044_LM_Deploy_ModelRouting.md)。
+    [多模型路由](1055_LM_Deploy_ModelRouting.md)。
 
 ## 工程要点
 
 1.  **超时与重试**：设置 `timeout`；对 `429 / 5xx` 指数退避重试，见 [HTTP
     客户端库](https://junxnone.github.io/xwiki/#/0691_Network_HTTP_Client)；
 2.  **限流**：遵守 RPM / TPM 限制，队列与并发控制，见
-    [计费与限流](1042_LM_Deploy_RateLimit.md)；
+    [计费与限流](1053_LM_Deploy_RateLimit.md)；
 3.  **成本监控**：记录 `usage`，按功能 / 用户统计；
 4.  **日志与脱敏**：不要记录敏感数据与 Key；
 5.  **缓存**：相同请求命中缓存，提示前缀利用厂商缓存折扣；
 6.  **降级**：主模型不可用时切备选模型；
-7.  **安全**：用户输入进提示要防提示注入，见 [提示注入与防护](1055_LM_Prompt_Injection.md)。
+7.  **安全**：用户输入进提示要防提示注入，见 [提示注入与防护](1066_LM_Prompt_Injection.md)。
 
 ## Reference
 
