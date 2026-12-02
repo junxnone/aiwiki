@@ -728,6 +728,15 @@ mode: tree
     - @1010  # 约束解码 Grammar
     - @1011  # Logprobs 与采样实现
     - @1012  # 长上下文推理
+    - @1013  # 上下文压缩
+    - @1014  # 推理成本估算
+    - @1015  # vLLM
+    - @1016  # SGLang
+    - @1017  # TensorRT-LLM
+    - @1018  # llama.cpp
+    - @1019  # OpenVINO GenAI
+    - @1020  # MLC LLM 与 ONNX Runtime
+    - @1021  # 推理引擎选型
   - @0820  # Deploy
     - @0844  # Sizing
     - @0843  # Format
