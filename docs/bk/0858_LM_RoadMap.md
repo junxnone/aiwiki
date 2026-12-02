@@ -3,7 +3,7 @@
 | Title     | LM RoadMap                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T09:52:45Z`                                |
-| Updated @ | `2026-12-02T11:01:08Z`                                |
+| Updated @ | `2026-12-02T11:09:40Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/858) |
 
@@ -217,12 +217,12 @@
       - [x] [LM Infer](/0819_LM_Infer)
       - [x] [Infer Basics](/0834_LM_Infer_Basics)
       - [x] [Infer Optimization](/0835_LM_Infer_Optimization)
-      - [ ] Prefill 与 Decode
-      - [ ] 推理延迟与吞吐指标
-      - [ ] TTFT 与 TPOT
-      - [ ] Roofline 与访存瓶颈
-      - [ ] 批处理与吞吐
-      - [ ] GPU 利用率分析
+      - [x] [Prefill 与 Decode](/0993_LM_Infer_PrefillDecode)
+      - [x] [推理延迟与吞吐指标](/0994_LM_Infer_LatencyThroughput)
+      - [x] [TTFT 与 TPOT](/0995_LM_Infer_TTFTTPOT)
+      - [x] [Roofline 与访存瓶颈](/0996_LM_Infer_MemoryBound)
+      - [x] [批处理与吞吐](/0997_LM_Infer_Batching)
+      - [x] [GPU 利用率分析](/0998_LM_Infer_GPUUtilization)
   - 关键技术
       - [x] [Infer KVCache](/0838_LM_Infer_KVCache)
       - [x] [Infer Attention](/0839_LM_Infer_Attention)
@@ -230,21 +230,21 @@
       - [x] [Infer Speculative](/0837_LM_Infer_Speculative)
       - [x] [Infer StructuredOutput](/0840_LM_Infer_StructuredOutput)
       - [x] [Infer CPU](/0841_LM_Infer_CPU)
-      - [ ] FlashAttention
-      - [ ] PagedAttention 与 vLLM
-      - [ ] Continuous Batching
-      - [ ] Prefix Cache
-      - [ ] Prefill Decode 分离
-      - [ ] Chunked Prefill
-      - [ ] RadixAttention
-      - [ ] KV Cache 卸载与分层
-      - [ ] LoRA 动态加载
-      - [ ] 长序列调度与抢占
-      - [ ] 投机解码 Medusa EAGLE
-      - [ ] 约束解码 Grammar
-      - [ ] Logprobs 与采样实现
+      - [x] [FlashAttention](/0999_LM_Infer_FlashAttention)
+      - [x] [PagedAttention 与 vLLM](/1000_LM_Infer_PagedAttention)
+      - [x] [Continuous Batching](/1001_LM_Infer_ContinuousBatching)
+      - [x] [Prefix Cache](/1002_LM_Infer_PrefixCache)
+      - [x] [Prefill Decode 分离](/1003_LM_Infer_Disaggregation)
+      - [x] [Chunked Prefill](/1004_LM_Infer_ChunkedPrefill)
+      - [x] [RadixAttention](/1005_LM_Infer_RadixAttention)
+      - [x] [KV Cache 卸载与分层](/1006_LM_Infer_KVOffload)
+      - [x] [LoRA 动态加载](/1007_LM_Infer_DynamicLoRA)
+      - [x] [长序列调度与抢占](/1008_LM_Infer_Scheduling)
+      - [x] [投机解码 Medusa EAGLE](/1009_LM_Infer_MedusaEAGLE)
+      - [x] [约束解码 Grammar](/1010_LM_Infer_GrammarDecoding)
+      - [x] [Logprobs 与采样实现](/1011_LM_Infer_Logprobs)
   - 长上下文
-      - [ ] 长上下文推理
+      - [x] [长上下文推理](/1012_LM_Infer_LongContext)
       - [ ] 上下文压缩
       - [ ] 推理成本估算
   - 推理引擎
