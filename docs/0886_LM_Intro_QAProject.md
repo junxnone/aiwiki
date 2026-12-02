@@ -2,7 +2,7 @@
 Title | LM Intro QAProject
 -- | --
 Created @ | `2026-12-02T10:12:35Z`
-Updated @| `2026-12-02T10:12:35Z`
+Updated @| `2026-12-02T13:20:23Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/886)
 
@@ -79,29 +79,29 @@ if __name__ == "__main__":
 
 环节 | 说明 | 深入
 -- | -- | --
-切分 | 片段大小与重叠影响检索质量 | [文档切分与 Embedding](1062_LM_RAG_Chunking.md)
-Embedding | 中文选 bge-m3 / Qwen-Embedding | [Embedding 模型选型](1067_LM_RAG_EmbeddingModels.md)
-检索 | 向量检索 + 关键词混合更稳 | [混合检索 BM25 加向量](1068_LM_RAG_HybridSearch.md)
-重排序 | 对 Top-k 精排再取前几 | [检索与重排序](1064_LM_RAG_Rerank.md)
-提示 | 要求"仅依据资料"、可拒答、引用 | [Prompt 工程基础](1052_LM_Prompt_Basics.md)
-评估 | 用问答对衡量命中与忠实度 | [RAG 评估](1065_LM_RAG_Evaluation.md)
+切分 | 片段大小与重叠影响检索质量 | [文档切分与 Embedding](1073_LM_RAG_Chunking.md)
+Embedding | 中文选 bge-m3 / Qwen-Embedding | [Embedding 模型选型](1078_LM_RAG_EmbeddingModels.md)
+检索 | 向量检索 + 关键词混合更稳 | [混合检索 BM25 加向量](1079_LM_RAG_HybridSearch.md)
+重排序 | 对 Top-k 精排再取前几 | [检索与重排序](1075_LM_RAG_Rerank.md)
+提示 | 要求"仅依据资料"、可拒答、引用 | [Prompt 工程基础](1063_LM_Prompt_Basics.md)
+评估 | 用问答对衡量命中与忠实度 | [RAG 评估](1076_LM_RAG_Evaluation.md)
 
 表中三列：环节、说明、深入。
 
 ## 迭代改进清单
 
-1. **检索不准**：调切分大小、加重叠、换 Embedding 模型、加重排序、查询改写，见 [查询改写与扩展](1069_LM_RAG_QueryRewrite.md)；
+1. **检索不准**：调切分大小、加重叠、换 Embedding 模型、加重排序、查询改写，见 [查询改写与扩展](1080_LM_RAG_QueryRewrite.md)；
 2. **回答不忠实**：降低 temperature、强化"只依据资料"指令、要求引用；
 3. **多轮对话**：把历史问题改写成独立问题再检索；
 4. **速度慢**：缓存 Embedding、减小 k、使用更小的模型或量化，见 [Deploy Sizing](0844_LM_Deploy_Sizing.md)；
 5. **界面**：用 Gradio / Streamlit 做 Web 界面，或接 Open WebUI / AnythingLLM；
-6. **更新文档**：按文件哈希增量更新，见 [知识库构建流程](1071_LM_RAG_KnowledgeBase.md)；
-7. **评测**：构造 20–50 个问答对，计算命中率，见 [评测集构建](1138_LM_Eval_DatasetConstruction.md)。
+6. **更新文档**：按文件哈希增量更新，见 [知识库构建流程](1082_LM_RAG_KnowledgeBase.md)；
+7. **评测**：构造 20–50 个问答对，计算命中率，见 [评测集构建](1149_LM_Eval_DatasetConstruction.md)。
 
 ## 常见问题
 
 - **答非所问**：片段过长 / 过短；看检索结果本身是否相关（先单独评估检索）；
-- **幻觉**：资料不足时模型仍编造——强化拒答指令，见 [RAG 常见问题排查](1072_LM_RAG_Troubleshooting.md)；
+- **幻觉**：资料不足时模型仍编造——强化拒答指令，见 [RAG 常见问题排查](1083_LM_RAG_Troubleshooting.md)；
 - **中文效果差**：Embedding 不适合中文；
 - **PDF 解析乱码 / 表格丢失**：用更好的解析器（Unstructured、MinerU 等）。
 
@@ -110,4 +110,5 @@ Embedding | 中文选 bge-m3 / Qwen-Embedding | [Embedding 模型选型](1067_LM
 - [Chroma Docs](https://docs.trychroma.com/)
 - [Ollama Embeddings](https://ollama.com/blog/embedding-models)
 - [BGE-M3](https://huggingface.co/BAAI/bge-m3)
+
 
