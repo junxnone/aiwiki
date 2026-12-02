@@ -2,7 +2,7 @@
 Title | LM Basics BERT
 -- | --
 Created @ | `2026-12-02T10:18:01Z`
-Updated @| `2026-12-02T10:18:01Z`
+Updated @| `2026-12-02T13:20:40Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/893)
 
@@ -66,7 +66,7 @@ cls = h[:, 0]                             # [CLS] 向量，可作句子表示（
 **DeBERTa** | 解耦注意力（内容与位置分开），效果强
 **ModernBERT** | 2024，用 RoPE、GeGLU、FlashAttention、8K 上下文现代化 BERT
 **中文**：BERT-wwm、MacBERT、ERNIE | 全词掩码等中文优化
-**Sentence-BERT / BGE / GTE / E5** | 以 BERT 类编码器训练的句向量，见 [Embedding 模型选型](1067_LM_RAG_EmbeddingModels.md)
+**Sentence-BERT / BGE / GTE / E5** | 以 BERT 类编码器训练的句向量，见 [Embedding 模型选型](1078_LM_RAG_EmbeddingModels.md)
 
 表中两列：模型、改进。
 
@@ -75,11 +75,12 @@ cls = h[:, 0]                             # [CLS] 向量，可作句子表示（
 - **仍然最合适**：文本分类、NER、关系抽取、句向量检索、重排序（Cross-Encoder）——**小而快、成本低、延迟毫秒级**；
 - **被 LLM 替代的**：开放域生成、复杂零样本任务；
 - **局限**：不能自然生成文本；输入长度通常 512（ModernBERT 扩展到 8K）；
-- 在 [RAG](0461_LM_RAG.md) 中，Embedding 与 Reranker 多基于 Encoder 架构，见 [检索与重排序](1064_LM_RAG_Rerank.md)。
+- 在 [RAG](0461_LM_RAG.md) 中，Embedding 与 Reranker 多基于 Encoder 架构，见 [检索与重排序](1075_LM_RAG_Rerank.md)。
 
 ## Reference
 
 - [BERT: Pre-training of Deep Bidirectional Transformers](https://arxiv.org/abs/1810.04805)
 - [RoBERTa](https://arxiv.org/abs/1907.11692)
 - [ModernBERT](https://arxiv.org/abs/2412.13663)
+
 
