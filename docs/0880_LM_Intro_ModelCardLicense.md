@@ -2,7 +2,7 @@
 Title | LM Intro ModelCardLicense
 -- | --
 Created @ | `2026-12-02T10:12:15Z`
-Updated @| `2026-12-02T10:12:15Z`
+Updated @| `2026-12-02T13:20:08Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/880)
 
@@ -49,7 +49,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/880)
 1. **商用许可**：是否允许、是否有用户量 / 营收门槛；
 2. **衍生模型**：微调、量化、合并后能否再分发？是否需保留署名 / 许可证 / 命名规则；
 3. **可接受使用政策**：禁止的用途（武器、监控、医疗诊断等）；
-4. **训练数据来源**：版权争议、个人信息风险，见 [版权与合规](1157_LM_Safety_Copyright.md)；
+4. **训练数据来源**：版权争议、个人信息风险，见 [版权与合规](1168_LM_Safety_Copyright.md)；
 5. **输出使用**：能否用模型输出训练其他模型（部分协议禁止，如用 LLaMA 输出训练非 LLaMA 模型的限制已逐步放开，仍需核对）；
 6. **地区与出口管制**：部分模型有地区限制；
 7. **依赖的第三方**：Tokenizer、数据集、LoRA 适配器的许可证；
@@ -74,4 +74,5 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/880)
 - [Hugging Face - Model Cards](https://huggingface.co/docs/hub/model-cards)
 - [Open Source Initiative - OSAID](https://opensource.org/ai)
 - [Llama 3 Community License](https://github.com/meta-llama/llama3/blob/main/LICENSE)
+
 
