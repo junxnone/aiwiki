@@ -3,7 +3,7 @@
 | Title     | LM Basics T5                                          |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:18:09Z`                                |
-| Updated @ | `2026-12-02T10:18:09Z`                                |
+| Updated @ | `2026-12-02T13:20:45Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/895) |
 
@@ -60,7 +60,7 @@ Encoder-Decoder。
 | **Flan-T5**         | 指令微调版本（上千个任务），零样本能力大增，**小而好用**                                          |
 | **UL2**             | 混合去噪目标（R/S/X-denoiser）统一多种预训练范式                                         |
 | **BART**            | 类似结构，去噪自编码，适合摘要 / 生成                                                    |
-| **Whisper**         | 音频编码器 + 文本解码器的 Encoder-Decoder 语音识别，见 [语音识别 ASR](1115_LM_Speech_ASR.md) |
+| **Whisper**         | 音频编码器 + 文本解码器的 Encoder-Decoder 语音识别，见 [语音识别 ASR](1126_LM_Speech_ASR.md) |
 | **MarianMT / NLLB** | 机器翻译专用                                                                  |
 
 表中两列：模型、特点。
