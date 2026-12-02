@@ -3,7 +3,7 @@
 | Title     | LM Basics ResidualNorm                                |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:17:34Z`                                |
-| Updated @ | `2026-12-02T10:17:34Z`                                |
+| Updated @ | `2026-12-02T13:20:28Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/888) |
 
@@ -36,7 +36,7 @@ $$ \\frac{\\partial \\mathbf{y}}{\\partial \\mathbf{x}} = \\mathbf{I} +
 很小，梯度也不会衰减为 0； 2. **让网络学"增量"**：每层只需学习对输入的修正量，更易优化； 3.
 **信息流通**：低层特征可直接传到高层； 4. 观点：残差流（residual
 stream）是模型内部的"主干总线"，各层读写其中的信息（可解释性研究的核心视角，见
-[可解释性与可追溯](1150_LM_Safety_Interpretability.md)）。
+[可解释性与可追溯](1161_LM_Safety_Interpretability.md)）。
 
 ## 归一化
 

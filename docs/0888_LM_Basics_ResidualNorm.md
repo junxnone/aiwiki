@@ -2,7 +2,7 @@
 Title | LM Basics ResidualNorm
 -- | --
 Created @ | `2026-12-02T10:17:34Z`
-Updated @| `2026-12-02T10:17:34Z`
+Updated @| `2026-12-02T13:20:28Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/888)
 
@@ -32,7 +32,7 @@ $$
 其中：$\mathbf{I}$ 是单位矩阵，保证即使 $\partial F/\partial \mathbf{x}$ 很小，梯度也不会衰减为 0；
 2. **让网络学"增量"**：每层只需学习对输入的修正量，更易优化；
 3. **信息流通**：低层特征可直接传到高层；
-4. 观点：残差流（residual stream）是模型内部的"主干总线"，各层读写其中的信息（可解释性研究的核心视角，见 [可解释性与可追溯](1150_LM_Safety_Interpretability.md)）。
+4. 观点：残差流（residual stream）是模型内部的"主干总线"，各层读写其中的信息（可解释性研究的核心视角，见 [可解释性与可追溯](1161_LM_Safety_Interpretability.md)）。
 
 ## 归一化
 
@@ -98,4 +98,5 @@ class Block(nn.Module):
 - [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
 - [Layer Normalization](https://arxiv.org/abs/1607.06450)
 - [Root Mean Square Layer Normalization](https://arxiv.org/abs/1910.07467)
+
 
