@@ -871,6 +871,9 @@ mode: tree
       - @0813  # N:M 半结构化稀疏
       - @0814  # LLM 剪枝
       - @0815  # 工具
+      - @1033  # 2:4 稀疏推理
+      - @1034  # SparseGPT 与 Wanda
+      - @1035  # 层剪枝与深度压缩
     - @0207  # 知识蒸馏
       - @0336  # 知识蒸馏发展历史
       - @0208  # Distilling the Knowledge in a Neural Network
@@ -885,6 +888,14 @@ mode: tree
       - LLM
         - @0697  # LLM 黑盒蒸馏
         - @0696  # LLM 白盒蒸馏
+      - @1036  # 蒸馏小模型实战
+    - @1031  # 小模型 SLM
+    - @1032  # 稀疏注意力
+    - @1037  # 早退出与动态计算
+    - @1038  # MoE 压缩
+    - @1039  # 编译优化 torch.compile
+    - @1040  # 算子融合与 Triton
+    - @1041  # 推理图优化
   - @0185  # OpenVINO
     - @0859  # OpenVINO RoadMap
     - @0933  # 安装与环境配置
