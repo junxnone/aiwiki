@@ -2,7 +2,7 @@
 Title | LM Basics MemoryEstimate
 -- | --
 Created @ | `2026-12-02T10:26:50Z`
-Updated @| `2026-12-02T10:26:50Z`
+Updated @| `2026-12-02T13:21:22Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/913)
 
@@ -40,7 +40,7 @@ $$
 M_{\text{train-static}} \approx 16\,N\ \text{bytes}
 $$
 
-其中：$N$ 为参数量。例：7B 模型 ≈ 112 GB（仅状态，不含激活）——**单张 80 GB 卡装不下**，需要 ZeRO / FSDP 分片或卸载，见 [数据并行与 ZeRO FSDP](0938_LM_Train_ZeROFSDP.md)。
+其中：$N$ 为参数量。例：7B 模型 ≈ 112 GB（仅状态，不含激活）——**单张 80 GB 卡装不下**，需要 ZeRO / FSDP 分片或卸载，见 [数据并行与 ZeRO FSDP](0949_LM_Train_ZeROFSDP.md)。
 
 ### 分片后的每卡显存
 
@@ -53,7 +53,7 @@ ZeRO-1 | 优化器状态 | $4N+12N/N_d$
 ZeRO-2 | + 梯度 | $2N+(2N+12N)/N_d$
 ZeRO-3 / FSDP | + 参数 | $16N/N_d$
 
-表中三列：阶段、分片内容、每卡约。张量并行 / 流水线并行进一步按 $N_{tp}\times N_{pp}$ 切分，见 [张量并行与流水线并行](0939_LM_Train_TPPP.md)。
+表中三列：阶段、分片内容、每卡约。张量并行 / 流水线并行进一步按 $N_{tp}\times N_{pp}$ 切分，见 [张量并行与流水线并行](0950_LM_Train_TPPP.md)。
 
 ## 激活显存
 
@@ -68,7 +68,7 @@ $$
 - **激活重计算（Gradient Checkpointing）**：只保存部分层的输入，反向时重算，显存降到约 $\sqrt{L}$ 或每层仅保存输入，代价多 ~33% 计算；
 - **FlashAttention**：去掉 $s^2$ 项；
 - **序列并行 / 张量并行**：分摊激活；
-- **减小微批 + 增加梯度累积**，见 [批大小与梯度累积](0936_LM_Train_BatchSize.md)。
+- **减小微批 + 增加梯度累积**，见 [批大小与梯度累积](0944_LM_Train_BatchSize.md)。
 
 ## 微调显存
 
@@ -80,7 +80,7 @@ $$
 **QLoRA** | 权重约 0.5 B（4-bit）+ 适配器 | 单卡 24 GB 可微调 33B，见 [QLoRA](0567_LM_FT_QLoRA.md)
 GaLore | 梯度低秩投影 | 见 [GaLore ReLoRA](0569_LM_FT_GaLoreReLoRA.md)
 
-表中三列：方式、每参数显存、说明。详见 [微调显存估算](0976_LM_FT_MemoryEstimate.md)。
+表中三列：方式、每参数显存、说明。详见 [微调显存估算](0987_LM_FT_MemoryEstimate.md)。
 
 ## 示例
 
@@ -118,4 +118,5 @@ print(train_state_gb(8e9, shard=8))       # FSDP 8 卡，每卡约 16 GB（不�
 - [ZeRO: Memory Optimizations Toward Training Trillion Parameter Models](https://arxiv.org/abs/1910.02054)
 - [Reducing Activation Recomputation in Large Transformer Models](https://arxiv.org/abs/2205.05198)
 - [Transformer Math 101](https://blog.eleuther.ai/transformer-math/)
+
 
