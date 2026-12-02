@@ -2,7 +2,7 @@
 Title | MO KD Theory
 -- | --
 Created @ | `2026-11-23T01:58:26Z`
-Updated @| `2026-11-23T02:43:05Z`
+Updated @| `2026-12-02T11:13:22Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/698)
 
@@ -15,7 +15,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/698)
 
 > 标注约定：未标注的内容来自上述论文原文；`[解读]` 是对论文的理解，`[经验]` 是一般经验，`[待核实]` 是未能确认的内容。
 
-本站相关：总览 [知识蒸馏](0207_MO_KD)；发展历史 [KD History](0336_MO_KD_History)；基础损失 [响应蒸馏](/0689_MO_KD_Response)；自蒸馏与正则化视角 [自蒸馏](/0693_MO_KD_Self)；模型优化技术总览 [模型性能优化技术](0471_MO)；与量化结合 [量化感知训练](/0703_MO_Quantization_QAT)；NNCF 工具 [OpenVINO NNCF](0451_Tools_OV_NNCF)。
+本站相关：总览 [知识蒸馏](0207_MO_KD)；发展历史 [KD History](0336_MO_KD_Timeline)；基础损失 [响应蒸馏](/0689_MO_KD_Response)；自蒸馏与正则化视角 [自蒸馏](/0693_MO_KD_Self)；模型优化技术总览 [模型性能优化技术](0471_MO)；与量化结合 [量化感知训练](/0703_MO_Quantization_QAT)；NNCF 工具 [OpenVINO NNCF](0451_Tools_OV_NNCF)。
 
 ## 1. 解决什么问题
 
@@ -140,5 +140,6 @@ $$
 - Furlanello T 等. Born Again Neural Networks. ICML 2018. arXiv:1805.04770
 - Yuan L 等. Revisiting Knowledge Distillation via Label Smoothing Regularization. arXiv:1909.11723
 - Müller R, Kornblith S, Hinton G. When Does Label Smoothing Help? NeurIPS 2019. arXiv:1906.02629
+
 
 
