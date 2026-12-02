@@ -2,7 +2,7 @@
 Title | LM Intro SelectionTree
 -- | --
 Created @ | `2026-12-02T10:05:57Z`
-Updated @| `2026-12-02T10:05:57Z`
+Updated @| `2026-12-02T13:19:26Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/865)
 
@@ -41,8 +41,8 @@ flowchart TD
 
 ### 1. 数据不能出域
 
-- 有 GPU：开放权重模型 + vLLM / TGI 等推理框架，见 [推理引擎选型](1010_LM_Infer_EngineSelection.md)；
-- 无 GPU：7B 级量化模型 + llama.cpp / OpenVINO 在 CPU / 集成显卡上运行，见 [CPU 与 NPU 推理](1034_LM_Deploy_CPUNPU.md)；
+- 有 GPU：开放权重模型 + vLLM / TGI 等推理框架，见 [推理引擎选型](1021_LM_Infer_EngineSelection.md)；
+- 无 GPU：7B 级量化模型 + llama.cpp / OpenVINO 在 CPU / 集成显卡上运行，见 [CPU 与 NPU 推理](1045_LM_Deploy_CPUNPU.md)；
 - 容量规划见 [Deploy Sizing](0844_LM_Deploy_Sizing.md)。
 
 ### 2. 按任务难度选档位
@@ -53,26 +53,27 @@ flowchart TD
 摘要、客服问答、知识库问答 | 中档模型 + RAG | 质量取决于检索，见 [RAG](0461_LM_RAG.md)
 代码生成、复杂推理、Agent | 旗舰 / 推理模型 | 错误成本高，强模型更划算
 多模态理解 | VLM | 见 [VLM](0506_LM_VLM.md)
-长文档分析 | 长上下文模型 / RAG | 见 [长上下文推理](1001_LM_Infer_LongContext.md)
+长文档分析 | 长上下文模型 / RAG | 见 [长上下文推理](1012_LM_Infer_LongContext.md)
 
 表中三列：任务类型、推荐档位、说明。
 
 ### 3. 延迟与成本敏感
 
-- 缓存：提示词缓存、语义缓存，见 [语义缓存](1041_LM_Deploy_SemanticCache.md)；
-- 路由：简单请求走小模型，困难请求走大模型，见 [多模型路由](1044_LM_Deploy_ModelRouting.md)；
-- 压缩：量化、蒸馏，见 [量化](0312_MO_Quantization.md)、[蒸馏小模型实战](1025_MO_KD_LLM_Practice.md)。
+- 缓存：提示词缓存、语义缓存，见 [语义缓存](1052_LM_Deploy_SemanticCache.md)；
+- 路由：简单请求走小模型，困难请求走大模型，见 [多模型路由](1055_LM_Deploy_ModelRouting.md)；
+- 压缩：量化、蒸馏，见 [量化](0312_MO_Quantization.md)、[蒸馏小模型实战](1036_MO_KD_LLM_Practice.md)。
 
 ## 核对清单
 
 1. 评测集覆盖了真实场景和边界情况；
 2. 比较了至少 3 个候选，含一个小模型基线；
-3. 记录了质量、延迟（TTFT / TPOT）、单次成本，见 [TTFT 与 TPOT](0984_LM_Infer_TTFTTPOT.md)；
+3. 记录了质量、延迟（TTFT / TPOT）、单次成本，见 [TTFT 与 TPOT](0995_LM_Infer_TTFTTPOT.md)；
 4. 评估了许可证与合规；
-5. 有降级与回滚方案，见 [灰度与回滚](1043_LM_Deploy_Canary.md)。
+5. 有降级与回滚方案，见 [灰度与回滚](1054_LM_Deploy_Canary.md)。
 
 ## Reference
 
 - [OpenAI - Model selection guide](https://platform.openai.com/docs/guides/model-selection)
 - [Chatbot Arena](https://lmarena.ai/)
+
 
