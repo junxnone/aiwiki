@@ -3,7 +3,7 @@
 | Title     | LM RoadMap                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T09:52:45Z`                                |
-| Updated @ | `2026-12-02T11:13:33Z`                                |
+| Updated @ | `2026-12-02T11:14:07Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/858) |
 
@@ -516,6 +516,7 @@
   - 相关路线
       - [x] [AI RoadMap](/0855_RoadMap)
       - [x] [CV RoadMap](/0857_CV_RoadMap)
+      - [x] [OpenVINO RoadMap](/0859_Tools_OV_RoadMap)
       - [x] [性能优化
         RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
       - [x] [Math
