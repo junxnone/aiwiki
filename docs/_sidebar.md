@@ -794,6 +794,17 @@
     - [Stable Diffusion](/0402_LM_VLM_StableDiffusion)
       - [Stable Diffusion 原理](/0445_LM_VLM_StableDiffusion_Algos)
       - [SD 应用 webui](/0440_LM_VLM_StableDiffusion_WebUI)
+    - [CLIP 对比学习](/1115_LM_VLM_CLIP)
+    - [视觉编码器与投影层](/1116_LM_VLM_VisionEncoder)
+    - [LLaVA 类架构](/1117_LM_VLM_LLaVA)
+    - [视频理解](/1118_LM_VLM_VideoUnderstanding)
+    - [Qwen-VL 与 InternVL](/1119_LM_VLM_QwenVLInternVL)
+    - [高分辨率与动态分辨率](/1120_LM_VLM_HighResolution)
+    - [多模态预训练数据](/1121_LM_VLM_PretrainData)
+    - [多模态对齐与指令](/1122_LM_VLM_InstructionTuning)
+    - [文档与 OCR 理解](/1123_LM_VLM_DocumentOCR)
+    - [GUI 与屏幕理解](/1124_LM_VLM_GUIUnderstanding)
+    - [多模态评测](/1125_LM_VLM_Benchmarks)
   - [大模型相关工具](/0497_LM_Tools)
     - [OPEA](/0501_LM_Tools_OPEA)
   - 入门与全局
@@ -1105,4 +1116,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2007321202</sub></kbd>
+<kbd><sub>@2014171202</sub></kbd>

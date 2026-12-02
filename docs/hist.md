@@ -4,6 +4,17 @@
 
 #### **Created**
 
+- 2026-12-02 20:13&nbsp;&nbsp; [多模态评测](/1125_LM_VLM_Benchmarks)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:Benchmarks
+- 2026-12-02 20:13&nbsp;&nbsp; [GUI 与屏幕理解](/1124_LM_VLM_GUIUnderstanding)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:GUIUnderstanding
+- 2026-12-02 20:13&nbsp;&nbsp; [文档与 OCR 理解](/1123_LM_VLM_DocumentOCR)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:DocumentOCR
+- 2026-12-02 20:13&nbsp;&nbsp; [多模态对齐与指令](/1122_LM_VLM_InstructionTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:InstructionTuning
+- 2026-12-02 20:13&nbsp;&nbsp; [多模态预训练数据](/1121_LM_VLM_PretrainData)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:PretrainData
+- 2026-12-02 20:13&nbsp;&nbsp; [高分辨率与动态分辨率](/1120_LM_VLM_HighResolution)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:HighResolution
+- 2026-12-02 20:13&nbsp;&nbsp; [Qwen-VL 与 InternVL](/1119_LM_VLM_QwenVLInternVL)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:QwenVLInternVL
+- 2026-12-02 20:12&nbsp;&nbsp; [视频理解](/1118_LM_VLM_VideoUnderstanding)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:VideoUnderstanding
+- 2026-12-02 20:12&nbsp;&nbsp; [LLaVA 类架构](/1117_LM_VLM_LLaVA)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:LLaVA
+- 2026-12-02 20:12&nbsp;&nbsp; [视觉编码器与投影层](/1116_LM_VLM_VisionEncoder)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:VisionEncoder
+- 2026-12-02 20:12&nbsp;&nbsp; [CLIP 对比学习](/1115_LM_VLM_CLIP)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:CLIP
 - 2026-12-02 20:06&nbsp;&nbsp; [日志与用户反馈闭环](/1114_LM_App_FeedbackLoop)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:FeedbackLoop
 - 2026-12-02 20:06&nbsp;&nbsp; [测试与持续评估](/1113_LM_App_ContinuousEval)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:ContinuousEval
 - 2026-12-02 20:06&nbsp;&nbsp; [成本延迟优化](/1112_LM_App_CostLatency)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:CostLatency
@@ -1084,7 +1095,18 @@
 
 #### **Updated**
 
-- 2026-12-02 20:06&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 20:13&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 20:13&nbsp;&nbsp; [多模态评测](/1125_LM_VLM_Benchmarks)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:Benchmarks
+- 2026-12-02 20:13&nbsp;&nbsp; [GUI 与屏幕理解](/1124_LM_VLM_GUIUnderstanding)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:GUIUnderstanding
+- 2026-12-02 20:13&nbsp;&nbsp; [文档与 OCR 理解](/1123_LM_VLM_DocumentOCR)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:DocumentOCR
+- 2026-12-02 20:13&nbsp;&nbsp; [多模态对齐与指令](/1122_LM_VLM_InstructionTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:InstructionTuning
+- 2026-12-02 20:13&nbsp;&nbsp; [多模态预训练数据](/1121_LM_VLM_PretrainData)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:PretrainData
+- 2026-12-02 20:13&nbsp;&nbsp; [高分辨率与动态分辨率](/1120_LM_VLM_HighResolution)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:HighResolution
+- 2026-12-02 20:13&nbsp;&nbsp; [Qwen-VL 与 InternVL](/1119_LM_VLM_QwenVLInternVL)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:QwenVLInternVL
+- 2026-12-02 20:12&nbsp;&nbsp; [视频理解](/1118_LM_VLM_VideoUnderstanding)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:VideoUnderstanding
+- 2026-12-02 20:12&nbsp;&nbsp; [LLaVA 类架构](/1117_LM_VLM_LLaVA)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:LLaVA
+- 2026-12-02 20:12&nbsp;&nbsp; [视觉编码器与投影层](/1116_LM_VLM_VisionEncoder)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:VisionEncoder
+- 2026-12-02 20:12&nbsp;&nbsp; [CLIP 对比学习](/1115_LM_VLM_CLIP)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:CLIP
 - 2026-12-02 20:06&nbsp;&nbsp; [日志与用户反馈闭环](/1114_LM_App_FeedbackLoop)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:FeedbackLoop
 - 2026-12-02 20:06&nbsp;&nbsp; [测试与持续评估](/1113_LM_App_ContinuousEval)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:ContinuousEval
 - 2026-12-02 20:06&nbsp;&nbsp; [成本延迟优化](/1112_LM_App_CostLatency)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:CostLatency

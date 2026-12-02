@@ -6535,6 +6535,105 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM VLM CLIP",
+      "group": 3,
+      "title": "CLIP 对比学习",
+      "url": "https://junxnone.github.io/aiwiki/#/1115_LM_VLM_CLIP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM VisionEncoder",
+      "group": 3,
+      "title": "视觉编码器与投影层",
+      "url": "https://junxnone.github.io/aiwiki/#/1116_LM_VLM_VisionEncoder",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM LLaVA",
+      "group": 3,
+      "title": "LLaVA 类架构",
+      "url": "https://junxnone.github.io/aiwiki/#/1117_LM_VLM_LLaVA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM VideoUnderstanding",
+      "group": 3,
+      "title": "视频理解",
+      "url": "https://junxnone.github.io/aiwiki/#/1118_LM_VLM_VideoUnderstanding",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM QwenVLInternVL",
+      "group": 3,
+      "title": "Qwen-VL 与 InternVL",
+      "url": "https://junxnone.github.io/aiwiki/#/1119_LM_VLM_QwenVLInternVL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM HighResolution",
+      "group": 3,
+      "title": "高分辨率与动态分辨率",
+      "url": "https://junxnone.github.io/aiwiki/#/1120_LM_VLM_HighResolution",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM PretrainData",
+      "group": 3,
+      "title": "多模态预训练数据",
+      "url": "https://junxnone.github.io/aiwiki/#/1121_LM_VLM_PretrainData",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM InstructionTuning",
+      "group": 3,
+      "title": "多模态对齐与指令",
+      "url": "https://junxnone.github.io/aiwiki/#/1122_LM_VLM_InstructionTuning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM DocumentOCR",
+      "group": 3,
+      "title": "文档与 OCR 理解",
+      "url": "https://junxnone.github.io/aiwiki/#/1123_LM_VLM_DocumentOCR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM GUIUnderstanding",
+      "group": 3,
+      "title": "GUI 与屏幕理解",
+      "url": "https://junxnone.github.io/aiwiki/#/1124_LM_VLM_GUIUnderstanding",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM Benchmarks",
+      "group": 3,
+      "title": "多模态评测",
+      "url": "https://junxnone.github.io/aiwiki/#/1125_LM_VLM_Benchmarks",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -13025,6 +13124,83 @@
     {
       "source": "aiwiki LM VLM",
       "target": "aiwiki LM VLM GLIP",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM CLIP",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM VisionEncoder",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM LLaVA",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM VideoUnderstanding",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM QwenVLInternVL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM HighResolution",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM PretrainData",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM InstructionTuning",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM DocumentOCR",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM GUIUnderstanding",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM Benchmarks",
       "value": 3,
       "visible": true,
       "expand": true
