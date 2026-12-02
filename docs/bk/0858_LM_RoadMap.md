@@ -3,7 +3,7 @@
 | Title     | LM RoadMap                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T09:52:45Z`                                |
-| Updated @ | `2026-12-02T10:46:36Z`                                |
+| Updated @ | `2026-12-02T10:53:06Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/858) |
 
@@ -158,16 +158,16 @@
 
   - 总览
       - [x] [大模型微调](/0410_LM_FT)
-      - [ ] 全参数微调与参数高效微调
-      - [ ] 微调数据构造
-      - [ ] 指令微调 SFT 实践
-      - [ ] 持续预训练
-      - [ ] 灾难性遗忘
-      - [ ] 数据混合与领域适配
-      - [ ] 多任务微调
-      - [ ] 长上下文微调
-      - [ ] 词表扩展与中文化
-      - [ ] 领域模型构建流程
+      - [x] [全参数微调与参数高效微调](/0960_LM_FT_FullVsPEFT)
+      - [x] [微调数据构造](/0961_LM_FT_DataConstruction)
+      - [x] [指令微调 SFT 实践](/0962_LM_FT_SFT)
+      - [x] [持续预训练](/0963_LM_FT_ContinualPretrain)
+      - [x] [灾难性遗忘](/0964_LM_FT_Forgetting)
+      - [x] [数据混合与领域适配](/0965_LM_FT_DomainAdaptation)
+      - [x] [多任务微调](/0966_LM_FT_MultiTask)
+      - [x] [长上下文微调](/0967_LM_FT_LongContext)
+      - [x] [词表扩展与中文化](/0968_LM_FT_VocabExtension)
+      - [x] [领域模型构建流程](/0969_LM_FT_DomainModel)
   - 参数高效微调
       - [x] [Adapter](/0412_LM_FT_Adapter)
       - [x] [AdapterFusion](/0571_LM_FT_AdapterFusion)
@@ -180,9 +180,9 @@
       - [x] [LoKr](/0493_LM_FT_LoKr)
       - [x] [OFT](/0495_LM_FT_OFT)
       - [x] [GaLore ReLoRA](/0569_LM_FT_GaLoreReLoRA)
-      - [ ] Prompt Tuning
-      - [ ] P-Tuning
-      - [ ] LoRA 秩与目标层选择
+      - [x] [Prompt Tuning](/0970_LM_FT_PromptTuning)
+      - [x] [P-Tuning](/0971_LM_FT_PTuning)
+      - [x] [LoRA 秩与目标层选择](/0972_LM_FT_LoRARank)
       - [ ] DoRA 与 LoRA+
       - [ ] 量化感知微调
   - 对齐与推理
