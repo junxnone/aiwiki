@@ -3,19 +3,13 @@
 | Title     | ML Arch GD Momentum                                   |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2019-03-12T01:50:50Z`                                |
-| Updated @ | `2026-11-26T08:17:07Z`                                |
+| Updated @ | `2026-12-02T09:34:30Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/150) |
 
 -----
 
 # Momentum
-
-## Reference
-
-  - [神经网络优化算法：梯度下降法、Momentum、RMSprop和Adam](https://www.cnblogs.com/jiaxblog/p/9695042.html)
-
-## Brief
 
   - SGD --\> Momentum
   - **Momentum** - 对 SGD 进行指数加权平均平滑
@@ -60,3 +54,7 @@
 ![image](media/ecf1647079cd5bdc77c769307ee64d9fab35da95.png)
 
 ![image](media/10086dfca5b3fcca905cfdce1f882324ade4358c.png)
+
+## Reference
+
+  - [神经网络优化算法：梯度下降法、Momentum、RMSprop和Adam](https://www.cnblogs.com/jiaxblog/p/9695042.html)

@@ -2,7 +2,7 @@
 Title | ML Arch GD Momentum
 -- | --
 Created @ | `2019-03-12T01:50:50Z`
-Updated @| `2026-11-26T08:17:07Z`
+Updated @| `2026-12-02T09:34:30Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/150)
 
@@ -10,11 +10,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/150)
 
 # Momentum
 
-## Reference
 
-- [神经网络优化算法：梯度下降法、Momentum、RMSprop和Adam](https://www.cnblogs.com/jiaxblog/p/9695042.html)
-
-## Brief
 
 - SGD --> Momentum
 - **Momentum** - 对 SGD 进行指数加权平均平滑
@@ -65,5 +61,9 @@ Nesterov Momentum | $x_{ahead} = x + \mu v$<br>$v \leftarrow \mu v - \eta\, dx_{
 ![image](https://user-images.githubusercontent.com/2216970/54170647-72a82380-44b2-11e9-98ab-2973edceaa47.png)
 
 ![image](https://user-images.githubusercontent.com/2216970/113685798-33804700-96f9-11eb-97db-5ee4395456ae.png)
+
+## Reference
+
+- [神经网络优化算法：梯度下降法、Momentum、RMSprop和Adam](https://www.cnblogs.com/jiaxblog/p/9695042.html)
 
 
