@@ -707,6 +707,26 @@
     - [Speculative](/0837_LM_Infer_Speculative)
     - [StructuredOutput](/0840_LM_Infer_StructuredOutput)
     - [CPU](/0841_LM_Infer_CPU)
+    - [Prefill 与 Decode](/0993_LM_Infer_PrefillDecode)
+    - [推理延迟与吞吐指标](/0994_LM_Infer_LatencyThroughput)
+    - [TTFT 与 TPOT](/0995_LM_Infer_TTFTTPOT)
+    - [Roofline 与访存瓶颈](/0996_LM_Infer_MemoryBound)
+    - [批处理与吞吐](/0997_LM_Infer_Batching)
+    - [GPU 利用率分析](/0998_LM_Infer_GPUUtilization)
+    - [FlashAttention](/0999_LM_Infer_FlashAttention)
+    - [PagedAttention 与 vLLM](/1000_LM_Infer_PagedAttention)
+    - [Continuous Batching](/1001_LM_Infer_ContinuousBatching)
+    - [Prefix Cache](/1002_LM_Infer_PrefixCache)
+    - [Prefill Decode 分离](/1003_LM_Infer_Disaggregation)
+    - [Chunked Prefill](/1004_LM_Infer_ChunkedPrefill)
+    - [RadixAttention](/1005_LM_Infer_RadixAttention)
+    - [KV Cache 卸载与分层](/1006_LM_Infer_KVOffload)
+    - [LoRA 动态加载](/1007_LM_Infer_DynamicLoRA)
+    - [长序列调度与抢占](/1008_LM_Infer_Scheduling)
+    - [投机解码 Medusa EAGLE](/1009_LM_Infer_MedusaEAGLE)
+    - [约束解码 Grammar](/1010_LM_Infer_GrammarDecoding)
+    - [Logprobs 与采样实现](/1011_LM_Infer_Logprobs)
+    - [长上下文推理](/1012_LM_Infer_LongContext)
   - [Deploy](/0820_LM_Deploy)
     - [Sizing](/0844_LM_Deploy_Sizing)
     - [Format](/0843_LM_Deploy_Format)
@@ -983,4 +1003,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1901591202</sub></kbd>
+<kbd><sub>@1910241202</sub></kbd>

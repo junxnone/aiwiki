@@ -4,6 +4,26 @@
 
 #### **Created**
 
+- 2026-12-02 19:09&nbsp;&nbsp; [长上下文推理](/1012_LM_Infer_LongContext)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:LongContext
+- 2026-12-02 19:09&nbsp;&nbsp; [Logprobs 与采样实现](/1011_LM_Infer_Logprobs)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:Logprobs
+- 2026-12-02 19:09&nbsp;&nbsp; [约束解码 Grammar](/1010_LM_Infer_GrammarDecoding)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:GrammarDecoding
+- 2026-12-02 19:09&nbsp;&nbsp; [投机解码 Medusa EAGLE](/1009_LM_Infer_MedusaEAGLE)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:MedusaEAGLE
+- 2026-12-02 19:09&nbsp;&nbsp; [长序列调度与抢占](/1008_LM_Infer_Scheduling)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:Scheduling
+- 2026-12-02 19:09&nbsp;&nbsp; [LoRA 动态加载](/1007_LM_Infer_DynamicLoRA)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:DynamicLoRA
+- 2026-12-02 19:09&nbsp;&nbsp; [KV Cache 卸载与分层](/1006_LM_Infer_KVOffload)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:KVOffload
+- 2026-12-02 19:09&nbsp;&nbsp; [RadixAttention](/1005_LM_Infer_RadixAttention)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:RadixAttention
+- 2026-12-02 19:08&nbsp;&nbsp; [Chunked Prefill](/1004_LM_Infer_ChunkedPrefill)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:ChunkedPrefill
+- 2026-12-02 19:08&nbsp;&nbsp; [Prefill Decode 分离](/1003_LM_Infer_Disaggregation)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:Disaggregation
+- 2026-12-02 19:08&nbsp;&nbsp; [Prefix Cache](/1002_LM_Infer_PrefixCache)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:PrefixCache
+- 2026-12-02 19:08&nbsp;&nbsp; [Continuous Batching](/1001_LM_Infer_ContinuousBatching)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:ContinuousBatching
+- 2026-12-02 19:08&nbsp;&nbsp; [PagedAttention 与 vLLM](/1000_LM_Infer_PagedAttention)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:PagedAttention
+- 2026-12-02 19:08&nbsp;&nbsp; [FlashAttention](/0999_LM_Infer_FlashAttention)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:FlashAttention
+- 2026-12-02 19:08&nbsp;&nbsp; [GPU 利用率分析](/0998_LM_Infer_GPUUtilization)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:GPUUtilization
+- 2026-12-02 19:08&nbsp;&nbsp; [批处理与吞吐](/0997_LM_Infer_Batching)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:Batching
+- 2026-12-02 19:08&nbsp;&nbsp; [Roofline 与访存瓶颈](/0996_LM_Infer_MemoryBound)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:MemoryBound
+- 2026-12-02 19:08&nbsp;&nbsp; [TTFT 与 TPOT](/0995_LM_Infer_TTFTTPOT)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:TTFTTPOT
+- 2026-12-02 19:08&nbsp;&nbsp; [推理延迟与吞吐指标](/0994_LM_Infer_LatencyThroughput)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:LatencyThroughput
+- 2026-12-02 19:08&nbsp;&nbsp; [Prefill 与 Decode](/0993_LM_Infer_PrefillDecode)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:PrefillDecode
 - 2026-12-02 19:01&nbsp;&nbsp; [微调后的合并与导出](/0992_LM_FT_ExportMerge)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:ExportMerge
 - 2026-12-02 19:00&nbsp;&nbsp; [微调失败排查](/0991_LM_FT_Troubleshooting)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:Troubleshooting
 - 2026-12-02 19:00&nbsp;&nbsp; [多卡微调 DeepSpeed](/0990_LM_FT_MultiGPU)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:MultiGPU
@@ -963,7 +983,27 @@
 
 #### **Updated**
 
-- 2026-12-02 19:01&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 19:09&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 19:09&nbsp;&nbsp; [长上下文推理](/1012_LM_Infer_LongContext)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:LongContext
+- 2026-12-02 19:09&nbsp;&nbsp; [Logprobs 与采样实现](/1011_LM_Infer_Logprobs)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:Logprobs
+- 2026-12-02 19:09&nbsp;&nbsp; [约束解码 Grammar](/1010_LM_Infer_GrammarDecoding)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:GrammarDecoding
+- 2026-12-02 19:09&nbsp;&nbsp; [投机解码 Medusa EAGLE](/1009_LM_Infer_MedusaEAGLE)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:MedusaEAGLE
+- 2026-12-02 19:09&nbsp;&nbsp; [长序列调度与抢占](/1008_LM_Infer_Scheduling)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:Scheduling
+- 2026-12-02 19:09&nbsp;&nbsp; [LoRA 动态加载](/1007_LM_Infer_DynamicLoRA)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:DynamicLoRA
+- 2026-12-02 19:09&nbsp;&nbsp; [KV Cache 卸载与分层](/1006_LM_Infer_KVOffload)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:KVOffload
+- 2026-12-02 19:09&nbsp;&nbsp; [RadixAttention](/1005_LM_Infer_RadixAttention)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:RadixAttention
+- 2026-12-02 19:08&nbsp;&nbsp; [Chunked Prefill](/1004_LM_Infer_ChunkedPrefill)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:ChunkedPrefill
+- 2026-12-02 19:08&nbsp;&nbsp; [Prefill Decode 分离](/1003_LM_Infer_Disaggregation)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:Disaggregation
+- 2026-12-02 19:08&nbsp;&nbsp; [Prefix Cache](/1002_LM_Infer_PrefixCache)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:PrefixCache
+- 2026-12-02 19:08&nbsp;&nbsp; [Continuous Batching](/1001_LM_Infer_ContinuousBatching)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:ContinuousBatching
+- 2026-12-02 19:08&nbsp;&nbsp; [PagedAttention 与 vLLM](/1000_LM_Infer_PagedAttention)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:PagedAttention
+- 2026-12-02 19:08&nbsp;&nbsp; [FlashAttention](/0999_LM_Infer_FlashAttention)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:FlashAttention
+- 2026-12-02 19:08&nbsp;&nbsp; [GPU 利用率分析](/0998_LM_Infer_GPUUtilization)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:GPUUtilization
+- 2026-12-02 19:08&nbsp;&nbsp; [批处理与吞吐](/0997_LM_Infer_Batching)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:Batching
+- 2026-12-02 19:08&nbsp;&nbsp; [Roofline 与访存瓶颈](/0996_LM_Infer_MemoryBound)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:MemoryBound
+- 2026-12-02 19:08&nbsp;&nbsp; [TTFT 与 TPOT](/0995_LM_Infer_TTFTTPOT)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:TTFTTPOT
+- 2026-12-02 19:08&nbsp;&nbsp; [推理延迟与吞吐指标](/0994_LM_Infer_LatencyThroughput)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:LatencyThroughput
+- 2026-12-02 19:08&nbsp;&nbsp; [Prefill 与 Decode](/0993_LM_Infer_PrefillDecode)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:PrefillDecode
 - 2026-12-02 19:01&nbsp;&nbsp; [微调后的合并与导出](/0992_LM_FT_ExportMerge)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:ExportMerge
 - 2026-12-02 19:00&nbsp;&nbsp; [微调失败排查](/0991_LM_FT_Troubleshooting)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:Troubleshooting
 - 2026-12-02 19:00&nbsp;&nbsp; [多卡微调 DeepSpeed](/0990_LM_FT_MultiGPU)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:MultiGPU

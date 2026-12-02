@@ -5563,6 +5563,186 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM Infer PrefillDecode",
+      "group": 3,
+      "title": "Prefill 与 Decode",
+      "url": "https://junxnone.github.io/aiwiki/#/0993_LM_Infer_PrefillDecode",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer LatencyThroughput",
+      "group": 3,
+      "title": "推理延迟与吞吐指标",
+      "url": "https://junxnone.github.io/aiwiki/#/0994_LM_Infer_LatencyThroughput",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer TTFTTPOT",
+      "group": 3,
+      "title": "TTFT 与 TPOT",
+      "url": "https://junxnone.github.io/aiwiki/#/0995_LM_Infer_TTFTTPOT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer MemoryBound",
+      "group": 3,
+      "title": "Roofline 与访存瓶颈",
+      "url": "https://junxnone.github.io/aiwiki/#/0996_LM_Infer_MemoryBound",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer Batching",
+      "group": 3,
+      "title": "批处理与吞吐",
+      "url": "https://junxnone.github.io/aiwiki/#/0997_LM_Infer_Batching",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer GPUUtilization",
+      "group": 3,
+      "title": "GPU 利用率分析",
+      "url": "https://junxnone.github.io/aiwiki/#/0998_LM_Infer_GPUUtilization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer FlashAttention",
+      "group": 3,
+      "title": "FlashAttention",
+      "url": "https://junxnone.github.io/aiwiki/#/0999_LM_Infer_FlashAttention",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer PagedAttention",
+      "group": 3,
+      "title": "PagedAttention 与 vLLM",
+      "url": "https://junxnone.github.io/aiwiki/#/1000_LM_Infer_PagedAttention",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer ContinuousBatching",
+      "group": 3,
+      "title": "Continuous Batching",
+      "url": "https://junxnone.github.io/aiwiki/#/1001_LM_Infer_ContinuousBatching",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer PrefixCache",
+      "group": 3,
+      "title": "Prefix Cache",
+      "url": "https://junxnone.github.io/aiwiki/#/1002_LM_Infer_PrefixCache",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer Disaggregation",
+      "group": 3,
+      "title": "Prefill Decode 分离",
+      "url": "https://junxnone.github.io/aiwiki/#/1003_LM_Infer_Disaggregation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer ChunkedPrefill",
+      "group": 3,
+      "title": "Chunked Prefill",
+      "url": "https://junxnone.github.io/aiwiki/#/1004_LM_Infer_ChunkedPrefill",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer RadixAttention",
+      "group": 3,
+      "title": "RadixAttention",
+      "url": "https://junxnone.github.io/aiwiki/#/1005_LM_Infer_RadixAttention",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer KVOffload",
+      "group": 3,
+      "title": "KV Cache 卸载与分层",
+      "url": "https://junxnone.github.io/aiwiki/#/1006_LM_Infer_KVOffload",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer DynamicLoRA",
+      "group": 3,
+      "title": "LoRA 动态加载",
+      "url": "https://junxnone.github.io/aiwiki/#/1007_LM_Infer_DynamicLoRA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer Scheduling",
+      "group": 3,
+      "title": "长序列调度与抢占",
+      "url": "https://junxnone.github.io/aiwiki/#/1008_LM_Infer_Scheduling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer MedusaEAGLE",
+      "group": 3,
+      "title": "投机解码 Medusa EAGLE",
+      "url": "https://junxnone.github.io/aiwiki/#/1009_LM_Infer_MedusaEAGLE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer GrammarDecoding",
+      "group": 3,
+      "title": "约束解码 Grammar",
+      "url": "https://junxnone.github.io/aiwiki/#/1010_LM_Infer_GrammarDecoding",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer Logprobs",
+      "group": 3,
+      "title": "Logprobs 与采样实现",
+      "url": "https://junxnone.github.io/aiwiki/#/1011_LM_Infer_Logprobs",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer LongContext",
+      "group": 3,
+      "title": "长上下文推理",
+      "url": "https://junxnone.github.io/aiwiki/#/1012_LM_Infer_LongContext",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -12363,6 +12543,146 @@
     {
       "source": "aiwiki LM Infer",
       "target": "aiwiki LM Infer CPU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer PrefillDecode",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer LatencyThroughput",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer TTFTTPOT",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer MemoryBound",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer Batching",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer GPUUtilization",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer FlashAttention",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer PagedAttention",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer ContinuousBatching",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer PrefixCache",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer Disaggregation",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer ChunkedPrefill",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer RadixAttention",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer KVOffload",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer DynamicLoRA",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer Scheduling",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer MedusaEAGLE",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer GrammarDecoding",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer Logprobs",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer LongContext",
       "value": 3,
       "visible": true,
       "expand": true
