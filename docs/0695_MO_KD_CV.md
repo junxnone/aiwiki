@@ -2,7 +2,7 @@
 Title | MO KD CV
 -- | --
 Created @ | `2026-11-23T01:52:29Z`
-Updated @| `2026-11-23T02:42:53Z`
+Updated @| `2026-12-02T11:13:09Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/695)
 
@@ -15,7 +15,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/695)
 
 > 标注约定：未标注的内容来自上述论文原文；`[解读]` 是对论文的理解，`[经验]` 是一般经验，`[待核实]` 是未能确认的内容。
 
-本站相关：总览 [知识蒸馏](0207_MO_KD)；发展历史 [KD History](0336_MO_KD_History)；基础损失 [响应蒸馏](/0689_MO_KD_Response)；特征对齐类方法 [特征蒸馏](/0690_MO_KD_Feature)；DeiT 笔记 [DeiT](0253_ML_Transformer_DeiT)。
+本站相关：总览 [知识蒸馏](0207_MO_KD)；发展历史 [KD History](0336_MO_KD_Timeline)；基础损失 [响应蒸馏](/0689_MO_KD_Response)；特征对齐类方法 [特征蒸馏](/0690_MO_KD_Feature)；DeiT 笔记 [DeiT](0253_ML_Transformer_DeiT)。
 
 ## 1. 解决什么问题
 
@@ -178,5 +178,6 @@ DeiT 展示了用卷积网络做 Teacher 训练视觉 Transformer 的方法（�
 - Zheng Z, Ye R, Wang P, Ren D, Zuo W, Hou Q, Cheng M-M. Localization Distillation for Dense Object Detection. CVPR 2022. arXiv:2102.12252
 - Shu C, Liu Y, Gao J, Yan Z, Shen C. Channel-wise Knowledge Distillation for Dense Prediction. ICCV 2021. arXiv:2011.13256
 - Touvron H, Cord M, Douze M, Massa F, Sablayrolles A, Jégou H. Training data-efficient image transformers & distillation through attention. ICML 2021. arXiv:2012.12877
+
 
 
