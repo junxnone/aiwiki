@@ -3,7 +3,7 @@
 | Title     | LM Basics Optimizers                                  |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:26:56Z`                                |
-| Updated @ | `2026-12-02T10:26:56Z`                                |
+| Updated @ | `2026-12-02T13:21:28Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/915) |
 
@@ -79,8 +79,8 @@ opt = torch.optim.AdamW(
 | $\\beta\_1,\\beta\_2$ | 0.9, 0.95（或 0.999）                          | 小 $\\beta\_2$ 使二阶矩更跟随，缓解 loss spike                   |
 | $\\epsilon$           | $10^{-8}$（BF16 常 $10^{-5}$）                 | 太小可能数值不稳                                              |
 | 权重衰减                  | 0.1                                         | Norm / bias 不衰减                                       |
-| 学习率                   | $10^{-4}$ \~ $6\\times10^{-4}$（小模型更大，大模型更小） | 配合预热 + 余弦衰减，见 [学习率调度与预热](0935_LM_Train_LRSchedule.md) |
-| 梯度裁剪                  | 1.0                                         | 见 [梯度裁剪与溢出](0942_LM_Train_GradClip.md)                |
+| 学习率                   | $10^{-4}$ \~ $6\\times10^{-4}$（小模型更大，大模型更小） | 配合预热 + 余弦衰减，见 [学习率调度与预热](0942_LM_Train_LRSchedule.md) |
+| 梯度裁剪                  | 1.0                                         | 见 [梯度裁剪与溢出](0953_LM_Train_GradClip.md)                |
 
 表中三列：超参数、典型值、说明。
 
@@ -93,7 +93,7 @@ Adam 为每个参数多存 $m$、$v$ 两份 FP32 状态（共 8 B/参数），�
   - **Adafactor**：二阶矩分解为行列因子，近似省显存（T5、PaLM）；
   - **Lion**：只保留动量（符号更新），省一份状态；
   - **ZeRO 分片 / CPU 卸载** 优化器状态，见 [数据并行与 ZeRO
-    FSDP](0938_LM_Train_ZeROFSDP.md)；
+    FSDP](0949_LM_Train_ZeROFSDP.md)；
   - **GaLore**：梯度低秩投影后再更新，见 [GaLore ReLoRA](0569_LM_FT_GaLoreReLoRA.md)。
 
 ## 其他优化器
@@ -115,9 +115,9 @@ Adam 为每个参数多存 $m$、$v$ 两份 FP32 状态（共 8 B/参数），�
 1.  默认 **AdamW (0.9, 0.95)**，权重衰减 0.1，预热 + 余弦；
 2.  **学习率随批大小缩放**（平方根或线性），大批量要更长预热；
 3.  微调用更小学习率：全参数 $10^{-5}\\sim10^{-6}$，LoRA $10^{-4}\\sim10^{-3}$，见
-    [LoRA 秩与目标层选择](0961_LM_FT_LoRARank.md)；
+    [LoRA 秩与目标层选择](0972_LM_FT_LoRARank.md)；
 4.  使用 `fused=True` 或 `torch.compile` 加速优化器；
-5.  优化器状态要随**检查点**保存，否则续训会跳变，见 [断点续训与容错](0940_LM_Train_Checkpoint.md)；
+5.  优化器状态要随**检查点**保存，否则续训会跳变，见 [断点续训与容错](0951_LM_Train_Checkpoint.md)；
 6.  不稳定时：降低 $\\beta\_2$、增大 $\\epsilon$、降低学习率、加 QK-Norm，见 [Train
     Stability](0831_LM_Train_Stability.md)。
 
