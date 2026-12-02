@@ -3,7 +3,7 @@
 | Title     | MO KD Response                                        |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-23T01:43:08Z`                                |
-| Updated @ | `2026-11-23T02:42:29Z`                                |
+| Updated @ | `2026-12-02T11:12:41Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/689) |
 
@@ -25,7 +25,7 @@ Knowledge Distillation*，CVPR 2022，arXiv:2203.08679）对 KD 损失的解耦�
 > 标注约定：未标注的内容来自上述论文原文；`[解读]` 是对论文的理解，`[经验]` 是一般经验，`[待核实]` 是未能确认的内容。
 
 本站相关：总览 [知识蒸馏](0207_MO_KD)；Hinton 原文笔记 [Distilling the Knowledge in a
-Neural Network](0208_MO_KD_s)；发展历史 [KD History](0336_MO_KD_History)；视觉
+Neural Network](0208_MO_KD_s)；发展历史 [KD History](0336_MO_KD_Timeline)；视觉
 Transformer 中的 hard 蒸馏 [DeiT](0253_ML_Transformer_DeiT)；其他类别见
 [特征蒸馏](/0690_MO_KD_Feature)、[自蒸馏](/0693_MO_KD_Self)、[理论与实践](/0698_MO_KD_Theory)。
 
