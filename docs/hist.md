@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-02 19:36&nbsp;&nbsp; [长任务与异步队列](/1062_LM_Deploy_AsyncQueue)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:AsyncQueue
+- 2026-12-02 19:36&nbsp;&nbsp; [流式输出 SSE](/1061_LM_Deploy_Streaming)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Streaming
+- 2026-12-02 19:36&nbsp;&nbsp; [API 兼容 OpenAI 接口](/1060_LM_Deploy_OpenAIAPI)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:OpenAIAPI
+- 2026-12-02 19:36&nbsp;&nbsp; [成本优化与削峰](/1059_LM_Deploy_CostOptimization)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:CostOptimization
+- 2026-12-02 19:36&nbsp;&nbsp; [可观测 日志指标追踪](/1058_LM_Deploy_Observability)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Observability
+- 2026-12-02 19:36&nbsp;&nbsp; [SLA 与容量规划](/1057_LM_Deploy_SLA)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:SLA
+- 2026-12-02 19:36&nbsp;&nbsp; [A/B 测试](/1056_LM_Deploy_ABTest)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:ABTest
+- 2026-12-02 19:36&nbsp;&nbsp; [多模型路由](/1055_LM_Deploy_ModelRouting)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:ModelRouting
+- 2026-12-02 19:36&nbsp;&nbsp; [灰度与回滚](/1054_LM_Deploy_Canary)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Canary
+- 2026-12-02 19:36&nbsp;&nbsp; [计费与限流](/1053_LM_Deploy_RateLimit)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:RateLimit
 - 2026-12-02 19:30&nbsp;&nbsp; [语义缓存](/1052_LM_Deploy_SemanticCache)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:SemanticCache
 - 2026-12-02 19:30&nbsp;&nbsp; [弹性伸缩与排队](/1051_LM_Deploy_Autoscaling)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Autoscaling
 - 2026-12-02 19:30&nbsp;&nbsp; [私有化部署方案](/1050_LM_Deploy_OnPremise)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:OnPremise
@@ -1022,7 +1032,17 @@
 
 #### **Updated**
 
-- 2026-12-02 19:30&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 19:36&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 19:36&nbsp;&nbsp; [长任务与异步队列](/1062_LM_Deploy_AsyncQueue)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:AsyncQueue
+- 2026-12-02 19:36&nbsp;&nbsp; [流式输出 SSE](/1061_LM_Deploy_Streaming)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Streaming
+- 2026-12-02 19:36&nbsp;&nbsp; [API 兼容 OpenAI 接口](/1060_LM_Deploy_OpenAIAPI)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:OpenAIAPI
+- 2026-12-02 19:36&nbsp;&nbsp; [成本优化与削峰](/1059_LM_Deploy_CostOptimization)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:CostOptimization
+- 2026-12-02 19:36&nbsp;&nbsp; [可观测 日志指标追踪](/1058_LM_Deploy_Observability)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Observability
+- 2026-12-02 19:36&nbsp;&nbsp; [SLA 与容量规划](/1057_LM_Deploy_SLA)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:SLA
+- 2026-12-02 19:36&nbsp;&nbsp; [A/B 测试](/1056_LM_Deploy_ABTest)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:ABTest
+- 2026-12-02 19:36&nbsp;&nbsp; [多模型路由](/1055_LM_Deploy_ModelRouting)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:ModelRouting
+- 2026-12-02 19:36&nbsp;&nbsp; [灰度与回滚](/1054_LM_Deploy_Canary)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Canary
+- 2026-12-02 19:36&nbsp;&nbsp; [计费与限流](/1053_LM_Deploy_RateLimit)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:RateLimit
 - 2026-12-02 19:30&nbsp;&nbsp; [语义缓存](/1052_LM_Deploy_SemanticCache)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:SemanticCache
 - 2026-12-02 19:30&nbsp;&nbsp; [弹性伸缩与排队](/1051_LM_Deploy_Autoscaling)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Autoscaling
 - 2026-12-02 19:30&nbsp;&nbsp; [私有化部署方案](/1050_LM_Deploy_OnPremise)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:OnPremise

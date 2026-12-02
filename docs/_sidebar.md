@@ -760,6 +760,16 @@
     - [私有化部署方案](/1050_LM_Deploy_OnPremise)
     - [弹性伸缩与排队](/1051_LM_Deploy_Autoscaling)
     - [语义缓存](/1052_LM_Deploy_SemanticCache)
+    - [A/B 测试](/1056_LM_Deploy_ABTest)
+    - [长任务与异步队列](/1062_LM_Deploy_AsyncQueue)
+    - [灰度与回滚](/1054_LM_Deploy_Canary)
+    - [成本优化与削峰](/1059_LM_Deploy_CostOptimization)
+    - [多模型路由](/1055_LM_Deploy_ModelRouting)
+    - [可观测 日志指标追踪](/1058_LM_Deploy_Observability)
+    - [API 兼容 OpenAI 接口](/1060_LM_Deploy_OpenAIAPI)
+    - [计费与限流](/1053_LM_Deploy_RateLimit)
+    - [SLA 与容量规划](/1057_LM_Deploy_SLA)
+    - [流式输出 SSE](/1061_LM_Deploy_Streaming)
   - [RAG](/0461_LM_RAG)
   - [多模态大模型](/0505_LM_LMMs)
   - [VLM](/0506_LM_VLM)
@@ -1042,4 +1052,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1932051202</sub></kbd>
+<kbd><sub>@1937261202</sub></kbd>

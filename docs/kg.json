@@ -5977,6 +5977,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM Deploy RateLimit",
+      "group": 3,
+      "title": "计费与限流",
+      "url": "https://junxnone.github.io/aiwiki/#/1053_LM_Deploy_RateLimit",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy Canary",
+      "group": 3,
+      "title": "灰度与回滚",
+      "url": "https://junxnone.github.io/aiwiki/#/1054_LM_Deploy_Canary",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy ModelRouting",
+      "group": 3,
+      "title": "多模型路由",
+      "url": "https://junxnone.github.io/aiwiki/#/1055_LM_Deploy_ModelRouting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy ABTest",
+      "group": 3,
+      "title": "A/B 测试",
+      "url": "https://junxnone.github.io/aiwiki/#/B 测试](",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy SLA",
+      "group": 3,
+      "title": "SLA 与容量规划",
+      "url": "https://junxnone.github.io/aiwiki/#/1057_LM_Deploy_SLA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy Observability",
+      "group": 3,
+      "title": "可观测 日志指标追踪",
+      "url": "https://junxnone.github.io/aiwiki/#/1058_LM_Deploy_Observability",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy CostOptimization",
+      "group": 3,
+      "title": "成本优化与削峰",
+      "url": "https://junxnone.github.io/aiwiki/#/1059_LM_Deploy_CostOptimization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy OpenAIAPI",
+      "group": 3,
+      "title": "API 兼容 OpenAI 接口",
+      "url": "https://junxnone.github.io/aiwiki/#/1060_LM_Deploy_OpenAIAPI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy Streaming",
+      "group": 3,
+      "title": "流式输出 SSE",
+      "url": "https://junxnone.github.io/aiwiki/#/1061_LM_Deploy_Streaming",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy AsyncQueue",
+      "group": 3,
+      "title": "长任务与异步队列",
+      "url": "https://junxnone.github.io/aiwiki/#/1062_LM_Deploy_AsyncQueue",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -13258,6 +13348,76 @@
     {
       "source": "aiwiki LM Deploy",
       "target": "aiwiki LM Deploy SemanticCache",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy RateLimit",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy Canary",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy ModelRouting",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy ABTest",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy SLA",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy Observability",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy CostOptimization",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy OpenAIAPI",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy Streaming",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy AsyncQueue",
       "value": 3,
       "visible": true,
       "expand": true
