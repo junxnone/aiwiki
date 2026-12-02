@@ -1161,6 +1161,8 @@
 
 #### **Updated**
 
+- 2026-12-02 21:22&nbsp;&nbsp; [损失曲线解读](/0947_LM_Train_LossCurve)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LossCurve
+- 2026-12-02 21:22&nbsp;&nbsp; [批大小与梯度累积](/0944_LM_Train_BatchSize)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:BatchSize
 - 2026-12-02 21:22&nbsp;&nbsp; [学习率调度与预热](/0942_LM_Train_LRSchedule)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LRSchedule
 - 2026-12-02 21:22&nbsp;&nbsp; [小模型消融实验](/0939_LM_Train_Ablation)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Ablation
 - 2026-12-02 21:22&nbsp;&nbsp; [Epoch 与过训练](/0934_LM_Train_Overtraining)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Overtraining
@@ -1519,8 +1521,6 @@
 - 2026-12-02 18:46&nbsp;&nbsp; [断点续训与容错](/0951_LM_Train_Checkpoint)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Checkpoint
 - 2026-12-02 18:46&nbsp;&nbsp; [张量并行与流水线并行](/0950_LM_Train_TPPP)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:TPPP
 - 2026-12-02 18:45&nbsp;&nbsp; [数据并行与 ZeRO FSDP](/0949_LM_Train_ZeROFSDP)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:ZeROFSDP
-- 2026-12-02 18:45&nbsp;&nbsp; [损失曲线解读](/0947_LM_Train_LossCurve)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LossCurve
-- 2026-12-02 18:45&nbsp;&nbsp; [批大小与梯度累积](/0944_LM_Train_BatchSize)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:BatchSize
 - 2026-12-02 18:31&nbsp;&nbsp; [网页爬取与 Common Crawl](/0926_LM_Train_CommonCrawl)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:CommonCrawl
 - 2026-12-02 18:26&nbsp;&nbsp; [参数量计算公式](/0911_LM_Basics_ParamCount)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:ParamCount
 - 2026-12-02 18:26&nbsp;&nbsp; [BPE 与 SentencePiece](/0910_LM_Basics_BPE)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:BPE
