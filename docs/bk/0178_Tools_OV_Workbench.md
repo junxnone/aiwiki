@@ -3,7 +3,7 @@
 | Title     | Tools OV Workbench                                    |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2020-02-03T03:42:45Z`                                |
-| Updated @ | `2026-11-29T12:09:10Z`                                |
+| Updated @ | `2026-12-02T10:47:33Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/178) |
 
@@ -14,11 +14,16 @@
 Deep Learning Workbench（DL Workbench）是 OpenVINO 提供的基于 Web 的图形界面工具，把「下载模型
 → 转换 → 量化 → 精度检查 → 性能对比」整条流程放在一个界面里完成，不需要手写命令行。
 
-> 该工具在较新的 OpenVINO 版本中已被官方弃用，请以官方文档为准；命令行替代方案是 Model Optimizer /
-> `ovc`、`benchmark_app`、NNCF（见 [NNCF](0451_Tools_OV_NNCF.md)）。
+> **已停止维护，不要再使用**：本地安装版的 DL Workbench 在 OpenVINO 2022.3
+> 被弃用（只做严重缺陷修复），2023-08-28
+> 项目仓库被归档为只读；官方的停止维护声明里还说明它存在已知的安全问题。命令行替代方案：`ovc`（见
+> [ovc 与 convert\_model](0940_Tools_OV_OVC.md)）、`benchmark_app`（见
+> [benchmark\_app](0937_Tools_OV_BenchmarkApp.md)）、NNCF（见
+> [NNCF](0451_Tools_OV_NNCF.md)）。本文只保留它的功能介绍，作为历史参考。
 
   - 基于web的图形界面
-  - Download Intel OpenVINO model zoo
+  - Download Intel OpenVINO model zoo（Open Model Zoo 已不再维护，现在用
+    HuggingFace 上的 `OpenVINO/` 模型库）
   - Model Optimizer
   - INT8 model
   - Accuracy Checker
@@ -49,12 +54,12 @@ flowchart LR
 
 ## 功能对应
 
-| 功能      | 对应的命令行工具                                      |
-| ------- | --------------------------------------------- |
-| 模型转换    | Model Optimizer（`mo`）/ `ovc`                  |
-| 性能测试    | `benchmark_app`                               |
-| 精度检查    | Accuracy Checker                              |
-| INT8 量化 | POT（已被 NNCF 替代，见 [POT](0177_Tools_OV_POT.md)） |
+| 功能      | 对应的命令行工具                                                                           |
+| ------- | ---------------------------------------------------------------------------------- |
+| 模型转换    | `ovc` / `ov.convert_model()`（`mo` 已移除）                                             |
+| 性能测试    | `benchmark_app`，见 [benchmark\_app](0937_Tools_OV_BenchmarkApp.md)                  |
+| 精度检查    | 自己写验证脚本（Accuracy Checker 随开发工具包一起停止）                                               |
+| INT8 量化 | NNCF（POT 已被替代，见 [POT](0177_Tools_OV_POT.md)、[INT8 模型](0182_Tools_OV_INT8Model.md)） |
 
 表中：对比结论：Workbench 是这些命令行工具的图形化封装，适合入门和快速对比。
 
