@@ -2,7 +2,7 @@
 Title | LM Basics TrainFLOPs
 -- | --
 Created @ | `2026-12-02T10:26:47Z`
-Updated @| `2026-12-02T10:26:47Z`
+Updated @| `2026-12-02T13:21:20Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/912)
 
@@ -47,7 +47,7 @@ $$
 \text{GPU 时间}=\frac{C}{\text{峰值算力}\times \text{MFU}}
 $$
 
-其中：峰值算力是单卡理论 FLOPs/s（H100 BF16 稠密约 $9.9\times10^{14}$，A100 约 $3.12\times10^{14}$）；**MFU**（Model FLOPs Utilization）是模型 FLOPs 利用率，大规模训练常见 **35%–55%**，见 [训练吞吐 MFU](0944_LM_Train_MFU.md)。
+其中：峰值算力是单卡理论 FLOPs/s（H100 BF16 稠密约 $9.9\times10^{14}$，A100 约 $3.12\times10^{14}$）；**MFU**（Model FLOPs Utilization）是模型 FLOPs 利用率，大规模训练常见 **35%–55%**，见 [训练吞吐 MFU](0955_LM_Train_MFU.md)。
 
 示例：训练 LLaMA-3-8B（$C=7.2\times10^{23}$），H100，MFU=40%：
 
@@ -65,13 +65,13 @@ $$
 N^{*}\approx\sqrt{\frac{C}{120}},\qquad D^{*}\approx 20\,N^{*}
 $$
 
-其中：由 $C=6N\cdot20N=120N^2$ 推出。例如 $C=10^{24}$：$N^*\approx 9\times10^{10}$（约 90B），$D^*\approx 1.8\times10^{12}$（1.8T token），见 [Chinchilla 最优配比](0932_LM_Train_Chinchilla.md)。实践中为降低推理成本，会**过训练**（$D\gg20N$），见 [Epoch 与过训练](0933_LM_Train_Overtraining.md)。
+其中：由 $C=6N\cdot20N=120N^2$ 推出。例如 $C=10^{24}$：$N^*\approx 9\times10^{10}$（约 90B），$D^*\approx 1.8\times10^{12}$（1.8T token），见 [Chinchilla 最优配比](0932_LM_Train_Chinchilla.md)。实践中为降低推理成本，会**过训练**（$D\gg20N$），见 [Epoch 与过训练](0934_LM_Train_Overtraining.md)。
 
 ## 微调与推理的 FLOPs
 
 - **全参数微调**：同样 $6ND_{\text{ft}}$，但 $D_{\text{ft}}$ 小得多；
-- **LoRA**：前向仍要过全部权重（$2N$ per token），反向只对适配器求梯度，实际约 $4N$–$5N$ per token，省的主要是**显存**，见 [LoRA](0406_LM_FT_LoRA.md)、[微调显存估算](0976_LM_FT_MemoryEstimate.md)；
-- **推理**：Prefill 约 $2N\cdot T_{\text{prompt}}$，Decode 约 $2N$ per token（但受带宽限制，见 [Roofline 与访存瓶颈](0985_LM_Infer_MemoryBound.md)）；
+- **LoRA**：前向仍要过全部权重（$2N$ per token），反向只对适配器求梯度，实际约 $4N$–$5N$ per token，省的主要是**显存**，见 [LoRA](0406_LM_FT_LoRA.md)、[微调显存估算](0987_LM_FT_MemoryEstimate.md)；
+- **推理**：Prefill 约 $2N\cdot T_{\text{prompt}}$，Decode 约 $2N$ per token（但受带宽限制，见 [Roofline 与访存瓶颈](0996_LM_Infer_MemoryBound.md)）；
 - **强化学习 / 推理模型**：需要大量生成采样，推理 FLOPs 占比显著。
 
 ## 脚本
@@ -100,4 +100,5 @@ print(f"{C:.2e} FLOPs, {gpu_hours(C):,.0f} H100 hours")
 - [Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556)
 - [The Llama 3 Herd of Models](https://arxiv.org/abs/2407.21783)
 - [Transformer Math 101 - EleutherAI](https://blog.eleuther.ai/transformer-math/)
+
 
