@@ -2,7 +2,7 @@
 Title | LM Intro OpenClosed
 -- | --
 Created @ | `2026-12-02T10:05:37Z`
-Updated @| `2026-12-02T10:05:37Z`
+Updated @| `2026-12-02T13:19:20Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/862)
 
@@ -45,12 +45,12 @@ flowchart TD
     E --> G
 ```
 
-图中：先看数据是否允许出域，再看调用量与成本；很多团队用**混合策略**：复杂任务走闭源强模型，高频简单任务走自部署小模型，并通过路由分流，见 [多模型路由](1044_LM_Deploy_ModelRouting.md)。
+图中：先看数据是否允许出域，再看调用量与成本；很多团队用**混合策略**：复杂任务走闭源强模型，高频简单任务走自部署小模型，并通过路由分流，见 [多模型路由](1055_LM_Deploy_ModelRouting.md)。
 
 ## 实用建议
 
 - 先用闭源模型**验证产品价值**，再评估是否迁移；
-- 用自己的数据做小规模评测，不要只看榜单，见 [评测集构建](1138_LM_Eval_DatasetConstruction.md)；
+- 用自己的数据做小规模评测，不要只看榜单，见 [评测集构建](1149_LM_Eval_DatasetConstruction.md)；
 - 开放权重的实际成本包含 GPU、运维人力、优化与评估，别只比较 token 单价；
 - 注意许可证对商用、用户量、衍生模型的限制。
 
@@ -58,4 +58,5 @@ flowchart TD
 
 - [Open Source Initiative - Open Source AI Definition](https://opensource.org/ai)
 - [Hugging Face Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard)
+
 
