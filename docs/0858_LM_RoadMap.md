@@ -2,7 +2,7 @@
 Title | LM RoadMap
 -- | --
 Created @ | `2026-12-02T09:52:45Z`
-Updated @| `2026-12-02T11:18:56Z`
+Updated @| `2026-12-02T11:24:51Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
 
@@ -276,17 +276,17 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [LLM 剪枝](/0814_MO_Pruning_LLM)
   - [x] [LLM 白盒蒸馏](/0696_MO_KD_LLM_WhiteBox)
   - [x] [LLM 黑盒蒸馏](/0697_MO_KD_LLM_BlackBox)
-  - [ ] 小模型 SLM
-  - [ ] 稀疏注意力
-  - [ ] 2:4 稀疏推理
-  - [ ] SparseGPT 与 Wanda
-  - [ ] 层剪枝与深度压缩
-  - [ ] 蒸馏小模型实战
-  - [ ] 早退出与动态计算
-  - [ ] MoE 压缩
-  - [ ] 编译优化 torch.compile
-  - [ ] 算子融合与 Triton
-  - [ ] 推理图优化
+  - [x] [小模型 SLM](/1031_LM_Compress_SLM)
+  - [x] [稀疏注意力](/1032_LM_Compress_SparseAttention)
+  - [x] [2:4 稀疏推理](/1033_MO_Pruning_LLM_Sparse24)
+  - [x] [SparseGPT 与 Wanda](/1034_MO_Pruning_LLM_SparseGPTWanda)
+  - [x] [层剪枝与深度压缩](/1035_MO_Pruning_LLM_LayerPruning)
+  - [x] [蒸馏小模型实战](/1036_MO_KD_LLM_Practice)
+  - [x] [早退出与动态计算](/1037_LM_Compress_EarlyExit)
+  - [x] [MoE 压缩](/1038_LM_Compress_MoE)
+  - [x] [编译优化 torch.compile](/1039_MO_Compile_TorchCompile)
+  - [x] [算子融合与 Triton](/1040_MO_Compile_Triton)
+  - [x] [推理图优化](/1041_MO_Compile_GraphOptimization)
 
 ## 7 部署与服务
 
@@ -517,6 +517,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
   - [x] [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap)
+
 
 
 
