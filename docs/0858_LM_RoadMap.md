@@ -2,7 +2,7 @@
 Title | LM RoadMap
 -- | --
 Created @ | `2026-12-02T09:52:45Z`
-Updated @| `2026-12-02T10:06:26Z`
+Updated @| `2026-12-02T10:12:40Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
 
@@ -32,25 +32,25 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [商业模式与 API 计费](/0870_LM_Intro_APIPricing)
   - [x] [大模型行业应用概览](/0871_LM_Intro_Industries)
 - 能力与边界
-  - [ ] 涌现能力与 Scaling Law
-  - [ ] 大模型能做什么
-  - [ ] 大模型的局限与幻觉
-  - [ ] 上下文窗口与记忆
-  - [ ] 语言模型 vs 基础模型
-  - [ ] 预训练 微调 对齐三阶段
-  - [ ] 大模型与传统 NLP 的区别
+  - [x] [涌现能力与 Scaling Law](/0872_LM_Intro_Emergence)
+  - [x] [大模型能做什么](/0873_LM_Intro_Capabilities)
+  - [x] [大模型的局限与幻觉](/0874_LM_Intro_Limitations)
+  - [x] [上下文窗口与记忆](/0875_LM_Intro_ContextWindow)
+  - [x] [语言模型 vs 基础模型](/0876_LM_Intro_FoundationModel)
+  - [x] [预训练 微调 对齐三阶段](/0877_LM_Intro_ThreeStages)
+  - [x] [大模型与传统 NLP 的区别](/0878_LM_Intro_VsNLP)
 - 模型规模
   - [x] [LLM Parameters](/0502_LM_LLMs_Parameters)
   - [x] [LLaMA](/0504_LM_LLMs_LLaMA)
-  - [ ] 主流开源模型家族
-  - [ ] 模型卡与许可证
-  - [ ] Hugging Face 生态入门
-  - [ ] 模型下载与缓存管理
+  - [x] [主流开源模型家族](/0879_LM_Intro_OpenModels)
+  - [x] [模型卡与许可证](/0880_LM_Intro_ModelCardLicense)
+  - [x] [Hugging Face 生态入门](/0881_LM_Intro_HuggingFace)
+  - [x] [模型下载与缓存管理](/0882_LM_Intro_ModelDownload)
 - 第一个大模型实践
-  - [ ] 本地运行大模型 Ollama
-  - [ ] Transformers 推理入门
-  - [ ] 调用在线 API 入门
-  - [ ] 入门项目 本地问答机器人
+  - [x] [本地运行大模型 Ollama](/0883_LM_Intro_Ollama)
+  - [x] [Transformers 推理入门](/0884_LM_Intro_TransformersInfer)
+  - [x] [调用在线 API 入门](/0885_LM_Intro_OnlineAPI)
+  - [x] [入门项目 本地问答机器人](/0886_LM_Intro_QAProject)
 
 ## 2 基础知识
 
@@ -516,6 +516,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
   - [x] [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap)
+
 
 
 
