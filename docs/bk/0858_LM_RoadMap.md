@@ -3,7 +3,7 @@
 | Title     | LM RoadMap                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T09:52:45Z`                                |
-| Updated @ | `2026-12-02T11:30:55Z`                                |
+| Updated @ | `2026-12-02T11:36:42Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/858) |
 
@@ -322,16 +322,16 @@
       - [x] [Deploy Benchmark](/0849_LM_Deploy_Benchmark)
       - [x] [弹性伸缩与排队](/1051_LM_Deploy_Autoscaling)
       - [x] [语义缓存](/1052_LM_Deploy_SemanticCache)
-      - [ ] 计费与限流
-      - [ ] 灰度与回滚
-      - [ ] 多模型路由
-      - [ ] A/B 测试
-      - [ ] SLA 与容量规划
-      - [ ] 可观测 日志指标追踪
-      - [ ] 成本优化与削峰
-      - [ ] API 兼容 OpenAI 接口
-      - [ ] 流式输出 SSE
-      - [ ] 长任务与异步队列
+      - [x] [计费与限流](/1053_LM_Deploy_RateLimit)
+      - [x] [灰度与回滚](/1054_LM_Deploy_Canary)
+      - [x] [多模型路由](/1055_LM_Deploy_ModelRouting)
+      - [x] [A/B 测试](/1056_LM_Deploy_ABTest)
+      - [x] [SLA 与容量规划](/1057_LM_Deploy_SLA)
+      - [x] [可观测 日志指标追踪](/1058_LM_Deploy_Observability)
+      - [x] [成本优化与削峰](/1059_LM_Deploy_CostOptimization)
+      - [x] [API 兼容 OpenAI 接口](/1060_LM_Deploy_OpenAIAPI)
+      - [x] [流式输出 SSE](/1061_LM_Deploy_Streaming)
+      - [x] [长任务与异步队列](/1062_LM_Deploy_AsyncQueue)
 
 ## 8 应用开发
 
