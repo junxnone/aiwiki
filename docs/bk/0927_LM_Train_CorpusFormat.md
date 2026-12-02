@@ -3,7 +3,7 @@
 | Title     | LM Train CorpusFormat                                 |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:32:00Z`                                |
-| Updated @ | `2026-12-02T10:32:00Z`                                |
+| Updated @ | `2026-12-02T13:21:55Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/927) |
 
@@ -57,7 +57,7 @@ token 的存储：uint16 约 2 TB，uint32 约 4 TB。
 2.  **随机性**：训练需要全局打乱。做法：预处理时**全局 shuffle 并分片**，训练时只做分片内 /
     分片间随机；避免每步随机访问大量小文件；
 3.  **确定性与可恢复**：记录"已消费 token 位置 / 采样种子"，断点续训时无缝恢复，见
-    [断点续训与容错](0940_LM_Train_Checkpoint.md)；
+    [断点续训与容错](0951_LM_Train_Checkpoint.md)；
 4.  **与 Tokenizer 绑定**：Token 化数据必须记录 Tokenizer 版本；换词表需重做；
 5.  **元数据旁路**：来源、语言、质量分、去重标记放在 Parquet 元数据中，token 数据放二进制，方便按配比采样，见
     [数据配比与课程学习](0922_LM_Train_DataMixing.md)；
