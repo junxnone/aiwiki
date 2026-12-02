@@ -2,7 +2,7 @@
 Title | MO KD Feature
 -- | --
 Created @ | `2026-11-23T01:45:00Z`
-Updated @| `2026-11-23T02:42:33Z`
+Updated @| `2026-12-02T11:12:45Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/690)
 
@@ -15,7 +15,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/690)
 
 > 标注约定：未标注的内容来自上述论文原文；`[解读]` 是对论文的理解，`[经验]` 是一般经验，`[待核实]` 是未能确认的内容。
 
-本站相关：总览 [知识蒸馏](0207_MO_KD)；发展历史 [KD History](0336_MO_KD_History)；输出层蒸馏 [响应蒸馏](/0689_MO_KD_Response)；关系蒸馏 [关系蒸馏](/0691_MO_KD_Relation)；检测与视觉 Transformer 中的特征蒸馏见 [检测/分割/ViT 蒸馏](/0695_MO_KD_CV)。
+本站相关：总览 [知识蒸馏](0207_MO_KD)；发展历史 [KD History](0336_MO_KD_Timeline)；输出层蒸馏 [响应蒸馏](/0689_MO_KD_Response)；关系蒸馏 [关系蒸馏](/0691_MO_KD_Relation)；检测与视觉 Transformer 中的特征蒸馏见 [检测/分割/ViT 蒸馏](/0695_MO_KD_CV)。
 
 ## 1. 解决什么问题
 
@@ -212,5 +212,6 @@ ReviewKD：T1 ←─ U(S1,S2,S3,S4)
 - Yim J, Joo D, Bae J, Kim J. A Gift from Knowledge Distillation: Fast Optimization, Network Minimization and Transfer Learning (FSP). CVPR 2017. `[无 arXiv，未读原文]`
 - Tian Y, Krishnan D, Isola P. Contrastive Representation Distillation. ICLR 2020. arXiv:1910.10699
 - Chen P, Liu S, Zhao H, Jia J. Distilling Knowledge via Knowledge Review. CVPR 2021. arXiv:2104.09044
+
 
 

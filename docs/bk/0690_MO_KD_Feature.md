@@ -3,7 +3,7 @@
 | Title     | MO KD Feature                                         |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-23T01:45:00Z`                                |
-| Updated @ | `2026-11-23T02:42:33Z`                                |
+| Updated @ | `2026-12-02T11:12:45Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/690) |
 
@@ -28,7 +28,7 @@ Teacher 的浅层特征去监督 Student 更深的层。**
 
 > 标注约定：未标注的内容来自上述论文原文；`[解读]` 是对论文的理解，`[经验]` 是一般经验，`[待核实]` 是未能确认的内容。
 
-本站相关：总览 [知识蒸馏](0207_MO_KD)；发展历史 [KD History](0336_MO_KD_History)；输出层蒸馏
+本站相关：总览 [知识蒸馏](0207_MO_KD)；发展历史 [KD History](0336_MO_KD_Timeline)；输出层蒸馏
 [响应蒸馏](/0689_MO_KD_Response)；关系蒸馏 [关系蒸馏](/0691_MO_KD_Relation)；检测与视觉
 Transformer 中的特征蒸馏见 [检测/分割/ViT 蒸馏](/0695_MO_KD_CV)。
 
