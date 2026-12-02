@@ -2,7 +2,7 @@
 Title | Tools OV NNCF
 -- | --
 Created @ | `2023-10-30T07:57:51Z`
-Updated @| `2026-12-01T01:21:11Z`
+Updated @| `2026-12-02T10:48:09Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/451)
 
@@ -12,7 +12,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/451)
 - NNCF - Neural Network Compression Framework
 
 - NNCF 是 Intel 开源的模型压缩框架，为 OpenVINO 推理优化模型提供一整套**训练后压缩**和**训练时压缩**算法，目标是在尽量小的精度损失下减小模型体积、提升推理速度。
-- 支持的后端：OpenVINO IR（官方首选/支持最全）、PyTorch、ONNX，TensorFlow/TorchFX 部分能力为实验性支持。
+- 支持的后端：OpenVINO IR（官方首选/支持最全）、PyTorch、ONNX，TorchFX 部分能力为实验性支持。TensorFlow 后端以及基于 TensorFlow 的训练时压缩方法已在 NNCF 3.0 移除（OpenVINO 发行说明里写的是 2026 年移除），需要用 TensorFlow 模型时，先转成 OpenVINO IR 或 ONNX 再做训练后压缩。
 - 核心 API 很薄，常用的就三个函数：`nncf.quantize()`（训练后量化）、`nncf.compress_weights()`（仅权重压缩，LLM 场景主力）、`nncf.quantize_with_accuracy_control()`（带精度控制的量化）。
 - 对 Hugging Face 上的 Transformer/LLM 模型，更推荐通过 [Optimum Intel](https://github.com/huggingface/optimum-intel) 的 `.from_pretrained()`/`optimum-cli export openvino` 间接调用 NNCF，而不是直接写 NNCF API。
 - 三个方向各有一篇深入篇：[NNCF Weight Compression](0560_Tools_OV_NNCF_WC)（AWQ/Scale Estimation/LoRA Correction）、[NNCF Post-training Quantization](0561_Tools_OV_NNCF_PTQ)（`nncf.quantize()` 参数详解）、[NNCF Training-time Optimization](0562_Tools_OV_NNCF_TTOP)（QAT/`nncf.prune()`）。
@@ -157,6 +157,7 @@ optimum-cli export openvino --model microsoft/Phi-3.5-mini-instruct \
 - [Optimum Intel](https://github.com/huggingface/optimum-intel)
 - [POT（已弃用，功能并入 NNCF）](0177_Tools_OV_POT)、[OpenVINO INT8 Model](0182_Tools_OV_INT8Model)、[OpenVINO 总览](0185_Tools_OV)
 - 深入篇：[NNCF Weight Compression](0560_Tools_OV_NNCF_WC)、[NNCF Post-training Quantization](0561_Tools_OV_NNCF_PTQ)、[NNCF Training-time Optimization](0562_Tools_OV_NNCF_TTOP)
+
 
 
 

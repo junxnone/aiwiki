@@ -3,7 +3,7 @@
 | Title     | Tools OV NNCF                                         |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2023-10-30T07:57:51Z`                                |
-| Updated @ | `2026-12-01T01:21:11Z`                                |
+| Updated @ | `2026-12-02T10:48:09Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/451) |
 
@@ -16,8 +16,10 @@
   - NNCF 是 Intel 开源的模型压缩框架，为 OpenVINO
     推理优化模型提供一整套**训练后压缩**和**训练时压缩**算法，目标是在尽量小的精度损失下减小模型体积、提升推理速度。
 
-  - 支持的后端：OpenVINO IR（官方首选/支持最全）、PyTorch、ONNX，TensorFlow/TorchFX
-    部分能力为实验性支持。
+  - 支持的后端：OpenVINO IR（官方首选/支持最全）、PyTorch、ONNX，TorchFX
+    部分能力为实验性支持。TensorFlow 后端以及基于 TensorFlow
+    的训练时压缩方法已在 NNCF 3.0 移除（OpenVINO 发行说明里写的是 2026 年移除），需要用
+    TensorFlow 模型时，先转成 OpenVINO IR 或 ONNX 再做训练后压缩。
 
   - 核心 API
     很薄，常用的就三个函数：`nncf.quantize()`（训练后量化）、`nncf.compress_weights()`（仅权重压缩，LLM
