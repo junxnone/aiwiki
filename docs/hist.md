@@ -1161,6 +1161,9 @@
 
 #### **Updated**
 
+- 2026-12-02 21:20&nbsp;&nbsp; [Pre-LN 与 Post-LN](/0890_LM_Basics_PreLN)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:PreLN
+- 2026-12-02 21:20&nbsp;&nbsp; [FFN 与 SwiGLU](/0889_LM_Basics_FFNSwiGLU)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:FFNSwiGLU
+- 2026-12-02 21:20&nbsp;&nbsp; [残差连接与归一化](/0888_LM_Basics_ResidualNorm)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:ResidualNorm
 - 2026-12-02 21:20&nbsp;&nbsp; [Encoder 与 Decoder 架构](/0887_LM_Basics_EncoderDecoder)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:EncoderDecoder
 - 2026-12-02 21:20&nbsp;&nbsp; [入门项目 本地问答机器人](/0886_LM_Intro_QAProject)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:QAProject
 - 2026-12-02 21:20&nbsp;&nbsp; [调用在线 API 入门](/0885_LM_Intro_OnlineAPI)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OnlineAPI
@@ -1521,9 +1524,6 @@
 - 2026-12-02 18:18&nbsp;&nbsp; [Encoder-only BERT](/0893_LM_Basics_BERT)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:BERT
 - 2026-12-02 18:17&nbsp;&nbsp; [GELU Swish 激活函数](/0892_LM_Basics_Activation)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Activation
 - 2026-12-02 18:17&nbsp;&nbsp; [RMSNorm](/0891_LM_Basics_RMSNorm)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:RMSNorm
-- 2026-12-02 18:17&nbsp;&nbsp; [Pre-LN 与 Post-LN](/0890_LM_Basics_PreLN)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:PreLN
-- 2026-12-02 18:17&nbsp;&nbsp; [FFN 与 SwiGLU](/0889_LM_Basics_FFNSwiGLU)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:FFNSwiGLU
-- 2026-12-02 18:17&nbsp;&nbsp; [残差连接与归一化](/0888_LM_Basics_ResidualNorm)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:ResidualNorm
 - 2026-12-02 18:05&nbsp;&nbsp; [大模型术语速查](/0863_LM_Intro_Glossary)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Glossary
 - 2026-12-02 18:05&nbsp;&nbsp; [大模型发展简史](/0860_LM_Intro_History)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:History
 - 2026-12-02 17:45&nbsp;&nbsp; [Stream-based Selective Sampling](/0273_ML_AL_QS_StreamBasedSelectiveSampling)&nbsp;&nbsp; :bookmark:ML :bookmark:AL :bookmark:QS :bookmark:StreamBasedSelectiveSampling
