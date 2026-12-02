@@ -2,7 +2,7 @@
 Title | LM RoadMap
 -- | --
 Created @ | `2026-12-02T09:52:45Z`
-Updated @| `2026-12-02T10:53:06Z`
+Updated @| `2026-12-02T11:01:08Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
 
@@ -179,33 +179,33 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [Prompt Tuning](/0970_LM_FT_PromptTuning)
   - [x] [P-Tuning](/0971_LM_FT_PTuning)
   - [x] [LoRA 秩与目标层选择](/0972_LM_FT_LoRARank)
-  - [ ] DoRA 与 LoRA+
-  - [ ] 量化感知微调
+  - [x] [DoRA 与 LoRA+](/0973_LM_FT_DoRA)
+  - [x] [量化感知微调](/0974_LM_FT_QAT)
 - 对齐与推理
   - [x] [大模型对齐](/0568_LM_FT_Alignment)
   - [x] [Reasoning](/0833_LM_FT_Reasoning)
-  - [ ] RLHF 与 PPO
-  - [ ] DPO 与偏好优化
-  - [ ] GRPO 与 RLVR
-  - [ ] 奖励模型
-  - [ ] 偏好数据采集与标注
-  - [ ] RLAIF 与 Constitutional AI
-  - [ ] KTO ORPO SimPO
-  - [ ] PPO 实现细节
-  - [ ] 奖励黑客与过优化
-  - [ ] 过程奖励 PRM
-  - [ ] 蒸馏式对齐
+  - [x] [RLHF 与 PPO](/0975_LM_FT_RLHF)
+  - [x] [DPO 与偏好优化](/0976_LM_FT_DPO)
+  - [x] [GRPO 与 RLVR](/0977_LM_FT_GRPO)
+  - [x] [奖励模型](/0978_LM_FT_RewardModel)
+  - [x] [偏好数据采集与标注](/0979_LM_FT_PreferenceData)
+  - [x] [RLAIF 与 Constitutional AI](/0980_LM_FT_RLAIF)
+  - [x] [KTO ORPO SimPO](/0981_LM_FT_KTOORPO)
+  - [x] [PPO 实现细节](/0982_LM_FT_PPODetails)
+  - [x] [奖励黑客与过优化](/0983_LM_FT_RewardHacking)
+  - [x] [过程奖励 PRM](/0984_LM_FT_PRM)
+  - [x] [蒸馏式对齐](/0985_LM_FT_DistillAlignment)
 - 工程
   - [x] [模型合并](/0573_LM_FT_ModelMerging)
   - [x] [多 LoRA 部署](/0572_LM_FT_MultiLoRAServing)
   - [x] [微调评估](/0574_LM_FT_Evaluation)
-  - [ ] 微调框架对比
-  - [ ] 微调显存估算
-  - [ ] LLaMA-Factory 与 Unsloth
-  - [ ] TRL 与 Axolotl
-  - [ ] 多卡微调 DeepSpeed
-  - [ ] 微调失败排查
-  - [ ] 微调后的合并与导出
+  - [x] [微调框架对比](/0986_LM_FT_Frameworks)
+  - [x] [微调显存估算](/0987_LM_FT_MemoryEstimate)
+  - [x] [LLaMA-Factory 与 Unsloth](/0988_LM_FT_LLaMAFactory)
+  - [x] [TRL 与 Axolotl](/0989_LM_FT_TRL)
+  - [x] [多卡微调 DeepSpeed](/0990_LM_FT_MultiGPU)
+  - [x] [微调失败排查](/0991_LM_FT_Troubleshooting)
+  - [x] [微调后的合并与导出](/0992_LM_FT_ExportMerge)
 
 ## 5 推理
 
@@ -516,6 +516,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
   - [x] [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap)
+
 
 
 
