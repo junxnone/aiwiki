@@ -2,7 +2,7 @@
 Title | Tools OV OPs CPUImpl
 -- | --
 Created @ | `2026-03-20T07:20:58Z`
-Updated @| `2026-10-21T01:25:58Z`
+Updated @| `2026-12-02T10:48:22Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/534)
 
@@ -17,7 +17,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/534)
 OpenVINO CPU 插件用 [Xbyak](https://github.com/herumi/xbyak)（一个 C++ 的 x86/x64 汇编代码生成库）给每个算子实现对应的 **Emitter**——不是预先编译好多份"AVX2 版""AVX512 版"二进制再运行时选择，而是在模型加载/编译阶段，**根据当前 CPU 实际支持的指令集（SSE41/AVX2/AVX512...）现场生成一段机器码**，直接对应这颗 CPU 能用的最优指令：
 
 - 每个 Emitter 对应一个底层算子（如加法、减法、乘法、Swish、Power 等逐元素运算）；
-- 同一个算子在不同 ISA 下是不同的 Emitter 实现（比如 `jit_add_emitter` 针对 SSE41/AVX2/AVX512 会生成不同的向量指令序列），选用哪个由 `cpu_isa_t host_isa` 参数在运行时决定；
+- 同一个算子在不同 ISA 下是不同的 Emitter 实现（比如 `jit_add_emitter` 针对 AVX2/AVX512（历史上还有 SSE41，2026.0 起 CPU 插件要求至少支持 AVX2） 会生成不同的向量指令序列），选用哪个由 `cpu_isa_t host_isa` 参数在运行时决定；
 - 这种"现场生成"的方式避免了维护大量预编译变体，也能更精细地利用某颗具体 CPU 的指令集能力（比如同样是 AVX512，是否支持 BF16/VNNI 扩展指令）。
 
 ## Snippets：把算子融合子图整体 JIT 编译
@@ -42,4 +42,5 @@ set OV_CPU_VERBOSE=11
 - [算子融合](0563_Tools_OV_MO_Fusion)
 - [OpenVINO Debug](0527_Tools_OV_Debug)
 - [OpenVINO Ops](0528_Tools_OV_OPs)
+
 
