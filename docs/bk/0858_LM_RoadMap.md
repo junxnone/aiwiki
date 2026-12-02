@@ -3,7 +3,7 @@
 | Title     | LM RoadMap                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T09:52:45Z`                                |
-| Updated @ | `2026-12-02T12:32:36Z`                                |
+| Updated @ | `2026-12-02T12:39:36Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/858) |
 
@@ -462,16 +462,16 @@
       - [x] [LLM-as-Judge](/1151_LM_Eval_LLMJudge)
       - [x] [人工评测与 Arena](/1152_LM_Eval_Arena)
       - [x] [评测集污染](/1153_LM_Eval_Contamination)
-      - [ ] 成员推理与数据抽取
-      - [ ] 后门与投毒攻击
-      - [ ] 模型窃取
-      - [ ] 输出过滤与审核
-      - [ ] 对抗攻击与鲁棒性
-      - [ ] 安全评测基准
-      - [ ] 合规与监管概览
-      - [ ] 可解释性与可追溯
+      - [x] [成员推理与数据抽取](/1154_LM_Safety_MembershipInference)
+      - [x] [后门与投毒攻击](/1155_LM_Safety_Poisoning)
+      - [x] [模型窃取](/1156_LM_Safety_ModelStealing)
+      - [x] [输出过滤与审核](/1157_LM_Safety_OutputModeration)
+      - [x] [对抗攻击与鲁棒性](/1158_LM_Safety_Adversarial)
+      - [x] [安全评测基准](/1159_LM_Safety_Benchmarks)
+      - [x] [合规与监管概览](/1160_LM_Safety_Regulation)
+      - [x] [可解释性与可追溯](/1161_LM_Safety_Interpretability)
   - 安全与合规
-      - [ ] 幻觉检测与缓解
+      - [x] [幻觉检测与缓解](/1162_LM_Safety_Hallucination)
       - [ ] 红队测试与越狱
       - [ ] 内容安全与护栏
       - [ ] 隐私与数据泄露
