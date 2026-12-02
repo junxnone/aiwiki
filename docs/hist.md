@@ -982,6 +982,7 @@
 - 2026-12-02 18:47&nbsp;&nbsp; [异步推理与多流](/0941_Tools_OV_AsyncInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AsyncInfer
 - 2026-12-02 18:47&nbsp;&nbsp; [ovc 与 convert_model](/0940_Tools_OV_OVC)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVC
 - 2026-12-02 18:47&nbsp;&nbsp; [基准与对比方法](/0938_Tools_OV_Benchmark)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Benchmark
+- 2026-12-02 18:46&nbsp;&nbsp; [benchmark_app](/0937_Tools_OV_BenchmarkApp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:BenchmarkApp
 - 2026-12-02 18:46&nbsp;&nbsp; [OpenVINO Notebooks](/0936_Tools_OV_Notebooks)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Notebooks
 - 2026-12-02 18:46&nbsp;&nbsp; [第一个推理程序](/0935_Tools_OV_Quickstart)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Quickstart
 - 2026-12-02 18:46&nbsp;&nbsp; [安装与环境配置](/0933_Tools_OV_Install)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Install
@@ -1000,7 +1001,6 @@
 - 2026-12-02 18:45&nbsp;&nbsp; [批大小与梯度累积](/0944_LM_Train_BatchSize)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:BatchSize
 - 2026-12-02 18:45&nbsp;&nbsp; [学习率调度与预热](/0942_LM_Train_LRSchedule)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LRSchedule
 - 2026-12-02 18:45&nbsp;&nbsp; [小模型消融实验](/0939_LM_Train_Ablation)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Ablation
-- 2026-12-02 18:45&nbsp;&nbsp; [benchmark_app](/0937_Tools_OV_BenchmarkApp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:BenchmarkApp
 - 2026-12-02 18:45&nbsp;&nbsp; [Epoch 与过训练](/0934_LM_Train_Overtraining)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Overtraining
 - 2026-12-02 18:45&nbsp;&nbsp; [Chinchilla 最优配比](/0932_LM_Train_Chinchilla)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Chinchilla
 - 2026-12-02 18:45&nbsp;&nbsp; [Scaling Law 与算力预算](/0931_LM_Train_ScalingLaw)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:ScalingLaw
