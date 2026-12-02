@@ -2,7 +2,7 @@
 Title | LM Basics GPT
 -- | --
 Created @ | `2026-12-02T10:18:05Z`
-Updated @| `2026-12-02T10:18:05Z`
+Updated @| `2026-12-02T13:20:43Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/894)
 
@@ -44,7 +44,7 @@ $$
 
 其中：$T$ 是序列长度；$x_{<t}$ 是前 $t-1$ 个 token；训练时因果掩码保证位置 $t$ 看不到未来。
 
-**生成**：逐 token 采样——每步把新 token 追加到输入再预测下一个；利用 **KV Cache** 缓存历史的 K、V，避免重复计算，见 [Infer KVCache](0838_LM_Infer_KVCache.md)；分为 **Prefill**（并行处理提示）与 **Decode**（逐 token）两个阶段，见 [Prefill 与 Decode](0982_LM_Infer_PrefillDecode.md)。
+**生成**：逐 token 采样——每步把新 token 追加到输入再预测下一个；利用 **KV Cache** 缓存历史的 K、V，避免重复计算，见 [Infer KVCache](0838_LM_Infer_KVCache.md)；分为 **Prefill**（并行处理提示）与 **Decode**（逐 token）两个阶段，见 [Prefill 与 Decode](0993_LM_Infer_PrefillDecode.md)。
 
 ## 超参数一览（以 LLaMA-7B 类为例）
 
@@ -66,8 +66,8 @@ FFN 宽度 $d_{ff}$ | 11008 | 约 $\frac83 d$
 - **注意力**：GQA / MQA / MLA 降低 KV Cache，滑动窗口 / 稀疏注意力降低长上下文成本，见 [MLA 多头潜在注意力](0898_LM_Basics_MLA.md)、[滑动窗口注意力](0899_LM_Basics_SlidingWindow.md)；
 - **FFN**：MoE 提高参数量而不增加每 token 计算，见 [Train MoE](0828_LM_Train_MoE.md)；
 - **位置编码**：RoPE + 长度外推（YaRN、NTK），见 [Train LongContext](0829_LM_Train_LongContext.md)；
-- **多 Token 预测**：见 [多 Token 预测](1164_LM_Frontier_MultiTokenPrediction.md)；
-- **非 Transformer 替代**：Mamba、RWKV 等，见 [Mamba 与状态空间模型](1158_LM_Frontier_Mamba.md)。
+- **多 Token 预测**：见 [多 Token 预测](1175_LM_Frontier_MultiTokenPrediction.md)；
+- **非 Transformer 替代**：Mamba、RWKV 等，见 [Mamba 与状态空间模型](1169_LM_Frontier_Mamba.md)。
 
 ## 一个极简实现（示意）
 
@@ -94,4 +94,5 @@ class TinyGPT(nn.Module):
 - [Improving Language Understanding by Generative Pre-Training](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf)
 - [LLaMA](https://arxiv.org/abs/2302.13971)
 - [nanoGPT](https://github.com/karpathy/nanoGPT)
+
 

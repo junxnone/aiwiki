@@ -3,7 +3,7 @@
 | Title     | LM Basics GPT                                         |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:18:05Z`                                |
-| Updated @ | `2026-12-02T10:18:05Z`                                |
+| Updated @ | `2026-12-02T13:20:43Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/894) |
 
@@ -58,7 +58,7 @@ p\_\\theta(x\_t\\mid x\_{\<t}) $$
 **生成**：逐 token 采样——每步把新 token 追加到输入再预测下一个；利用 **KV Cache** 缓存历史的
 K、V，避免重复计算，见 [Infer KVCache](0838_LM_Infer_KVCache.md)；分为
 **Prefill**（并行处理提示）与 **Decode**（逐 token）两个阶段，见 [Prefill 与
-Decode](0982_LM_Infer_PrefillDecode.md)。
+Decode](0993_LM_Infer_PrefillDecode.md)。
 
 ## 超参数一览（以 LLaMA-7B 类为例）
 
@@ -83,9 +83,9 @@ Decode](0982_LM_Infer_PrefillDecode.md)。
   - **位置编码**：RoPE + 长度外推（YaRN、NTK），见 [Train
     LongContext](0829_LM_Train_LongContext.md)；
   - **多 Token 预测**：见 [多 Token
-    预测](1164_LM_Frontier_MultiTokenPrediction.md)；
+    预测](1175_LM_Frontier_MultiTokenPrediction.md)；
   - **非 Transformer 替代**：Mamba、RWKV 等，见 [Mamba
-    与状态空间模型](1158_LM_Frontier_Mamba.md)。
+    与状态空间模型](1169_LM_Frontier_Mamba.md)。
 
 ## 一个极简实现（示意）
 
