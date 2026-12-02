@@ -2,7 +2,7 @@
 Title | LM Intro ModelDownload
 -- | --
 Created @ | `2026-12-02T10:12:22Z`
-Updated @| `2026-12-02T10:12:22Z`
+Updated @| `2026-12-02T13:20:12Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/882)
 
@@ -62,7 +62,7 @@ models--Qwen--Qwen2.5-7B-Instruct/
 - **同一模型多个版本共享相同 blob**，节省空间；
 - 多用户 / 多机器：把缓存目录放到共享存储（NFS）或使用只读预热的缓存；
 - 离线运行：`export HF_HUB_OFFLINE=1`，`from_pretrained(..., local_files_only=True)`；
-- Docker 镜像：把模型挂载为卷，**不要打进镜像**（镜像过大），见 [容器镜像与依赖](1038_LM_Deploy_Container.md)。
+- Docker 镜像：把模型挂载为卷，**不要打进镜像**（镜像过大），见 [容器镜像与依赖](1049_LM_Deploy_Container.md)。
 
 ```bash
 huggingface-cli scan-cache                          # 列出缓存占用
@@ -100,4 +100,5 @@ du -sh ~/.cache/huggingface/hub/* | sort -h
 - [huggingface_hub - Download files](https://huggingface.co/docs/huggingface_hub/guides/download)
 - [Understand caching](https://huggingface.co/docs/huggingface_hub/guides/manage-cache)
 - [ModelScope 文档](https://modelscope.cn/docs)
+
 

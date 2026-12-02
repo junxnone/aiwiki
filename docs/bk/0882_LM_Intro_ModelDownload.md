@@ -3,7 +3,7 @@
 | Title     | LM Intro ModelDownload                                |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:12:22Z`                                |
-| Updated @ | `2026-12-02T10:12:22Z`                                |
+| Updated @ | `2026-12-02T13:20:12Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/882) |
 
@@ -70,7 +70,7 @@ models--Qwen--Qwen2.5-7B-Instruct/
   - 离线运行：`export HF_HUB_OFFLINE=1`，`from_pretrained(...,
     local_files_only=True)`；
   - Docker 镜像：把模型挂载为卷，**不要打进镜像**（镜像过大），见
-    [容器镜像与依赖](1038_LM_Deploy_Container.md)。
+    [容器镜像与依赖](1049_LM_Deploy_Container.md)。
 
 <!-- end list -->
 
