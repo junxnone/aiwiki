@@ -2,7 +2,7 @@
 Title | LM RoadMap
 -- | --
 Created @ | `2026-12-02T09:52:45Z`
-Updated @| `2026-12-02T11:09:40Z`
+Updated @| `2026-12-02T11:13:33Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
 
@@ -241,16 +241,16 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [Logprobs 与采样实现](/1011_LM_Infer_Logprobs)
 - 长上下文
   - [x] [长上下文推理](/1012_LM_Infer_LongContext)
-  - [ ] 上下文压缩
-  - [ ] 推理成本估算
+  - [x] [上下文压缩](/1013_LM_Infer_ContextCompression)
+  - [x] [推理成本估算](/1014_LM_Infer_CostEstimate)
 - 推理引擎
-  - [ ] vLLM
-  - [ ] SGLang
-  - [ ] TensorRT-LLM
-  - [ ] llama.cpp
-  - [ ] OpenVINO GenAI
-  - [ ] MLC LLM 与 ONNX Runtime
-  - [ ] 推理引擎选型
+  - [x] [vLLM](/1015_LM_Infer_vLLM)
+  - [x] [SGLang](/1016_LM_Infer_SGLang)
+  - [x] [TensorRT-LLM](/1017_LM_Infer_TensorRTLLM)
+  - [x] [llama.cpp](/1018_LM_Infer_LlamaCpp)
+  - [x] [OpenVINO GenAI](/1019_LM_Infer_OpenVINOGenAI)
+  - [x] [MLC LLM 与 ONNX Runtime](/1020_LM_Infer_MLCONNX)
+  - [x] [推理引擎选型](/1021_LM_Infer_EngineSelection)
 
 ## 6 压缩与优化
 
@@ -516,6 +516,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
   - [x] [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap)
+
 
 
 
