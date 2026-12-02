@@ -2,7 +2,7 @@
 Title | LM Intro VsNLP
 -- | --
 Created @ | `2026-12-02T10:12:08Z`
-Updated @| `2026-12-02T10:12:08Z`
+Updated @| `2026-12-02T13:19:56Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/878)
 
@@ -31,7 +31,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/878)
 **数据需求** | 每个任务需要标注数据（成百上千到数万） | 零样本 / 少样本；微调所需数据少得多
 **迁移能力** | 弱，换任务重训 | 强，一个模型覆盖翻译、摘要、问答、代码等
 **输出** | 判别（分类、标注）为主 | **生成**为主，开放式文本
-**可控性** | 高，输出空间固定，可保证格式 | 较低，需提示 / 约束解码保证格式，见 [约束解码 Grammar](0999_LM_Infer_GrammarDecoding.md)
+**可控性** | 高，输出空间固定，可保证格式 | 较低，需提示 / 约束解码保证格式，见 [约束解码 Grammar](1010_LM_Infer_GrammarDecoding.md)
 **可解释性与确定性** | 较好，推理确定、可复现 | 概率生成，可能不稳定、幻觉，见 [大模型的局限与幻觉](0874_LM_Intro_Limitations.md)
 **延迟与成本** | 小模型，毫秒级、成本极低 | 大模型，百毫秒到秒级、成本高
 **部署** | 轻量，CPU 即可 | 需要 GPU / 优化，见 [LM Deploy](0820_LM_Deploy.md)
@@ -61,7 +61,7 @@ flowchart LR
     V --> O
 ```
 
-图中：前置的轻量模型 / 规则负责路由和拦截，复杂请求交给大模型，输出再经过校验，兼顾质量、成本与可控性，见 [多模型路由](1044_LM_Deploy_ModelRouting.md)。
+图中：前置的轻量模型 / 规则负责路由和拦截，复杂请求交给大模型，输出再经过校验，兼顾质量、成本与可控性，见 [多模型路由](1055_LM_Deploy_ModelRouting.md)。
 
 ## 技能迁移
 
@@ -69,12 +69,13 @@ flowchart LR
 
 - 数据质量与标注规范 → 指令数据与评测集构建；
 - 分词与词表 → [词表与 Token 化概览](0909_LM_Basics_Tokenization.md)；
-- 评测指标（F1、BLEU、ROUGE）→ 仍用于部分任务，加上 LLM-as-Judge，见 [LLM-as-Judge](1140_LM_Eval_LLMJudge.md)；
-- 检索与排序 → RAG 的基础，见 [混合检索 BM25 加向量](1068_LM_RAG_HybridSearch.md)；
-- 信息抽取 → 现在可用 LLM + 结构化输出完成，见 [输出格式 JSON 与结构化](1057_LM_Prompt_StructuredOutput.md)。
+- 评测指标（F1、BLEU、ROUGE）→ 仍用于部分任务，加上 LLM-as-Judge，见 [LLM-as-Judge](1151_LM_Eval_LLMJudge.md)；
+- 检索与排序 → RAG 的基础，见 [混合检索 BM25 加向量](1079_LM_RAG_HybridSearch.md)；
+- 信息抽取 → 现在可用 LLM + 结构化输出完成，见 [输出格式 JSON 与结构化](1068_LM_Prompt_StructuredOutput.md)。
 
 ## Reference
 
 - [Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165)
 - [Exploring the Limits of Transfer Learning with T5](https://arxiv.org/abs/1910.10683)
+
 
