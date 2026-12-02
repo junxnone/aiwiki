@@ -1,15 +1,15 @@
 ---
-Title | MO KD History
+Title | MO KD Timeline
 -- | --
 Created @ | `2021-04-12T06:23:02Z`
-Updated @| `2026-11-23T01:59:28Z`
+Updated @| `2026-12-02T03:32:46Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/336)
 
 ---
 # 知识蒸馏发展历史
 
-> 知识蒸馏（Knowledge Distillation，KD）的发展时间线。系列文章：[响应蒸馏](/0689_MO_KD_Response)、[特征蒸馏](/0690_MO_KD_Feature)、[关系蒸馏](/0691_MO_KD_Relation)、[在线蒸馏](/0692_MO_KD_Online)、[自蒸馏](/0693_MO_KD_Self)、[无数据蒸馏](/0694_MO_KD_DataFree)、[检测/分割/ViT 蒸馏](/0695_MO_KD_CV)、[LLM 白盒蒸馏](/0696_MO_KD_LLM_WhiteBox)、[LLM 黑盒蒸馏](/0697_MO_KD_LLM_BlackBox)、[理论与实践](/0698_MO_KD_Theory)。正文按 [timelinemd](https://github.com/junxnone/jstools/tree/main/timelinemd) 格式书写，可用 [timelinemd 在线工具](https://junxnone.github.io/jstools/timelinemd/?md=https://raw.githubusercontent.com/junxnone/aiwiki/main/docs/0336_MO_KD_History.md) 以交互式时间轴查看（页面顶部会多出同步脚本自动生成的 Title/Created/Updated 表格，不影响下方时间轴解析）。日期除特别说明外均为 arXiv 首次提交日期（已通过 arXiv API 核对）。总览见 [知识蒸馏](0207_MO_KD)，Hinton 原文笔记见 [Distilling the Knowledge in a Neural Network](0208_MO_KD_s)。
+> 知识蒸馏（Knowledge Distillation，KD）的发展时间线。系列文章：[响应蒸馏](/0689_MO_KD_Response)、[特征蒸馏](/0690_MO_KD_Feature)、[关系蒸馏](/0691_MO_KD_Relation)、[在线蒸馏](/0692_MO_KD_Online)、[自蒸馏](/0693_MO_KD_Self)、[无数据蒸馏](/0694_MO_KD_DataFree)、[检测/分割/ViT 蒸馏](/0695_MO_KD_CV)、[LLM 白盒蒸馏](/0696_MO_KD_LLM_WhiteBox)、[LLM 黑盒蒸馏](/0697_MO_KD_LLM_BlackBox)、[理论与实践](/0698_MO_KD_Theory)。正文按 [timelinemd](https://github.com/junxnone/jstools/tree/main/timelinemd) 格式书写，可用 [timelinemd 在线工具](https://junxnone.github.io/jstools/timelinemd/?md=https://raw.githubusercontent.com/junxnone/aiwiki/main/docs/0336_MO_KD_Timeline.md) 以交互式时间轴查看（页面顶部会多出同步脚本自动生成的 Title/Created/Updated 表格，不影响下方时间轴解析）。日期除特别说明外均为 arXiv 首次提交日期（已通过 arXiv API 核对）。总览见 [知识蒸馏](0207_MO_KD)，Hinton 原文笔记见 [Distilling the Knowledge in a Neural Network](0208_MO_KD_s)。
 >
 > 按"学什么 / 怎么训"给条目归类（分类含义见 [知识蒸馏 - Trend](0207_MO_KD)）：
 >
@@ -143,4 +143,5 @@ Bucilă、Caruana、Niculescu-Mizil 在 KDD 2006 提出用大模型（集成）�
 ### 2025-02-12  Distillation Scaling Laws
 
 *Distillation Scaling Laws*：研究蒸馏效果如何随 Teacher 与 Student 的算力分配变化，并指出存在容量差距。[arXiv:2502.08606](https://arxiv.org/abs/2502.08606) 详解见 [理论与实践](/0698_MO_KD_Theory)。
+
 
