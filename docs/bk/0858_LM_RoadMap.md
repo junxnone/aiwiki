@@ -3,7 +3,7 @@
 | Title     | LM RoadMap                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T09:52:45Z`                                |
-| Updated @ | `2026-12-02T12:19:58Z`                                |
+| Updated @ | `2026-12-02T12:26:45Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/858) |
 
@@ -435,20 +435,20 @@
       - [x] [LoRA 在 SD 中的使用](/1133_LM_Diffusion_LoRA)
       - [x] [IP-Adapter](/1134_LM_Diffusion_IPAdapter)
       - [x] [SDXL 与 SD3](/1135_LM_Diffusion_SDXLSD3)
-      - [ ] VAE 与 Latent 压缩
-      - [ ] 采样器与步数
-      - [ ] 图像编辑 InstructPix2Pix
-      - [ ] 图像超分与修复
-      - [ ] 扩散模型加速 LCM
-      - [ ] 音乐与音频生成
-      - [ ] 提示词与负向提示
-      - [ ] 训练自己的扩散模型
+      - [x] [VAE 与 Latent 压缩](/1136_LM_Diffusion_VAE)
+      - [x] [采样器与步数](/1137_LM_Diffusion_Samplers)
+      - [x] [图像编辑 InstructPix2Pix](/1138_LM_Diffusion_ImageEditing)
+      - [x] [图像超分与修复](/1139_LM_Diffusion_SuperResolution)
+      - [x] [扩散模型加速 LCM](/1140_LM_Diffusion_LCM)
+      - [x] [音乐与音频生成](/1141_LM_Diffusion_AudioGeneration)
+      - [x] [提示词与负向提示](/1142_LM_Diffusion_Prompting)
+      - [x] [训练自己的扩散模型](/1143_LM_Diffusion_TrainOwn)
   - AIGC
       - [x] [AIGC](/0374_Hot_AIGC)
       - [x] [ChatGPT](/0373_Hot_AIGC_ChatGPT)
       - [x] [AIGC Tools](/0456_Hot_AIGC_Tools)
       - [x] [世界模型](/0566_Hot_WorldModel)
-      - [ ] 生成内容检测
+      - [x] [生成内容检测](/1144_LM_AIGC_Detection)
 
 ## 10 评估与安全
 
