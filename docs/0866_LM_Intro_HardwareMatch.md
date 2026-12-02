@@ -2,7 +2,7 @@
 Title | LM Intro HardwareMatch
 -- | --
 Created @ | `2026-12-02T10:06:02Z`
-Updated @| `2026-12-02T10:06:02Z`
+Updated @| `2026-12-02T13:19:28Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/866)
 
@@ -45,7 +45,7 @@ $$
 \text{tokens/s} \approx \frac{\text{带宽 (GB/s)}}{M_{\text{weights}} \text{ (GB)}}
 $$
 
-其中：带宽是显存 / 内存的有效带宽；分母是每个 token 需要读取的权重量。例：RTX 4090（约 1000 GB/s）跑 INT4 的 7B（约 4 GB）理论上限约 250 tokens/s；双通道 DDR5 内存（约 80 GB/s）跑同一模型约 20 tokens/s。详见 [Roofline 与访存瓶颈](0985_LM_Infer_MemoryBound.md)。
+其中：带宽是显存 / 内存的有效带宽；分母是每个 token 需要读取的权重量。例：RTX 4090（约 1000 GB/s）跑 INT4 的 7B（约 4 GB）理论上限约 250 tokens/s；双通道 DDR5 内存（约 80 GB/s）跑同一模型约 20 tokens/s。详见 [Roofline 与访存瓶颈](0996_LM_Infer_MemoryBound.md)。
 
 ## 常见硬件的可跑规模（量化后单卡 / 单机）
 
@@ -58,7 +58,7 @@ $$
 80 GB（A100 / H100） | 80 GB | 70B INT8，34B FP16
 多卡张量并行 | N × 单卡 | 更大模型，见 [Infer Parallel](0836_LM_Infer_Parallel.md)
 Apple Silicon 统一内存（M2/M3 Max/Ultra） | 32–192 GB，带宽 200–800 GB/s | 本地大模型，容量大但带宽低于旗舰 GPU
-Intel Core Ultra / Arc | 共享内存 / 8–16 GB 显存 | 小模型，OpenVINO，见 [Infer OpenVINOGenAI](1008_LM_Infer_OpenVINOGenAI.md)
+Intel Core Ultra / Arc | 共享内存 / 8–16 GB 显存 | 小模型，OpenVINO，见 [Infer OpenVINOGenAI](1019_LM_Infer_OpenVINOGenAI.md)
 纯 CPU（64 GB 内存） | 64 GB，带宽 50–100 GB/s | 7B–13B Q4，速度偏慢，见 [Infer CPU](0841_LM_Infer_CPU.md)
 
 表中三列：硬件、显存 / 内存、适合。
@@ -75,10 +75,11 @@ Intel Core Ultra / Arc | 共享内存 / 8–16 GB 显存 | 小模型，OpenVINO�
 
 - 计算能力：FP8 需要 Ada / Hopper 以上；INT4 加速依赖内核实现；
 - PCIe 带宽影响多卡张量并行，NVLink 更佳；
-- 训练 / 微调所需显存远大于推理，见 [微调显存估算](0976_LM_FT_MemoryEstimate.md)。
+- 训练 / 微调所需显存远大于推理，见 [微调显存估算](0987_LM_FT_MemoryEstimate.md)。
 
 ## Reference
 
 - [Transformer Inference Arithmetic](https://kipp.ly/transformer-inference-arithmetic/)
 - [LLM Inference Performance Engineering](https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices)
+
 
