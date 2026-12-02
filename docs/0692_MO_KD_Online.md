@@ -2,7 +2,7 @@
 Title | MO KD Online
 -- | --
 Created @ | `2026-11-23T01:47:32Z`
-Updated @| `2026-11-23T02:42:40Z`
+Updated @| `2026-12-02T11:12:54Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/692)
 
@@ -15,7 +15,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/692)
 
 > 标注约定：未标注的内容来自上述论文原文；`[解读]` 是对论文的理解，`[经验]` 是一般经验，`[待核实]` 是未能确认的内容。
 
-本站相关：总览 [知识蒸馏](0207_MO_KD)；发展历史 [KD History](0336_MO_KD_History)；离线蒸馏的基础损失见 [响应蒸馏](/0689_MO_KD_Response)；模型自己当老师的 [自蒸馏](/0693_MO_KD_Self)。
+本站相关：总览 [知识蒸馏](0207_MO_KD)；发展历史 [KD History](0336_MO_KD_Timeline)；离线蒸馏的基础损失见 [响应蒸馏](/0689_MO_KD_Response)；模型自己当老师的 [自蒸馏](/0693_MO_KD_Self)。
 
 ## 1. 解决什么问题
 
@@ -149,5 +149,6 @@ $$
 - Zhang Y, Xiang T, Hospedales T M, Lu H. Deep Mutual Learning. CVPR 2018. arXiv:1706.00384
 - Lan X, Zhu X, Gong S. Knowledge Distillation by On-the-Fly Native Ensemble. NeurIPS 2018. arXiv:1806.04606
 - Anil R, Pereyra G, Passos A, Ormandi R, Dahl G E, Hinton G E. Large Scale Distributed Neural Network Training Through Online Distillation. ICLR 2018. arXiv:1804.03235 `[作者列表待核实]`
+
 
 
