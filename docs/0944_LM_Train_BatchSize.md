@@ -2,7 +2,7 @@
 Title | LM Train BatchSize
 -- | --
 Created @ | `2026-12-02T10:45:52Z`
-Updated @| `2026-12-02T10:45:52Z`
+Updated @| `2026-12-02T13:22:16Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/944)
 
@@ -65,7 +65,7 @@ $$
 
 ## 与并行策略的关系
 
-全局批固定时，增大模型并行度（张量 / 流水线）会**减少数据并行度**，则需要更大的 $A$ 来保持全局批；流水线并行需要足够多微批来填满流水线（减小"气泡"），见 [张量并行与流水线并行](0946_LM_Train_TPPP.md)：
+全局批固定时，增大模型并行度（张量 / 流水线）会**减少数据并行度**，则需要更大的 $A$ 来保持全局批；流水线并行需要足够多微批来填满流水线（减小"气泡"），见 [张量并行与流水线并行](0950_LM_Train_TPPP.md)：
 
 $$
 \text{气泡比例}\approx\frac{p-1}{m}
@@ -98,4 +98,5 @@ accelerate launch --num_processes 8 train.py --per_device_train_batch_size 2 --g
 - [Accurate, Large Minibatch SGD](https://arxiv.org/abs/1706.02677)
 - [Fixing Gradient Accumulation - Hugging Face](https://huggingface.co/blog/gradient_accumulation)
 - [The Llama 3 Herd of Models](https://arxiv.org/abs/2407.21783)
+
 
