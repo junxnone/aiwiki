@@ -2,14 +2,14 @@
 Title | Tools OV CustomOp
 -- | --
 Created @ | `2026-12-02T10:45:56Z`
-Updated @| `2026-12-02T10:45:56Z`
+Updated @| `2026-12-02T10:47:20Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/948)
 
 ---
 # 自定义算子
 
-模型里出现 OpenVINO 开箱即用不认识的算子时（比如框架里很新或很少用的算子，或者模型作者自己写的自定义算子），转换或加载会失败，需要扩展 OpenVINO。官方把它拆成两件事：**算子语义的定义**（这个算子怎么算）和**框架算子到 OpenVINO 算子的映射**（转换时怎么翻译）。前者推理时要用，后者读入原框架模型时要用。已经支持的算子分类见 [OpenVINO Ops](0528_Tools_OV_OPs.md)，转换工具见 [ovc 与 convert_model](0936_Tools_OV_OVC.md)。
+模型里出现 OpenVINO 开箱即用不认识的算子时（比如框架里很新或很少用的算子，或者模型作者自己写的自定义算子），转换或加载会失败，需要扩展 OpenVINO。官方把它拆成两件事：**算子语义的定义**（这个算子怎么算）和**框架算子到 OpenVINO 算子的映射**（转换时怎么翻译）。前者推理时要用，后者读入原框架模型时要用。已经支持的算子分类见 [OpenVINO Ops](0528_Tools_OV_OPs.md)，转换工具见 [ovc 与 convert_model](0940_Tools_OV_OVC.md)。
 
 ## 先判断需不需要写扩展
 
@@ -143,7 +143,7 @@ ov_model = ov.convert_model(model, extension=[ext])    # PyTorch 的算子以 at
 
 - 在 `ovc`（`--extension`）里转换含自定义算子的模型；
 - 在 Python 应用里加载含自定义算子的模型（原框架模型和 IR 都算）；
-- 在支持加载扩展库的工具里使用，比如 `benchmark_app -extensions libxxx.so`，见 [benchmark_app](0934_Tools_OV_BenchmarkApp.md)。
+- 在支持加载扩展库的工具里使用，比如 `benchmark_app -extensions libxxx.so`，见 [benchmark_app](0937_Tools_OV_BenchmarkApp.md)。
 
 做法：用 `OPENVINO_CREATE_EXTENSIONS()` 宏定义库的入口，参数是所有扩展对象的向量；用 CMake 的 `find_package(OpenVINO)` 编译成动态库；之后 `core.add_extension(路径)`。官方的 `template_extension`（`src/core/template_extension`）是完整的参考实现。用 PyPI 安装时，可以用 `openvino.utils.get_cmake_path()` 拿到 CMake 配置路径。
 
