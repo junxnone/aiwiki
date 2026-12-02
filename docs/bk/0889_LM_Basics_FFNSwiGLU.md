@@ -3,7 +3,7 @@
 | Title     | LM Basics FFNSwiGLU                                   |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:17:38Z`                                |
-| Updated @ | `2026-12-02T10:17:38Z`                                |
+| Updated @ | `2026-12-02T13:20:30Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/889) |
 
@@ -94,9 +94,9 @@ class SwiGLU(nn.Module):
   - **MoE-FFN**：把一个 FFN 换成多个"专家"，每个 token 只激活其中少数，见 [Train
     MoE](0828_LM_Train_MoE.md)；
   - **FFN 剪枝 / 稀疏**：FFN 激活天然稀疏（ReLU 时），可用于加速，见
-    [稀疏注意力](1021_LM_Compress_SparseAttention.md)；
+    [稀疏注意力](1032_LM_Compress_SparseAttention.md)；
   - 推理算力：FFN 的矩阵乘是 **Prefill** 阶段的主要计算，见 [Prefill 与
-    Decode](0982_LM_Infer_PrefillDecode.md)。
+    Decode](0993_LM_Infer_PrefillDecode.md)。
 
 ## Reference
 
