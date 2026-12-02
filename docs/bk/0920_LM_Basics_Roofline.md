@@ -3,7 +3,7 @@
 | Title     | LM Basics Roofline                                    |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:27:13Z`                                |
-| Updated @ | `2026-12-02T10:27:13Z`                                |
+| Updated @ | `2026-12-02T13:21:40Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/920) |
 
@@ -14,7 +14,7 @@
 一段计算的速度到底受**算力**限制还是**显存带宽**限制？**Roofline 模型**用一张图回答这个问题，是分析大模型训练 /
 推理性能的基本工具。属于 [LM RoadMap](0858_LM_RoadMap.md)，前置见 [GPU
 显存与算力基础](0917_LM_Basics_GPUBasics.md)，应用见 [Roofline
-与访存瓶颈](0985_LM_Infer_MemoryBound.md)。
+与访存瓶颈](0996_LM_Infer_MemoryBound.md)。
 
 ## HBM 简介
 
@@ -99,7 +99,7 @@ tokens/s；INT4（4 GB）：$\\le 840$ tokens/s。**这就是量化让 Decode �
 | ---- | ------------------------------------------------------------------------------------------------------------------------- |
 | 带宽受限 | 减少数据量：**量化权重 / KV**、GQA/MLA 缩小 KV；**提高批大小**（连续批处理）摊薄权重读取；**算子融合**减少中间结果往返 HBM；FlashAttention 分块留在 SRAM；投机解码用一次读取验证多 token |
 | 算力受限 | 使用 Tensor Core 低精度（FP8）、提高 MFU、减少冗余计算（Prefill 前缀缓存）                                                                       |
-| 均衡   | 批大小调到接近脊点；Prefill 与 Decode 分离部署，见 [Prefill Decode 分离](0992_LM_Infer_Disaggregation.md)                                    |
+| 均衡   | 批大小调到接近脊点；Prefill 与 Decode 分离部署，见 [Prefill Decode 分离](1003_LM_Infer_Disaggregation.md)                                    |
 
 表中两列：位置、策略。
 
