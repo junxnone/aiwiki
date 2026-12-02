@@ -2,7 +2,7 @@
 Title | LM Basics EncoderDecoder
 -- | --
 Created @ | `2026-12-02T10:17:31Z`
-Updated @| `2026-12-02T10:17:31Z`
+Updated @| `2026-12-02T13:20:26Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/887)
 
@@ -65,7 +65,7 @@ KV Cache | 不需要 | **需要**，见 [Infer KVCache](0838_LM_Infer_KVCache.md
 5. **推理工程成熟**：KV Cache、批处理、投机解码等优化围绕它展开，见 [LM Infer](0819_LM_Infer.md)；
 6. 研究（如 "What language model architecture..."）显示在大规模下 Decoder-only 零样本能力最强。
 
-仍有价值的场景：**Encoder-only 用于 Embedding / 重排序 / 分类**（见 [Embedding 模型选型](1067_LM_RAG_EmbeddingModels.md)）；**Encoder-Decoder 用于翻译 / 语音识别（Whisper）**。
+仍有价值的场景：**Encoder-only 用于 Embedding / 重排序 / 分类**（见 [Embedding 模型选型](1078_LM_RAG_EmbeddingModels.md)）；**Encoder-Decoder 用于翻译 / 语音识别（Whisper）**。
 
 ## Prefix LM（前缀语言模型）
 
@@ -76,4 +76,5 @@ KV Cache | 不需要 | **需要**，见 [Infer KVCache](0838_LM_Infer_KVCache.md
 - [Attention Is All You Need](https://arxiv.org/abs/1706.03762)
 - [What Language Model Architecture and Pretraining Objective Work Best for Zero-Shot Generalization?](https://arxiv.org/abs/2204.05832)
 - [BERT](https://arxiv.org/abs/1810.04805) / [T5](https://arxiv.org/abs/1910.10683)
+
 

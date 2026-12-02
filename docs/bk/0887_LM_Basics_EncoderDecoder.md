@@ -3,7 +3,7 @@
 | Title     | LM Basics EncoderDecoder                              |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:17:31Z`                                |
-| Updated @ | `2026-12-02T10:17:31Z`                                |
+| Updated @ | `2026-12-02T13:20:26Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/887) |
 
@@ -77,7 +77,7 @@ $-\\infty$，softmax 后权重为 0，保证生成时不会"偷看"后面的 tok
     零样本能力最强。
 
 仍有价值的场景：**Encoder-only 用于 Embedding / 重排序 / 分类**（见 [Embedding
-模型选型](1067_LM_RAG_EmbeddingModels.md)）；**Encoder-Decoder 用于翻译 /
+模型选型](1078_LM_RAG_EmbeddingModels.md)）；**Encoder-Decoder 用于翻译 /
 语音识别（Whisper）**。
 
 ## Prefix LM（前缀语言模型）
