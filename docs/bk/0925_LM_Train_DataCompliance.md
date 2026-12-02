@@ -3,7 +3,7 @@
 | Title     | LM Train DataCompliance                               |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:31:54Z`                                |
-| Updated @ | `2026-12-02T10:31:54Z`                                |
+| Updated @ | `2026-12-02T13:21:52Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/925) |
 
@@ -13,7 +13,7 @@
 
 训练大模型用到海量文本、代码、图片，随之而来的是**版权、个人信息、许可证与监管**风险。数据合规既是法律问题，也直接影响模型能否商用。本文梳理主要风险与实践，**不构成法律建议**，请咨询法务。属于
 [LM RoadMap](0858_LM_RoadMap.md)，安全侧见
-[版权与合规](1157_LM_Safety_Copyright.md)、[合规与监管概览](1149_LM_Safety_Regulation.md)。
+[版权与合规](1168_LM_Safety_Copyright.md)、[合规与监管概览](1160_LM_Safety_Regulation.md)。
 
 ## 风险类别
 
@@ -65,7 +65,7 @@
     [数据清洗与去重](0921_LM_Train_DataCleaning.md)；
 5.  **敏感类别与未成年人**：识别并排除；
 6.  **去重与降低记忆**：重复数据更易被**逐字记忆**输出，去重能降低版权与隐私泄露风险，见
-    [成员推理与数据抽取](1143_LM_Safety_MembershipInference.md)；
+    [成员推理与数据抽取](1154_LM_Safety_MembershipInference.md)；
 7.  **输出侧防护**：对逐字复现的长片段做检测与过滤、引用 / 溯源、代码许可证匹配过滤；
 8.  **数据治理**：访问控制、加密、最小化、保留期限；
 9.  **透明度**：发布训练数据摘要 / 数据说明；
@@ -95,9 +95,9 @@ print(scrub("联系我 13812345678 或 a.b@example.com"))
 
   - 企业用自有数据微调时：脱敏、权限隔离、**不要把机密数据发送给不被信任的第三方 API**；
   - RAG 中的文档要保留**访问控制**（按用户权限检索），见
-    [知识库构建流程](1071_LM_RAG_KnowledgeBase.md)；
+    [知识库构建流程](1082_LM_RAG_KnowledgeBase.md)；
   - 用户输入与日志的保留与同意；
-  - 生成内容的**标识与水印**要求，见 [水印与生成内容检测](1156_LM_Safety_Watermark.md)。
+  - 生成内容的**标识与水印**要求，见 [水印与生成内容检测](1167_LM_Safety_Watermark.md)。
 
 ## Reference
 
