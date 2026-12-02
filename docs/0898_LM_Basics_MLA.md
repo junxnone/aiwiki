@@ -2,7 +2,7 @@
 Title | LM Basics MLA
 -- | --
 Created @ | `2026-12-02T10:18:19Z`
-Updated @| `2026-12-02T10:18:19Z`
+Updated @| `2026-12-02T13:20:53Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/898)
 
@@ -82,7 +82,7 @@ MQA | $2\,d_h$ | $1/n_h$
 
 ## 在推理框架中
 
-- vLLM、SGLang、TensorRT-LLM 均提供 MLA 优化（FlashMLA、FlashInfer MLA 内核），见 [vLLM](1004_LM_Infer_vLLM.md)、[SGLang](1005_LM_Infer_SGLang.md)；
+- vLLM、SGLang、TensorRT-LLM 均提供 MLA 优化（FlashMLA、FlashInfer MLA 内核），见 [vLLM](1015_LM_Infer_vLLM.md)、[SGLang](1016_LM_Infer_SGLang.md)；
 - 张量并行时，潜在向量**不能按头切分**，常采用**数据并行注意力**（DP attention）+ 专家并行的混合策略。
 
 ## Reference
@@ -90,4 +90,5 @@ MQA | $2\,d_h$ | $1/n_h$
 - [DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model](https://arxiv.org/abs/2405.04434)
 - [DeepSeek-V3 Technical Report](https://arxiv.org/abs/2412.19437)
 - [FlashMLA](https://github.com/deepseek-ai/FlashMLA)
+
 
