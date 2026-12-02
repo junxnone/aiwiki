@@ -3,7 +3,7 @@
 | Title     | LM Basics CUDA                                        |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:27:07Z`                                |
-| Updated @ | `2026-12-02T10:27:07Z`                                |
+| Updated @ | `2026-12-02T13:21:36Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/918) |
 
@@ -91,7 +91,7 @@ int main() {
     Roofline](0920_LM_Basics_Roofline.md)；
 6.  **Kernel 启动开销**：小 kernel 很多时，CPU 启动开销成为瓶颈——用 **CUDA
     Graph**、**算子融合**减少，见 [算子融合与
-    Triton](1029_MO_Compile_Triton.md)；
+    Triton](1040_MO_Compile_Triton.md)；
 7.  **异步与流（Stream）**：计算与数据传输、多个 kernel 可并行重叠。
 
 ## 大模型常用的软件栈
@@ -100,8 +100,8 @@ int main() {
 | -------- | ---------------------------------------------------------------------------------------------------------------- |
 | 驱动 / 运行时 | NVIDIA Driver、CUDA Toolkit（nvcc、runtime）                                                                         |
 | 数学库      | **cuBLAS**（矩阵乘）、**cuDNN**（卷积 / 注意力）、cuSPARSE、**CUTLASS**（可定制 GEMM 模板）                                            |
-| 通信       | **NCCL**（多卡集合通信），见 [通信 NCCL 与拓扑](0946_LM_Train_NCCL.md)                                                          |
-| 编译 / DSL | **Triton**（Python 写 GPU kernel）、TVM、MLIR、`torch.compile`，见 [编译优化 torch.compile](1028_MO_Compile_TorchCompile.md) |
+| 通信       | **NCCL**（多卡集合通信），见 [通信 NCCL 与拓扑](0957_LM_Train_NCCL.md)                                                          |
+| 编译 / DSL | **Triton**（Python 写 GPU kernel）、TVM、MLIR、`torch.compile`，见 [编译优化 torch.compile](1039_MO_Compile_TorchCompile.md) |
 | 高性能算子    | FlashAttention、xFormers、Transformer Engine（FP8）、FlashInfer                                                       |
 | 框架       | PyTorch、JAX、TensorRT-LLM、vLLM                                                                                    |
 | 工具       | `nvidia-smi`、Nsight Systems / Compute、`torch.profiler`                                                           |
