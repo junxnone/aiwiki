@@ -1,15 +1,15 @@
 ---
-Title | MO Quantization History
+Title | MO Quantization Timeline
 -- | --
 Created @ | `2026-11-20T09:44:11Z`
-Updated @| `2026-11-23T02:25:32Z`
+Updated @| `2026-12-02T03:32:58Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/688)
 
 ---
 # 量化发展历史
 
-> 神经网络量化（Quantization）的发展时间线。系列文章：[基础原理](/0699_MO_Quantization_Basics)、[数据类型](/0700_MO_Quantization_DataType)、[校准](/0701_MO_Quantization_Calibration)、[训练后量化 PTQ](/0702_MO_Quantization_PTQ)、[量化感知训练 QAT](/0703_MO_Quantization_QAT)、[低比特量化](/0704_MO_Quantization_LowBit)、[混合精度量化](/0705_MO_Quantization_MixedPrecision)、[LLM 权重量化](/0706_MO_Quantization_LLM_Weight)、[LLM 权重+激活量化](/0707_MO_Quantization_LLM_WA)、[KV Cache 量化](/0708_MO_Quantization_KVCache)、[工具](/0709_MO_Quantization_Tools)。正文按 [timelinemd](https://github.com/junxnone/jstools/tree/main/timelinemd) 格式书写，可用 [timelinemd 在线工具](https://junxnone.github.io/jstools/timelinemd/?md=https://raw.githubusercontent.com/junxnone/aiwiki/main/docs/0688_MO_Quantization_History.md) 以交互式时间轴查看（页面顶部会多出同步脚本自动生成的 Title/Created/Updated 表格，不影响下方时间轴解析）。日期均为 arXiv 首次提交日期（已通过 arXiv API 核对）。总览见 [量化](0312_MO_Quantization)。
+> 神经网络量化（Quantization）的发展时间线。系列文章：[基础原理](/0699_MO_Quantization_Basics)、[数据类型](/0700_MO_Quantization_DataType)、[校准](/0701_MO_Quantization_Calibration)、[训练后量化 PTQ](/0702_MO_Quantization_PTQ)、[量化感知训练 QAT](/0703_MO_Quantization_QAT)、[低比特量化](/0704_MO_Quantization_LowBit)、[混合精度量化](/0705_MO_Quantization_MixedPrecision)、[LLM 权重量化](/0706_MO_Quantization_LLM_Weight)、[LLM 权重+激活量化](/0707_MO_Quantization_LLM_WA)、[KV Cache 量化](/0708_MO_Quantization_KVCache)、[工具](/0709_MO_Quantization_Tools)。正文按 [timelinemd](https://github.com/junxnone/jstools/tree/main/timelinemd) 格式书写，可用 [timelinemd 在线工具](https://junxnone.github.io/jstools/timelinemd/?md=https://raw.githubusercontent.com/junxnone/aiwiki/main/docs/0688_MO_Quantization_Timeline.md) 以交互式时间轴查看（页面顶部会多出同步脚本自动生成的 Title/Created/Updated 表格，不影响下方时间轴解析）。日期均为 arXiv 首次提交日期（已通过 arXiv API 核对）。总览见 [量化](0312_MO_Quantization)。
 >
 > 按技术路线给条目归类：
 >
@@ -160,4 +160,5 @@ Hadamard 非相干处理 + 格点码本，做 2 bit 级 LLM 量化。[arXiv:2402
 ### 2024-02-05  KIVI
 
 无需微调的 KV Cache 2 bit 非对称量化，Key 按通道、Value 按 token 量化。[arXiv:2402.02750](https://arxiv.org/abs/2402.02750) 详解见 [KV Cache 量化](/0708_MO_Quantization_KVCache)。
+
 
