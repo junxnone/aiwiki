@@ -2,7 +2,7 @@
 Title | Tools OV CompileTool
 -- | --
 Created @ | `2021-01-25T10:07:40Z`
-Updated @| `2026-10-21T02:30:13Z`
+Updated @| `2026-12-02T10:47:56Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/183)
 
@@ -106,8 +106,8 @@ compiled_model = core.compile_model("model.xml", "NPU")  # 第二次调用会自
 
 AOT（Ahead-of-Time，提前编译）场景下导出的 blob 具体长什么样，由 `CACHE_MODE` 决定，两种模式二选一：
 
-- **`OPTIMIZE_SIZE`（默认）**：导出"无权重"（weightless）blob，体积更小，但加载这份 blob 时还需要额外提供原始权重文件或者原始 `ov::Model` 对象才能完整复原模型——blob 本身只存了"怎么编译/怎么摆放"的信息，不含实际权重数值；
-- **`OPTIMIZE_SPEED`**：导出含完整权重的 blob，体积更大，但自包含、不需要额外提供任何文件就能直接加载。
+- **`OPTIMIZE_SIZE`**：导出"无权重"（weightless）blob，体积更小，但加载这份 blob 时还需要额外提供原始权重文件或者原始 `ov::Model` 对象才能完整复原模型——blob 本身只存了"怎么编译/怎么摆放"的信息，不含实际权重数值；加载比 `OPTIMIZE_SPEED` 稍慢。官方的缓存文档目前写明：这种无权重缓存只有 GPU 插件和 IR 格式支持；
+- **`OPTIMIZE_SPEED`（核心属性 `ov::cache_mode` 的默认值）**：导出含完整权重的 blob，体积更大，加载更快，且自包含、不需要额外提供任何文件就能直接加载。OpenVINO 源码的属性说明里还提到，这个默认行为可以被 `ENABLE_WEIGHTLESS` 属性覆盖；不同设备插件对这两种模式的支持和默认行为有差异，以所用版本的设备文档为准。
 
 怎么选很直接：**权重文件本来就会单独分发/已经在目标机器上**，选 `OPTIMIZE_SIZE` 省传输和存储体积；**希望一份 blob 文件就能完整复现模型、不想额外管理权重文件**，选 `OPTIMIZE_SPEED`。无权重模式下的导入流程针对内存占用做过专门优化，比常规编译或走 `CACHE_DIR` 自动缓存更省内存。
 
@@ -120,4 +120,5 @@ AOT（Ahead-of-Time，提前编译）场景下导出的 blob 具体长什么样�
 - [OPs NPU Impl](0575_Tools_OV_OPs_NPUImpl)
 - [算子融合](0563_Tools_OV_MO_Fusion)
 - [OpenVINO 总览](0185_Tools_OV)
+- [模型缓存（cache_dir、加密、无权重缓存）](0943_Tools_OV_ModelCache.md)
 
