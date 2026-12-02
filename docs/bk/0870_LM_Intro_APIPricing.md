@@ -3,7 +3,7 @@
 | Title     | LM Intro APIPricing                                   |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:06:17Z`                                |
-| Updated @ | `2026-12-02T10:06:17Z`                                |
+| Updated @ | `2026-12-02T13:19:38Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/870) |
 
@@ -58,14 +58,14 @@ $$ C\_{\\text{day}} = 10^5 \\times \\left(\\frac{3000}{10^6}\\times 2 +
 ## 降本手段
 
   - **缩短提示**：精简系统提示、检索只取最相关片段，见
-    [提示压缩与长文本](1060_LM_Prompt_Compression.md)；
-  - **使用缓存**：固定前缀放在最前，利用提示缓存，见 [语义缓存](1041_LM_Deploy_SemanticCache.md)；
-  - **分级路由**：简单请求走轻量模型，见 [多模型路由](1044_LM_Deploy_ModelRouting.md)；
+    [提示压缩与长文本](1071_LM_Prompt_Compression.md)；
+  - **使用缓存**：固定前缀放在最前，利用提示缓存，见 [语义缓存](1052_LM_Deploy_SemanticCache.md)；
+  - **分级路由**：简单请求走轻量模型，见 [多模型路由](1055_LM_Deploy_ModelRouting.md)；
   - **限制输出**：`max_tokens`、要求简洁、结构化输出；
   - **批处理**：离线任务用 Batch API；
   - **自部署**：高并发稳定负载时，自建单位成本更低，见 [GPU
-    选型与成本](1031_LM_Deploy_GPUSelection.md)；
-  - **监控**：按调用方、功能统计 token 与成本，见 [成本与延迟优化](1101_LM_App_CostLatency.md)。
+    选型与成本](1042_LM_Deploy_GPUSelection.md)；
+  - **监控**：按调用方、功能统计 token 与成本，见 [成本与延迟优化](1112_LM_App_CostLatency.md)。
 
 ## 商业模式层面
 
