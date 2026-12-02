@@ -3,7 +3,7 @@
 | Title     | LM RoadMap                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T09:52:45Z`                                |
-| Updated @ | `2026-12-02T10:27:18Z`                                |
+| Updated @ | `2026-12-02T10:32:15Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/858) |
 
@@ -114,16 +114,16 @@
       - [x] [Train MoE](/0828_LM_Train_MoE)
       - [x] [Train Pretrain](/0824_LM_Train_Pretrain)
   - 数据
-      - [ ] 数据清洗与去重
-      - [ ] 数据配比与课程学习
-      - [ ] 合成数据
-      - [ ] 数据质量评估
-      - [ ] 版权与数据合规
-      - [ ] 网页爬取与 Common Crawl
-      - [ ] 语料格式与存储
-      - [ ] 数据去毒与过滤
-      - [ ] 多语言与代码数据
-      - [ ] 数据 Tokenize 与打包
+      - [x] [数据清洗与去重](/0921_LM_Train_DataCleaning)
+      - [x] [数据配比与课程学习](/0922_LM_Train_DataMixing)
+      - [x] [合成数据](/0923_LM_Train_SyntheticData)
+      - [x] [数据质量评估](/0924_LM_Train_DataQuality)
+      - [x] [版权与数据合规](/0925_LM_Train_DataCompliance)
+      - [x] [网页爬取与 Common Crawl](/0926_LM_Train_CommonCrawl)
+      - [x] [语料格式与存储](/0927_LM_Train_CorpusFormat)
+      - [x] [数据去毒与过滤](/0928_LM_Train_DataFiltering)
+      - [x] [多语言与代码数据](/0929_LM_Train_MultilingualCode)
+      - [x] [数据 Tokenize 与打包](/0930_LM_Train_DataPacking)
   - 规模与效率
       - [ ] Scaling Law 与算力预算
       - [ ] Chinchilla 最优配比
