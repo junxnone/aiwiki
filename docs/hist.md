@@ -4,6 +4,18 @@
 
 #### **Created**
 
+- 2026-12-02 18:06&nbsp;&nbsp; [大模型行业应用概览](/0871_LM_Intro_Industries)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Industries
+- 2026-12-02 18:06&nbsp;&nbsp; [商业模式与 API 计费](/0870_LM_Intro_APIPricing)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:APIPricing
+- 2026-12-02 18:06&nbsp;&nbsp; [国产大模型概览](/0869_LM_Intro_ChineseLLMs)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ChineseLLMs
+- 2026-12-02 18:06&nbsp;&nbsp; [主流厂商与模型生态](/0868_LM_Intro_Vendors)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Vendors
+- 2026-12-02 18:06&nbsp;&nbsp; [大模型学习路径](/0867_LM_Intro_LearningPath)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:LearningPath
+- 2026-12-02 18:06&nbsp;&nbsp; [模型与硬件匹配](/0866_LM_Intro_HardwareMatch)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:HardwareMatch
+- 2026-12-02 18:05&nbsp;&nbsp; [模型选型决策树](/0865_LM_Intro_SelectionTree)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:SelectionTree
+- 2026-12-02 18:05&nbsp;&nbsp; [如何选择模型](/0864_LM_Intro_ModelSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ModelSelection
+- 2026-12-02 18:05&nbsp;&nbsp; [大模型术语速查](/0863_LM_Intro_Glossary)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Glossary
+- 2026-12-02 18:05&nbsp;&nbsp; [开源与闭源模型对比](/0862_LM_Intro_OpenClosed)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OpenClosed
+- 2026-12-02 18:05&nbsp;&nbsp; [GPT 系列演进](/0861_LM_Intro_GPTEvolution)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:GPTEvolution
+- 2026-12-02 18:05&nbsp;&nbsp; [大模型发展简史](/0860_LM_Intro_History)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:History
 - 2026-12-02 17:59&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/NNNN_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
 - 2026-12-02 17:52&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
 - 2026-11-30 14:37&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
@@ -830,7 +842,19 @@
 
 #### **Updated**
 
-- 2026-12-02 18:00&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 18:06&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 18:06&nbsp;&nbsp; [大模型行业应用概览](/0871_LM_Intro_Industries)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Industries
+- 2026-12-02 18:06&nbsp;&nbsp; [商业模式与 API 计费](/0870_LM_Intro_APIPricing)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:APIPricing
+- 2026-12-02 18:06&nbsp;&nbsp; [国产大模型概览](/0869_LM_Intro_ChineseLLMs)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ChineseLLMs
+- 2026-12-02 18:06&nbsp;&nbsp; [主流厂商与模型生态](/0868_LM_Intro_Vendors)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Vendors
+- 2026-12-02 18:06&nbsp;&nbsp; [大模型学习路径](/0867_LM_Intro_LearningPath)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:LearningPath
+- 2026-12-02 18:06&nbsp;&nbsp; [模型与硬件匹配](/0866_LM_Intro_HardwareMatch)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:HardwareMatch
+- 2026-12-02 18:05&nbsp;&nbsp; [模型选型决策树](/0865_LM_Intro_SelectionTree)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:SelectionTree
+- 2026-12-02 18:05&nbsp;&nbsp; [如何选择模型](/0864_LM_Intro_ModelSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ModelSelection
+- 2026-12-02 18:05&nbsp;&nbsp; [大模型术语速查](/0863_LM_Intro_Glossary)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Glossary
+- 2026-12-02 18:05&nbsp;&nbsp; [开源与闭源模型对比](/0862_LM_Intro_OpenClosed)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OpenClosed
+- 2026-12-02 18:05&nbsp;&nbsp; [GPT 系列演进](/0861_LM_Intro_GPTEvolution)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:GPTEvolution
+- 2026-12-02 18:05&nbsp;&nbsp; [大模型发展简史](/0860_LM_Intro_History)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:History
 - 2026-12-02 17:59&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/NNNN_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
 - 2026-12-02 17:45&nbsp;&nbsp; [Stream-based Selective Sampling](/0273_ML_AL_QS_StreamBasedSelectiveSampling)&nbsp;&nbsp; :bookmark:ML :bookmark:AL :bookmark:QS :bookmark:StreamBasedSelectiveSampling
 - 2026-12-02 17:44&nbsp;&nbsp; [One Cycle Policy](/0264_ML_Arch_LR_OCP)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:LR :bookmark:OCP
