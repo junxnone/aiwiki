@@ -4,7 +4,7 @@
   - [ML 架构](/0376_ML_Arch)
     - [损失代价目标函数](/0378_ML_Arch_Func)
       - [Cost Function 代价函数](/0282_ML_Arch_Func_CostFunction)
-      - [Loss Function 损失函数](/0281_ML_Arch_Func_LossFunction)
+      - [Loss Function](/0281_ML_Arch_Func_LossFunction)
         - [Dice Loss](/0283_ML_Arch_Func_LossFunction_DiceLoss)
         - [Focal Loss](/0284_ML_Arch_Func_LossFunction_FocalLoss)
     - [Gradient Descent & Optimizer](/0147_ML_Arch_GD)
@@ -846,4 +846,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1721371202</sub></kbd>
+<kbd><sub>@1726191202</sub></kbd>
