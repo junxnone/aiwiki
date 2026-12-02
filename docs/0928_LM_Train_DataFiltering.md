@@ -2,7 +2,7 @@
 Title | LM Train DataFiltering
 -- | --
 Created @ | `2026-12-02T10:32:04Z`
-Updated @| `2026-12-02T10:32:04Z`
+Updated @| `2026-12-02T13:21:57Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/928)
 
@@ -21,7 +21,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/928)
 **非法内容** | 儿童性虐待材料（CSAM）、违禁信息 | 必须**零容忍**，使用哈希库（PhotoDNA 等）与法律合规流程
 **个人隐私** | PII、凭据 | 脱敏，见 [版权与数据合规](0925_LM_Train_DataCompliance.md)
 **垃圾 / 低质** | SEO 农场、重复模板、乱码 | 质量过滤，见 [数据质量评估](0924_LM_Train_DataQuality.md)
-**评测污染** | 与基准重合的内容 | n-gram 去重，见 [评测集污染](1142_LM_Eval_Contamination.md)
+**评测污染** | 与基准重合的内容 | n-gram 去重，见 [评测集污染](1153_LM_Eval_Contamination.md)
 **机器生成** | 低质 AI 生成网页 | 检测器 / 域名信号
 
 表中三列：类别、例子、处理。
@@ -54,7 +54,7 @@ flowchart LR
 经验：
 
 - **预训练阶段适度过滤**（明显色情、违法内容、极端毒性），保留一定边缘内容；
-- **安全主要靠后训练**（SFT + 对齐 + 红队）和系统层护栏，而不是靠语料"绝对干净"，见 [大模型对齐](0568_LM_FT_Alignment.md)、[内容安全与护栏](1153_LM_Safety_Guardrails.md)；
+- **安全主要靠后训练**（SFT + 对齐 + 红队）和系统层护栏，而不是靠语料"绝对干净"，见 [大模型对齐](0568_LM_FT_Alignment.md)、[内容安全与护栏](1164_LM_Safety_Guardrails.md)；
 - 对分类器做**分群评估**（不同方言、主题上的误删率）；
 - **可标注而不删除**：保留毒性分数作为元数据，训练时用"控制 token"（toxicity tag）或在不同阶段采样（Anthropic / PaLM 2 的做法），推理时通过条件控制降低毒性。
 
@@ -90,7 +90,7 @@ clean = [d for d in docs if keep(d)]
 1. 对评测集每条样本取 13-gram（或 8-gram）；
 2. 在训练数据中匹配这些 n-gram，命中文档整体删除或删除片段；
 3. 对**改写版**污染做嵌入相似度检测；
-4. 发布时说明去污染方式。见 [评测集污染](1142_LM_Eval_Contamination.md)。
+4. 发布时说明去污染方式。见 [评测集污染](1153_LM_Eval_Contamination.md)。
 
 ## 代码与其他数据的过滤
 
@@ -112,4 +112,5 @@ clean = [d for d in docs if keep(d)]
 - [Detoxifying Language Models Risks Marginalizing Minority Voices](https://arxiv.org/abs/2104.06390)
 - [RealToxicityPrompts](https://arxiv.org/abs/2009.11462)
 - [Llama Guard](https://arxiv.org/abs/2312.06674)
+
 
