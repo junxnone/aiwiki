@@ -4,6 +4,15 @@
 
 #### **Created**
 
+- 2026-12-02 18:52&nbsp;&nbsp; [词表扩展与中文化](/0968_LM_FT_VocabExtension)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:VocabExtension
+- 2026-12-02 18:52&nbsp;&nbsp; [长上下文微调](/0967_LM_FT_LongContext)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:LongContext
+- 2026-12-02 18:52&nbsp;&nbsp; [多任务微调](/0966_LM_FT_MultiTask)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:MultiTask
+- 2026-12-02 18:52&nbsp;&nbsp; [数据混合与领域适配](/0965_LM_FT_DomainAdaptation)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DomainAdaptation
+- 2026-12-02 18:52&nbsp;&nbsp; [灾难性遗忘](/0964_LM_FT_Forgetting)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:Forgetting
+- 2026-12-02 18:52&nbsp;&nbsp; [持续预训练](/0963_LM_FT_ContinualPretrain)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:ContinualPretrain
+- 2026-12-02 18:52&nbsp;&nbsp; [指令微调 SFT 实践](/0962_LM_FT_SFT)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:SFT
+- 2026-12-02 18:52&nbsp;&nbsp; [微调数据构造](/0961_LM_FT_DataConstruction)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DataConstruction
+- 2026-12-02 18:52&nbsp;&nbsp; [全参数微调与参数高效微调](/0960_LM_FT_FullVsPEFT)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:FullVsPEFT
 - 2026-12-02 18:46&nbsp;&nbsp; [预训练复现与小模型实验](/0959_LM_Train_SmallPretrain)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:SmallPretrain
 - 2026-12-02 18:46&nbsp;&nbsp; [检查点格式转换](/0958_LM_Train_CheckpointConvert)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:CheckpointConvert
 - 2026-12-02 18:46&nbsp;&nbsp; [通信 NCCL 与拓扑](/0957_LM_Train_NCCL)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:NCCL
@@ -930,6 +939,15 @@
 
 #### **Updated**
 
+- 2026-12-02 18:52&nbsp;&nbsp; [词表扩展与中文化](/0968_LM_FT_VocabExtension)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:VocabExtension
+- 2026-12-02 18:52&nbsp;&nbsp; [长上下文微调](/0967_LM_FT_LongContext)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:LongContext
+- 2026-12-02 18:52&nbsp;&nbsp; [多任务微调](/0966_LM_FT_MultiTask)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:MultiTask
+- 2026-12-02 18:52&nbsp;&nbsp; [数据混合与领域适配](/0965_LM_FT_DomainAdaptation)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DomainAdaptation
+- 2026-12-02 18:52&nbsp;&nbsp; [灾难性遗忘](/0964_LM_FT_Forgetting)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:Forgetting
+- 2026-12-02 18:52&nbsp;&nbsp; [持续预训练](/0963_LM_FT_ContinualPretrain)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:ContinualPretrain
+- 2026-12-02 18:52&nbsp;&nbsp; [指令微调 SFT 实践](/0962_LM_FT_SFT)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:SFT
+- 2026-12-02 18:52&nbsp;&nbsp; [微调数据构造](/0961_LM_FT_DataConstruction)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DataConstruction
+- 2026-12-02 18:52&nbsp;&nbsp; [全参数微调与参数高效微调](/0960_LM_FT_FullVsPEFT)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:FullVsPEFT
 - 2026-12-02 18:48&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
 - 2026-12-02 18:48&nbsp;&nbsp; [OpenVINO 性能分析工具合集](/0580_Tools_OV_Profiling)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Profiling
 - 2026-12-02 18:48&nbsp;&nbsp; [AUTO / HETERO / MULTI 插件调度](/0578_Tools_OV_OPs_PluginScheduling)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:PluginScheduling

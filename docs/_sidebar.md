@@ -665,6 +665,15 @@
     - [模型合并（Model Merging）](/0573_LM_FT_ModelMerging)
     - [多 LoRA 生产部署（Multi-LoRA Serving）](/0572_LM_FT_MultiLoRAServing)
     - [微调效果评估](/0574_LM_FT_Evaluation)
+    - [持续预训练](/0963_LM_FT_ContinualPretrain)
+    - [微调数据构造](/0961_LM_FT_DataConstruction)
+    - [数据混合与领域适配](/0965_LM_FT_DomainAdaptation)
+    - [灾难性遗忘](/0964_LM_FT_Forgetting)
+    - [全参数微调与参数高效微调](/0960_LM_FT_FullVsPEFT)
+    - [长上下文微调](/0967_LM_FT_LongContext)
+    - [多任务微调](/0966_LM_FT_MultiTask)
+    - [指令微调 SFT 实践](/0962_LM_FT_SFT)
+    - [词表扩展与中文化](/0968_LM_FT_VocabExtension)
   - [Infer](/0819_LM_Infer)
     - [Basics](/0834_LM_Infer_Basics)
     - [KVCache](/0838_LM_Infer_KVCache)
@@ -950,4 +959,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1850101202</sub></kbd>
+<kbd><sub>@1853181202</sub></kbd>

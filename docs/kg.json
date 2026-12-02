@@ -5266,6 +5266,87 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM FT FullVsPEFT",
+      "group": 3,
+      "title": "全参数微调与参数高效微调",
+      "url": "https://junxnone.github.io/aiwiki/#/0960_LM_FT_FullVsPEFT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT DataConstruction",
+      "group": 3,
+      "title": "微调数据构造",
+      "url": "https://junxnone.github.io/aiwiki/#/0961_LM_FT_DataConstruction",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT SFT",
+      "group": 3,
+      "title": "指令微调 SFT 实践",
+      "url": "https://junxnone.github.io/aiwiki/#/0962_LM_FT_SFT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT ContinualPretrain",
+      "group": 3,
+      "title": "持续预训练",
+      "url": "https://junxnone.github.io/aiwiki/#/0963_LM_FT_ContinualPretrain",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT Forgetting",
+      "group": 3,
+      "title": "灾难性遗忘",
+      "url": "https://junxnone.github.io/aiwiki/#/0964_LM_FT_Forgetting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT DomainAdaptation",
+      "group": 3,
+      "title": "数据混合与领域适配",
+      "url": "https://junxnone.github.io/aiwiki/#/0965_LM_FT_DomainAdaptation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT MultiTask",
+      "group": 3,
+      "title": "多任务微调",
+      "url": "https://junxnone.github.io/aiwiki/#/0966_LM_FT_MultiTask",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT LongContext",
+      "group": 3,
+      "title": "长上下文微调",
+      "url": "https://junxnone.github.io/aiwiki/#/0967_LM_FT_LongContext",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT VocabExtension",
+      "group": 3,
+      "title": "词表扩展与中文化",
+      "url": "https://junxnone.github.io/aiwiki/#/0968_LM_FT_VocabExtension",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -11051,6 +11132,69 @@
     {
       "source": "aiwiki LM FT",
       "target": "aiwiki LM FT Reasoning",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT FullVsPEFT",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT DataConstruction",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT SFT",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT ContinualPretrain",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT Forgetting",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT DomainAdaptation",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT MultiTask",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT LongContext",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT VocabExtension",
       "value": 3,
       "visible": true,
       "expand": true
