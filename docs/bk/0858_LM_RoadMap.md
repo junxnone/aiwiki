@@ -3,7 +3,7 @@
 | Title     | LM RoadMap                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T09:52:45Z`                                |
-| Updated @ | `2026-12-02T12:45:30Z`                                |
+| Updated @ | `2026-12-02T12:52:53Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/858) |
 
@@ -482,15 +482,15 @@
 ## 11 前沿
 
   - 架构
-      - [ ] Mamba 与状态空间模型
-      - [ ] MoE 新进展
-      - [ ] 线性注意力
-      - [ ] 扩散语言模型
-      - [ ] RWKV 与 RetNet
-      - [ ] 长上下文新方法
-      - [ ] 多 Token 预测
-      - [ ] 小模型新进展
-      - [ ] 混合架构 Jamba
+      - [x] [Mamba 与状态空间模型](/1169_LM_Frontier_Mamba)
+      - [x] [MoE 新进展](/1170_LM_Frontier_MoE)
+      - [x] [线性注意力](/1171_LM_Frontier_LinearAttention)
+      - [x] [扩散语言模型](/1172_LM_Frontier_DiffusionLM)
+      - [x] [RWKV 与 RetNet](/1173_LM_Frontier_RWKV)
+      - [x] [长上下文新方法](/1174_LM_Frontier_LongContext)
+      - [x] [多 Token 预测](/1175_LM_Frontier_MultiTokenPrediction)
+      - [x] [小模型新进展](/1176_LM_Frontier_SmallModels)
+      - [x] [混合架构 Jamba](/1177_LM_Frontier_HybridArchitecture)
   - 能力
       - [ ] 推理模型 o1 与 R1
       - [ ] 长思维链与测试时计算
