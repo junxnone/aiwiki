@@ -926,9 +926,18 @@ mode: tree
     - @1133  # LoRA 在 SD 中的使用
     - @1134  # IP-Adapter
     - @1135  # SDXL 与 SD3
+    - @1136  # VAE 与 Latent 压缩
+    - @1137  # 采样器与步数
+    - @1138  # 图像编辑 InstructPix2Pix
+    - @1139  # 图像超分与修复
+    - @1140  # 扩散模型加速 LCM
+    - @1141  # 音乐与音频生成
+    - @1142  # 提示词与负向提示
+    - @1143  # 训练自己的扩散模型
   - @0374  # AIGC
     - @0373  # ChatGPT
     - @0456  # AIGC Tools
+    - @1144  # 生成内容检测
   - @0566  # 世界模型（World Model）
 - 模型优化与部署
   - @0026  # FLOPs Parameters 计算
