@@ -3,7 +3,7 @@
 | Title     | MO Quantization                                       |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2018-10-16T02:57:36Z`                                |
-| Updated @ | `2026-11-26T01:48:46Z`                                |
+| Updated @ | `2026-12-02T11:12:36Z`                                |
 | Labels    | `ML`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/312) |
 
@@ -40,7 +40,7 @@
 | [LLM 权重+激活量化](/0707_MO_Quantization_LLM_WA)    | LLM.int8()、SmoothQuant、ZeroQuant、OmniQuant、QuaRot、FP8 推理 |
 | [KV Cache 量化](/0708_MO_Quantization_KVCache)   | KIVI、KVQuant                                             |
 | [工具](/0709_MO_Quantization_Tools)              | NNCF、torchao、ModelOpt、bitsandbytes、llama.cpp、vLLM 的量化支持  |
-| [发展历史](/0688_MO_Quantization_History)          | 量化技术发展时间线                                                |
+| [发展历史](/0688_MO_Quantization_Timeline)         | 量化技术发展时间线                                                |
 
 表中：
 
