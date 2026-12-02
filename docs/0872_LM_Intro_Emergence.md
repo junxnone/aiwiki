@@ -2,7 +2,7 @@
 Title | LM Intro Emergence
 -- | --
 Created @ | `2026-12-02T10:11:45Z`
-Updated @| `2026-12-02T10:11:45Z`
+Updated @| `2026-12-02T13:19:43Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/872)
 
@@ -47,15 +47,15 @@ flowchart LR
 
 Schaeffer 等（2023）指出：许多"涌现"曲线来自**不连续的评测指标**（如精确匹配）——若换成连续指标（如 token 级对数概率），提升就变得平滑。启示：
 
-- 评测指标的选择会改变我们对"突变"的判断，见 [评测指标选取](1139_LM_Eval_MetricSelection.md)；
+- 评测指标的选择会改变我们对"突变"的判断，见 [评测指标选取](1150_LM_Eval_MetricSelection.md)；
 - 但对**用户来说，任务能否完成**确实在某个规模后才变得可用，因此工程上仍需关注阈值；
 - 数据质量、训练配方（如更长训练）也能让小模型获得过去需要大模型的能力。
 
 ## 对实践的指导
 
-1. 用**小规模消融实验**拟合曲线再外推，见 [小模型消融实验](0934_LM_Train_Ablation.md)；
-2. 预算有限时，优先**更多高质量数据 + 适度规模**，而非盲目增大参数，见 [Epoch 与过训练](0933_LM_Train_Overtraining.md)；
-3. 推理成本也进入 Scaling：**测试时计算**（长思维链、多次采样）是新的规模维度，见 [长思维链与测试时计算](1168_LM_Frontier_TestTimeCompute.md)；
+1. 用**小规模消融实验**拟合曲线再外推，见 [小模型消融实验](0939_LM_Train_Ablation.md)；
+2. 预算有限时，优先**更多高质量数据 + 适度规模**，而非盲目增大参数，见 [Epoch 与过训练](0934_LM_Train_Overtraining.md)；
+3. 推理成本也进入 Scaling：**测试时计算**（长思维链、多次采样）是新的规模维度，见 [长思维链与测试时计算](1179_LM_Frontier_TestTimeCompute.md)；
 4. Scaling Law 有边界：数据耗尽、质量瓶颈、能力并非都随规模提升（如事实性、对齐）。
 
 ## Reference
@@ -64,4 +64,5 @@ Schaeffer 等（2023）指出：许多"涌现"曲线来自**不连续的评测�
 - [Training Compute-Optimal Large Language Models (Chinchilla)](https://arxiv.org/abs/2203.15556)
 - [Emergent Abilities of Large Language Models](https://arxiv.org/abs/2206.07682)
 - [Are Emergent Abilities of LLMs a Mirage?](https://arxiv.org/abs/2304.15004)
+
 
