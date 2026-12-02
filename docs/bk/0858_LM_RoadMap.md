@@ -3,7 +3,7 @@
 | Title     | LM RoadMap                                            |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T09:52:45Z`                                |
-| Updated @ | `2026-12-02T11:42:30Z`                                |
+| Updated @ | `2026-12-02T11:49:00Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/858) |
 
@@ -348,18 +348,18 @@
       - [x] [提示词评测与回归](/1072_LM_Prompt_Evaluation)
   - RAG
       - [x] [RAG](/0461_LM_RAG)
-      - [ ] 文档切分与 Embedding
-      - [ ] 向量数据库
-      - [ ] 检索与重排序
-      - [ ] RAG 评估
-      - [ ] GraphRAG
-      - [ ] Embedding 模型选型
-      - [ ] 混合检索 BM25 加向量
-      - [ ] 查询改写与扩展
-      - [ ] 多模态 RAG
-      - [ ] 知识库构建流程
-      - [ ] RAG 常见问题排查
-      - [ ] RAG 与微调的取舍
+      - [x] [文档切分与 Embedding](/1073_LM_RAG_Chunking)
+      - [x] [向量数据库](/1074_LM_RAG_VectorDB)
+      - [x] [检索与重排序](/1075_LM_RAG_Rerank)
+      - [x] [RAG 评估](/1076_LM_RAG_Evaluation)
+      - [x] [GraphRAG](/1077_LM_RAG_GraphRAG)
+      - [x] [Embedding 模型选型](/1078_LM_RAG_EmbeddingModels)
+      - [x] [混合检索 BM25 加向量](/1079_LM_RAG_HybridSearch)
+      - [x] [查询改写与扩展](/1080_LM_RAG_QueryRewrite)
+      - [x] [多模态 RAG](/1081_LM_RAG_Multimodal)
+      - [x] [知识库构建流程](/1082_LM_RAG_KnowledgeBase)
+      - [x] [RAG 常见问题排查](/1083_LM_RAG_Troubleshooting)
+      - [x] [RAG 与微调的取舍](/1084_LM_RAG_VsFineTuning)
   - Agent
       - [ ] Function Calling
       - [ ] MCP 与工具协议
