@@ -2,7 +2,7 @@
 Title | LM Basics PreLN
 -- | --
 Created @ | `2026-12-02T10:17:51Z`
-Updated @| `2026-12-02T10:17:51Z`
+Updated @| `2026-12-02T13:20:33Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/890)
 
@@ -66,8 +66,8 @@ Xiong 等（2020）分析表明：
 
 1. **默认 Pre-LN + RMSNorm**，见 [RMSNorm](0891_LM_Basics_RMSNorm.md)；
 2. 别忘了**最后的归一化层**（final norm）；
-3. 训练不稳（loss spike）时可考虑 QK-Norm、Peri-LN、降低学习率，见 [Loss Spike 排查](0943_LM_Train_LossSpike.md)；
-4. 做**量化**时，Pre-LN 的残差流含有少数**极大幅值的离群维度**，是激活量化的难点，见 [SmoothQuant](1012_MO_Quantization_LLM_SmoothQuant.md)；
+3. 训练不稳（loss spike）时可考虑 QK-Norm、Peri-LN、降低学习率，见 [Loss Spike 排查](0954_LM_Train_LossSpike.md)；
+4. 做**量化**时，Pre-LN 的残差流含有少数**极大幅值的离群维度**，是激活量化的难点，见 [SmoothQuant](1023_MO_Quantization_LLM_SmoothQuant.md)；
 5. 微调一般沿用原结构，不改变 Norm 位置。
 
 ## Reference
@@ -75,4 +75,5 @@ Xiong 等（2020）分析表明：
 - [On Layer Normalization in the Transformer Architecture](https://arxiv.org/abs/2002.04745)
 - [DeepNet: Scaling Transformers to 1,000 Layers](https://arxiv.org/abs/2203.00555)
 - [Gemma 2 Technical Report](https://arxiv.org/abs/2408.00118)
+
 
