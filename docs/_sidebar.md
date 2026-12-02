@@ -166,7 +166,7 @@
     - [Data Normalization 数据标准化](/0251_ML_PreP_DataNorm)
   - [PostProcessing](/0370_ML_PostP)
 - 学习范式
-  - [Semi-Supervised Learning 半监督学习](/0271_ML_SSL)
+  - [Semi-Supervised Learning](/0271_ML_SSL)
   - [Active Learning](/0118_ML_AL)
     - [Query Strategy 查询/抽样 策略](/0276_ML_AL_QS)
       - [Pool-Based Sampling](/0274_ML_AL_QS_PoolBasedSampling)
@@ -846,4 +846,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1735341202</sub></kbd>
+<kbd><sub>@1737521202</sub></kbd>
