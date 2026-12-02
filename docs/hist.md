@@ -891,6 +891,7 @@
 
 #### **Updated**
 
+- 2026-12-02 18:27&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
 - 2026-12-02 18:27&nbsp;&nbsp; [HBM 带宽与 Roofline](/0920_LM_Basics_Roofline)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Roofline
 - 2026-12-02 18:27&nbsp;&nbsp; [Tensor Core 与算力单位](/0919_LM_Basics_TensorCore)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TensorCore
 - 2026-12-02 18:27&nbsp;&nbsp; [CUDA 与 GPU 架构入门](/0918_LM_Basics_CUDA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:CUDA
@@ -910,7 +911,6 @@
 - 2026-12-02 18:26&nbsp;&nbsp; [Softmax 与温度](/0904_LM_Basics_SoftmaxTemperature)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:SoftmaxTemperature
 - 2026-12-02 18:26&nbsp;&nbsp; [困惑度 Perplexity](/0903_LM_Basics_Perplexity)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Perplexity
 - 2026-12-02 18:26&nbsp;&nbsp; [自回归语言建模](/0902_LM_Basics_Autoregressive)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Autoregressive
-- 2026-12-02 18:18&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
 - 2026-12-02 18:18&nbsp;&nbsp; [KV 的内存占用计算](/0901_LM_Basics_KVMemory)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:KVMemory
 - 2026-12-02 18:18&nbsp;&nbsp; [注意力复杂度分析](/0900_LM_Basics_AttentionComplexity)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:AttentionComplexity
 - 2026-12-02 18:18&nbsp;&nbsp; [滑动窗口注意力](/0899_LM_Basics_SlidingWindow)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:SlidingWindow
