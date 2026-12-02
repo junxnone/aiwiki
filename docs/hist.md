@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-02 21:10&nbsp;&nbsp; [大模型与知识图谱](/1191_LM_Frontier_KnowledgeGraph)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:KnowledgeGraph
+- 2026-12-02 21:10&nbsp;&nbsp; [金融与法律大模型](/1190_LM_Frontier_FinanceLegal)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:FinanceLegal
+- 2026-12-02 21:09&nbsp;&nbsp; [生物医药大模型](/1189_LM_Frontier_Biomedical)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:Biomedical
+- 2026-12-02 21:09&nbsp;&nbsp; [时序基础模型](/1188_LM_Frontier_TimeSeries)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:TimeSeries
+- 2026-12-02 21:09&nbsp;&nbsp; [代码模型与领域模型](/1187_LM_Frontier_CodeModels)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:CodeModels
+- 2026-12-02 21:09&nbsp;&nbsp; [数字人与虚拟角色](/1186_LM_Frontier_DigitalHuman)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:DigitalHuman
 - 2026-12-02 21:02&nbsp;&nbsp; [Computer Use](/1185_LM_Frontier_ComputerUse)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:ComputerUse
 - 2026-12-02 21:01&nbsp;&nbsp; [自动驾驶大模型](/1184_LM_Frontier_AutonomousDriving)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:AutonomousDriving
 - 2026-12-02 21:01&nbsp;&nbsp; [科学发现与实验](/1183_LM_Frontier_ScientificDiscovery)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:ScientificDiscovery
@@ -1155,7 +1161,13 @@
 
 #### **Updated**
 
-- 2026-12-02 21:02&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 21:10&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 21:10&nbsp;&nbsp; [大模型与知识图谱](/1191_LM_Frontier_KnowledgeGraph)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:KnowledgeGraph
+- 2026-12-02 21:10&nbsp;&nbsp; [金融与法律大模型](/1190_LM_Frontier_FinanceLegal)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:FinanceLegal
+- 2026-12-02 21:09&nbsp;&nbsp; [生物医药大模型](/1189_LM_Frontier_Biomedical)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:Biomedical
+- 2026-12-02 21:09&nbsp;&nbsp; [时序基础模型](/1188_LM_Frontier_TimeSeries)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:TimeSeries
+- 2026-12-02 21:09&nbsp;&nbsp; [代码模型与领域模型](/1187_LM_Frontier_CodeModels)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:CodeModels
+- 2026-12-02 21:09&nbsp;&nbsp; [数字人与虚拟角色](/1186_LM_Frontier_DigitalHuman)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:DigitalHuman
 - 2026-12-02 21:02&nbsp;&nbsp; [Computer Use](/1185_LM_Frontier_ComputerUse)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:ComputerUse
 - 2026-12-02 21:01&nbsp;&nbsp; [自动驾驶大模型](/1184_LM_Frontier_AutonomousDriving)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:AutonomousDriving
 - 2026-12-02 21:01&nbsp;&nbsp; [科学发现与实验](/1183_LM_Frontier_ScientificDiscovery)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:ScientificDiscovery

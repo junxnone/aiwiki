@@ -957,6 +957,12 @@
     - [科学发现与实验](/1183_LM_Frontier_ScientificDiscovery)
     - [自动驾驶大模型](/1184_LM_Frontier_AutonomousDriving)
     - [Computer Use](/1185_LM_Frontier_ComputerUse)
+    - [数字人与虚拟角色](/1186_LM_Frontier_DigitalHuman)
+    - [代码模型与领域模型](/1187_LM_Frontier_CodeModels)
+    - [时序基础模型](/1188_LM_Frontier_TimeSeries)
+    - [生物医药大模型](/1189_LM_Frontier_Biomedical)
+    - [金融与法律大模型](/1190_LM_Frontier_FinanceLegal)
+    - [大模型与知识图谱](/1191_LM_Frontier_KnowledgeGraph)
 - 生成模型
   - [Diffusion Model](/0512_x_DM)
     - [BLDM](/0514_x_DM_BLDM)
@@ -1178,4 +1184,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2103271202</sub></kbd>
+<kbd><sub>@2111031202</sub></kbd>

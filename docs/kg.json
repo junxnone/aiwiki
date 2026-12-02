@@ -7174,6 +7174,60 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM Frontier DigitalHuman",
+      "group": 3,
+      "title": "数字人与虚拟角色",
+      "url": "https://junxnone.github.io/aiwiki/#/1186_LM_Frontier_DigitalHuman",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier CodeModels",
+      "group": 3,
+      "title": "代码模型与领域模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1187_LM_Frontier_CodeModels",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier TimeSeries",
+      "group": 3,
+      "title": "时序基础模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1188_LM_Frontier_TimeSeries",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier Biomedical",
+      "group": 3,
+      "title": "生物医药大模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1189_LM_Frontier_Biomedical",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier FinanceLegal",
+      "group": 3,
+      "title": "金融与法律大模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1190_LM_Frontier_FinanceLegal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier KnowledgeGraph",
+      "group": 3,
+      "title": "大模型与知识图谱",
+      "url": "https://junxnone.github.io/aiwiki/#/1191_LM_Frontier_KnowledgeGraph",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
