@@ -2,7 +2,7 @@
 Title | LM RoadMap
 -- | --
 Created @ | `2026-12-02T09:52:45Z`
-Updated @| `2026-12-02T11:36:42Z`
+Updated @| `2026-12-02T11:42:30Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
 
@@ -332,16 +332,16 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
 ## 8 应用开发
 
 - Prompt
-  - [ ] Prompt 工程基础
-  - [ ] Few-shot 与 CoT
-  - [ ] 提示词模板与版本管理
-  - [ ] 提示注入与防护
-  - [ ] 系统提示与角色设定
-  - [ ] 输出格式 JSON 与结构化
-  - [ ] 自我一致性与反思
-  - [ ] ReAct 与思维树
-  - [ ] 提示压缩与长文本
-  - [ ] 提示词评测与回归
+  - [x] [Prompt 工程基础](/1063_LM_Prompt_Basics)
+  - [x] [Few-shot 与 CoT](/1064_LM_Prompt_FewShotCoT)
+  - [x] [提示词模板与版本管理](/1065_LM_Prompt_Templates)
+  - [x] [提示注入与防护](/1066_LM_Prompt_Injection)
+  - [x] [系统提示与角色设定](/1067_LM_Prompt_SystemPrompt)
+  - [x] [输出格式 JSON 与结构化](/1068_LM_Prompt_StructuredOutput)
+  - [x] [自我一致性与反思](/1069_LM_Prompt_SelfConsistency)
+  - [x] [ReAct 与思维树](/1070_LM_Prompt_ReActToT)
+  - [x] [提示压缩与长文本](/1071_LM_Prompt_Compression)
+  - [x] [提示词评测与回归](/1072_LM_Prompt_Evaluation)
 - RAG
   - [x] [RAG](/0461_LM_RAG)
   - [ ] 文档切分与 Embedding
@@ -517,6 +517,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
   - [x] [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap)
+
 
 
 
