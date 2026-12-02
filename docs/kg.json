@@ -7021,6 +7021,87 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM Frontier Mamba",
+      "group": 3,
+      "title": "Mamba 与状态空间模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1169_LM_Frontier_Mamba",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier MoE",
+      "group": 3,
+      "title": "MoE 新进展",
+      "url": "https://junxnone.github.io/aiwiki/#/1170_LM_Frontier_MoE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier LinearAttention",
+      "group": 3,
+      "title": "线性注意力",
+      "url": "https://junxnone.github.io/aiwiki/#/1171_LM_Frontier_LinearAttention",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier DiffusionLM",
+      "group": 3,
+      "title": "扩散语言模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1172_LM_Frontier_DiffusionLM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier RWKV",
+      "group": 3,
+      "title": "RWKV 与 RetNet",
+      "url": "https://junxnone.github.io/aiwiki/#/1173_LM_Frontier_RWKV",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier LongContext",
+      "group": 3,
+      "title": "长上下文新方法",
+      "url": "https://junxnone.github.io/aiwiki/#/1174_LM_Frontier_LongContext",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier MultiTokenPrediction",
+      "group": 3,
+      "title": "多 Token 预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1175_LM_Frontier_MultiTokenPrediction",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier SmallModels",
+      "group": 3,
+      "title": "小模型新进展",
+      "url": "https://junxnone.github.io/aiwiki/#/1176_LM_Frontier_SmallModels",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier HybridArchitecture",
+      "group": 3,
+      "title": "混合架构 Jamba",
+      "url": "https://junxnone.github.io/aiwiki/#/1177_LM_Frontier_HybridArchitecture",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",

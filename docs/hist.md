@@ -4,6 +4,15 @@
 
 #### **Created**
 
+- 2026-12-02 20:52&nbsp;&nbsp; [混合架构 Jamba](/1177_LM_Frontier_HybridArchitecture)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:HybridArchitecture
+- 2026-12-02 20:52&nbsp;&nbsp; [小模型新进展](/1176_LM_Frontier_SmallModels)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:SmallModels
+- 2026-12-02 20:52&nbsp;&nbsp; [多 Token 预测](/1175_LM_Frontier_MultiTokenPrediction)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:MultiTokenPrediction
+- 2026-12-02 20:52&nbsp;&nbsp; [长上下文新方法](/1174_LM_Frontier_LongContext)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:LongContext
+- 2026-12-02 20:52&nbsp;&nbsp; [RWKV 与 RetNet](/1173_LM_Frontier_RWKV)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:RWKV
+- 2026-12-02 20:52&nbsp;&nbsp; [扩散语言模型](/1172_LM_Frontier_DiffusionLM)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:DiffusionLM
+- 2026-12-02 20:52&nbsp;&nbsp; [线性注意力](/1171_LM_Frontier_LinearAttention)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:LinearAttention
+- 2026-12-02 20:52&nbsp;&nbsp; [MoE 新进展](/1170_LM_Frontier_MoE)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:MoE
+- 2026-12-02 20:52&nbsp;&nbsp; [Mamba 与状态空间模型](/1169_LM_Frontier_Mamba)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:Mamba
 - 2026-12-02 20:45&nbsp;&nbsp; [版权与合规](/1168_LM_Safety_Copyright)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Copyright
 - 2026-12-02 20:45&nbsp;&nbsp; [水印与生成内容检测](/1167_LM_Safety_Watermark)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Watermark
 - 2026-12-02 20:45&nbsp;&nbsp; [偏见与公平性](/1166_LM_Safety_Bias)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Bias
@@ -1138,7 +1147,16 @@
 
 #### **Updated**
 
-- 2026-12-02 20:45&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 20:52&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 20:52&nbsp;&nbsp; [混合架构 Jamba](/1177_LM_Frontier_HybridArchitecture)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:HybridArchitecture
+- 2026-12-02 20:52&nbsp;&nbsp; [小模型新进展](/1176_LM_Frontier_SmallModels)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:SmallModels
+- 2026-12-02 20:52&nbsp;&nbsp; [多 Token 预测](/1175_LM_Frontier_MultiTokenPrediction)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:MultiTokenPrediction
+- 2026-12-02 20:52&nbsp;&nbsp; [长上下文新方法](/1174_LM_Frontier_LongContext)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:LongContext
+- 2026-12-02 20:52&nbsp;&nbsp; [RWKV 与 RetNet](/1173_LM_Frontier_RWKV)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:RWKV
+- 2026-12-02 20:52&nbsp;&nbsp; [扩散语言模型](/1172_LM_Frontier_DiffusionLM)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:DiffusionLM
+- 2026-12-02 20:52&nbsp;&nbsp; [线性注意力](/1171_LM_Frontier_LinearAttention)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:LinearAttention
+- 2026-12-02 20:52&nbsp;&nbsp; [MoE 新进展](/1170_LM_Frontier_MoE)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:MoE
+- 2026-12-02 20:52&nbsp;&nbsp; [Mamba 与状态空间模型](/1169_LM_Frontier_Mamba)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:Mamba
 - 2026-12-02 20:45&nbsp;&nbsp; [版权与合规](/1168_LM_Safety_Copyright)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Copyright
 - 2026-12-02 20:45&nbsp;&nbsp; [水印与生成内容检测](/1167_LM_Safety_Watermark)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Watermark
 - 2026-12-02 20:45&nbsp;&nbsp; [偏见与公平性](/1166_LM_Safety_Bias)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Bias
