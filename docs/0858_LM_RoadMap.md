@@ -2,7 +2,7 @@
 Title | LM RoadMap
 -- | --
 Created @ | `2026-12-02T09:52:45Z`
-Updated @| `2026-12-02T13:10:11Z`
+Updated @| `2026-12-02T14:56:19Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
 
@@ -449,6 +449,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
 ## 10 评估与安全
 
 - 评估
+  - [x] [大模型评估总览](/1192_LM_Eval_Overview)
   - [x] [基准测试 MMLU 与 C-Eval](/1145_LM_Eval_MMLU)
   - [x] [代码与数学评测](/1146_LM_Eval_CodeMath)
   - [x] [HELM 与 OpenCompass](/1147_LM_Eval_HELMOpenCompass)
@@ -517,6 +518,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/858)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
   - [x] [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap)
+
 
 
 
