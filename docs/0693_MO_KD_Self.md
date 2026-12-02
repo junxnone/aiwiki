@@ -2,7 +2,7 @@
 Title | MO KD Self
 -- | --
 Created @ | `2026-11-23T01:49:16Z`
-Updated @| `2026-11-23T02:42:45Z`
+Updated @| `2026-12-02T11:12:59Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/693)
 
@@ -15,7 +15,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/693)
 
 > 标注约定：未标注的内容来自上述论文原文；`[解读]` 是对论文的理解，`[经验]` 是一般经验，`[待核实]` 是未能确认的内容。
 
-本站相关：总览 [知识蒸馏](0207_MO_KD)；发展历史 [KD History](0336_MO_KD_History)；输出层蒸馏与标签平滑 [响应蒸馏](/0689_MO_KD_Response)；同时训练多个模型的 [在线蒸馏](/0692_MO_KD_Online)；多个浅层分类器共用主干的相关思想 [特征蒸馏](/0690_MO_KD_Feature)。
+本站相关：总览 [知识蒸馏](0207_MO_KD)；发展历史 [KD History](0336_MO_KD_Timeline)；输出层蒸馏与标签平滑 [响应蒸馏](/0689_MO_KD_Response)；同时训练多个模型的 [在线蒸馏](/0692_MO_KD_Online)；多个浅层分类器共用主干的相关思想 [特征蒸馏](/0690_MO_KD_Feature)。
 
 ## 1. 解决什么问题
 
@@ -167,5 +167,6 @@ $$
 - Zhang L 等. Be Your Own Teacher: Improve the Performance of Convolutional Neural Networks via Self Distillation. ICCV 2019. arXiv:1905.08094 `[作者列表待核实]`
 - Yun S, Park J, Lee K, Shin J. Regularizing Class-wise Predictions via Self-knowledge Distillation. CVPR 2020. arXiv:2003.13964
 - Yuan L, Tay F E H, Li G, Wang T, Feng J. Revisiting Knowledge Distillation via Label Smoothing Regularization. arXiv:1909.11723
+
 
 
