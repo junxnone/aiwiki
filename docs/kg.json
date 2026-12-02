@@ -7408,6 +7408,87 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki MO Quantization LLM GPTQAWQ",
+      "group": 4,
+      "title": "GPTQ 与 AWQ",
+      "url": "https://junxnone.github.io/aiwiki/#/1022_MO_Quantization_LLM_GPTQAWQ",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Quantization LLM SmoothQuant",
+      "group": 4,
+      "title": "SmoothQuant",
+      "url": "https://junxnone.github.io/aiwiki/#/1023_MO_Quantization_LLM_SmoothQuant",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Quantization LLM GGUF",
+      "group": 4,
+      "title": "GGUF 与 llama.cpp",
+      "url": "https://junxnone.github.io/aiwiki/#/1024_MO_Quantization_LLM_GGUF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Quantization LLM FP8FP4",
+      "group": 4,
+      "title": "FP8 与 FP4 推理",
+      "url": "https://junxnone.github.io/aiwiki/#/1025_MO_Quantization_LLM_FP8FP4",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Quantization LLM Int8NF4",
+      "group": 4,
+      "title": "LLM.int8 与 NF4",
+      "url": "https://junxnone.github.io/aiwiki/#/1026_MO_Quantization_LLM_Int8NF4",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Quantization LLM AQLMQuIP",
+      "group": 4,
+      "title": "AQLM 与 QuIP 低比特",
+      "url": "https://junxnone.github.io/aiwiki/#/1027_MO_Quantization_LLM_AQLMQuIP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Quantization LLM KVCompression",
+      "group": 4,
+      "title": "KV Cache 压缩",
+      "url": "https://junxnone.github.io/aiwiki/#/1028_MO_Quantization_LLM_KVCompression",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Quantization LLM Evaluation",
+      "group": 4,
+      "title": "量化精度评估",
+      "url": "https://junxnone.github.io/aiwiki/#/1029_MO_Quantization_LLM_Evaluation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Quantization LLM Benchmark",
+      "group": 4,
+      "title": "量化与吞吐实测",
+      "url": "https://junxnone.github.io/aiwiki/#/1030_MO_Quantization_LLM_Benchmark",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification LeNet",
       "group": 5,
       "title": "LeNet",

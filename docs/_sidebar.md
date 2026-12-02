@@ -851,6 +851,16 @@
         - [LLM 权重量化](/0706_MO_Quantization_LLM_Weight)
       - [KV Cache 量化](/0708_MO_Quantization_KVCache)
       - [量化工具对比](/0709_MO_Quantization_Tools)
+      - LLM
+        - [AQLM 与 QuIP 低比特](/1027_MO_Quantization_LLM_AQLMQuIP)
+        - [量化与吞吐实测](/1030_MO_Quantization_LLM_Benchmark)
+        - [量化精度评估](/1029_MO_Quantization_LLM_Evaluation)
+        - [FP8 与 FP4 推理](/1025_MO_Quantization_LLM_FP8FP4)
+        - [GGUF 与 llama.cpp](/1024_MO_Quantization_LLM_GGUF)
+        - [GPTQ 与 AWQ](/1022_MO_Quantization_LLM_GPTQAWQ)
+        - [LLM.int8 与 NF4](/1026_MO_Quantization_LLM_Int8NF4)
+        - [KV Cache 压缩](/1028_MO_Quantization_LLM_KVCompression)
+        - [SmoothQuant](/1023_MO_Quantization_LLM_SmoothQuant)
     - [剪枝](/0808_MO_Pruning)
       - [剪枝发展历史](/0816_MO_Pruning_History)
       - [基础原理](/0809_MO_Pruning_Basics)
@@ -1011,4 +1021,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1915131202</sub></kbd>
+<kbd><sub>@1919381202</sub></kbd>

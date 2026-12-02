@@ -4,6 +4,15 @@
 
 #### **Created**
 
+- 2026-12-02 19:18&nbsp;&nbsp; [量化与吞吐实测](/1030_MO_Quantization_LLM_Benchmark)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:Benchmark
+- 2026-12-02 19:18&nbsp;&nbsp; [量化精度评估](/1029_MO_Quantization_LLM_Evaluation)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:Evaluation
+- 2026-12-02 19:18&nbsp;&nbsp; [KV Cache 压缩](/1028_MO_Quantization_LLM_KVCompression)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:KVCompression
+- 2026-12-02 19:18&nbsp;&nbsp; [AQLM 与 QuIP 低比特](/1027_MO_Quantization_LLM_AQLMQuIP)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:AQLMQuIP
+- 2026-12-02 19:18&nbsp;&nbsp; [LLM.int8 与 NF4](/1026_MO_Quantization_LLM_Int8NF4)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:Int8NF4
+- 2026-12-02 19:18&nbsp;&nbsp; [FP8 与 FP4 推理](/1025_MO_Quantization_LLM_FP8FP4)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:FP8FP4
+- 2026-12-02 19:18&nbsp;&nbsp; [GGUF 与 llama.cpp](/1024_MO_Quantization_LLM_GGUF)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:GGUF
+- 2026-12-02 19:18&nbsp;&nbsp; [SmoothQuant](/1023_MO_Quantization_LLM_SmoothQuant)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:SmoothQuant
+- 2026-12-02 19:18&nbsp;&nbsp; [GPTQ 与 AWQ](/1022_MO_Quantization_LLM_GPTQAWQ)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:GPTQAWQ
 - 2026-12-02 19:13&nbsp;&nbsp; [推理引擎选型](/1021_LM_Infer_EngineSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:EngineSelection
 - 2026-12-02 19:13&nbsp;&nbsp; [MLC LLM 与 ONNX Runtime](/1020_LM_Infer_MLCONNX)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:MLCONNX
 - 2026-12-02 19:13&nbsp;&nbsp; [OpenVINO GenAI](/1019_LM_Infer_OpenVINOGenAI)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:OpenVINOGenAI
@@ -991,7 +1000,16 @@
 
 #### **Updated**
 
-- 2026-12-02 19:14&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 19:18&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 19:18&nbsp;&nbsp; [量化与吞吐实测](/1030_MO_Quantization_LLM_Benchmark)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:Benchmark
+- 2026-12-02 19:18&nbsp;&nbsp; [量化精度评估](/1029_MO_Quantization_LLM_Evaluation)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:Evaluation
+- 2026-12-02 19:18&nbsp;&nbsp; [KV Cache 压缩](/1028_MO_Quantization_LLM_KVCompression)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:KVCompression
+- 2026-12-02 19:18&nbsp;&nbsp; [AQLM 与 QuIP 低比特](/1027_MO_Quantization_LLM_AQLMQuIP)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:AQLMQuIP
+- 2026-12-02 19:18&nbsp;&nbsp; [LLM.int8 与 NF4](/1026_MO_Quantization_LLM_Int8NF4)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:Int8NF4
+- 2026-12-02 19:18&nbsp;&nbsp; [FP8 与 FP4 推理](/1025_MO_Quantization_LLM_FP8FP4)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:FP8FP4
+- 2026-12-02 19:18&nbsp;&nbsp; [GGUF 与 llama.cpp](/1024_MO_Quantization_LLM_GGUF)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:GGUF
+- 2026-12-02 19:18&nbsp;&nbsp; [SmoothQuant](/1023_MO_Quantization_LLM_SmoothQuant)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:SmoothQuant
+- 2026-12-02 19:18&nbsp;&nbsp; [GPTQ 与 AWQ](/1022_MO_Quantization_LLM_GPTQAWQ)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:GPTQAWQ
 - 2026-12-02 19:13&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
 - 2026-12-02 19:13&nbsp;&nbsp; [[AI RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0855_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0855_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-02 19:13&nbsp;&nbsp; [推理引擎选型](/1021_LM_Infer_EngineSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:EngineSelection
