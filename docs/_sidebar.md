@@ -911,6 +911,18 @@
     - [成本延迟优化](/1112_LM_App_CostLatency)
     - [测试与持续评估](/1113_LM_App_ContinuousEval)
     - [日志与用户反馈闭环](/1114_LM_App_FeedbackLoop)
+  - Diffusion
+    - [3D 生成](/1132_LM_Diffusion_3DGeneration)
+    - [ControlNet](/1129_LM_Diffusion_ControlNet)
+    - [DiT 与 Flux](/1130_LM_Diffusion_DiTFlux)
+    - [IP-Adapter](/1134_LM_Diffusion_IPAdapter)
+    - [LoRA 在 SD 中的使用](/1133_LM_Diffusion_LoRA)
+    - [SDXL 与 SD3](/1135_LM_Diffusion_SDXLSD3)
+    - [视频生成 Sora](/1131_LM_Diffusion_VideoGeneration)
+  - Speech
+    - [语音识别 ASR](/1126_LM_Speech_ASR)
+    - [全模态与实时语音](/1128_LM_Speech_Omni)
+    - [语音合成 TTS](/1127_LM_Speech_TTS)
 - 生成模型
   - [Diffusion Model](/0512_x_DM)
     - [BLDM](/0514_x_DM_BLDM)
@@ -1116,4 +1128,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2014171202</sub></kbd>
+<kbd><sub>@2020381202</sub></kbd>

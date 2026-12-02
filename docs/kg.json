@@ -6634,6 +6634,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM Speech ASR",
+      "group": 3,
+      "title": "语音识别 ASR",
+      "url": "https://junxnone.github.io/aiwiki/#/1126_LM_Speech_ASR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Speech TTS",
+      "group": 3,
+      "title": "语音合成 TTS",
+      "url": "https://junxnone.github.io/aiwiki/#/1127_LM_Speech_TTS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Speech Omni",
+      "group": 3,
+      "title": "全模态与实时语音",
+      "url": "https://junxnone.github.io/aiwiki/#/1128_LM_Speech_Omni",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion ControlNet",
+      "group": 3,
+      "title": "ControlNet",
+      "url": "https://junxnone.github.io/aiwiki/#/1129_LM_Diffusion_ControlNet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion DiTFlux",
+      "group": 3,
+      "title": "DiT 与 Flux",
+      "url": "https://junxnone.github.io/aiwiki/#/1130_LM_Diffusion_DiTFlux",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion VideoGeneration",
+      "group": 3,
+      "title": "视频生成 Sora",
+      "url": "https://junxnone.github.io/aiwiki/#/1131_LM_Diffusion_VideoGeneration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion 3DGeneration",
+      "group": 3,
+      "title": "3D 生成",
+      "url": "https://junxnone.github.io/aiwiki/#/1132_LM_Diffusion_3DGeneration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion LoRA",
+      "group": 3,
+      "title": "LoRA 在 SD 中的使用",
+      "url": "https://junxnone.github.io/aiwiki/#/1133_LM_Diffusion_LoRA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion IPAdapter",
+      "group": 3,
+      "title": "IP-Adapter",
+      "url": "https://junxnone.github.io/aiwiki/#/1134_LM_Diffusion_IPAdapter",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion SDXLSD3",
+      "group": 3,
+      "title": "SDXL 与 SD3",
+      "url": "https://junxnone.github.io/aiwiki/#/1135_LM_Diffusion_SDXLSD3",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",

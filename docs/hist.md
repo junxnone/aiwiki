@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-02 20:19&nbsp;&nbsp; [SDXL 与 SD3](/1135_LM_Diffusion_SDXLSD3)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:SDXLSD3
+- 2026-12-02 20:19&nbsp;&nbsp; [IP-Adapter](/1134_LM_Diffusion_IPAdapter)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:IPAdapter
+- 2026-12-02 20:19&nbsp;&nbsp; [LoRA 在 SD 中的使用](/1133_LM_Diffusion_LoRA)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:LoRA
+- 2026-12-02 20:19&nbsp;&nbsp; [3D 生成](/1132_LM_Diffusion_3DGeneration)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:3DGeneration
+- 2026-12-02 20:19&nbsp;&nbsp; [视频生成 Sora](/1131_LM_Diffusion_VideoGeneration)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:VideoGeneration
+- 2026-12-02 20:19&nbsp;&nbsp; [DiT 与 Flux](/1130_LM_Diffusion_DiTFlux)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:DiTFlux
+- 2026-12-02 20:19&nbsp;&nbsp; [ControlNet](/1129_LM_Diffusion_ControlNet)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:ControlNet
+- 2026-12-02 20:19&nbsp;&nbsp; [全模态与实时语音](/1128_LM_Speech_Omni)&nbsp;&nbsp; :bookmark:LM :bookmark:Speech :bookmark:Omni
+- 2026-12-02 20:19&nbsp;&nbsp; [语音合成 TTS](/1127_LM_Speech_TTS)&nbsp;&nbsp; :bookmark:LM :bookmark:Speech :bookmark:TTS
+- 2026-12-02 20:19&nbsp;&nbsp; [语音识别 ASR](/1126_LM_Speech_ASR)&nbsp;&nbsp; :bookmark:LM :bookmark:Speech :bookmark:ASR
 - 2026-12-02 20:13&nbsp;&nbsp; [多模态评测](/1125_LM_VLM_Benchmarks)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:Benchmarks
 - 2026-12-02 20:13&nbsp;&nbsp; [GUI 与屏幕理解](/1124_LM_VLM_GUIUnderstanding)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:GUIUnderstanding
 - 2026-12-02 20:13&nbsp;&nbsp; [文档与 OCR 理解](/1123_LM_VLM_DocumentOCR)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:DocumentOCR
@@ -1095,7 +1105,17 @@
 
 #### **Updated**
 
-- 2026-12-02 20:13&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 20:19&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 20:19&nbsp;&nbsp; [SDXL 与 SD3](/1135_LM_Diffusion_SDXLSD3)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:SDXLSD3
+- 2026-12-02 20:19&nbsp;&nbsp; [IP-Adapter](/1134_LM_Diffusion_IPAdapter)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:IPAdapter
+- 2026-12-02 20:19&nbsp;&nbsp; [LoRA 在 SD 中的使用](/1133_LM_Diffusion_LoRA)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:LoRA
+- 2026-12-02 20:19&nbsp;&nbsp; [3D 生成](/1132_LM_Diffusion_3DGeneration)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:3DGeneration
+- 2026-12-02 20:19&nbsp;&nbsp; [视频生成 Sora](/1131_LM_Diffusion_VideoGeneration)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:VideoGeneration
+- 2026-12-02 20:19&nbsp;&nbsp; [DiT 与 Flux](/1130_LM_Diffusion_DiTFlux)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:DiTFlux
+- 2026-12-02 20:19&nbsp;&nbsp; [ControlNet](/1129_LM_Diffusion_ControlNet)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:ControlNet
+- 2026-12-02 20:19&nbsp;&nbsp; [全模态与实时语音](/1128_LM_Speech_Omni)&nbsp;&nbsp; :bookmark:LM :bookmark:Speech :bookmark:Omni
+- 2026-12-02 20:19&nbsp;&nbsp; [语音合成 TTS](/1127_LM_Speech_TTS)&nbsp;&nbsp; :bookmark:LM :bookmark:Speech :bookmark:TTS
+- 2026-12-02 20:19&nbsp;&nbsp; [语音识别 ASR](/1126_LM_Speech_ASR)&nbsp;&nbsp; :bookmark:LM :bookmark:Speech :bookmark:ASR
 - 2026-12-02 20:13&nbsp;&nbsp; [多模态评测](/1125_LM_VLM_Benchmarks)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:Benchmarks
 - 2026-12-02 20:13&nbsp;&nbsp; [GUI 与屏幕理解](/1124_LM_VLM_GUIUnderstanding)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:GUIUnderstanding
 - 2026-12-02 20:13&nbsp;&nbsp; [文档与 OCR 理解](/1123_LM_VLM_DocumentOCR)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:DocumentOCR
