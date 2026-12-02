@@ -3,7 +3,7 @@
 | Title     | Tools OV Benchmark                                    |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:45:44Z`                                |
-| Updated @ | `2026-12-02T10:45:44Z`                                |
+| Updated @ | `2026-12-02T10:47:00Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/938) |
 
@@ -14,7 +14,7 @@
 性能数字只有在「测的是同一件事、条件相同、统计可靠」时才能比较。本文整理用 OpenVINO
 做基准测试和对比时的方法：该测什么指标、怎么排除干扰、怎么公平地比较设备
 / 精度 / 版本 / 框架，以及结果怎么报告。工具用法见
-[benchmark\_app](0934_Tools_OV_BenchmarkApp.md)，找热点见
+[benchmark\_app](0937_Tools_OV_BenchmarkApp.md)，找热点见
 [性能分析工具](0580_Tools_OV_Profiling.md)。
 
 ## 先定义要测什么
@@ -24,7 +24,7 @@
 | 延迟（latency）                     | 一个请求从提交到拿到结果的时间    | 交互式、实时控制，一次只处理一个输入                              |
 | 吞吐量（throughput）                 | 单位时间处理的样本数，常用 FPS  | 多路视频、批处理、服务端                                    |
 | 首次推理延迟（first-inference latency） | 含模型加载、编译在内的第一次推理耗时 | 模型只用一次，或每次用完就卸载                                 |
-| 编译 / 加载时间                       | `compile_model` 耗时 | 应用启动、模型切换，见 [模型缓存](0938_Tools_OV_ModelCache.md) |
+| 编译 / 加载时间                       | `compile_model` 耗时 | 应用启动、模型切换，见 [模型缓存](0943_Tools_OV_ModelCache.md) |
 | 内存占用                            | 编译和运行时的峰值内存        | 边缘设备、同时跑多个模型                                    |
 | 功耗 / 能效                         | 每次推理的能耗            | 移动、嵌入式；用 `-max_irate` 限帧率更利于测量                  |
 
