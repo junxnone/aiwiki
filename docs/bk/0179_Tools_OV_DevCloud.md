@@ -3,7 +3,7 @@
 | Title     | Tools OV DevCloud                                     |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2020-12-09T07:28:51Z`                                |
-| Updated @ | `2026-11-26T09:54:44Z`                                |
+| Updated @ | `2026-12-02T10:47:38Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/179) |
 
@@ -14,7 +14,12 @@
 Intel DevCloud 是 Intel 提供的在线测试环境：不需要自己购买硬件，就可以在远程的不同 Intel
 设备（CPU、GPU、VPU 等）上运行并对比 OpenVINO 模型的性能。
 
-> 该服务可能已调整或下线，请以官方页面为准。
+> **已退役**：Intel Developer Cloud for the Edge（DevCloud for the Edge）已于
+> 2024-09-23 停止服务，用户数据在这之后不再保留。现在测试不同设备上的性能，需要在自己的硬件上安装 OpenVINO（见
+> [安装与环境配置](0933_Tools_OV_Install.md)），用
+> [benchmark\_app](0937_Tools_OV_BenchmarkApp.md) 在 CPU、GPU、NPU
+> 上对比；也可以使用云厂商提供的 Intel 实例。本文保留它的使用方式，作为历史参考，其中的同步 /
+> 异步原理现在仍然适用，详见 [异步推理与多流](0941_Tools_OV_AsyncInfer.md)。
 
   - 测试不同 `Device`上的 `Performance`
   - 使用 `Jupyter Notebook`
@@ -95,4 +100,5 @@ flowchart LR
 
 ## Reference
 
-  - [DevCloud](https://devcloud.intel.com/edge/)
+  - [DevCloud for the Edge 退役公告（Intel
+    Community）](https://community.intel.com/t5/Intel-DevCloud/Important-Notice-End-of-Life-for-Intel-Developer-Cloud-for-the/m-p/1625516)
