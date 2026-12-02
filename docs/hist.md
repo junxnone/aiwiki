@@ -4,6 +4,15 @@
 
 #### **Created**
 
+- 2026-12-02 20:26&nbsp;&nbsp; [生成内容检测](/1144_LM_AIGC_Detection)&nbsp;&nbsp; :bookmark:LM :bookmark:AIGC :bookmark:Detection
+- 2026-12-02 20:26&nbsp;&nbsp; [训练自己的扩散模型](/1143_LM_Diffusion_TrainOwn)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:TrainOwn
+- 2026-12-02 20:26&nbsp;&nbsp; [提示词与负向提示](/1142_LM_Diffusion_Prompting)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:Prompting
+- 2026-12-02 20:26&nbsp;&nbsp; [音乐与音频生成](/1141_LM_Diffusion_AudioGeneration)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:AudioGeneration
+- 2026-12-02 20:26&nbsp;&nbsp; [扩散模型加速 LCM](/1140_LM_Diffusion_LCM)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:LCM
+- 2026-12-02 20:26&nbsp;&nbsp; [图像超分与修复](/1139_LM_Diffusion_SuperResolution)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:SuperResolution
+- 2026-12-02 20:26&nbsp;&nbsp; [图像编辑 InstructPix2Pix](/1138_LM_Diffusion_ImageEditing)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:ImageEditing
+- 2026-12-02 20:26&nbsp;&nbsp; [采样器与步数](/1137_LM_Diffusion_Samplers)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:Samplers
+- 2026-12-02 20:26&nbsp;&nbsp; [VAE 与 Latent 压缩](/1136_LM_Diffusion_VAE)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:VAE
 - 2026-12-02 20:19&nbsp;&nbsp; [SDXL 与 SD3](/1135_LM_Diffusion_SDXLSD3)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:SDXLSD3
 - 2026-12-02 20:19&nbsp;&nbsp; [IP-Adapter](/1134_LM_Diffusion_IPAdapter)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:IPAdapter
 - 2026-12-02 20:19&nbsp;&nbsp; [LoRA 在 SD 中的使用](/1133_LM_Diffusion_LoRA)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:LoRA
@@ -1105,7 +1114,16 @@
 
 #### **Updated**
 
-- 2026-12-02 20:19&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 20:26&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 20:26&nbsp;&nbsp; [生成内容检测](/1144_LM_AIGC_Detection)&nbsp;&nbsp; :bookmark:LM :bookmark:AIGC :bookmark:Detection
+- 2026-12-02 20:26&nbsp;&nbsp; [训练自己的扩散模型](/1143_LM_Diffusion_TrainOwn)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:TrainOwn
+- 2026-12-02 20:26&nbsp;&nbsp; [提示词与负向提示](/1142_LM_Diffusion_Prompting)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:Prompting
+- 2026-12-02 20:26&nbsp;&nbsp; [音乐与音频生成](/1141_LM_Diffusion_AudioGeneration)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:AudioGeneration
+- 2026-12-02 20:26&nbsp;&nbsp; [扩散模型加速 LCM](/1140_LM_Diffusion_LCM)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:LCM
+- 2026-12-02 20:26&nbsp;&nbsp; [图像超分与修复](/1139_LM_Diffusion_SuperResolution)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:SuperResolution
+- 2026-12-02 20:26&nbsp;&nbsp; [图像编辑 InstructPix2Pix](/1138_LM_Diffusion_ImageEditing)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:ImageEditing
+- 2026-12-02 20:26&nbsp;&nbsp; [采样器与步数](/1137_LM_Diffusion_Samplers)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:Samplers
+- 2026-12-02 20:26&nbsp;&nbsp; [VAE 与 Latent 压缩](/1136_LM_Diffusion_VAE)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:VAE
 - 2026-12-02 20:19&nbsp;&nbsp; [SDXL 与 SD3](/1135_LM_Diffusion_SDXLSD3)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:SDXLSD3
 - 2026-12-02 20:19&nbsp;&nbsp; [IP-Adapter](/1134_LM_Diffusion_IPAdapter)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:IPAdapter
 - 2026-12-02 20:19&nbsp;&nbsp; [LoRA 在 SD 中的使用](/1133_LM_Diffusion_LoRA)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:LoRA

@@ -6724,6 +6724,87 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM Diffusion VAE",
+      "group": 3,
+      "title": "VAE 与 Latent 压缩",
+      "url": "https://junxnone.github.io/aiwiki/#/1136_LM_Diffusion_VAE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion Samplers",
+      "group": 3,
+      "title": "采样器与步数",
+      "url": "https://junxnone.github.io/aiwiki/#/1137_LM_Diffusion_Samplers",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion ImageEditing",
+      "group": 3,
+      "title": "图像编辑 InstructPix2Pix",
+      "url": "https://junxnone.github.io/aiwiki/#/1138_LM_Diffusion_ImageEditing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion SuperResolution",
+      "group": 3,
+      "title": "图像超分与修复",
+      "url": "https://junxnone.github.io/aiwiki/#/1139_LM_Diffusion_SuperResolution",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion LCM",
+      "group": 3,
+      "title": "扩散模型加速 LCM",
+      "url": "https://junxnone.github.io/aiwiki/#/1140_LM_Diffusion_LCM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion AudioGeneration",
+      "group": 3,
+      "title": "音乐与音频生成",
+      "url": "https://junxnone.github.io/aiwiki/#/1141_LM_Diffusion_AudioGeneration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion Prompting",
+      "group": 3,
+      "title": "提示词与负向提示",
+      "url": "https://junxnone.github.io/aiwiki/#/1142_LM_Diffusion_Prompting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion TrainOwn",
+      "group": 3,
+      "title": "训练自己的扩散模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1143_LM_Diffusion_TrainOwn",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM AIGC Detection",
+      "group": 3,
+      "title": "生成内容检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1144_LM_AIGC_Detection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
