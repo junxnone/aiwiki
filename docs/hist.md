@@ -1161,6 +1161,27 @@
 
 #### **Updated**
 
+- 2026-12-02 21:20&nbsp;&nbsp; [本地运行大模型 Ollama](/0883_LM_Intro_Ollama)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Ollama
+- 2026-12-02 21:20&nbsp;&nbsp; [模型下载与缓存管理](/0882_LM_Intro_ModelDownload)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ModelDownload
+- 2026-12-02 21:20&nbsp;&nbsp; [Hugging Face 生态入门](/0881_LM_Intro_HuggingFace)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:HuggingFace
+- 2026-12-02 21:20&nbsp;&nbsp; [模型卡与许可证](/0880_LM_Intro_ModelCardLicense)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ModelCardLicense
+- 2026-12-02 21:20&nbsp;&nbsp; [主流开源模型家族](/0879_LM_Intro_OpenModels)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OpenModels
+- 2026-12-02 21:19&nbsp;&nbsp; [预训练 微调 对齐三阶段](/0877_LM_Intro_ThreeStages)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ThreeStages
+- 2026-12-02 21:19&nbsp;&nbsp; [语言模型 vs 基础模型](/0876_LM_Intro_FoundationModel)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:FoundationModel
+- 2026-12-02 21:19&nbsp;&nbsp; [上下文窗口与记忆](/0875_LM_Intro_ContextWindow)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ContextWindow
+- 2026-12-02 21:19&nbsp;&nbsp; [大模型的局限与幻觉](/0874_LM_Intro_Limitations)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Limitations
+- 2026-12-02 21:19&nbsp;&nbsp; [大模型能做什么](/0873_LM_Intro_Capabilities)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Capabilities
+- 2026-12-02 21:19&nbsp;&nbsp; [涌现能力与 Scaling Law](/0872_LM_Intro_Emergence)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Emergence
+- 2026-12-02 21:19&nbsp;&nbsp; [大模型行业应用概览](/0871_LM_Intro_Industries)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Industries
+- 2026-12-02 21:19&nbsp;&nbsp; [商业模式与 API 计费](/0870_LM_Intro_APIPricing)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:APIPricing
+- 2026-12-02 21:19&nbsp;&nbsp; [国产大模型概览](/0869_LM_Intro_ChineseLLMs)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ChineseLLMs
+- 2026-12-02 21:19&nbsp;&nbsp; [主流厂商与模型生态](/0868_LM_Intro_Vendors)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Vendors
+- 2026-12-02 21:19&nbsp;&nbsp; [大模型学习路径](/0867_LM_Intro_LearningPath)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:LearningPath
+- 2026-12-02 21:19&nbsp;&nbsp; [模型与硬件匹配](/0866_LM_Intro_HardwareMatch)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:HardwareMatch
+- 2026-12-02 21:19&nbsp;&nbsp; [模型选型决策树](/0865_LM_Intro_SelectionTree)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:SelectionTree
+- 2026-12-02 21:19&nbsp;&nbsp; [如何选择模型](/0864_LM_Intro_ModelSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ModelSelection
+- 2026-12-02 21:19&nbsp;&nbsp; [开源与闭源模型对比](/0862_LM_Intro_OpenClosed)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OpenClosed
+- 2026-12-02 21:19&nbsp;&nbsp; [GPT 系列演进](/0861_LM_Intro_GPTEvolution)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:GPTEvolution
 - 2026-12-02 21:10&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
 - 2026-12-02 21:10&nbsp;&nbsp; [大模型与知识图谱](/1191_LM_Frontier_KnowledgeGraph)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:KnowledgeGraph
 - 2026-12-02 21:10&nbsp;&nbsp; [金融与法律大模型](/1190_LM_Frontier_FinanceLegal)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:FinanceLegal
@@ -1502,29 +1523,8 @@
 - 2026-12-02 18:12&nbsp;&nbsp; [入门项目 本地问答机器人](/0886_LM_Intro_QAProject)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:QAProject
 - 2026-12-02 18:12&nbsp;&nbsp; [调用在线 API 入门](/0885_LM_Intro_OnlineAPI)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OnlineAPI
 - 2026-12-02 18:12&nbsp;&nbsp; [Transformers 推理入门](/0884_LM_Intro_TransformersInfer)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:TransformersInfer
-- 2026-12-02 18:12&nbsp;&nbsp; [本地运行大模型 Ollama](/0883_LM_Intro_Ollama)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Ollama
-- 2026-12-02 18:12&nbsp;&nbsp; [模型下载与缓存管理](/0882_LM_Intro_ModelDownload)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ModelDownload
-- 2026-12-02 18:12&nbsp;&nbsp; [Hugging Face 生态入门](/0881_LM_Intro_HuggingFace)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:HuggingFace
-- 2026-12-02 18:12&nbsp;&nbsp; [模型卡与许可证](/0880_LM_Intro_ModelCardLicense)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ModelCardLicense
-- 2026-12-02 18:12&nbsp;&nbsp; [主流开源模型家族](/0879_LM_Intro_OpenModels)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OpenModels
 - 2026-12-02 18:12&nbsp;&nbsp; [大模型与传统 NLP 的区别](/0878_LM_Intro_VsNLP)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:VsNLP
-- 2026-12-02 18:12&nbsp;&nbsp; [预训练 微调 对齐三阶段](/0877_LM_Intro_ThreeStages)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ThreeStages
-- 2026-12-02 18:12&nbsp;&nbsp; [语言模型 vs 基础模型](/0876_LM_Intro_FoundationModel)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:FoundationModel
-- 2026-12-02 18:11&nbsp;&nbsp; [上下文窗口与记忆](/0875_LM_Intro_ContextWindow)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ContextWindow
-- 2026-12-02 18:11&nbsp;&nbsp; [大模型的局限与幻觉](/0874_LM_Intro_Limitations)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Limitations
-- 2026-12-02 18:11&nbsp;&nbsp; [大模型能做什么](/0873_LM_Intro_Capabilities)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Capabilities
-- 2026-12-02 18:11&nbsp;&nbsp; [涌现能力与 Scaling Law](/0872_LM_Intro_Emergence)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Emergence
-- 2026-12-02 18:06&nbsp;&nbsp; [大模型行业应用概览](/0871_LM_Intro_Industries)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Industries
-- 2026-12-02 18:06&nbsp;&nbsp; [商业模式与 API 计费](/0870_LM_Intro_APIPricing)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:APIPricing
-- 2026-12-02 18:06&nbsp;&nbsp; [国产大模型概览](/0869_LM_Intro_ChineseLLMs)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ChineseLLMs
-- 2026-12-02 18:06&nbsp;&nbsp; [主流厂商与模型生态](/0868_LM_Intro_Vendors)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Vendors
-- 2026-12-02 18:06&nbsp;&nbsp; [大模型学习路径](/0867_LM_Intro_LearningPath)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:LearningPath
-- 2026-12-02 18:06&nbsp;&nbsp; [模型与硬件匹配](/0866_LM_Intro_HardwareMatch)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:HardwareMatch
-- 2026-12-02 18:05&nbsp;&nbsp; [模型选型决策树](/0865_LM_Intro_SelectionTree)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:SelectionTree
-- 2026-12-02 18:05&nbsp;&nbsp; [如何选择模型](/0864_LM_Intro_ModelSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ModelSelection
 - 2026-12-02 18:05&nbsp;&nbsp; [大模型术语速查](/0863_LM_Intro_Glossary)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Glossary
-- 2026-12-02 18:05&nbsp;&nbsp; [开源与闭源模型对比](/0862_LM_Intro_OpenClosed)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OpenClosed
-- 2026-12-02 18:05&nbsp;&nbsp; [GPT 系列演进](/0861_LM_Intro_GPTEvolution)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:GPTEvolution
 - 2026-12-02 18:05&nbsp;&nbsp; [大模型发展简史](/0860_LM_Intro_History)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:History
 - 2026-12-02 17:45&nbsp;&nbsp; [Stream-based Selective Sampling](/0273_ML_AL_QS_StreamBasedSelectiveSampling)&nbsp;&nbsp; :bookmark:ML :bookmark:AL :bookmark:QS :bookmark:StreamBasedSelectiveSampling
 - 2026-12-02 17:44&nbsp;&nbsp; [One Cycle Policy](/0264_ML_Arch_LR_OCP)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:LR :bookmark:OCP
