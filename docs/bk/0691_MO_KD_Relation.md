@@ -3,7 +3,7 @@
 | Title     | MO KD Relation                                        |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-23T01:46:17Z`                                |
-| Updated @ | `2026-11-23T02:42:37Z`                                |
+| Updated @ | `2026-12-02T11:12:50Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/691) |
 
@@ -27,7 +27,7 @@ Distillation*，ICCV 2019，arXiv:1904.01802）。
 > 标注约定：未标注的内容来自上述论文原文；`[解读]` 是对论文的理解，`[经验]` 是一般经验，`[待核实]` 是未能确认的内容。
 
 本站相关：总览 [知识蒸馏](0207_MO_KD)；发展历史 [KD
-History](0336_MO_KD_History)；同样不依赖输出绝对值的
+History](0336_MO_KD_Timeline)；同样不依赖输出绝对值的
 [特征蒸馏](/0690_MO_KD_Feature)（CRD 也在其中）；输出层蒸馏
 [响应蒸馏](/0689_MO_KD_Response)。
 
