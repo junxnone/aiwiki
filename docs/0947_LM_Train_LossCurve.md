@@ -2,14 +2,14 @@
 Title | LM Train LossCurve
 -- | --
 Created @ | `2026-12-02T10:45:56Z`
-Updated @| `2026-12-02T10:45:56Z`
+Updated @| `2026-12-02T13:22:18Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/947)
 
 ---
 # 损失曲线解读
 
-训练损失（Loss）曲线是大模型训练的"心电图"。会读曲线，就能及时发现**学习率不当、数据问题、数值不稳定、过拟合**。属于 [LM RoadMap](0858_LM_RoadMap.md)，相关见 [Loss Spike 排查](0952_LM_Train_LossSpike.md)、[训练监控与排错](0950_LM_Train_Monitoring.md)。
+训练损失（Loss）曲线是大模型训练的"心电图"。会读曲线，就能及时发现**学习率不当、数据问题、数值不稳定、过拟合**。属于 [LM RoadMap](0858_LM_RoadMap.md)，相关见 [Loss Spike 排查](0954_LM_Train_LossSpike.md)、[训练监控与排错](0952_LM_Train_Monitoring.md)。
 
 ## 健康的预训练损失曲线
 
@@ -27,14 +27,14 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/947)
 -- | -- | --
 起点损失远高于 $\ln V$ | 初始化尺度过大、Embedding / 输出头未缩放、数据与 Tokenizer 不匹配 | 检查初始化、词表大小、`ignore_index`
 **损失不下降（平台）** | LR 太小、梯度被裁剪过狠、权重冻结、数据全是 padding、标签错位 | 增大 LR、检查梯度范数、可视化一批数据
-**损失变 NaN / inf** | LR 太大、FP16 溢出、除零、坏数据 | 降低 LR、改 BF16、梯度裁剪、定位坏样本，见 [梯度裁剪与溢出](0951_LM_Train_GradClip.md)
-**突然尖峰（Spike）后恢复** | 坏数据批、Adam 状态不稳、$\beta_2$ 过大 | 见 [Loss Spike 排查](0952_LM_Train_LossSpike.md)
+**损失变 NaN / inf** | LR 太大、FP16 溢出、除零、坏数据 | 降低 LR、改 BF16、梯度裁剪、定位坏样本，见 [梯度裁剪与溢出](0953_LM_Train_GradClip.md)
+**突然尖峰（Spike）后恢复** | 坏数据批、Adam 状态不稳、$\beta_2$ 过大 | 见 [Loss Spike 排查](0954_LM_Train_LossSpike.md)
 **尖峰后不再恢复（发散）** | LR 过高 / 架构不稳 | 回滚检查点、降低 LR、QK-Norm
 **训练损失下降而验证损失上升** | 过拟合（多 epoch / 数据小） | 减少 epoch、增加数据 / 正则
 **周期性波动** | 数据未充分打乱（按来源 / 文件排序）、epoch 边界 | 全局打乱，见 [语料格式与存储](0927_LM_Train_CorpusFormat.md)
 **损失下降过慢且噪声大** | 批太小、LR 不匹配 | 增大批、梯度累积，见 [批大小与梯度累积](0944_LM_Train_BatchSize.md)
 **损失低得异常**（接近 0） | 数据泄漏：输入含标签、重复文档、评测污染 | 检查因果掩码与错位、去重
-**不同 GPU / 重启后损失跳变** | 续训状态恢复不完整（优化器 / 数据位置 / 调度器） | 见 [断点续训与容错](0949_LM_Train_Checkpoint.md)
+**不同 GPU / 重启后损失跳变** | 续训状态恢复不完整（优化器 / 数据位置 / 调度器） | 见 [断点续训与容错](0951_LM_Train_Checkpoint.md)
 **阶段性数据切换后损失跃升** | 数据分布变化（正常） | 对比同数据验证集
 **损失持续缓降但基准不涨** | 损失与下游能力脱节 | 增加下游评测
 
@@ -51,7 +51,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/947)
 **Adam 的 $v$ / 更新量范数** | 判断步长是否异常
 **参数范数 / 各层激活范数** | 检查是否随深度爆炸
 **logits / 注意力 logits 最大值** | 防止 softmax 饱和（QK-Norm、z-loss）
-**吞吐（tokens/s）、MFU** | 系统健康，见 [训练吞吐 MFU](0953_LM_Train_MFU.md)
+**吞吐（tokens/s）、MFU** | 系统健康，见 [训练吞吐 MFU](0955_LM_Train_MFU.md)
 **验证损失（多个域）** | 泛化、域间平衡
 **下游基准（周期性评测）** | 实际能力
 **数据：已消耗 token、各来源采样数、坏数据拒绝数** | 数据管线正确性
@@ -108,4 +108,5 @@ flowchart TD
 - [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361)
 - [PaLM: Scaling Language Modeling with Pathways（spike 处理）](https://arxiv.org/abs/2204.02311)
 - [OPT-175B Logbook](https://github.com/facebookresearch/metaseq/blob/main/projects/OPT/chronicles/OPT175B_Logbook.pdf)
+
 
