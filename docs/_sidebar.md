@@ -674,19 +674,19 @@
       - [SD 应用 webui](/0440_LM_VLM_StableDiffusion_WebUI)
   - [大模型相关工具](/0497_LM_Tools)
     - [OPEA](/0501_LM_Tools_OPEA)
-  - Intro
-    - [商业模式与 API 计费](/0870_LM_Intro_APIPricing)
-    - [国产大模型概览](/0869_LM_Intro_ChineseLLMs)
-    - [GPT 系列演进](/0861_LM_Intro_GPTEvolution)
-    - [大模型术语速查](/0863_LM_Intro_Glossary)
-    - [模型与硬件匹配](/0866_LM_Intro_HardwareMatch)
+  - 入门与全局
     - [大模型发展简史](/0860_LM_Intro_History)
-    - [大模型行业应用概览](/0871_LM_Intro_Industries)
-    - [大模型学习路径](/0867_LM_Intro_LearningPath)
-    - [如何选择模型](/0864_LM_Intro_ModelSelection)
+    - [GPT 系列演进](/0861_LM_Intro_GPTEvolution)
     - [开源与闭源模型对比](/0862_LM_Intro_OpenClosed)
+    - [大模型术语速查](/0863_LM_Intro_Glossary)
+    - [如何选择模型](/0864_LM_Intro_ModelSelection)
     - [模型选型决策树](/0865_LM_Intro_SelectionTree)
+    - [模型与硬件匹配](/0866_LM_Intro_HardwareMatch)
+    - [大模型学习路径](/0867_LM_Intro_LearningPath)
     - [主流厂商与模型生态](/0868_LM_Intro_Vendors)
+    - [国产大模型概览](/0869_LM_Intro_ChineseLLMs)
+    - [商业模式与 API 计费](/0870_LM_Intro_APIPricing)
+    - [大模型行业应用概览](/0871_LM_Intro_Industries)
 - 生成模型
   - [Diffusion Model](/0512_x_DM)
     - [BLDM](/0514_x_DM_BLDM)
@@ -861,4 +861,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1807071202</sub></kbd>
+<kbd><sub>@1807331202</sub></kbd>
