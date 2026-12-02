@@ -5,6 +5,7 @@
 #### **Created**
 
 - 2026-12-02 18:53&nbsp;&nbsp; [LoRA 秩与目标层选择](/0972_LM_FT_LoRARank)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:LoRARank
+- 2026-12-02 18:52&nbsp;&nbsp; [P-Tuning](/0971_LM_FT_PTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PTuning
 - 2026-12-02 18:52&nbsp;&nbsp; [Prompt Tuning](/0970_LM_FT_PromptTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PromptTuning
 - 2026-12-02 18:52&nbsp;&nbsp; [领域模型构建流程](/0969_LM_FT_DomainModel)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DomainModel
 - 2026-12-02 18:52&nbsp;&nbsp; [词表扩展与中文化](/0968_LM_FT_VocabExtension)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:VocabExtension
@@ -944,6 +945,7 @@
 
 - 2026-12-02 18:53&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
 - 2026-12-02 18:53&nbsp;&nbsp; [LoRA 秩与目标层选择](/0972_LM_FT_LoRARank)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:LoRARank
+- 2026-12-02 18:52&nbsp;&nbsp; [P-Tuning](/0971_LM_FT_PTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PTuning
 - 2026-12-02 18:52&nbsp;&nbsp; [Prompt Tuning](/0970_LM_FT_PromptTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PromptTuning
 - 2026-12-02 18:52&nbsp;&nbsp; [领域模型构建流程](/0969_LM_FT_DomainModel)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DomainModel
 - 2026-12-02 18:52&nbsp;&nbsp; [词表扩展与中文化](/0968_LM_FT_VocabExtension)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:VocabExtension

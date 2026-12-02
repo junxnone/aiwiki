@@ -5365,6 +5365,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM FT PTuning",
+      "group": 3,
+      "title": "P-Tuning",
+      "url": "https://junxnone.github.io/aiwiki/#/0971_LM_FT_PTuning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki LM FT LoRARank",
       "group": 3,
       "title": "LoRA 秩与目标层选择",
@@ -11236,6 +11245,13 @@
     {
       "source": "aiwiki LM FT",
       "target": "aiwiki LM FT PromptTuning",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT PTuning",
       "value": 3,
       "visible": true,
       "expand": true

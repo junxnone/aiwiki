@@ -676,6 +676,7 @@
     - [词表扩展与中文化](/0968_LM_FT_VocabExtension)
     - [领域模型构建流程](/0969_LM_FT_DomainModel)
     - [Prompt Tuning](/0970_LM_FT_PromptTuning)
+    - [P-Tuning](/0971_LM_FT_PTuning)
     - [LoRA 秩与目标层选择](/0972_LM_FT_LoRARank)
   - [Infer](/0819_LM_Infer)
     - [Basics](/0834_LM_Infer_Basics)
@@ -962,4 +963,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1854011202</sub></kbd>
+<kbd><sub>@1854341202</sub></kbd>
