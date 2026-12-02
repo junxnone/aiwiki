@@ -884,23 +884,22 @@
     - [长期记忆与个性化](/1096_LM_Agent_LongTermMemory)
     - [Multi-Agent 框架 AutoGen CrewAI](/1097_LM_Agent_Frameworks)
     - [A2A 协议](/1098_LM_Agent_A2A)
-  - App
-    - [对话系统设计](/1101_LM_App_Chatbot)
-    - [代码助手](/1100_LM_App_CodeAssistant)
-    - [测试与持续评估](/1113_LM_App_ContinuousEval)
-    - [办公助手](/1108_LM_App_Copilot)
-    - [成本延迟优化](/1112_LM_App_CostLatency)
-    - [聊天机器人与客服](/1103_LM_App_CustomerService)
-    - [日志与用户反馈闭环](/1114_LM_App_FeedbackLoop)
-    - [LLMOps 概览](/1110_LM_App_LLMOps)
     - [LangChain 与 LlamaIndex](/1099_LM_App_LangChain)
+    - [代码助手](/1100_LM_App_CodeAssistant)
+    - [对话系统设计](/1101_LM_App_Chatbot)
     - [应用评测与观测](/1102_LM_App_Observability)
-    - [提示词与模型管理](/1111_LM_App_PromptModelManagement)
+    - [聊天机器人与客服](/1103_LM_App_CustomerService)
     - [智能搜索与问答](/1104_LM_App_SmartSearch)
     - [文档处理与摘要](/1105_LM_App_Summarization)
     - [数据分析与 Text2SQL](/1106_LM_App_Text2SQL)
-    - [教育与医疗等行业应用](/1109_LM_App_VerticalDomains)
     - [写作与翻译](/1107_LM_App_WritingTranslation)
+    - [办公助手](/1108_LM_App_Copilot)
+    - [教育与医疗等行业应用](/1109_LM_App_VerticalDomains)
+    - [LLMOps 概览](/1110_LM_App_LLMOps)
+    - [提示词与模型管理](/1111_LM_App_PromptModelManagement)
+    - [成本延迟优化](/1112_LM_App_CostLatency)
+    - [测试与持续评估](/1113_LM_App_ContinuousEval)
+    - [日志与用户反馈闭环](/1114_LM_App_FeedbackLoop)
 - 生成模型
   - [Diffusion Model](/0512_x_DM)
     - [BLDM](/0514_x_DM_BLDM)
@@ -1106,4 +1105,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2007031202</sub></kbd>
+<kbd><sub>@2007321202</sub></kbd>
