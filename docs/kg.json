@@ -6391,6 +6391,150 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM App LangChain",
+      "group": 3,
+      "title": "LangChain 与 LlamaIndex",
+      "url": "https://junxnone.github.io/aiwiki/#/1099_LM_App_LangChain",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App CodeAssistant",
+      "group": 3,
+      "title": "代码助手",
+      "url": "https://junxnone.github.io/aiwiki/#/1100_LM_App_CodeAssistant",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App Chatbot",
+      "group": 3,
+      "title": "对话系统设计",
+      "url": "https://junxnone.github.io/aiwiki/#/1101_LM_App_Chatbot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App Observability",
+      "group": 3,
+      "title": "应用评测与观测",
+      "url": "https://junxnone.github.io/aiwiki/#/1102_LM_App_Observability",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App CustomerService",
+      "group": 3,
+      "title": "聊天机器人与客服",
+      "url": "https://junxnone.github.io/aiwiki/#/1103_LM_App_CustomerService",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App SmartSearch",
+      "group": 3,
+      "title": "智能搜索与问答",
+      "url": "https://junxnone.github.io/aiwiki/#/1104_LM_App_SmartSearch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App Summarization",
+      "group": 3,
+      "title": "文档处理与摘要",
+      "url": "https://junxnone.github.io/aiwiki/#/1105_LM_App_Summarization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App Text2SQL",
+      "group": 3,
+      "title": "数据分析与 Text2SQL",
+      "url": "https://junxnone.github.io/aiwiki/#/1106_LM_App_Text2SQL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App WritingTranslation",
+      "group": 3,
+      "title": "写作与翻译",
+      "url": "https://junxnone.github.io/aiwiki/#/1107_LM_App_WritingTranslation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App Copilot",
+      "group": 3,
+      "title": "办公助手",
+      "url": "https://junxnone.github.io/aiwiki/#/1108_LM_App_Copilot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App VerticalDomains",
+      "group": 3,
+      "title": "教育与医疗等行业应用",
+      "url": "https://junxnone.github.io/aiwiki/#/1109_LM_App_VerticalDomains",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App LLMOps",
+      "group": 3,
+      "title": "LLMOps 概览",
+      "url": "https://junxnone.github.io/aiwiki/#/1110_LM_App_LLMOps",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App PromptModelManagement",
+      "group": 3,
+      "title": "提示词与模型管理",
+      "url": "https://junxnone.github.io/aiwiki/#/1111_LM_App_PromptModelManagement",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App CostLatency",
+      "group": 3,
+      "title": "成本延迟优化",
+      "url": "https://junxnone.github.io/aiwiki/#/1112_LM_App_CostLatency",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App ContinuousEval",
+      "group": 3,
+      "title": "测试与持续评估",
+      "url": "https://junxnone.github.io/aiwiki/#/1113_LM_App_ContinuousEval",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App FeedbackLoop",
+      "group": 3,
+      "title": "日志与用户反馈闭环",
+      "url": "https://junxnone.github.io/aiwiki/#/1114_LM_App_FeedbackLoop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
