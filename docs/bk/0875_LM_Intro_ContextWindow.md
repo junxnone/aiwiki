@@ -3,7 +3,7 @@
 | Title     | LM Intro ContextWindow                                |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-12-02T10:11:58Z`                                |
-| Updated @ | `2026-12-02T10:11:58Z`                                |
+| Updated @ | `2026-12-02T13:19:49Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/875) |
 
@@ -14,7 +14,7 @@
 **上下文窗口**（Context Window）是模型**一次能处理的最大 token 数**（输入 +
 输出）。它是大模型唯一的"工作记忆"：窗口外的内容模型看不到。属于 [LM
 RoadMap](0858_LM_RoadMap.md)，训练与推理侧的长上下文技术见 [Train
-LongContext](0829_LM_Train_LongContext.md)、[长上下文推理](1001_LM_Infer_LongContext.md)。
+LongContext](0829_LM_Train_LongContext.md)、[长上下文推理](1012_LM_Infer_LongContext.md)。
 
 ## 窗口大小的演进
 
@@ -64,10 +64,10 @@ LLM 本身**无状态**（每次请求独立），"记忆"靠系统设计：
 | 记忆类型      | 做法                                                         |
 | --------- | ---------------------------------------------------------- |
 | **短期记忆**  | 把历史对话放进窗口；太长时截断 / 滑动窗口 / 摘要                                |
-| **摘要记忆**  | 定期把旧对话压缩成摘要，见 [上下文压缩](1002_LM_Infer_ContextCompression.md) |
-| **检索记忆**  | 把历史与知识存向量库，需要时检索再放入窗口，见 [向量数据库](1063_LM_RAG_VectorDB.md)   |
-| **结构化记忆** | 存用户画像、偏好、事实（键值 / 图），见 [Agent 记忆](1077_LM_Agent_Memory.md)  |
-| **长期记忆**  | 跨会话保存与更新，见 [长期记忆与个性化](1085_LM_Agent_LongTermMemory.md)     |
+| **摘要记忆**  | 定期把旧对话压缩成摘要，见 [上下文压缩](1013_LM_Infer_ContextCompression.md) |
+| **检索记忆**  | 把历史与知识存向量库，需要时检索再放入窗口，见 [向量数据库](1074_LM_RAG_VectorDB.md)   |
+| **结构化记忆** | 存用户画像、偏好、事实（键值 / 图），见 [Agent 记忆](1088_LM_Agent_Memory.md)  |
+| **长期记忆**  | 跨会话保存与更新，见 [长期记忆与个性化](1096_LM_Agent_LongTermMemory.md)     |
 | **参数记忆**  | 微调把知识写进权重，见 [LM FT](0410_LM_FT.md)                         |
 
 表中两列：记忆类型、做法。
@@ -76,10 +76,10 @@ LLM 本身**无状态**（每次请求独立），"记忆"靠系统设计：
 
 1.  **精简系统提示**，固定前缀便于缓存，见 [商业模式与 API 计费](0870_LM_Intro_APIPricing.md)；
 2.  重要指令放在**开头或末尾**；
-3.  RAG 只放**最相关的少量片段**，而不是整本文档，见 [检索与重排序](1064_LM_RAG_Rerank.md)；
+3.  RAG 只放**最相关的少量片段**，而不是整本文档，见 [检索与重排序](1075_LM_RAG_Rerank.md)；
 4.  长对话做**摘要 + 最近几轮原文**；
 5.  监控 token 用量与截断，设置 `max_tokens`；
-6.  长文档任务评估"在长度 X 下是否仍然准确"，见 [长上下文评测](1137_LM_Eval_LongContext.md)。
+6.  长文档任务评估"在长度 X 下是否仍然准确"，见 [长上下文评测](1148_LM_Eval_LongContext.md)。
 
 ## Reference
 
