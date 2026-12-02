@@ -2,7 +2,7 @@
 Title | LM Train Chinchilla
 -- | --
 Created @ | `2026-12-02T10:45:06Z`
-Updated @| `2026-12-02T10:45:06Z`
+Updated @| `2026-12-02T13:22:07Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/932)
 
@@ -67,7 +67,7 @@ for c in [1e21, 1e23, 1e25]:
 
 ## Chinchilla 之后的修正
 
-1. **推理成本**：最优配比只最小化**训练**算力，部署后推理总量巨大时，应选更小模型训练更久，见 [Epoch 与过训练](0933_LM_Train_Overtraining.md)；
+1. **推理成本**：最优配比只最小化**训练**算力，部署后推理总量巨大时，应选更小模型训练更久，见 [Epoch 与过训练](0934_LM_Train_Overtraining.md)；
 2. **数据质量**：高质量数据让同样 token 数获得更低损失，最优 $D/N$ 会变；
 3. **数据受限**：当 $D_{\text{opt}}$ 超出可用高质量数据时，需要重复数据（多 epoch）或合成数据，见 [合成数据](0923_LM_Train_SyntheticData.md)；
 4. **后续分析**：Besiroglu 等复盘指出原论文参数化拟合有数值偏差，修正后常数略变，但 $D/N\approx20$ 量级依旧；
@@ -79,7 +79,7 @@ for c in [1e21, 1e23, 1e25]:
 - 预算有限时：估算 $N=\sqrt{C/120}$ 作为起点，再依据**推理需求**向更小的 $N$、更大的 $D$ 偏移；
 - 数据不足时：先扩充数据质量与数量，而不是堆参数；
 - 小团队训练 1B–3B 模型：目标 token 数建议 **≥ 20–100× 参数**（如 1B 模型训练 100B–1T token），因为小模型过训练的收益更大；
-- 评估：监控训练损失是否按预测曲线下降，偏离说明数据 / 超参 / bug 问题，见 [损失曲线解读](0937_LM_Train_LossCurve.md)。
+- 评估：监控训练损失是否按预测曲线下降，偏离说明数据 / 超参 / bug 问题，见 [损失曲线解读](0947_LM_Train_LossCurve.md)。
 
 ## 一个小例子
 
@@ -97,4 +97,5 @@ $$
 - [Chinchilla Scaling: A replication attempt](https://arxiv.org/abs/2404.10102)
 - [LLaMA](https://arxiv.org/abs/2302.13971) / [The Llama 3 Herd of Models](https://arxiv.org/abs/2407.21783)
 - [Beyond Chinchilla-Optimal](https://arxiv.org/abs/2401.00448)
+
 
