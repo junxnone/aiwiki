@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-03 11:54&nbsp;&nbsp; [S5 与 LRU](/1284_ML_Tasks_TimeSeries_Deep_S5LRU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:S5LRU
+- 2026-12-03 11:54&nbsp;&nbsp; [图时空模型 STGCN 与 Graph WaveNet](/1283_ML_Tasks_TimeSeries_Deep_STGNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:STGNN
+- 2026-12-03 11:53&nbsp;&nbsp; [LogTrans](/1282_ML_Tasks_TimeSeries_Deep_LogTrans)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LogTrans
+- 2026-12-03 11:53&nbsp;&nbsp; [MLP 与 Transformer 之争](/1281_ML_Tasks_TimeSeries_Deep_MLPvsTransformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MLPvsTransformer
+- 2026-12-03 11:53&nbsp;&nbsp; [LSTNet](/1280_ML_Tasks_TimeSeries_Deep_LSTNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LSTNet
+- 2026-12-03 11:53&nbsp;&nbsp; [WaveNet](/1279_ML_Tasks_TimeSeries_Deep_WaveNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:WaveNet
+- 2026-12-03 11:53&nbsp;&nbsp; [ES-RNN 统计与深度混合](/1278_ML_Tasks_TimeSeries_Deep_ESRNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:ESRNN
+- 2026-12-03 11:53&nbsp;&nbsp; [LSTM 与 GRU 预测基线](/1277_ML_Tasks_TimeSeries_Deep_LSTMGRU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LSTMGRU
+- 2026-12-03 11:53&nbsp;&nbsp; [超参数搜索与 Optuna](/1276_ML_Tasks_TimeSeries_Deep_HPOOptuna)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:HPOOptuna
+- 2026-12-03 11:53&nbsp;&nbsp; [学习率调度与早停](/1275_ML_Tasks_TimeSeries_Deep_LRScheduleEarlyStop)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LRScheduleEarlyStop
 - 2026-12-03 11:48&nbsp;&nbsp; [滚动起点训练与验证集划分](/1274_ML_Tasks_TimeSeries_Deep_TrainingSplit)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TrainingSplit
 - 2026-12-03 11:48&nbsp;&nbsp; [小数据与过拟合](/1273_ML_Tasks_TimeSeries_Deep_SmallData)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SmallData
 - 2026-12-03 11:48&nbsp;&nbsp; [复杂度对比 RNN CNN 注意力 SSM](/1272_ML_Tasks_TimeSeries_Deep_Complexity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Complexity
@@ -1244,7 +1254,17 @@
 
 #### **Updated**
 
-- 2026-12-03 11:48&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 11:54&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 11:54&nbsp;&nbsp; [S5 与 LRU](/1284_ML_Tasks_TimeSeries_Deep_S5LRU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:S5LRU
+- 2026-12-03 11:54&nbsp;&nbsp; [图时空模型 STGCN 与 Graph WaveNet](/1283_ML_Tasks_TimeSeries_Deep_STGNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:STGNN
+- 2026-12-03 11:53&nbsp;&nbsp; [LogTrans](/1282_ML_Tasks_TimeSeries_Deep_LogTrans)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LogTrans
+- 2026-12-03 11:53&nbsp;&nbsp; [MLP 与 Transformer 之争](/1281_ML_Tasks_TimeSeries_Deep_MLPvsTransformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MLPvsTransformer
+- 2026-12-03 11:53&nbsp;&nbsp; [LSTNet](/1280_ML_Tasks_TimeSeries_Deep_LSTNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LSTNet
+- 2026-12-03 11:53&nbsp;&nbsp; [WaveNet](/1279_ML_Tasks_TimeSeries_Deep_WaveNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:WaveNet
+- 2026-12-03 11:53&nbsp;&nbsp; [ES-RNN 统计与深度混合](/1278_ML_Tasks_TimeSeries_Deep_ESRNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:ESRNN
+- 2026-12-03 11:53&nbsp;&nbsp; [LSTM 与 GRU 预测基线](/1277_ML_Tasks_TimeSeries_Deep_LSTMGRU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LSTMGRU
+- 2026-12-03 11:53&nbsp;&nbsp; [超参数搜索与 Optuna](/1276_ML_Tasks_TimeSeries_Deep_HPOOptuna)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:HPOOptuna
+- 2026-12-03 11:53&nbsp;&nbsp; [学习率调度与早停](/1275_ML_Tasks_TimeSeries_Deep_LRScheduleEarlyStop)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LRScheduleEarlyStop
 - 2026-12-03 11:48&nbsp;&nbsp; [滚动起点训练与验证集划分](/1274_ML_Tasks_TimeSeries_Deep_TrainingSplit)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TrainingSplit
 - 2026-12-03 11:48&nbsp;&nbsp; [小数据与过拟合](/1273_ML_Tasks_TimeSeries_Deep_SmallData)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SmallData
 - 2026-12-03 11:48&nbsp;&nbsp; [复杂度对比 RNN CNN 注意力 SSM](/1272_ML_Tasks_TimeSeries_Deep_Complexity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Complexity

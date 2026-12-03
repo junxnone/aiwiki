@@ -614,11 +614,21 @@
     - [因果卷积与膨胀卷积](/1267_ML_Tasks_TimeSeries_Deep_CausalDilated)
     - [通道独立与通道混合](/1270_ML_Tasks_TimeSeries_Deep_ChannelIndependence)
     - [复杂度对比 RNN CNN 注意力 SSM](/1272_ML_Tasks_TimeSeries_Deep_Complexity)
+    - [ES-RNN 统计与深度混合](/1278_ML_Tasks_TimeSeries_Deep_ESRNN)
+    - [超参数搜索与 Optuna](/1276_ML_Tasks_TimeSeries_Deep_HPOOptuna)
+    - [学习率调度与早停](/1275_ML_Tasks_TimeSeries_Deep_LRScheduleEarlyStop)
+    - [LSTM 与 GRU 预测基线](/1277_ML_Tasks_TimeSeries_Deep_LSTMGRU)
+    - [LSTNet](/1280_ML_Tasks_TimeSeries_Deep_LSTNet)
+    - [LogTrans](/1282_ML_Tasks_TimeSeries_Deep_LogTrans)
     - [回看窗口长度的选择](/1271_ML_Tasks_TimeSeries_Deep_LookbackWindow)
+    - [MLP 与 Transformer 之争](/1281_ML_Tasks_TimeSeries_Deep_MLPvsTransformer)
     - [分位数损失与概率输出头](/1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead)
+    - [S5 与 LRU](/1284_ML_Tasks_TimeSeries_Deep_S5LRU)
+    - [图时空模型 STGCN 与 Graph WaveNet](/1283_ML_Tasks_TimeSeries_Deep_STGNN)
     - [小数据与过拟合](/1273_ML_Tasks_TimeSeries_Deep_SmallData)
     - [Token 化 点 token patch token 变量 token](/1269_ML_Tasks_TimeSeries_Deep_Tokenization)
     - [滚动起点训练与验证集划分](/1274_ML_Tasks_TimeSeries_Deep_TrainingSplit)
+    - [WaveNet](/1279_ML_Tasks_TimeSeries_Deep_WaveNet)
   - [生成式时间序列模型](/0607_ML_Tasks_TimeSeries_Generative)
     - [CSDI](/0647_ML_Tasks_TimeSeries_Generative_CSDI)
     - [TS2Vec](/0646_ML_Tasks_TimeSeries_Generative_TS2Vec)
@@ -1272,4 +1282,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1149131203</sub></kbd>
+<kbd><sub>@1154511203</sub></kbd>

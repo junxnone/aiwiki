@@ -10999,6 +10999,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Deep LRScheduleEarlyStop",
+      "group": 5,
+      "title": "学习率调度与早停",
+      "url": "https://junxnone.github.io/aiwiki/#/1275_ML_Tasks_TimeSeries_Deep_LRScheduleEarlyStop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep HPOOptuna",
+      "group": 5,
+      "title": "超参数搜索与 Optuna",
+      "url": "https://junxnone.github.io/aiwiki/#/1276_ML_Tasks_TimeSeries_Deep_HPOOptuna",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep LSTMGRU",
+      "group": 5,
+      "title": "LSTM 与 GRU 预测基线",
+      "url": "https://junxnone.github.io/aiwiki/#/1277_ML_Tasks_TimeSeries_Deep_LSTMGRU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep ESRNN",
+      "group": 5,
+      "title": "ES-RNN 统计与深度混合",
+      "url": "https://junxnone.github.io/aiwiki/#/1278_ML_Tasks_TimeSeries_Deep_ESRNN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep WaveNet",
+      "group": 5,
+      "title": "WaveNet",
+      "url": "https://junxnone.github.io/aiwiki/#/1279_ML_Tasks_TimeSeries_Deep_WaveNet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep LSTNet",
+      "group": 5,
+      "title": "LSTNet",
+      "url": "https://junxnone.github.io/aiwiki/#/1280_ML_Tasks_TimeSeries_Deep_LSTNet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep MLPvsTransformer",
+      "group": 5,
+      "title": "MLP 与 Transformer 之争",
+      "url": "https://junxnone.github.io/aiwiki/#/1281_ML_Tasks_TimeSeries_Deep_MLPvsTransformer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep LogTrans",
+      "group": 5,
+      "title": "LogTrans",
+      "url": "https://junxnone.github.io/aiwiki/#/1282_ML_Tasks_TimeSeries_Deep_LogTrans",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep STGNN",
+      "group": 5,
+      "title": "图时空模型 STGCN 与 Graph WaveNet",
+      "url": "https://junxnone.github.io/aiwiki/#/1283_ML_Tasks_TimeSeries_Deep_STGNN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep S5LRU",
+      "group": 5,
+      "title": "S5 与 LRU",
+      "url": "https://junxnone.github.io/aiwiki/#/1284_ML_Tasks_TimeSeries_Deep_S5LRU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -17860,6 +17950,76 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Deep",
       "target": "aiwiki ML Tasks TimeSeries Deep TrainingSplit",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep LRScheduleEarlyStop",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep HPOOptuna",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep LSTMGRU",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep ESRNN",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep WaveNet",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep LSTNet",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep MLPvsTransformer",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep LogTrans",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep STGNN",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep S5LRU",
       "value": 5,
       "visible": true,
       "expand": true
