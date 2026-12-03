@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries RoadMap
 -- | --
 Created @ | `2026-12-03T02:31:23Z`
-Updated @| `2026-12-03T04:21:29Z`
+Updated @| `2026-12-03T04:26:31Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
 
@@ -374,14 +374,14 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [PyTorch 模型导出](/0600_Tools_Pytorch_Export)
   - [x] [训练后量化 PTQ](/0702_MO_Quantization_PTQ)
   - [x] [量化总览](/0312_MO_Quantization)
-  - [ ] OpenVINO 部署时序模型
-  - [ ] 批量预测与在线更新
-  - [ ] 边缘端与流式推理
+  - [x] [OpenVINO 部署时序模型](/1325_ML_Tasks_TimeSeries_Engineering_OpenVINO)
+  - [x] [批量预测与在线更新](/1326_ML_Tasks_TimeSeries_Engineering_BatchOnline)
+  - [x] [边缘端与流式推理](/1327_ML_Tasks_TimeSeries_Engineering_EdgeStreaming)
 - 生产运行
-  - [ ] 特征管道与特征存储
-  - [ ] 概念漂移与再训练策略
-  - [ ] 预测监控与回溯评估
-  - [ ] 预测结果与业务决策的衔接
+  - [x] [特征管道与特征存储](/1328_ML_Tasks_TimeSeries_Engineering_FeatureStore)
+  - [x] [概念漂移与再训练策略](/1329_ML_Tasks_TimeSeries_Engineering_Drift)
+  - [x] [预测监控与回溯评估](/1330_ML_Tasks_TimeSeries_Engineering_Monitoring)
+  - [x] [预测结果与业务决策的衔接](/1331_ML_Tasks_TimeSeries_Engineering_Decision)
 
 ## 16 相关 RoadMap
 
@@ -392,6 +392,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [Pandas RoadMap](https://junxnone.github.io/xwiki/#/0338_Pandas_RoadMap)
   - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
+
 
 
 
