@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries RoadMap                            |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T02:31:23Z`                                 |
-| Updated @ | `2026-12-03T04:08:00Z`                                 |
+| Updated @ | `2026-12-03T04:14:53Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1194) |
 
@@ -410,12 +410,15 @@
         LSTM-AE](/1303_ML_Tasks_TimeSeries_Anomaly_Reconstruction)
       - [x] [预测类 与
         对比学习类](/1304_ML_Tasks_TimeSeries_Anomaly_PredictionContrastive)
-      - [ ] LLM 零样本异常检测
+      - [x] [LLM 零样本异常检测](/1305_ML_Tasks_TimeSeries_Anomaly_LLMZeroShot)
   - 评估与落地
-      - [ ] 点调整 PA 的陷阱与 VUS 指标
-      - [ ] 阈值选择 POT 与动态阈值
-      - [ ] 基准 TSB-AD 与数据质量问题
-      - [ ] 告警降噪与根因分析
+      - [x] [点调整 PA 的陷阱与 VUS
+        指标](/1306_ML_Tasks_TimeSeries_Anomaly_PointAdjust)
+      - [x] [阈值选择 POT
+        与动态阈值](/1307_ML_Tasks_TimeSeries_Anomaly_Threshold)
+      - [x] [基准 TSB-AD 与数据质量问题](/1308_ML_Tasks_TimeSeries_Anomaly_TSBAD)
+      - [x]
+        [告警降噪与根因分析](/1309_ML_Tasks_TimeSeries_Anomaly_AlertReduction)
 
 ## 14 评估与实验方法
 
@@ -423,13 +426,17 @@
       - [x] [评估指标总览](/0610_ML_Tasks_TimeSeries_Metrics)
       - [x] [回归指标](/0710_ML_Metrics_Regression)
       - [x] [统计指标](/0720_ML_Metrics_Statistics)
-      - [ ] MAE MSE RMSE 与尺度问题
-      - [ ] MAPE sMAPE MASE
-      - [ ] 分位数损失 覆盖率 与 CRPS
-      - [ ] 分层预测的一致性指标
+      - [x] [MAE MSE RMSE
+        与尺度问题](/1310_ML_Tasks_TimeSeries_Metrics_MAEMSE)
+      - [x] [MAPE sMAPE
+        MASE](/1311_ML_Tasks_TimeSeries_Metrics_MAPEMASE)
+      - [x] [分位数损失 覆盖率 与
+        CRPS](/1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage)
+      - [x] [分层预测的一致性指标](/1313_ML_Tasks_TimeSeries_Metrics_Hierarchical)
   - 协议
       - [x] [交叉验证](/0249_ML_Metrics_CrossValidation)
-      - [ ] 滚动起点回测 expanding rolling
+      - [x] [滚动起点回测 expanding
+        rolling](/1314_ML_Tasks_TimeSeries_Eval_Backtesting)
       - [ ] 基线对比与显著性检验 Diebold-Mariano
       - [ ] 长期预测基准协议 与 Drop-last 陷阱
       - [ ] M4 M5 竞赛复盘
