@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries RoadMap                            |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T02:31:23Z`                                 |
-| Updated @ | `2026-12-03T03:10:25Z`                                 |
+| Updated @ | `2026-12-03T03:19:49Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1194) |
 
@@ -136,24 +136,26 @@
   - 清洗与对齐
       - [x] [重采样 对齐与时区处理](/1223_ML_Tasks_TimeSeries_Data_Resampling)
       - [x] [缺失值与不规则采样](/1224_ML_Tasks_TimeSeries_Data_Missing)
-      - [ ] 异常值与突变点处理
-      - [ ] 节假日与日历特征
-      - [ ] 数据泄漏与前视偏差
+      - [x] [异常值与突变点处理](/1225_ML_Tasks_TimeSeries_Data_Outliers)
+      - [x] [节假日与日历特征](/1226_ML_Tasks_TimeSeries_Data_Calendar)
+      - [x] [数据泄漏与前视偏差](/1227_ML_Tasks_TimeSeries_Data_Leakage)
   - 变换与归一化
       - [x] [数据归一化](/0251_ML_PreP_DataNorm)
-      - [ ] 差分与对数变换 Box-Cox
-      - [ ] RevIN 可逆实例归一化
-      - [ ] 季节 趋势分解 STL
-      - [ ] 滑窗与样本构造
-      - [ ] 分层 分组序列的组织方式
+      - [x] [差分与对数变换 Box-Cox](/1228_ML_Tasks_TimeSeries_Data_Transform)
+      - [x] [RevIN 可逆实例归一化](/1229_ML_Tasks_TimeSeries_Data_RevIN)
+      - [x] [季节 趋势分解 STL](/1230_ML_Tasks_TimeSeries_Data_STL)
+      - [x] [滑窗与样本构造](/1231_ML_Tasks_TimeSeries_Data_Windowing)
+      - [x] [分层 分组序列的组织方式](/1232_ML_Tasks_TimeSeries_Data_Hierarchy)
 
 ## 4 经典统计模型
 
   - 基线与分解
       - [x] [经典统计模型全景](/0604_ML_Tasks_TimeSeries_Classical)
-      - [ ] 朴素 季节朴素 漂移基线
-      - [ ] 移动平均与加权平滑
-      - [ ] STL 与 X-13 分解
+      - [x] [朴素 季节朴素
+        漂移基线](/1233_ML_Tasks_TimeSeries_Classical_Baselines)
+      - [x]
+        [移动平均与加权平滑](/1234_ML_Tasks_TimeSeries_Classical_MovingAverage)
+      - [x] [STL 与 X-13 分解](/1230_ML_Tasks_TimeSeries_Data_STL)
   - 线性随机模型
       - [x] [ARIMA](/0624_ML_Tasks_TimeSeries_Classical_ARIMA)
       - [ ] AR MA ARMA 的识别与估计
