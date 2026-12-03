@@ -1184,9 +1184,9 @@
 
 #### **Updated**
 
+- 2026-12-03 11:02&nbsp;&nbsp; [长记忆与分数差分](/1213_ML_Tasks_TimeSeries_Math_LongMemory)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:LongMemory
 - 2026-12-03 11:00&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-03 11:00&nbsp;&nbsp; [单位根检验 ADF 与 KPSS](/1214_ML_Tasks_TimeSeries_Math_UnitRoot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:UnitRoot
-- 2026-12-03 11:00&nbsp;&nbsp; [长记忆与分数差分](/1213_ML_Tasks_TimeSeries_Math_LongMemory)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:LongMemory
 - 2026-12-03 10:59&nbsp;&nbsp; [平稳性 弱平稳与严平稳](/1212_ML_Tasks_TimeSeries_Math_Stationarity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Stationarity
 - 2026-12-03 10:59&nbsp;&nbsp; [自协方差与自相关函数](/1211_ML_Tasks_TimeSeries_Math_ACF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ACF
 - 2026-12-03 10:59&nbsp;&nbsp; [白噪声与随机游走](/1210_ML_Tasks_TimeSeries_Math_WhiteNoiseRandomWalk)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:WhiteNoiseRandomWalk
