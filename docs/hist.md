@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-03 11:34&nbsp;&nbsp; [时序交叉验证与泄漏](/1254_ML_Tasks_TimeSeries_ML_TimeSeriesCV)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:TimeSeriesCV
+- 2026-12-03 11:34&nbsp;&nbsp; [滞后 滚动 日历与傅里叶特征](/1253_ML_Tasks_TimeSeries_ML_Features)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Features
+- 2026-12-03 11:34&nbsp;&nbsp; [滑窗与多步预测策略](/1252_ML_Tasks_TimeSeries_ML_Multistep)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Multistep
+- 2026-12-03 11:34&nbsp;&nbsp; [共形预测与预测区间校准](/1251_ML_Tasks_TimeSeries_Classical_Conformal)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Conformal
+- 2026-12-03 11:34&nbsp;&nbsp; [预测组合](/1250_ML_Tasks_TimeSeries_Classical_Combination)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Combination
+- 2026-12-03 11:34&nbsp;&nbsp; [层级预测与协调](/1249_ML_Tasks_TimeSeries_Classical_Hierarchical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Hierarchical
+- 2026-12-03 11:33&nbsp;&nbsp; [间歇需求 Croston 与 TSB](/1248_ML_Tasks_TimeSeries_Classical_Croston)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Croston
+- 2026-12-03 11:33&nbsp;&nbsp; [ARCH 与 GARCH 波动率](/1247_ML_Tasks_TimeSeries_Classical_GARCH)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:GARCH
+- 2026-12-03 11:33&nbsp;&nbsp; [动态因子模型](/1246_ML_Tasks_TimeSeries_Classical_DynamicFactor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:DynamicFactor
+- 2026-12-03 11:33&nbsp;&nbsp; [协整与 VECM](/1245_ML_Tasks_TimeSeries_Classical_Cointegration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Cointegration
 - 2026-12-03 11:26&nbsp;&nbsp; [VAR 向量自回归](/1244_ML_Tasks_TimeSeries_Classical_VAR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:VAR
 - 2026-12-03 11:26&nbsp;&nbsp; [状态空间与 Kalman 滤波预测](/1243_ML_Tasks_TimeSeries_Classical_StateSpace)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:StateSpace
 - 2026-12-03 11:26&nbsp;&nbsp; [Prophet 与可加模型](/1242_ML_Tasks_TimeSeries_Classical_Prophet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Prophet
@@ -1214,7 +1224,17 @@
 
 #### **Updated**
 
-- 2026-12-03 11:26&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 11:34&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 11:34&nbsp;&nbsp; [时序交叉验证与泄漏](/1254_ML_Tasks_TimeSeries_ML_TimeSeriesCV)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:TimeSeriesCV
+- 2026-12-03 11:34&nbsp;&nbsp; [滞后 滚动 日历与傅里叶特征](/1253_ML_Tasks_TimeSeries_ML_Features)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Features
+- 2026-12-03 11:34&nbsp;&nbsp; [滑窗与多步预测策略](/1252_ML_Tasks_TimeSeries_ML_Multistep)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Multistep
+- 2026-12-03 11:34&nbsp;&nbsp; [共形预测与预测区间校准](/1251_ML_Tasks_TimeSeries_Classical_Conformal)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Conformal
+- 2026-12-03 11:34&nbsp;&nbsp; [预测组合](/1250_ML_Tasks_TimeSeries_Classical_Combination)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Combination
+- 2026-12-03 11:34&nbsp;&nbsp; [层级预测与协调](/1249_ML_Tasks_TimeSeries_Classical_Hierarchical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Hierarchical
+- 2026-12-03 11:33&nbsp;&nbsp; [间歇需求 Croston 与 TSB](/1248_ML_Tasks_TimeSeries_Classical_Croston)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Croston
+- 2026-12-03 11:33&nbsp;&nbsp; [ARCH 与 GARCH 波动率](/1247_ML_Tasks_TimeSeries_Classical_GARCH)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:GARCH
+- 2026-12-03 11:33&nbsp;&nbsp; [动态因子模型](/1246_ML_Tasks_TimeSeries_Classical_DynamicFactor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:DynamicFactor
+- 2026-12-03 11:33&nbsp;&nbsp; [协整与 VECM](/1245_ML_Tasks_TimeSeries_Classical_Cointegration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Cointegration
 - 2026-12-03 11:26&nbsp;&nbsp; [VAR 向量自回归](/1244_ML_Tasks_TimeSeries_Classical_VAR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:VAR
 - 2026-12-03 11:26&nbsp;&nbsp; [状态空间与 Kalman 滤波预测](/1243_ML_Tasks_TimeSeries_Classical_StateSpace)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:StateSpace
 - 2026-12-03 11:26&nbsp;&nbsp; [Prophet 与可加模型](/1242_ML_Tasks_TimeSeries_Classical_Prophet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Prophet

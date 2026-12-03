@@ -10729,6 +10729,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Classical Cointegration",
+      "group": 5,
+      "title": "协整与 VECM",
+      "url": "https://junxnone.github.io/aiwiki/#/1245_ML_Tasks_TimeSeries_Classical_Cointegration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical DynamicFactor",
+      "group": 5,
+      "title": "动态因子模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1246_ML_Tasks_TimeSeries_Classical_DynamicFactor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical GARCH",
+      "group": 5,
+      "title": "ARCH 与 GARCH 波动率",
+      "url": "https://junxnone.github.io/aiwiki/#/1247_ML_Tasks_TimeSeries_Classical_GARCH",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical Croston",
+      "group": 5,
+      "title": "间歇需求 Croston 与 TSB",
+      "url": "https://junxnone.github.io/aiwiki/#/1248_ML_Tasks_TimeSeries_Classical_Croston",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical Hierarchical",
+      "group": 5,
+      "title": "层级预测与协调",
+      "url": "https://junxnone.github.io/aiwiki/#/1249_ML_Tasks_TimeSeries_Classical_Hierarchical",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical Combination",
+      "group": 5,
+      "title": "预测组合",
+      "url": "https://junxnone.github.io/aiwiki/#/1250_ML_Tasks_TimeSeries_Classical_Combination",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical Conformal",
+      "group": 5,
+      "title": "共形预测与预测区间校准",
+      "url": "https://junxnone.github.io/aiwiki/#/1251_ML_Tasks_TimeSeries_Classical_Conformal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML Multistep",
+      "group": 5,
+      "title": "滑窗与多步预测策略",
+      "url": "https://junxnone.github.io/aiwiki/#/1252_ML_Tasks_TimeSeries_ML_Multistep",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML Features",
+      "group": 5,
+      "title": "滞后 滚动 日历与傅里叶特征",
+      "url": "https://junxnone.github.io/aiwiki/#/1253_ML_Tasks_TimeSeries_ML_Features",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML TimeSeriesCV",
+      "group": 5,
+      "title": "时序交叉验证与泄漏",
+      "url": "https://junxnone.github.io/aiwiki/#/1254_ML_Tasks_TimeSeries_ML_TimeSeriesCV",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -17105,6 +17195,55 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical Cointegration",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical DynamicFactor",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical GARCH",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical Croston",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical Hierarchical",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical Combination",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical Conformal",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML Tasks TimeSeries ML",
       "target": "aiwiki ML Tasks TimeSeries ML ROCKET",
       "value": 5,
@@ -17114,6 +17253,27 @@
     {
       "source": "aiwiki ML Tasks TimeSeries ML",
       "target": "aiwiki ML Tasks TimeSeries ML GBDT",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML Multistep",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML Features",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML TimeSeriesCV",
       "value": 5,
       "visible": true,
       "expand": true
