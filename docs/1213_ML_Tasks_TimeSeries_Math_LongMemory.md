@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Math LongMemory
 -- | --
 Created @ | `2026-12-03T03:00:02Z`
-Updated @| `2026-12-03T03:00:02Z`
+Updated @| `2026-12-03T03:02:32Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1213)
 
@@ -15,7 +15,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1213)
 
 | | 短记忆（如 ARMA） | 长记忆 |
 | -- | -- | -- |
-| 自相关衰减 | 指数：$\rho_k\sim c\,r^{k}$，$vert rvert<1$ | 幂律：$\rho_k\sim c\,k^{2d-1}$，$0<d<0.5$ |
+| 自相关衰减 | 指数：$\rho_k\sim c\,r^{k}$，$r$ 的绝对值小于 1 | 幂律：$\rho_k\sim c\,k^{2d-1}$，$0<d<0.5$ |
 | 自相关之和 | 有限（可求和） | **发散**（不可求和） |
 | 谱密度在 0 频 | 有限 | **趋于无穷**（低频能量大） |
 | 冲击影响 | 很快消失 | 缓慢衰减、长时间保留 |
