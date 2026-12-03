@@ -476,12 +476,17 @@
     - [Anomaly Transformer](/0648_ML_Tasks_TimeSeries_Anomaly_AnomalyTransformer)
     - [TranAD](/0649_ML_Tasks_TimeSeries_Anomaly_TranAD)
     - [KANAD](/0680_ML_Tasks_TimeSeries_Anomaly_KANAD)
+    - [告警降噪与根因分析](/1309_ML_Tasks_TimeSeries_Anomaly_AlertReduction)
     - [控制图 3σ CUSUM EWMA](/1299_ML_Tasks_TimeSeries_Anomaly_ControlChart)
     - [距离与密度方法 LOF kNN](/1300_ML_Tasks_TimeSeries_Anomaly_DistanceDensity)
+    - [LLM 零样本异常检测](/1305_ML_Tasks_TimeSeries_Anomaly_LLMZeroShot)
     - [Matrix Profile 子序列异常](/1302_ML_Tasks_TimeSeries_Anomaly_MatrixProfile)
     - [PCA 与残差方法](/1301_ML_Tasks_TimeSeries_Anomaly_PCAResidual)
+    - [点调整 PA 的陷阱与 VUS 指标](/1306_ML_Tasks_TimeSeries_Anomaly_PointAdjust)
     - [预测类 与 对比学习类](/1304_ML_Tasks_TimeSeries_Anomaly_PredictionContrastive)
     - [重构类 USAD 与 LSTM-AE](/1303_ML_Tasks_TimeSeries_Anomaly_Reconstruction)
+    - [基准 TSB-AD 与数据质量问题](/1308_ML_Tasks_TimeSeries_Anomaly_TSBAD)
+    - [阈值选择 POT 与动态阈值](/1307_ML_Tasks_TimeSeries_Anomaly_Threshold)
   - 论文：特征建模（嵌入 / 记忆库 / 归一化流）
     - [PaDiM 补丁分布建模](/0322_paper_PaDiM)
     - [PatchCore 记忆库补丁检索](/0535_paper_PatchCore)
@@ -670,6 +675,10 @@
     - [基础模型选型与部署成本](/1298_ML_Tasks_TimeSeries_Foundation_SelectionCost)
     - [零样本评估与基准 GIFT-Eval](/1294_ML_Tasks_TimeSeries_Foundation_ZeroShotBenchmark)
   - [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)
+    - [分层预测的一致性指标](/1313_ML_Tasks_TimeSeries_Metrics_Hierarchical)
+    - [MAE MSE RMSE 与尺度问题](/1310_ML_Tasks_TimeSeries_Metrics_MAEMSE)
+    - [MAPE sMAPE MASE](/1311_ML_Tasks_TimeSeries_Metrics_MAPEMASE)
+    - [分位数损失 覆盖率 与 CRPS](/1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage)
   - Data
     - [异常检测基准 SMD MSL SWaT UCR-Anomaly](/1222_ML_Tasks_TimeSeries_Data_AnomalyBenchmarks)
     - [节假日与日历特征](/1226_ML_Tasks_TimeSeries_Data_Calendar)
@@ -685,6 +694,8 @@
     - [差分与对数变换 Box-Cox](/1228_ML_Tasks_TimeSeries_Data_Transform)
     - [UCR 与 UEA 分类档案](/1219_ML_Tasks_TimeSeries_Data_UCRUEA)
     - [滑窗与样本构造](/1231_ML_Tasks_TimeSeries_Data_Windowing)
+  - Eval
+    - [滚动起点回测 expanding rolling](/1314_ML_Tasks_TimeSeries_Eval_Backtesting)
   - Intro
     - [短期 中期 长期预测](/1197_ML_Tasks_TimeSeries_Intro_Horizon)
     - [模型选型决策树](/1205_ML_Tasks_TimeSeries_Intro_ModelSelection)
@@ -1302,4 +1313,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1208381203</sub></kbd>
+<kbd><sub>@1215331203</sub></kbd>

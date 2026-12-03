@@ -11269,6 +11269,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly LLMZeroShot",
+      "group": 5,
+      "title": "LLM 零样本异常检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1305_ML_Tasks_TimeSeries_Anomaly_LLMZeroShot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly PointAdjust",
+      "group": 5,
+      "title": "点调整 PA 的陷阱与 VUS 指标",
+      "url": "https://junxnone.github.io/aiwiki/#/1306_ML_Tasks_TimeSeries_Anomaly_PointAdjust",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly Threshold",
+      "group": 5,
+      "title": "阈值选择 POT 与动态阈值",
+      "url": "https://junxnone.github.io/aiwiki/#/1307_ML_Tasks_TimeSeries_Anomaly_Threshold",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly TSBAD",
+      "group": 5,
+      "title": "基准 TSB-AD 与数据质量问题",
+      "url": "https://junxnone.github.io/aiwiki/#/1308_ML_Tasks_TimeSeries_Anomaly_TSBAD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly AlertReduction",
+      "group": 5,
+      "title": "告警降噪与根因分析",
+      "url": "https://junxnone.github.io/aiwiki/#/1309_ML_Tasks_TimeSeries_Anomaly_AlertReduction",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Metrics MAEMSE",
+      "group": 5,
+      "title": "MAE MSE RMSE 与尺度问题",
+      "url": "https://junxnone.github.io/aiwiki/#/1310_ML_Tasks_TimeSeries_Metrics_MAEMSE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Metrics MAPEMASE",
+      "group": 5,
+      "title": "MAPE sMAPE MASE",
+      "url": "https://junxnone.github.io/aiwiki/#/1311_ML_Tasks_TimeSeries_Metrics_MAPEMASE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Metrics QuantileCoverage",
+      "group": 5,
+      "title": "分位数损失 覆盖率 与 CRPS",
+      "url": "https://junxnone.github.io/aiwiki/#/1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Metrics Hierarchical",
+      "group": 5,
+      "title": "分层预测的一致性指标",
+      "url": "https://junxnone.github.io/aiwiki/#/1313_ML_Tasks_TimeSeries_Metrics_Hierarchical",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Eval Backtesting",
+      "group": 5,
+      "title": "滚动起点回测 expanding rolling",
+      "url": "https://junxnone.github.io/aiwiki/#/1314_ML_Tasks_TimeSeries_Eval_Backtesting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -18487,6 +18577,69 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Anomaly",
       "target": "aiwiki ML Tasks TimeSeries Anomaly PredictionContrastive",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly LLMZeroShot",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly PointAdjust",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly Threshold",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly TSBAD",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly AlertReduction",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Metrics",
+      "target": "aiwiki ML Tasks TimeSeries Metrics MAEMSE",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Metrics",
+      "target": "aiwiki ML Tasks TimeSeries Metrics MAPEMASE",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Metrics",
+      "target": "aiwiki ML Tasks TimeSeries Metrics QuantileCoverage",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Metrics",
+      "target": "aiwiki ML Tasks TimeSeries Metrics Hierarchical",
       "value": 5,
       "visible": true,
       "expand": true

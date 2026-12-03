@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-03 12:14&nbsp;&nbsp; [滚动起点回测 expanding rolling](/1314_ML_Tasks_TimeSeries_Eval_Backtesting)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:Backtesting
+- 2026-12-03 12:14&nbsp;&nbsp; [分层预测的一致性指标](/1313_ML_Tasks_TimeSeries_Metrics_Hierarchical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:Hierarchical
+- 2026-12-03 12:14&nbsp;&nbsp; [分位数损失 覆盖率 与 CRPS](/1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:QuantileCoverage
+- 2026-12-03 12:14&nbsp;&nbsp; [MAPE sMAPE MASE](/1311_ML_Tasks_TimeSeries_Metrics_MAPEMASE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:MAPEMASE
+- 2026-12-03 12:14&nbsp;&nbsp; [MAE MSE RMSE 与尺度问题](/1310_ML_Tasks_TimeSeries_Metrics_MAEMSE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:MAEMSE
+- 2026-12-03 12:14&nbsp;&nbsp; [告警降噪与根因分析](/1309_ML_Tasks_TimeSeries_Anomaly_AlertReduction)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:AlertReduction
+- 2026-12-03 12:14&nbsp;&nbsp; [基准 TSB-AD 与数据质量问题](/1308_ML_Tasks_TimeSeries_Anomaly_TSBAD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:TSBAD
+- 2026-12-03 12:14&nbsp;&nbsp; [阈值选择 POT 与动态阈值](/1307_ML_Tasks_TimeSeries_Anomaly_Threshold)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:Threshold
+- 2026-12-03 12:14&nbsp;&nbsp; [点调整 PA 的陷阱与 VUS 指标](/1306_ML_Tasks_TimeSeries_Anomaly_PointAdjust)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:PointAdjust
+- 2026-12-03 12:13&nbsp;&nbsp; [LLM 零样本异常检测](/1305_ML_Tasks_TimeSeries_Anomaly_LLMZeroShot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:LLMZeroShot
 - 2026-12-03 12:07&nbsp;&nbsp; [预测类 与 对比学习类](/1304_ML_Tasks_TimeSeries_Anomaly_PredictionContrastive)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:PredictionContrastive
 - 2026-12-03 12:07&nbsp;&nbsp; [重构类 USAD 与 LSTM-AE](/1303_ML_Tasks_TimeSeries_Anomaly_Reconstruction)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:Reconstruction
 - 2026-12-03 12:07&nbsp;&nbsp; [Matrix Profile 子序列异常](/1302_ML_Tasks_TimeSeries_Anomaly_MatrixProfile)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:MatrixProfile
@@ -1274,7 +1284,17 @@
 
 #### **Updated**
 
-- 2026-12-03 12:08&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 12:14&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 12:14&nbsp;&nbsp; [滚动起点回测 expanding rolling](/1314_ML_Tasks_TimeSeries_Eval_Backtesting)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:Backtesting
+- 2026-12-03 12:14&nbsp;&nbsp; [分层预测的一致性指标](/1313_ML_Tasks_TimeSeries_Metrics_Hierarchical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:Hierarchical
+- 2026-12-03 12:14&nbsp;&nbsp; [分位数损失 覆盖率 与 CRPS](/1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:QuantileCoverage
+- 2026-12-03 12:14&nbsp;&nbsp; [MAPE sMAPE MASE](/1311_ML_Tasks_TimeSeries_Metrics_MAPEMASE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:MAPEMASE
+- 2026-12-03 12:14&nbsp;&nbsp; [MAE MSE RMSE 与尺度问题](/1310_ML_Tasks_TimeSeries_Metrics_MAEMSE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:MAEMSE
+- 2026-12-03 12:14&nbsp;&nbsp; [告警降噪与根因分析](/1309_ML_Tasks_TimeSeries_Anomaly_AlertReduction)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:AlertReduction
+- 2026-12-03 12:14&nbsp;&nbsp; [基准 TSB-AD 与数据质量问题](/1308_ML_Tasks_TimeSeries_Anomaly_TSBAD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:TSBAD
+- 2026-12-03 12:14&nbsp;&nbsp; [阈值选择 POT 与动态阈值](/1307_ML_Tasks_TimeSeries_Anomaly_Threshold)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:Threshold
+- 2026-12-03 12:14&nbsp;&nbsp; [点调整 PA 的陷阱与 VUS 指标](/1306_ML_Tasks_TimeSeries_Anomaly_PointAdjust)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:PointAdjust
+- 2026-12-03 12:13&nbsp;&nbsp; [LLM 零样本异常检测](/1305_ML_Tasks_TimeSeries_Anomaly_LLMZeroShot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:LLMZeroShot
 - 2026-12-03 12:07&nbsp;&nbsp; [预测类 与 对比学习类](/1304_ML_Tasks_TimeSeries_Anomaly_PredictionContrastive)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:PredictionContrastive
 - 2026-12-03 12:07&nbsp;&nbsp; [重构类 USAD 与 LSTM-AE](/1303_ML_Tasks_TimeSeries_Anomaly_Reconstruction)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:Reconstruction
 - 2026-12-03 12:07&nbsp;&nbsp; [Matrix Profile 子序列异常](/1302_ML_Tasks_TimeSeries_Anomaly_MatrixProfile)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:MatrixProfile
