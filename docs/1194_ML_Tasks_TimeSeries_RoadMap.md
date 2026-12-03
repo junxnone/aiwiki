@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries RoadMap
 -- | --
 Created @ | `2026-12-03T02:31:23Z`
-Updated @| `2026-12-03T03:19:49Z`
+Updated @| `2026-12-03T03:26:20Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
 
@@ -124,20 +124,20 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [STL 与 X-13 分解](/1230_ML_Tasks_TimeSeries_Data_STL)
 - 线性随机模型
   - [x] [ARIMA](/0624_ML_Tasks_TimeSeries_Classical_ARIMA)
-  - [ ] AR MA ARMA 的识别与估计
-  - [ ] SARIMA 与 SARIMAX
-  - [ ] 模型定阶 ACF PACF 与信息准则
-  - [ ] 残差诊断
+  - [x] [AR MA ARMA 的识别与估计](/1235_ML_Tasks_TimeSeries_Classical_ARMA)
+  - [x] [SARIMA 与 SARIMAX](/1236_ML_Tasks_TimeSeries_Classical_SARIMA)
+  - [x] [模型定阶 ACF PACF 与信息准则](/1237_ML_Tasks_TimeSeries_Classical_OrderSelection)
+  - [x] [残差诊断](/1238_ML_Tasks_TimeSeries_Classical_Diagnostics)
 - 指数平滑与成分模型
-  - [ ] 简单 Holt Holt-Winters 指数平滑
-  - [ ] ETS 状态空间框架
-  - [ ] Theta 方法
-  - [ ] TBATS 与多季节
-  - [ ] Prophet 与可加模型
+  - [x] [简单 Holt Holt-Winters 指数平滑](/1239_ML_Tasks_TimeSeries_Classical_ExpSmoothing)
+  - [x] [ETS 状态空间框架](/1239_ML_Tasks_TimeSeries_Classical_ExpSmoothing)
+  - [x] [Theta 方法](/1240_ML_Tasks_TimeSeries_Classical_Theta)
+  - [x] [TBATS 与多季节](/1241_ML_Tasks_TimeSeries_Classical_TBATS)
+  - [x] [Prophet 与可加模型](/1242_ML_Tasks_TimeSeries_Classical_Prophet)
 - 状态空间与多变量
-  - [ ] 状态空间与 Kalman 滤波预测
-  - [ ] 结构时间序列
-  - [ ] VAR 向量自回归
+  - [x] [状态空间与 Kalman 滤波预测](/1243_ML_Tasks_TimeSeries_Classical_StateSpace)
+  - [x] [结构时间序列](/1243_ML_Tasks_TimeSeries_Classical_StateSpace)
+  - [x] [VAR 向量自回归](/1244_ML_Tasks_TimeSeries_Classical_VAR)
   - [ ] 协整与 VECM
   - [ ] 动态因子模型
 - 特殊数据与不确定性
@@ -392,6 +392,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [Pandas RoadMap](https://junxnone.github.io/xwiki/#/0338_Pandas_RoadMap)
   - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
+
 
 
 
