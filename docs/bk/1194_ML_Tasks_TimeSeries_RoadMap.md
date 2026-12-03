@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries RoadMap                            |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T02:31:23Z`                                 |
-| Updated @ | `2026-12-03T04:14:53Z`                                 |
+| Updated @ | `2026-12-03T04:21:29Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1194) |
 
@@ -437,20 +437,28 @@
       - [x] [交叉验证](/0249_ML_Metrics_CrossValidation)
       - [x] [滚动起点回测 expanding
         rolling](/1314_ML_Tasks_TimeSeries_Eval_Backtesting)
-      - [ ] 基线对比与显著性检验 Diebold-Mariano
-      - [ ] 长期预测基准协议 与 Drop-last 陷阱
-      - [ ] M4 M5 竞赛复盘
-      - [ ] 消融实验与超参数公平比较
+      - [x] [基线对比与显著性检验
+        Diebold-Mariano](/1315_ML_Tasks_TimeSeries_Eval_SignificanceTest)
+      - [x] [长期预测基准协议 与 Drop-last
+        陷阱](/1316_ML_Tasks_TimeSeries_Eval_LTSFProtocol)
+      - [x] [M4 M5 竞赛复盘](/1317_ML_Tasks_TimeSeries_Eval_MCompetitions)
+      - [x] [消融实验与超参数公平比较](/1318_ML_Tasks_TimeSeries_Eval_Ablation)
 
 ## 15 工程与部署
 
   - 库与框架
-      - [ ] statsmodels 与 pmdarima
-      - [ ] statsforecast 与 NeuralForecast
-      - [ ] sktime 与 Darts
-      - [ ] GluonTS 与 PyTorch Forecasting
-      - [ ] Time-Series-Library 复现
-      - [ ] tsai 与 tslearn
+      - [x] [statsmodels 与
+        pmdarima](/1319_ML_Tasks_TimeSeries_Tools_statsmodels)
+      - [x] [statsforecast 与
+        NeuralForecast](/1320_ML_Tasks_TimeSeries_Tools_Nixtla)
+      - [x] [sktime 与
+        Darts](/1321_ML_Tasks_TimeSeries_Tools_sktimeDarts)
+      - [x] [GluonTS 与 PyTorch
+        Forecasting](/1322_ML_Tasks_TimeSeries_Tools_GluonTSPTF)
+      - [x] [Time-Series-Library
+        复现](/1323_ML_Tasks_TimeSeries_Tools_TimeSeriesLibrary)
+      - [x] [tsai 与
+        tslearn](/1324_ML_Tasks_TimeSeries_Tools_tsaitslearn)
   - 推理与优化
       - [x] [PyTorch 模型导出](/0600_Tools_Pytorch_Export)
       - [x] [训练后量化 PTQ](/0702_MO_Quantization_PTQ)
