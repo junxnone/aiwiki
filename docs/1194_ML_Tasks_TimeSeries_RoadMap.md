@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries RoadMap
 -- | --
 Created @ | `2026-12-03T02:31:23Z`
-Updated @| `2026-12-03T03:54:13Z`
+Updated @| `2026-12-03T04:00:44Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
 
@@ -271,26 +271,26 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [单层 Mamba](/0687_ML_Tasks_TimeSeries_Deep_MambaSingleLayer)
   - [x] [LM 前沿 Mamba](/1169_LM_Frontier_Mamba)
   - [x] [S5 与 LRU](/1284_ML_Tasks_TimeSeries_Deep_S5LRU)
-  - [ ] SSM 与 Transformer 的取舍
+  - [x] [SSM 与 Transformer 的取舍](/1285_ML_Tasks_TimeSeries_Deep_SSMvsTransformer)
 
 ## 11 表示学习与生成式模型
 
 - 表示学习
   - [x] [生成式总览](/0607_ML_Tasks_TimeSeries_Generative)
   - [x] [TS2Vec](/0646_ML_Tasks_TimeSeries_Generative_TS2Vec)
-  - [ ] CoST 与 TNC
-  - [ ] TF-C 时频一致性对比
-  - [ ] SimMTM 掩码重构预训练
+  - [x] [CoST 与 TNC](/1286_ML_Tasks_TimeSeries_Generative_CoSTTNC)
+  - [x] [TF-C 时频一致性对比](/1287_ML_Tasks_TimeSeries_Generative_TFC)
+  - [x] [SimMTM 掩码重构预训练](/1288_ML_Tasks_TimeSeries_Generative_SimMTM)
 - 生成式预测与填补
   - [x] [TimeGrad](/0645_ML_Tasks_TimeSeries_Generative_TimeGrad)
   - [x] [CSDI](/0647_ML_Tasks_TimeSeries_Generative_CSDI)
   - [x] [VAE 基础](/1136_LM_Diffusion_VAE)
   - [x] [变分推断](https://junxnone.github.io/math/#/0146_数理统计_贝叶斯统计_变分推断)
-  - [ ] TimeVAE 与 TimeGAN
-  - [ ] 扩散模型 TSDiff 与 DiffusionTS
-  - [ ] 流匹配与时间序列
-  - [ ] 合成数据与数据增强
-  - [ ] 概率预测评估 CRPS
+  - [x] [TimeVAE 与 TimeGAN](/1289_ML_Tasks_TimeSeries_Generative_TimeVAETimeGAN)
+  - [x] [扩散模型 TSDiff 与 DiffusionTS](/1290_ML_Tasks_TimeSeries_Generative_DiffusionTS)
+  - [x] [流匹配与时间序列](/1291_ML_Tasks_TimeSeries_Generative_FlowMatching)
+  - [x] [合成数据与数据增强](/1292_ML_Tasks_TimeSeries_Generative_SyntheticData)
+  - [x] [概率预测评估 CRPS](/1293_ML_Tasks_TimeSeries_Generative_CRPS)
 
 ## 12 基础模型与大模型
 
@@ -314,7 +314,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [LLM 对时序预测有用吗](/0661_ML_Tasks_TimeSeries_Foundation_LLMUseful)
   - [x] [Tokenizer](/0822_LM_Train_Tokenizer)
   - [x] [LoRA](/0406_LM_FT_LoRA)
-  - [ ] 零样本评估与基准 GIFT-Eval
+  - [x] [零样本评估与基准 GIFT-Eval](/1294_ML_Tasks_TimeSeries_Foundation_ZeroShotBenchmark)
   - [ ] 微调 全参数 LoRA 线性探测
   - [ ] 协变量与多变量支持
   - [ ] 上下文长度与概率输出
@@ -392,6 +392,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [Pandas RoadMap](https://junxnone.github.io/xwiki/#/0338_Pandas_RoadMap)
   - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
+
 
 
 
