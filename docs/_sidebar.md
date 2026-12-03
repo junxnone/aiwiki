@@ -624,6 +624,7 @@
     - [MLP 与 Transformer 之争](/1281_ML_Tasks_TimeSeries_Deep_MLPvsTransformer)
     - [分位数损失与概率输出头](/1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead)
     - [S5 与 LRU](/1284_ML_Tasks_TimeSeries_Deep_S5LRU)
+    - [SSM 与 Transformer 的取舍](/1285_ML_Tasks_TimeSeries_Deep_SSMvsTransformer)
     - [图时空模型 STGCN 与 Graph WaveNet](/1283_ML_Tasks_TimeSeries_Deep_STGNN)
     - [小数据与过拟合](/1273_ML_Tasks_TimeSeries_Deep_SmallData)
     - [Token 化 点 token patch token 变量 token](/1269_ML_Tasks_TimeSeries_Deep_Tokenization)
@@ -633,6 +634,14 @@
     - [CSDI](/0647_ML_Tasks_TimeSeries_Generative_CSDI)
     - [TS2Vec](/0646_ML_Tasks_TimeSeries_Generative_TS2Vec)
     - [TimeGrad](/0645_ML_Tasks_TimeSeries_Generative_TimeGrad)
+    - [概率预测评估 CRPS](/1293_ML_Tasks_TimeSeries_Generative_CRPS)
+    - [CoST 与 TNC](/1286_ML_Tasks_TimeSeries_Generative_CoSTTNC)
+    - [扩散模型 TSDiff 与 DiffusionTS](/1290_ML_Tasks_TimeSeries_Generative_DiffusionTS)
+    - [流匹配与时间序列](/1291_ML_Tasks_TimeSeries_Generative_FlowMatching)
+    - [SimMTM 掩码重构预训练](/1288_ML_Tasks_TimeSeries_Generative_SimMTM)
+    - [合成数据与数据增强](/1292_ML_Tasks_TimeSeries_Generative_SyntheticData)
+    - [TF-C 时频一致性对比](/1287_ML_Tasks_TimeSeries_Generative_TFC)
+    - [TimeVAE 与 TimeGAN](/1289_ML_Tasks_TimeSeries_Generative_TimeVAETimeGAN)
   - [时间序列-Foundation Model](/0608_ML_Tasks_TimeSeries_Foundation)
     - [GPT4TS](/0650_ML_Tasks_TimeSeries_Foundation_GPT4TS)
     - [Time-LLM](/0651_ML_Tasks_TimeSeries_Foundation_TimeLLM)
@@ -649,6 +658,7 @@
     - [Sundial](/0663_ML_Tasks_TimeSeries_Foundation_Sundial)
     - [TiRex](/0681_ML_Tasks_TimeSeries_Foundation_TiRex)
     - [Chronos2](/0682_ML_Tasks_TimeSeries_Foundation_Chronos2)
+    - [零样本评估与基准 GIFT-Eval](/1294_ML_Tasks_TimeSeries_Foundation_ZeroShotBenchmark)
   - [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)
   - Data
     - [异常检测基准 SMD MSL SWaT UCR-Anomaly](/1222_ML_Tasks_TimeSeries_Data_AnomalyBenchmarks)
@@ -1282,4 +1292,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1154511203</sub></kbd>
+<kbd><sub>@1201291203</sub></kbd>

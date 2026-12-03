@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-03 12:00&nbsp;&nbsp; [零样本评估与基准 GIFT-Eval](/1294_ML_Tasks_TimeSeries_Foundation_ZeroShotBenchmark)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ZeroShotBenchmark
+- 2026-12-03 12:00&nbsp;&nbsp; [概率预测评估 CRPS](/1293_ML_Tasks_TimeSeries_Generative_CRPS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:CRPS
+- 2026-12-03 12:00&nbsp;&nbsp; [合成数据与数据增强](/1292_ML_Tasks_TimeSeries_Generative_SyntheticData)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:SyntheticData
+- 2026-12-03 12:00&nbsp;&nbsp; [流匹配与时间序列](/1291_ML_Tasks_TimeSeries_Generative_FlowMatching)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:FlowMatching
+- 2026-12-03 12:00&nbsp;&nbsp; [扩散模型 TSDiff 与 DiffusionTS](/1290_ML_Tasks_TimeSeries_Generative_DiffusionTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:DiffusionTS
+- 2026-12-03 12:00&nbsp;&nbsp; [TimeVAE 与 TimeGAN](/1289_ML_Tasks_TimeSeries_Generative_TimeVAETimeGAN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TimeVAETimeGAN
+- 2026-12-03 12:00&nbsp;&nbsp; [SimMTM 掩码重构预训练](/1288_ML_Tasks_TimeSeries_Generative_SimMTM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:SimMTM
+- 2026-12-03 11:59&nbsp;&nbsp; [TF-C 时频一致性对比](/1287_ML_Tasks_TimeSeries_Generative_TFC)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TFC
+- 2026-12-03 11:59&nbsp;&nbsp; [CoST 与 TNC](/1286_ML_Tasks_TimeSeries_Generative_CoSTTNC)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:CoSTTNC
+- 2026-12-03 11:59&nbsp;&nbsp; [SSM 与 Transformer 的取舍](/1285_ML_Tasks_TimeSeries_Deep_SSMvsTransformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SSMvsTransformer
 - 2026-12-03 11:54&nbsp;&nbsp; [S5 与 LRU](/1284_ML_Tasks_TimeSeries_Deep_S5LRU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:S5LRU
 - 2026-12-03 11:54&nbsp;&nbsp; [图时空模型 STGCN 与 Graph WaveNet](/1283_ML_Tasks_TimeSeries_Deep_STGNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:STGNN
 - 2026-12-03 11:53&nbsp;&nbsp; [LogTrans](/1282_ML_Tasks_TimeSeries_Deep_LogTrans)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LogTrans
@@ -1254,7 +1264,17 @@
 
 #### **Updated**
 
-- 2026-12-03 11:54&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 12:00&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 12:00&nbsp;&nbsp; [零样本评估与基准 GIFT-Eval](/1294_ML_Tasks_TimeSeries_Foundation_ZeroShotBenchmark)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ZeroShotBenchmark
+- 2026-12-03 12:00&nbsp;&nbsp; [概率预测评估 CRPS](/1293_ML_Tasks_TimeSeries_Generative_CRPS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:CRPS
+- 2026-12-03 12:00&nbsp;&nbsp; [合成数据与数据增强](/1292_ML_Tasks_TimeSeries_Generative_SyntheticData)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:SyntheticData
+- 2026-12-03 12:00&nbsp;&nbsp; [流匹配与时间序列](/1291_ML_Tasks_TimeSeries_Generative_FlowMatching)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:FlowMatching
+- 2026-12-03 12:00&nbsp;&nbsp; [扩散模型 TSDiff 与 DiffusionTS](/1290_ML_Tasks_TimeSeries_Generative_DiffusionTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:DiffusionTS
+- 2026-12-03 12:00&nbsp;&nbsp; [TimeVAE 与 TimeGAN](/1289_ML_Tasks_TimeSeries_Generative_TimeVAETimeGAN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TimeVAETimeGAN
+- 2026-12-03 12:00&nbsp;&nbsp; [SimMTM 掩码重构预训练](/1288_ML_Tasks_TimeSeries_Generative_SimMTM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:SimMTM
+- 2026-12-03 11:59&nbsp;&nbsp; [TF-C 时频一致性对比](/1287_ML_Tasks_TimeSeries_Generative_TFC)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TFC
+- 2026-12-03 11:59&nbsp;&nbsp; [CoST 与 TNC](/1286_ML_Tasks_TimeSeries_Generative_CoSTTNC)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:CoSTTNC
+- 2026-12-03 11:59&nbsp;&nbsp; [SSM 与 Transformer 的取舍](/1285_ML_Tasks_TimeSeries_Deep_SSMvsTransformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SSMvsTransformer
 - 2026-12-03 11:54&nbsp;&nbsp; [S5 与 LRU](/1284_ML_Tasks_TimeSeries_Deep_S5LRU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:S5LRU
 - 2026-12-03 11:54&nbsp;&nbsp; [图时空模型 STGCN 与 Graph WaveNet](/1283_ML_Tasks_TimeSeries_Deep_STGNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:STGNN
 - 2026-12-03 11:53&nbsp;&nbsp; [LogTrans](/1282_ML_Tasks_TimeSeries_Deep_LogTrans)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LogTrans

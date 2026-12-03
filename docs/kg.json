@@ -11089,6 +11089,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Deep SSMvsTransformer",
+      "group": 5,
+      "title": "SSM 与 Transformer 的取舍",
+      "url": "https://junxnone.github.io/aiwiki/#/1285_ML_Tasks_TimeSeries_Deep_SSMvsTransformer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative CoSTTNC",
+      "group": 5,
+      "title": "CoST 与 TNC",
+      "url": "https://junxnone.github.io/aiwiki/#/1286_ML_Tasks_TimeSeries_Generative_CoSTTNC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative TFC",
+      "group": 5,
+      "title": "TF-C 时频一致性对比",
+      "url": "https://junxnone.github.io/aiwiki/#/1287_ML_Tasks_TimeSeries_Generative_TFC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative SimMTM",
+      "group": 5,
+      "title": "SimMTM 掩码重构预训练",
+      "url": "https://junxnone.github.io/aiwiki/#/1288_ML_Tasks_TimeSeries_Generative_SimMTM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative TimeVAETimeGAN",
+      "group": 5,
+      "title": "TimeVAE 与 TimeGAN",
+      "url": "https://junxnone.github.io/aiwiki/#/1289_ML_Tasks_TimeSeries_Generative_TimeVAETimeGAN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative DiffusionTS",
+      "group": 5,
+      "title": "扩散模型 TSDiff 与 DiffusionTS",
+      "url": "https://junxnone.github.io/aiwiki/#/1290_ML_Tasks_TimeSeries_Generative_DiffusionTS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative FlowMatching",
+      "group": 5,
+      "title": "流匹配与时间序列",
+      "url": "https://junxnone.github.io/aiwiki/#/1291_ML_Tasks_TimeSeries_Generative_FlowMatching",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative SyntheticData",
+      "group": 5,
+      "title": "合成数据与数据增强",
+      "url": "https://junxnone.github.io/aiwiki/#/1292_ML_Tasks_TimeSeries_Generative_SyntheticData",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative CRPS",
+      "group": 5,
+      "title": "概率预测评估 CRPS",
+      "url": "https://junxnone.github.io/aiwiki/#/1293_ML_Tasks_TimeSeries_Generative_CRPS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation ZeroShotBenchmark",
+      "group": 5,
+      "title": "零样本评估与基准 GIFT-Eval",
+      "url": "https://junxnone.github.io/aiwiki/#/1294_ML_Tasks_TimeSeries_Foundation_ZeroShotBenchmark",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -18025,6 +18115,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep SSMvsTransformer",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML Tasks TimeSeries Generative",
       "target": "aiwiki ML Tasks TimeSeries Generative TimeGrad",
       "value": 5,
@@ -18041,6 +18138,62 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Generative",
       "target": "aiwiki ML Tasks TimeSeries Generative CSDI",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative CoSTTNC",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative TFC",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative SimMTM",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative TimeVAETimeGAN",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative DiffusionTS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative FlowMatching",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative SyntheticData",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative CRPS",
       "value": 5,
       "visible": true,
       "expand": true
@@ -18146,6 +18299,13 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Foundation",
       "target": "aiwiki ML Tasks TimeSeries Foundation Chronos2",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation ZeroShotBenchmark",
       "value": 5,
       "visible": true,
       "expand": true
