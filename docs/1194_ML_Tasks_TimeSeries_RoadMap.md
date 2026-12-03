@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries RoadMap
 -- | --
 Created @ | `2026-12-03T02:31:23Z`
-Updated @| `2026-12-03T02:31:23Z`
+Updated @| `2026-12-03T02:51:51Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
 
@@ -25,16 +25,16 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [发展时间线](/0611_ML_Tasks_TimeSeries_Timeline)
   - [x] [LM 前沿 时间序列](/1188_LM_Frontier_TimeSeries)
 - 任务与场景
-  - [ ] 预测 异常检测 分类 填补 的任务对照
-  - [ ] 点预测与概率预测的区别
-  - [ ] 短期 中期 长期预测的划分
-  - [ ] 单变量 多变量 与协变量
-  - [ ] 零售与供应链需求预测
-  - [ ] 能源负荷与新能源出力预测
-  - [ ] 金融波动率与风险
-  - [ ] 工业设备预测性维护
-  - [ ] 云运维与容量规划
-  - [ ] 医疗信号 ECG EEG 分类
+  - [x] [预测 异常检测 分类 填补 的任务对照](/1195_ML_Tasks_TimeSeries_Intro_TaskMap)
+  - [x] [点预测与概率预测的区别](/1196_ML_Tasks_TimeSeries_Intro_ProbForecast)
+  - [x] [短期 中期 长期预测的划分](/1197_ML_Tasks_TimeSeries_Intro_Horizon)
+  - [x] [单变量 多变量 与协变量](/1198_ML_Tasks_TimeSeries_Intro_Variates)
+  - [x] [零售与供应链需求预测](/1199_ML_Tasks_TimeSeries_Scenario_Retail)
+  - [x] [能源负荷与新能源出力预测](/1200_ML_Tasks_TimeSeries_Scenario_Energy)
+  - [x] [金融波动率与风险](/1201_ML_Tasks_TimeSeries_Scenario_Finance)
+  - [x] [工业设备预测性维护](/1202_ML_Tasks_TimeSeries_Scenario_Maintenance)
+  - [x] [云运维与容量规划](/1203_ML_Tasks_TimeSeries_Scenario_AIOps)
+  - [x] [医疗信号 ECG EEG 分类](/1204_ML_Tasks_TimeSeries_Scenario_Medical)
 - 学习路径与项目
   - [ ] 任务选型决策树 统计 机器学习 深度 基础模型
   - [ ] 入门项目 电力负荷预测
@@ -392,4 +392,5 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [Pandas RoadMap](https://junxnone.github.io/xwiki/#/0338_Pandas_RoadMap)
   - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
+
 
