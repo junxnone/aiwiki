@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-03 12:07&nbsp;&nbsp; [预测类 与 对比学习类](/1304_ML_Tasks_TimeSeries_Anomaly_PredictionContrastive)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:PredictionContrastive
+- 2026-12-03 12:07&nbsp;&nbsp; [重构类 USAD 与 LSTM-AE](/1303_ML_Tasks_TimeSeries_Anomaly_Reconstruction)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:Reconstruction
+- 2026-12-03 12:07&nbsp;&nbsp; [Matrix Profile 子序列异常](/1302_ML_Tasks_TimeSeries_Anomaly_MatrixProfile)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:MatrixProfile
+- 2026-12-03 12:07&nbsp;&nbsp; [PCA 与残差方法](/1301_ML_Tasks_TimeSeries_Anomaly_PCAResidual)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:PCAResidual
+- 2026-12-03 12:07&nbsp;&nbsp; [距离与密度方法 LOF kNN](/1300_ML_Tasks_TimeSeries_Anomaly_DistanceDensity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DistanceDensity
+- 2026-12-03 12:07&nbsp;&nbsp; [控制图 3σ CUSUM EWMA](/1299_ML_Tasks_TimeSeries_Anomaly_ControlChart)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:ControlChart
+- 2026-12-03 12:07&nbsp;&nbsp; [基础模型选型与部署成本](/1298_ML_Tasks_TimeSeries_Foundation_SelectionCost)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:SelectionCost
+- 2026-12-03 12:07&nbsp;&nbsp; [上下文长度与概率输出](/1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ContextProbOutput
+- 2026-12-03 12:06&nbsp;&nbsp; [协变量与多变量支持](/1296_ML_Tasks_TimeSeries_Foundation_Covariates)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:Covariates
+- 2026-12-03 12:06&nbsp;&nbsp; [微调 全参数 LoRA 线性探测](/1295_ML_Tasks_TimeSeries_Foundation_FineTuning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:FineTuning
 - 2026-12-03 12:00&nbsp;&nbsp; [零样本评估与基准 GIFT-Eval](/1294_ML_Tasks_TimeSeries_Foundation_ZeroShotBenchmark)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ZeroShotBenchmark
 - 2026-12-03 12:00&nbsp;&nbsp; [概率预测评估 CRPS](/1293_ML_Tasks_TimeSeries_Generative_CRPS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:CRPS
 - 2026-12-03 12:00&nbsp;&nbsp; [合成数据与数据增强](/1292_ML_Tasks_TimeSeries_Generative_SyntheticData)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:SyntheticData
@@ -1264,7 +1274,17 @@
 
 #### **Updated**
 
-- 2026-12-03 12:00&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 12:08&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 12:07&nbsp;&nbsp; [预测类 与 对比学习类](/1304_ML_Tasks_TimeSeries_Anomaly_PredictionContrastive)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:PredictionContrastive
+- 2026-12-03 12:07&nbsp;&nbsp; [重构类 USAD 与 LSTM-AE](/1303_ML_Tasks_TimeSeries_Anomaly_Reconstruction)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:Reconstruction
+- 2026-12-03 12:07&nbsp;&nbsp; [Matrix Profile 子序列异常](/1302_ML_Tasks_TimeSeries_Anomaly_MatrixProfile)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:MatrixProfile
+- 2026-12-03 12:07&nbsp;&nbsp; [PCA 与残差方法](/1301_ML_Tasks_TimeSeries_Anomaly_PCAResidual)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:PCAResidual
+- 2026-12-03 12:07&nbsp;&nbsp; [距离与密度方法 LOF kNN](/1300_ML_Tasks_TimeSeries_Anomaly_DistanceDensity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DistanceDensity
+- 2026-12-03 12:07&nbsp;&nbsp; [控制图 3σ CUSUM EWMA](/1299_ML_Tasks_TimeSeries_Anomaly_ControlChart)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:ControlChart
+- 2026-12-03 12:07&nbsp;&nbsp; [基础模型选型与部署成本](/1298_ML_Tasks_TimeSeries_Foundation_SelectionCost)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:SelectionCost
+- 2026-12-03 12:07&nbsp;&nbsp; [上下文长度与概率输出](/1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ContextProbOutput
+- 2026-12-03 12:06&nbsp;&nbsp; [协变量与多变量支持](/1296_ML_Tasks_TimeSeries_Foundation_Covariates)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:Covariates
+- 2026-12-03 12:06&nbsp;&nbsp; [微调 全参数 LoRA 线性探测](/1295_ML_Tasks_TimeSeries_Foundation_FineTuning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:FineTuning
 - 2026-12-03 12:00&nbsp;&nbsp; [零样本评估与基准 GIFT-Eval](/1294_ML_Tasks_TimeSeries_Foundation_ZeroShotBenchmark)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ZeroShotBenchmark
 - 2026-12-03 12:00&nbsp;&nbsp; [概率预测评估 CRPS](/1293_ML_Tasks_TimeSeries_Generative_CRPS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:CRPS
 - 2026-12-03 12:00&nbsp;&nbsp; [合成数据与数据增强](/1292_ML_Tasks_TimeSeries_Generative_SyntheticData)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:SyntheticData

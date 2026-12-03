@@ -11179,6 +11179,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Foundation FineTuning",
+      "group": 5,
+      "title": "微调 全参数 LoRA 线性探测",
+      "url": "https://junxnone.github.io/aiwiki/#/1295_ML_Tasks_TimeSeries_Foundation_FineTuning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation Covariates",
+      "group": 5,
+      "title": "协变量与多变量支持",
+      "url": "https://junxnone.github.io/aiwiki/#/1296_ML_Tasks_TimeSeries_Foundation_Covariates",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation ContextProbOutput",
+      "group": 5,
+      "title": "上下文长度与概率输出",
+      "url": "https://junxnone.github.io/aiwiki/#/1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation SelectionCost",
+      "group": 5,
+      "title": "基础模型选型与部署成本",
+      "url": "https://junxnone.github.io/aiwiki/#/1298_ML_Tasks_TimeSeries_Foundation_SelectionCost",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly ControlChart",
+      "group": 5,
+      "title": "控制图 3σ CUSUM EWMA",
+      "url": "https://junxnone.github.io/aiwiki/#/1299_ML_Tasks_TimeSeries_Anomaly_ControlChart",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly DistanceDensity",
+      "group": 5,
+      "title": "距离与密度方法 LOF kNN",
+      "url": "https://junxnone.github.io/aiwiki/#/1300_ML_Tasks_TimeSeries_Anomaly_DistanceDensity",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly PCAResidual",
+      "group": 5,
+      "title": "PCA 与残差方法",
+      "url": "https://junxnone.github.io/aiwiki/#/1301_ML_Tasks_TimeSeries_Anomaly_PCAResidual",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly MatrixProfile",
+      "group": 5,
+      "title": "Matrix Profile 子序列异常",
+      "url": "https://junxnone.github.io/aiwiki/#/1302_ML_Tasks_TimeSeries_Anomaly_MatrixProfile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly Reconstruction",
+      "group": 5,
+      "title": "重构类 USAD 与 LSTM-AE",
+      "url": "https://junxnone.github.io/aiwiki/#/1303_ML_Tasks_TimeSeries_Anomaly_Reconstruction",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly PredictionContrastive",
+      "group": 5,
+      "title": "预测类 与 对比学习类",
+      "url": "https://junxnone.github.io/aiwiki/#/1304_ML_Tasks_TimeSeries_Anomaly_PredictionContrastive",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -18311,6 +18401,34 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation FineTuning",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation Covariates",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation ContextProbOutput",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation SelectionCost",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML Tasks TimeSeries Anomaly",
       "target": "aiwiki ML Tasks TimeSeries Anomaly AnomalyTransformer",
       "value": 5,
@@ -18327,6 +18445,48 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Anomaly",
       "target": "aiwiki ML Tasks TimeSeries Anomaly KANAD",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly ControlChart",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly DistanceDensity",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly PCAResidual",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly MatrixProfile",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly Reconstruction",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly PredictionContrastive",
       "value": 5,
       "visible": true,
       "expand": true

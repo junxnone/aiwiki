@@ -476,6 +476,12 @@
     - [Anomaly Transformer](/0648_ML_Tasks_TimeSeries_Anomaly_AnomalyTransformer)
     - [TranAD](/0649_ML_Tasks_TimeSeries_Anomaly_TranAD)
     - [KANAD](/0680_ML_Tasks_TimeSeries_Anomaly_KANAD)
+    - [控制图 3σ CUSUM EWMA](/1299_ML_Tasks_TimeSeries_Anomaly_ControlChart)
+    - [距离与密度方法 LOF kNN](/1300_ML_Tasks_TimeSeries_Anomaly_DistanceDensity)
+    - [Matrix Profile 子序列异常](/1302_ML_Tasks_TimeSeries_Anomaly_MatrixProfile)
+    - [PCA 与残差方法](/1301_ML_Tasks_TimeSeries_Anomaly_PCAResidual)
+    - [预测类 与 对比学习类](/1304_ML_Tasks_TimeSeries_Anomaly_PredictionContrastive)
+    - [重构类 USAD 与 LSTM-AE](/1303_ML_Tasks_TimeSeries_Anomaly_Reconstruction)
   - 论文：特征建模（嵌入 / 记忆库 / 归一化流）
     - [PaDiM 补丁分布建模](/0322_paper_PaDiM)
     - [PatchCore 记忆库补丁检索](/0535_paper_PatchCore)
@@ -658,6 +664,10 @@
     - [Sundial](/0663_ML_Tasks_TimeSeries_Foundation_Sundial)
     - [TiRex](/0681_ML_Tasks_TimeSeries_Foundation_TiRex)
     - [Chronos2](/0682_ML_Tasks_TimeSeries_Foundation_Chronos2)
+    - [上下文长度与概率输出](/1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput)
+    - [协变量与多变量支持](/1296_ML_Tasks_TimeSeries_Foundation_Covariates)
+    - [微调 全参数 LoRA 线性探测](/1295_ML_Tasks_TimeSeries_Foundation_FineTuning)
+    - [基础模型选型与部署成本](/1298_ML_Tasks_TimeSeries_Foundation_SelectionCost)
     - [零样本评估与基准 GIFT-Eval](/1294_ML_Tasks_TimeSeries_Foundation_ZeroShotBenchmark)
   - [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)
   - Data
@@ -1292,4 +1302,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1201291203</sub></kbd>
+<kbd><sub>@1208381203</sub></kbd>
