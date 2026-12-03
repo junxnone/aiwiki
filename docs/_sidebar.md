@@ -557,9 +557,19 @@
   - [机器学习时间序列模型](/0605_ML_Tasks_TimeSeries_ML)
     - [ROCKET](/0627_ML_Tasks_TimeSeries_ML_ROCKET)
     - [GBDT](/0658_ML_Tasks_TimeSeries_ML_GBDT)
+    - [kNN 与 动态时间规整 DTW](/1260_ML_Tasks_TimeSeries_ML_DTW)
+    - [树模型为何不会外推](/1256_ML_Tasks_TimeSeries_ML_Extrapolation)
     - [滞后 滚动 日历与傅里叶特征](/1253_ML_Tasks_TimeSeries_ML_Features)
+    - [全局模型与局部模型](/1255_ML_Tasks_TimeSeries_ML_GlobalLocal)
+    - [HIVE-COTE 与区间 字典方法](/1262_ML_Tasks_TimeSeries_ML_HIVECOTE)
+    - [LightGBM 全局预测实战](/1257_ML_Tasks_TimeSeries_ML_LightGBM)
+    - [Matrix Profile 与 Shapelet](/1264_ML_Tasks_TimeSeries_ML_MatrixProfile)
+    - [MiniRocket 与 MultiRocket](/1261_ML_Tasks_TimeSeries_ML_MiniRocket)
     - [滑窗与多步预测策略](/1252_ML_Tasks_TimeSeries_ML_Multistep)
+    - [分位数回归与 NGBoost](/1258_ML_Tasks_TimeSeries_ML_QuantileRegression)
+    - [岭回归与 SVR](/1259_ML_Tasks_TimeSeries_ML_RidgeSVR)
     - [时序交叉验证与泄漏](/1254_ML_Tasks_TimeSeries_ML_TimeSeriesCV)
+    - [tsfresh 与 catch22 特征](/1263_ML_Tasks_TimeSeries_ML_TsfreshCatch22)
   - [深度学习时间序列模型](/0606_ML_Tasks_TimeSeries_Deep)
     - [DeepAR](/0625_ML_Tasks_TimeSeries_Deep_DeepAR)
     - [TCN](/0626_ML_Tasks_TimeSeries_Deep_TCN)
@@ -1252,4 +1262,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1135201203</sub></kbd>
+<kbd><sub>@1141411203</sub></kbd>

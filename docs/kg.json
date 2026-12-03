@@ -10819,6 +10819,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries ML GlobalLocal",
+      "group": 5,
+      "title": "全局模型与局部模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1255_ML_Tasks_TimeSeries_ML_GlobalLocal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML Extrapolation",
+      "group": 5,
+      "title": "树模型为何不会外推",
+      "url": "https://junxnone.github.io/aiwiki/#/1256_ML_Tasks_TimeSeries_ML_Extrapolation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML LightGBM",
+      "group": 5,
+      "title": "LightGBM 全局预测实战",
+      "url": "https://junxnone.github.io/aiwiki/#/1257_ML_Tasks_TimeSeries_ML_LightGBM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML QuantileRegression",
+      "group": 5,
+      "title": "分位数回归与 NGBoost",
+      "url": "https://junxnone.github.io/aiwiki/#/1258_ML_Tasks_TimeSeries_ML_QuantileRegression",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML RidgeSVR",
+      "group": 5,
+      "title": "岭回归与 SVR",
+      "url": "https://junxnone.github.io/aiwiki/#/1259_ML_Tasks_TimeSeries_ML_RidgeSVR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML DTW",
+      "group": 5,
+      "title": "kNN 与 动态时间规整 DTW",
+      "url": "https://junxnone.github.io/aiwiki/#/1260_ML_Tasks_TimeSeries_ML_DTW",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML MiniRocket",
+      "group": 5,
+      "title": "MiniRocket 与 MultiRocket",
+      "url": "https://junxnone.github.io/aiwiki/#/1261_ML_Tasks_TimeSeries_ML_MiniRocket",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML HIVECOTE",
+      "group": 5,
+      "title": "HIVE-COTE 与区间 字典方法",
+      "url": "https://junxnone.github.io/aiwiki/#/1262_ML_Tasks_TimeSeries_ML_HIVECOTE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML TsfreshCatch22",
+      "group": 5,
+      "title": "tsfresh 与 catch22 特征",
+      "url": "https://junxnone.github.io/aiwiki/#/1263_ML_Tasks_TimeSeries_ML_TsfreshCatch22",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML MatrixProfile",
+      "group": 5,
+      "title": "Matrix Profile 与 Shapelet",
+      "url": "https://junxnone.github.io/aiwiki/#/1264_ML_Tasks_TimeSeries_ML_MatrixProfile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -17274,6 +17364,76 @@
     {
       "source": "aiwiki ML Tasks TimeSeries ML",
       "target": "aiwiki ML Tasks TimeSeries ML TimeSeriesCV",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML GlobalLocal",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML Extrapolation",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML LightGBM",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML QuantileRegression",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML RidgeSVR",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML DTW",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML MiniRocket",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML HIVECOTE",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML TsfreshCatch22",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML MatrixProfile",
       "value": 5,
       "visible": true,
       "expand": true

@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-03 11:40&nbsp;&nbsp; [Matrix Profile 与 Shapelet](/1264_ML_Tasks_TimeSeries_ML_MatrixProfile)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:MatrixProfile
+- 2026-12-03 11:40&nbsp;&nbsp; [tsfresh 与 catch22 特征](/1263_ML_Tasks_TimeSeries_ML_TsfreshCatch22)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:TsfreshCatch22
+- 2026-12-03 11:40&nbsp;&nbsp; [HIVE-COTE 与区间 字典方法](/1262_ML_Tasks_TimeSeries_ML_HIVECOTE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:HIVECOTE
+- 2026-12-03 11:40&nbsp;&nbsp; [MiniRocket 与 MultiRocket](/1261_ML_Tasks_TimeSeries_ML_MiniRocket)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:MiniRocket
+- 2026-12-03 11:40&nbsp;&nbsp; [kNN 与 动态时间规整 DTW](/1260_ML_Tasks_TimeSeries_ML_DTW)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:DTW
+- 2026-12-03 11:40&nbsp;&nbsp; [岭回归与 SVR](/1259_ML_Tasks_TimeSeries_ML_RidgeSVR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:RidgeSVR
+- 2026-12-03 11:40&nbsp;&nbsp; [分位数回归与 NGBoost](/1258_ML_Tasks_TimeSeries_ML_QuantileRegression)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:QuantileRegression
+- 2026-12-03 11:40&nbsp;&nbsp; [LightGBM 全局预测实战](/1257_ML_Tasks_TimeSeries_ML_LightGBM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:LightGBM
+- 2026-12-03 11:40&nbsp;&nbsp; [树模型为何不会外推](/1256_ML_Tasks_TimeSeries_ML_Extrapolation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Extrapolation
+- 2026-12-03 11:40&nbsp;&nbsp; [全局模型与局部模型](/1255_ML_Tasks_TimeSeries_ML_GlobalLocal)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:GlobalLocal
 - 2026-12-03 11:34&nbsp;&nbsp; [时序交叉验证与泄漏](/1254_ML_Tasks_TimeSeries_ML_TimeSeriesCV)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:TimeSeriesCV
 - 2026-12-03 11:34&nbsp;&nbsp; [滞后 滚动 日历与傅里叶特征](/1253_ML_Tasks_TimeSeries_ML_Features)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Features
 - 2026-12-03 11:34&nbsp;&nbsp; [滑窗与多步预测策略](/1252_ML_Tasks_TimeSeries_ML_Multistep)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Multistep
@@ -1224,7 +1234,17 @@
 
 #### **Updated**
 
-- 2026-12-03 11:34&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 11:41&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 11:40&nbsp;&nbsp; [Matrix Profile 与 Shapelet](/1264_ML_Tasks_TimeSeries_ML_MatrixProfile)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:MatrixProfile
+- 2026-12-03 11:40&nbsp;&nbsp; [tsfresh 与 catch22 特征](/1263_ML_Tasks_TimeSeries_ML_TsfreshCatch22)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:TsfreshCatch22
+- 2026-12-03 11:40&nbsp;&nbsp; [HIVE-COTE 与区间 字典方法](/1262_ML_Tasks_TimeSeries_ML_HIVECOTE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:HIVECOTE
+- 2026-12-03 11:40&nbsp;&nbsp; [MiniRocket 与 MultiRocket](/1261_ML_Tasks_TimeSeries_ML_MiniRocket)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:MiniRocket
+- 2026-12-03 11:40&nbsp;&nbsp; [kNN 与 动态时间规整 DTW](/1260_ML_Tasks_TimeSeries_ML_DTW)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:DTW
+- 2026-12-03 11:40&nbsp;&nbsp; [岭回归与 SVR](/1259_ML_Tasks_TimeSeries_ML_RidgeSVR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:RidgeSVR
+- 2026-12-03 11:40&nbsp;&nbsp; [分位数回归与 NGBoost](/1258_ML_Tasks_TimeSeries_ML_QuantileRegression)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:QuantileRegression
+- 2026-12-03 11:40&nbsp;&nbsp; [LightGBM 全局预测实战](/1257_ML_Tasks_TimeSeries_ML_LightGBM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:LightGBM
+- 2026-12-03 11:40&nbsp;&nbsp; [树模型为何不会外推](/1256_ML_Tasks_TimeSeries_ML_Extrapolation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Extrapolation
+- 2026-12-03 11:40&nbsp;&nbsp; [全局模型与局部模型](/1255_ML_Tasks_TimeSeries_ML_GlobalLocal)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:GlobalLocal
 - 2026-12-03 11:34&nbsp;&nbsp; [时序交叉验证与泄漏](/1254_ML_Tasks_TimeSeries_ML_TimeSeriesCV)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:TimeSeriesCV
 - 2026-12-03 11:34&nbsp;&nbsp; [滞后 滚动 日历与傅里叶特征](/1253_ML_Tasks_TimeSeries_ML_Features)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Features
 - 2026-12-03 11:34&nbsp;&nbsp; [滑窗与多步预测策略](/1252_ML_Tasks_TimeSeries_ML_Multistep)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Multistep
