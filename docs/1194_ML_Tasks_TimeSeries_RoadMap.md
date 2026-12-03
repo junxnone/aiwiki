@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries RoadMap
 -- | --
 Created @ | `2026-12-03T02:31:23Z`
-Updated @| `2026-12-03T03:34:38Z`
+Updated @| `2026-12-03T03:41:02Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
 
@@ -154,26 +154,26 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [滑窗与多步预测四种策略](/1252_ML_Tasks_TimeSeries_ML_Multistep)
   - [x] [滞后 滚动 日历 傅里叶特征](/1253_ML_Tasks_TimeSeries_ML_Features)
   - [x] [时序交叉验证与泄漏](/1254_ML_Tasks_TimeSeries_ML_TimeSeriesCV)
-  - [ ] 全局模型与局部模型
-  - [ ] 树模型为何不会外推
+  - [x] [全局模型与局部模型](/1255_ML_Tasks_TimeSeries_ML_GlobalLocal)
+  - [x] [树模型为何不会外推](/1256_ML_Tasks_TimeSeries_ML_Extrapolation)
 - 集成与线性
   - [x] [GBDT 预测](/0658_ML_Tasks_TimeSeries_ML_GBDT)
   - [x] [GBDT 集成](/0727_ML_OML_Ensemble_GBDT)
   - [x] [XGBoost](/0728_ML_OML_Ensemble_XGBoost)
   - [x] [随机森林](/0114_ML_OML_RandomForest)
   - [x] [线性回归](/0722_ML_OML_LinearRegression)
-  - [ ] LightGBM 全局预测实战
-  - [ ] 分位数回归与 NGBoost
-  - [ ] 岭回归与 SVR
+  - [x] [LightGBM 全局预测实战](/1257_ML_Tasks_TimeSeries_ML_LightGBM)
+  - [x] [分位数回归与 NGBoost](/1258_ML_Tasks_TimeSeries_ML_QuantileRegression)
+  - [x] [岭回归与 SVR](/1259_ML_Tasks_TimeSeries_ML_RidgeSVR)
 - 分类与表示
   - [x] [ROCKET](/0627_ML_Tasks_TimeSeries_ML_ROCKET)
-  - [ ] kNN 与 DTW
-  - [ ] MiniRocket 与 MultiRocket
-  - [ ] HIVE-COTE 与区间 字典方法
-  - [ ] tsfresh 与 catch22 特征
+  - [x] [kNN 与 DTW](/1260_ML_Tasks_TimeSeries_ML_DTW)
+  - [x] [MiniRocket 与 MultiRocket](/1261_ML_Tasks_TimeSeries_ML_MiniRocket)
+  - [x] [HIVE-COTE 与区间 字典方法](/1262_ML_Tasks_TimeSeries_ML_HIVECOTE)
+  - [x] [tsfresh 与 catch22 特征](/1263_ML_Tasks_TimeSeries_ML_TsfreshCatch22)
 - 相似度与模式
-  - [ ] 动态时间规整 DTW
-  - [ ] Matrix Profile 与 Shapelet
+  - [x] [动态时间规整 DTW](/1260_ML_Tasks_TimeSeries_ML_DTW)
+  - [x] [Matrix Profile 与 Shapelet](/1264_ML_Tasks_TimeSeries_ML_MatrixProfile)
   - [ ] 符号化 SAX 与 BOSS
   - [ ] 聚类与原型
   - [x] [Isolation Forest](/0733_ML_OML_IsolationForest)
@@ -392,6 +392,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [Pandas RoadMap](https://junxnone.github.io/xwiki/#/0338_Pandas_RoadMap)
   - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
+
 
 
 
