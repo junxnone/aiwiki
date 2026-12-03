@@ -1244,6 +1244,7 @@
 
 #### **Updated**
 
+- 2026-12-03 11:48&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-03 11:48&nbsp;&nbsp; [滚动起点训练与验证集划分](/1274_ML_Tasks_TimeSeries_Deep_TrainingSplit)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TrainingSplit
 - 2026-12-03 11:48&nbsp;&nbsp; [小数据与过拟合](/1273_ML_Tasks_TimeSeries_Deep_SmallData)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SmallData
 - 2026-12-03 11:48&nbsp;&nbsp; [复杂度对比 RNN CNN 注意力 SSM](/1272_ML_Tasks_TimeSeries_Deep_Complexity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Complexity
@@ -1255,7 +1256,6 @@
 - 2026-12-03 11:47&nbsp;&nbsp; [时间序列聚类与原型](/1266_ML_Tasks_TimeSeries_ML_Clustering)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Clustering
 - 2026-12-03 11:47&nbsp;&nbsp; [符号化 SAX 与 BOSS](/1265_ML_Tasks_TimeSeries_ML_SAX)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:SAX
 - 2026-12-03 11:42&nbsp;&nbsp; [全局模型与局部模型](/1255_ML_Tasks_TimeSeries_ML_GlobalLocal)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:GlobalLocal
-- 2026-12-03 11:41&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-03 11:40&nbsp;&nbsp; [Matrix Profile 与 Shapelet](/1264_ML_Tasks_TimeSeries_ML_MatrixProfile)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:MatrixProfile
 - 2026-12-03 11:40&nbsp;&nbsp; [tsfresh 与 catch22 特征](/1263_ML_Tasks_TimeSeries_ML_TsfreshCatch22)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:TsfreshCatch22
 - 2026-12-03 11:40&nbsp;&nbsp; [HIVE-COTE 与区间 字典方法](/1262_ML_Tasks_TimeSeries_ML_HIVECOTE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:HIVECOTE
