@@ -10909,6 +10909,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries ML SAX",
+      "group": 5,
+      "title": "符号化 SAX 与 BOSS",
+      "url": "https://junxnone.github.io/aiwiki/#/1265_ML_Tasks_TimeSeries_ML_SAX",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML Clustering",
+      "group": 5,
+      "title": "时间序列聚类与原型",
+      "url": "https://junxnone.github.io/aiwiki/#/1266_ML_Tasks_TimeSeries_ML_Clustering",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep CausalDilated",
+      "group": 5,
+      "title": "因果卷积与膨胀卷积",
+      "url": "https://junxnone.github.io/aiwiki/#/1267_ML_Tasks_TimeSeries_Deep_CausalDilated",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep ProbabilisticHead",
+      "group": 5,
+      "title": "分位数损失与概率输出头",
+      "url": "https://junxnone.github.io/aiwiki/#/1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep Tokenization",
+      "group": 5,
+      "title": "Token 化 点 token patch token 变量 token",
+      "url": "https://junxnone.github.io/aiwiki/#/1269_ML_Tasks_TimeSeries_Deep_Tokenization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep ChannelIndependence",
+      "group": 5,
+      "title": "通道独立与通道混合",
+      "url": "https://junxnone.github.io/aiwiki/#/1270_ML_Tasks_TimeSeries_Deep_ChannelIndependence",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep LookbackWindow",
+      "group": 5,
+      "title": "回看窗口长度的选择",
+      "url": "https://junxnone.github.io/aiwiki/#/1271_ML_Tasks_TimeSeries_Deep_LookbackWindow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep Complexity",
+      "group": 5,
+      "title": "复杂度对比 RNN CNN 注意力 SSM",
+      "url": "https://junxnone.github.io/aiwiki/#/1272_ML_Tasks_TimeSeries_Deep_Complexity",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep SmallData",
+      "group": 5,
+      "title": "小数据与过拟合",
+      "url": "https://junxnone.github.io/aiwiki/#/1273_ML_Tasks_TimeSeries_Deep_SmallData",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep TrainingSplit",
+      "group": 5,
+      "title": "滚动起点训练与验证集划分",
+      "url": "https://junxnone.github.io/aiwiki/#/1274_ML_Tasks_TimeSeries_Deep_TrainingSplit",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -17439,6 +17529,20 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML SAX",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML Clustering",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML Tasks TimeSeries Deep",
       "target": "aiwiki ML Tasks TimeSeries Deep DeepAR",
       "value": 5,
@@ -17700,6 +17804,62 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Deep",
       "target": "aiwiki ML Tasks TimeSeries Deep MambaSingleLayer",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep CausalDilated",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep ProbabilisticHead",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep Tokenization",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep ChannelIndependence",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep LookbackWindow",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep Complexity",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep SmallData",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep TrainingSplit",
       "value": 5,
       "visible": true,
       "expand": true

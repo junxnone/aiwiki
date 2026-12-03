@@ -557,6 +557,7 @@
   - [机器学习时间序列模型](/0605_ML_Tasks_TimeSeries_ML)
     - [ROCKET](/0627_ML_Tasks_TimeSeries_ML_ROCKET)
     - [GBDT](/0658_ML_Tasks_TimeSeries_ML_GBDT)
+    - [时间序列聚类与原型](/1266_ML_Tasks_TimeSeries_ML_Clustering)
     - [kNN 与 动态时间规整 DTW](/1260_ML_Tasks_TimeSeries_ML_DTW)
     - [树模型为何不会外推](/1256_ML_Tasks_TimeSeries_ML_Extrapolation)
     - [滞后 滚动 日历与傅里叶特征](/1253_ML_Tasks_TimeSeries_ML_Features)
@@ -568,6 +569,7 @@
     - [滑窗与多步预测策略](/1252_ML_Tasks_TimeSeries_ML_Multistep)
     - [分位数回归与 NGBoost](/1258_ML_Tasks_TimeSeries_ML_QuantileRegression)
     - [岭回归与 SVR](/1259_ML_Tasks_TimeSeries_ML_RidgeSVR)
+    - [符号化 SAX 与 BOSS](/1265_ML_Tasks_TimeSeries_ML_SAX)
     - [时序交叉验证与泄漏](/1254_ML_Tasks_TimeSeries_ML_TimeSeriesCV)
     - [tsfresh 与 catch22 特征](/1263_ML_Tasks_TimeSeries_ML_TsfreshCatch22)
   - [深度学习时间序列模型](/0606_ML_Tasks_TimeSeries_Deep)
@@ -609,6 +611,14 @@
     - [Mamba](/0643_ML_Tasks_TimeSeries_Deep_Mamba)
     - [S-Mamba](/0644_ML_Tasks_TimeSeries_Deep_SMamba)
     - [MambaSingleLayer](/0687_ML_Tasks_TimeSeries_Deep_MambaSingleLayer)
+    - [因果卷积与膨胀卷积](/1267_ML_Tasks_TimeSeries_Deep_CausalDilated)
+    - [通道独立与通道混合](/1270_ML_Tasks_TimeSeries_Deep_ChannelIndependence)
+    - [复杂度对比 RNN CNN 注意力 SSM](/1272_ML_Tasks_TimeSeries_Deep_Complexity)
+    - [回看窗口长度的选择](/1271_ML_Tasks_TimeSeries_Deep_LookbackWindow)
+    - [分位数损失与概率输出头](/1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead)
+    - [小数据与过拟合](/1273_ML_Tasks_TimeSeries_Deep_SmallData)
+    - [Token 化 点 token patch token 变量 token](/1269_ML_Tasks_TimeSeries_Deep_Tokenization)
+    - [滚动起点训练与验证集划分](/1274_ML_Tasks_TimeSeries_Deep_TrainingSplit)
   - [生成式时间序列模型](/0607_ML_Tasks_TimeSeries_Generative)
     - [CSDI](/0647_ML_Tasks_TimeSeries_Generative_CSDI)
     - [TS2Vec](/0646_ML_Tasks_TimeSeries_Generative_TS2Vec)
@@ -1262,4 +1272,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1143391203</sub></kbd>
+<kbd><sub>@1148571203</sub></kbd>
