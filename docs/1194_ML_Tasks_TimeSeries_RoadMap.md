@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries RoadMap
 -- | --
 Created @ | `2026-12-03T02:31:23Z`
-Updated @| `2026-12-03T04:00:44Z`
+Updated @| `2026-12-03T04:08:00Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
 
@@ -315,10 +315,10 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [Tokenizer](/0822_LM_Train_Tokenizer)
   - [x] [LoRA](/0406_LM_FT_LoRA)
   - [x] [零样本评估与基准 GIFT-Eval](/1294_ML_Tasks_TimeSeries_Foundation_ZeroShotBenchmark)
-  - [ ] 微调 全参数 LoRA 线性探测
-  - [ ] 协变量与多变量支持
-  - [ ] 上下文长度与概率输出
-  - [ ] 基础模型选型与部署成本
+  - [x] [微调 全参数 LoRA 线性探测](/1295_ML_Tasks_TimeSeries_Foundation_FineTuning)
+  - [x] [协变量与多变量支持](/1296_ML_Tasks_TimeSeries_Foundation_Covariates)
+  - [x] [上下文长度与概率输出](/1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput)
+  - [x] [基础模型选型与部署成本](/1298_ML_Tasks_TimeSeries_Foundation_SelectionCost)
 
 ## 13 异常检测
 
@@ -326,16 +326,16 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [异常检测总览](/0609_ML_Tasks_TimeSeries_Anomaly)
   - [x] [Isolation Forest](/0733_ML_OML_IsolationForest)
   - [x] [异常检测评估指标](/0711_ML_Metrics_Anomaly)
-  - [ ] 控制图 3σ CUSUM EWMA
-  - [ ] 距离与密度方法 LOF kNN
-  - [ ] PCA 与残差方法
-  - [ ] Matrix Profile 子序列异常
+  - [x] [控制图 3σ CUSUM EWMA](/1299_ML_Tasks_TimeSeries_Anomaly_ControlChart)
+  - [x] [距离与密度方法 LOF kNN](/1300_ML_Tasks_TimeSeries_Anomaly_DistanceDensity)
+  - [x] [PCA 与残差方法](/1301_ML_Tasks_TimeSeries_Anomaly_PCAResidual)
+  - [x] [Matrix Profile 子序列异常](/1302_ML_Tasks_TimeSeries_Anomaly_MatrixProfile)
 - 深度方法
   - [x] [Anomaly Transformer](/0648_ML_Tasks_TimeSeries_Anomaly_AnomalyTransformer)
   - [x] [TranAD](/0649_ML_Tasks_TimeSeries_Anomaly_TranAD)
   - [x] [KANAD](/0680_ML_Tasks_TimeSeries_Anomaly_KANAD)
-  - [ ] 重构类 USAD 与 LSTM-AE
-  - [ ] 预测类 与 对比学习类
+  - [x] [重构类 USAD 与 LSTM-AE](/1303_ML_Tasks_TimeSeries_Anomaly_Reconstruction)
+  - [x] [预测类 与 对比学习类](/1304_ML_Tasks_TimeSeries_Anomaly_PredictionContrastive)
   - [ ] LLM 零样本异常检测
 - 评估与落地
   - [ ] 点调整 PA 的陷阱与 VUS 指标
@@ -392,6 +392,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [Pandas RoadMap](https://junxnone.github.io/xwiki/#/0338_Pandas_RoadMap)
   - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
+
 
 
 
