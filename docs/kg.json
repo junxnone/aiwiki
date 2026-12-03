@@ -10459,6 +10459,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Math ResidualTests",
+      "group": 5,
+      "title": "Ljung-Box 白噪声检验与序列相关检验",
+      "url": "https://junxnone.github.io/aiwiki/#/1215_ML_Tasks_TimeSeries_Math_ResidualTests",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math Spectrum",
+      "group": 5,
+      "title": "功率谱与周期图",
+      "url": "https://junxnone.github.io/aiwiki/#/1216_ML_Tasks_TimeSeries_Math_Spectrum",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math AdaptiveFilter",
+      "group": 5,
+      "title": "自适应滤波与平滑",
+      "url": "https://junxnone.github.io/aiwiki/#/1217_ML_Tasks_TimeSeries_Math_AdaptiveFilter",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math DMDKoopman",
+      "group": 5,
+      "title": "动态模态分解 DMD 与 Koopman 视角",
+      "url": "https://junxnone.github.io/aiwiki/#/1218_ML_Tasks_TimeSeries_Math_DMDKoopman",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data UCRUEA",
+      "group": 5,
+      "title": "UCR 与 UEA 分类档案",
+      "url": "https://junxnone.github.io/aiwiki/#/1219_ML_Tasks_TimeSeries_Data_UCRUEA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data MCompetitions",
+      "group": 5,
+      "title": "M3 M4 M5 预测竞赛数据",
+      "url": "https://junxnone.github.io/aiwiki/#/1220_ML_Tasks_TimeSeries_Data_MCompetitions",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data LTSFBenchmarks",
+      "group": 5,
+      "title": "ETT Electricity Weather Traffic 长期预测基准",
+      "url": "https://junxnone.github.io/aiwiki/#/1221_ML_Tasks_TimeSeries_Data_LTSFBenchmarks",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data AnomalyBenchmarks",
+      "group": 5,
+      "title": "异常检测基准 SMD MSL SWaT UCR-Anomaly",
+      "url": "https://junxnone.github.io/aiwiki/#/1222_ML_Tasks_TimeSeries_Data_AnomalyBenchmarks",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data Resampling",
+      "group": 5,
+      "title": "重采样 对齐与时区处理",
+      "url": "https://junxnone.github.io/aiwiki/#/1223_ML_Tasks_TimeSeries_Data_Resampling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data Missing",
+      "group": 5,
+      "title": "缺失值与不规则采样",
+      "url": "https://junxnone.github.io/aiwiki/#/1224_ML_Tasks_TimeSeries_Data_Missing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
