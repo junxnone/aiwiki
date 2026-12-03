@@ -10639,6 +10639,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Classical ARMA",
+      "group": 5,
+      "title": "AR MA ARMA 的识别与估计",
+      "url": "https://junxnone.github.io/aiwiki/#/1235_ML_Tasks_TimeSeries_Classical_ARMA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical SARIMA",
+      "group": 5,
+      "title": "SARIMA 与 SARIMAX",
+      "url": "https://junxnone.github.io/aiwiki/#/1236_ML_Tasks_TimeSeries_Classical_SARIMA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical OrderSelection",
+      "group": 5,
+      "title": "模型定阶 ACF PACF 与信息准则",
+      "url": "https://junxnone.github.io/aiwiki/#/1237_ML_Tasks_TimeSeries_Classical_OrderSelection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical Diagnostics",
+      "group": 5,
+      "title": "残差诊断",
+      "url": "https://junxnone.github.io/aiwiki/#/1238_ML_Tasks_TimeSeries_Classical_Diagnostics",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical ExpSmoothing",
+      "group": 5,
+      "title": "简单 Holt Holt-Winters 指数平滑与 ETS",
+      "url": "https://junxnone.github.io/aiwiki/#/1239_ML_Tasks_TimeSeries_Classical_ExpSmoothing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical Theta",
+      "group": 5,
+      "title": "Theta 方法",
+      "url": "https://junxnone.github.io/aiwiki/#/1240_ML_Tasks_TimeSeries_Classical_Theta",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical TBATS",
+      "group": 5,
+      "title": "TBATS 与多季节",
+      "url": "https://junxnone.github.io/aiwiki/#/1241_ML_Tasks_TimeSeries_Classical_TBATS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical Prophet",
+      "group": 5,
+      "title": "Prophet 与可加模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1242_ML_Tasks_TimeSeries_Classical_Prophet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical StateSpace",
+      "group": 5,
+      "title": "状态空间与 Kalman 滤波预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1243_ML_Tasks_TimeSeries_Classical_StateSpace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical VAR",
+      "group": 5,
+      "title": "VAR 向量自回归",
+      "url": "https://junxnone.github.io/aiwiki/#/1244_ML_Tasks_TimeSeries_Classical_VAR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -16940,6 +17030,76 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Classical",
       "target": "aiwiki ML Tasks TimeSeries Classical MovingAverage",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical ARMA",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical SARIMA",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical OrderSelection",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical Diagnostics",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical ExpSmoothing",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical Theta",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical TBATS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical Prophet",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical StateSpace",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical VAR",
       "value": 5,
       "visible": true,
       "expand": true

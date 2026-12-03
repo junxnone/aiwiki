@@ -535,8 +535,18 @@
   - [时间序列模型发展时间线](/0611_ML_Tasks_TimeSeries_Timeline)
   - [经典统计时间序列模型](/0604_ML_Tasks_TimeSeries_Classical)
     - [ARIMA](/0624_ML_Tasks_TimeSeries_Classical_ARIMA)
+    - [AR MA ARMA 的识别与估计](/1235_ML_Tasks_TimeSeries_Classical_ARMA)
     - [朴素 季节朴素 漂移基线](/1233_ML_Tasks_TimeSeries_Classical_Baselines)
+    - [残差诊断](/1238_ML_Tasks_TimeSeries_Classical_Diagnostics)
+    - [简单 Holt Holt-Winters 指数平滑与 ETS](/1239_ML_Tasks_TimeSeries_Classical_ExpSmoothing)
     - [移动平均与加权平滑](/1234_ML_Tasks_TimeSeries_Classical_MovingAverage)
+    - [模型定阶 ACF PACF 与信息准则](/1237_ML_Tasks_TimeSeries_Classical_OrderSelection)
+    - [Prophet 与可加模型](/1242_ML_Tasks_TimeSeries_Classical_Prophet)
+    - [SARIMA 与 SARIMAX](/1236_ML_Tasks_TimeSeries_Classical_SARIMA)
+    - [状态空间与 Kalman 滤波预测](/1243_ML_Tasks_TimeSeries_Classical_StateSpace)
+    - [TBATS 与多季节](/1241_ML_Tasks_TimeSeries_Classical_TBATS)
+    - [Theta 方法](/1240_ML_Tasks_TimeSeries_Classical_Theta)
+    - [VAR 向量自回归](/1244_ML_Tasks_TimeSeries_Classical_VAR)
   - [机器学习时间序列模型](/0605_ML_Tasks_TimeSeries_ML)
     - [ROCKET](/0627_ML_Tasks_TimeSeries_ML_ROCKET)
     - [GBDT](/0658_ML_Tasks_TimeSeries_ML_GBDT)
@@ -1232,4 +1242,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1120351203</sub></kbd>
+<kbd><sub>@1126471203</sub></kbd>
