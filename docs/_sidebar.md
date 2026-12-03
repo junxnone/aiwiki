@@ -694,6 +694,14 @@
     - [差分与对数变换 Box-Cox](/1228_ML_Tasks_TimeSeries_Data_Transform)
     - [UCR 与 UEA 分类档案](/1219_ML_Tasks_TimeSeries_Data_UCRUEA)
     - [滑窗与样本构造](/1231_ML_Tasks_TimeSeries_Data_Windowing)
+  - Engineering
+    - [批量预测与在线更新](/1326_ML_Tasks_TimeSeries_Engineering_BatchOnline)
+    - [预测结果与业务决策的衔接](/1331_ML_Tasks_TimeSeries_Engineering_Decision)
+    - [概念漂移与再训练策略](/1329_ML_Tasks_TimeSeries_Engineering_Drift)
+    - [边缘端与流式推理](/1327_ML_Tasks_TimeSeries_Engineering_EdgeStreaming)
+    - [特征管道与特征存储](/1328_ML_Tasks_TimeSeries_Engineering_FeatureStore)
+    - [预测监控与回溯评估](/1330_ML_Tasks_TimeSeries_Engineering_Monitoring)
+    - [OpenVINO 部署时序模型](/1325_ML_Tasks_TimeSeries_Engineering_OpenVINO)
   - Eval
     - [消融实验与超参数公平比较](/1318_ML_Tasks_TimeSeries_Eval_Ablation)
     - [滚动起点回测 expanding rolling](/1314_ML_Tasks_TimeSeries_Eval_Backtesting)
@@ -1324,4 +1332,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1222141203</sub></kbd>
+<kbd><sub>@1227121203</sub></kbd>

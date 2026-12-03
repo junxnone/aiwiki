@@ -4,6 +4,13 @@
 
 #### **Created**
 
+- 2026-12-03 12:26&nbsp;&nbsp; [预测结果与业务决策的衔接](/1331_ML_Tasks_TimeSeries_Engineering_Decision)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Decision
+- 2026-12-03 12:26&nbsp;&nbsp; [预测监控与回溯评估](/1330_ML_Tasks_TimeSeries_Engineering_Monitoring)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Monitoring
+- 2026-12-03 12:26&nbsp;&nbsp; [概念漂移与再训练策略](/1329_ML_Tasks_TimeSeries_Engineering_Drift)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Drift
+- 2026-12-03 12:26&nbsp;&nbsp; [特征管道与特征存储](/1328_ML_Tasks_TimeSeries_Engineering_FeatureStore)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:FeatureStore
+- 2026-12-03 12:26&nbsp;&nbsp; [边缘端与流式推理](/1327_ML_Tasks_TimeSeries_Engineering_EdgeStreaming)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:EdgeStreaming
+- 2026-12-03 12:25&nbsp;&nbsp; [批量预测与在线更新](/1326_ML_Tasks_TimeSeries_Engineering_BatchOnline)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:BatchOnline
+- 2026-12-03 12:25&nbsp;&nbsp; [OpenVINO 部署时序模型](/1325_ML_Tasks_TimeSeries_Engineering_OpenVINO)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:OpenVINO
 - 2026-12-03 12:21&nbsp;&nbsp; [tsai 与 tslearn](/1324_ML_Tasks_TimeSeries_Tools_tsaitslearn)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:tsaitslearn
 - 2026-12-03 12:21&nbsp;&nbsp; [Time-Series-Library 复现](/1323_ML_Tasks_TimeSeries_Tools_TimeSeriesLibrary)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:TimeSeriesLibrary
 - 2026-12-03 12:21&nbsp;&nbsp; [GluonTS 与 PyTorch Forecasting](/1322_ML_Tasks_TimeSeries_Tools_GluonTSPTF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:GluonTSPTF
@@ -1294,7 +1301,14 @@
 
 #### **Updated**
 
-- 2026-12-03 12:21&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 12:26&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 12:26&nbsp;&nbsp; [预测结果与业务决策的衔接](/1331_ML_Tasks_TimeSeries_Engineering_Decision)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Decision
+- 2026-12-03 12:26&nbsp;&nbsp; [预测监控与回溯评估](/1330_ML_Tasks_TimeSeries_Engineering_Monitoring)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Monitoring
+- 2026-12-03 12:26&nbsp;&nbsp; [概念漂移与再训练策略](/1329_ML_Tasks_TimeSeries_Engineering_Drift)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Drift
+- 2026-12-03 12:26&nbsp;&nbsp; [特征管道与特征存储](/1328_ML_Tasks_TimeSeries_Engineering_FeatureStore)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:FeatureStore
+- 2026-12-03 12:26&nbsp;&nbsp; [边缘端与流式推理](/1327_ML_Tasks_TimeSeries_Engineering_EdgeStreaming)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:EdgeStreaming
+- 2026-12-03 12:25&nbsp;&nbsp; [批量预测与在线更新](/1326_ML_Tasks_TimeSeries_Engineering_BatchOnline)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:BatchOnline
+- 2026-12-03 12:25&nbsp;&nbsp; [OpenVINO 部署时序模型](/1325_ML_Tasks_TimeSeries_Engineering_OpenVINO)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:OpenVINO
 - 2026-12-03 12:21&nbsp;&nbsp; [tsai 与 tslearn](/1324_ML_Tasks_TimeSeries_Tools_tsaitslearn)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:tsaitslearn
 - 2026-12-03 12:21&nbsp;&nbsp; [Time-Series-Library 复现](/1323_ML_Tasks_TimeSeries_Tools_TimeSeriesLibrary)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:TimeSeriesLibrary
 - 2026-12-03 12:21&nbsp;&nbsp; [GluonTS 与 PyTorch Forecasting](/1322_ML_Tasks_TimeSeries_Tools_GluonTSPTF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:GluonTSPTF
