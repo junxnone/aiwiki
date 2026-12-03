@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-03 12:21&nbsp;&nbsp; [tsai 与 tslearn](/1324_ML_Tasks_TimeSeries_Tools_tsaitslearn)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:tsaitslearn
+- 2026-12-03 12:21&nbsp;&nbsp; [Time-Series-Library 复现](/1323_ML_Tasks_TimeSeries_Tools_TimeSeriesLibrary)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:TimeSeriesLibrary
+- 2026-12-03 12:21&nbsp;&nbsp; [GluonTS 与 PyTorch Forecasting](/1322_ML_Tasks_TimeSeries_Tools_GluonTSPTF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:GluonTSPTF
+- 2026-12-03 12:21&nbsp;&nbsp; [sktime 与 Darts](/1321_ML_Tasks_TimeSeries_Tools_sktimeDarts)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:sktimeDarts
+- 2026-12-03 12:21&nbsp;&nbsp; [statsforecast 与 NeuralForecast](/1320_ML_Tasks_TimeSeries_Tools_Nixtla)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:Nixtla
+- 2026-12-03 12:20&nbsp;&nbsp; [statsmodels 与 pmdarima](/1319_ML_Tasks_TimeSeries_Tools_statsmodels)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:statsmodels
+- 2026-12-03 12:20&nbsp;&nbsp; [消融实验与超参数公平比较](/1318_ML_Tasks_TimeSeries_Eval_Ablation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:Ablation
+- 2026-12-03 12:20&nbsp;&nbsp; [M4 M5 竞赛复盘](/1317_ML_Tasks_TimeSeries_Eval_MCompetitions)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:MCompetitions
+- 2026-12-03 12:20&nbsp;&nbsp; [长期预测基准协议 与 Drop-last 陷阱](/1316_ML_Tasks_TimeSeries_Eval_LTSFProtocol)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:LTSFProtocol
+- 2026-12-03 12:20&nbsp;&nbsp; [基线对比与显著性检验 Diebold-Mariano](/1315_ML_Tasks_TimeSeries_Eval_SignificanceTest)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:SignificanceTest
 - 2026-12-03 12:14&nbsp;&nbsp; [滚动起点回测 expanding rolling](/1314_ML_Tasks_TimeSeries_Eval_Backtesting)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:Backtesting
 - 2026-12-03 12:14&nbsp;&nbsp; [分层预测的一致性指标](/1313_ML_Tasks_TimeSeries_Metrics_Hierarchical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:Hierarchical
 - 2026-12-03 12:14&nbsp;&nbsp; [分位数损失 覆盖率 与 CRPS](/1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:QuantileCoverage
@@ -1284,7 +1294,17 @@
 
 #### **Updated**
 
-- 2026-12-03 12:14&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 12:21&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 12:21&nbsp;&nbsp; [tsai 与 tslearn](/1324_ML_Tasks_TimeSeries_Tools_tsaitslearn)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:tsaitslearn
+- 2026-12-03 12:21&nbsp;&nbsp; [Time-Series-Library 复现](/1323_ML_Tasks_TimeSeries_Tools_TimeSeriesLibrary)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:TimeSeriesLibrary
+- 2026-12-03 12:21&nbsp;&nbsp; [GluonTS 与 PyTorch Forecasting](/1322_ML_Tasks_TimeSeries_Tools_GluonTSPTF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:GluonTSPTF
+- 2026-12-03 12:21&nbsp;&nbsp; [sktime 与 Darts](/1321_ML_Tasks_TimeSeries_Tools_sktimeDarts)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:sktimeDarts
+- 2026-12-03 12:21&nbsp;&nbsp; [statsforecast 与 NeuralForecast](/1320_ML_Tasks_TimeSeries_Tools_Nixtla)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:Nixtla
+- 2026-12-03 12:20&nbsp;&nbsp; [statsmodels 与 pmdarima](/1319_ML_Tasks_TimeSeries_Tools_statsmodels)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:statsmodels
+- 2026-12-03 12:20&nbsp;&nbsp; [消融实验与超参数公平比较](/1318_ML_Tasks_TimeSeries_Eval_Ablation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:Ablation
+- 2026-12-03 12:20&nbsp;&nbsp; [M4 M5 竞赛复盘](/1317_ML_Tasks_TimeSeries_Eval_MCompetitions)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:MCompetitions
+- 2026-12-03 12:20&nbsp;&nbsp; [长期预测基准协议 与 Drop-last 陷阱](/1316_ML_Tasks_TimeSeries_Eval_LTSFProtocol)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:LTSFProtocol
+- 2026-12-03 12:20&nbsp;&nbsp; [基线对比与显著性检验 Diebold-Mariano](/1315_ML_Tasks_TimeSeries_Eval_SignificanceTest)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:SignificanceTest
 - 2026-12-03 12:14&nbsp;&nbsp; [滚动起点回测 expanding rolling](/1314_ML_Tasks_TimeSeries_Eval_Backtesting)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:Backtesting
 - 2026-12-03 12:14&nbsp;&nbsp; [分层预测的一致性指标](/1313_ML_Tasks_TimeSeries_Metrics_Hierarchical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:Hierarchical
 - 2026-12-03 12:14&nbsp;&nbsp; [分位数损失 覆盖率 与 CRPS](/1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:QuantileCoverage

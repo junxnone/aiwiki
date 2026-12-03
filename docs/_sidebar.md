@@ -695,7 +695,11 @@
     - [UCR 与 UEA 分类档案](/1219_ML_Tasks_TimeSeries_Data_UCRUEA)
     - [滑窗与样本构造](/1231_ML_Tasks_TimeSeries_Data_Windowing)
   - Eval
+    - [消融实验与超参数公平比较](/1318_ML_Tasks_TimeSeries_Eval_Ablation)
     - [滚动起点回测 expanding rolling](/1314_ML_Tasks_TimeSeries_Eval_Backtesting)
+    - [长期预测基准协议 与 Drop-last 陷阱](/1316_ML_Tasks_TimeSeries_Eval_LTSFProtocol)
+    - [M4 M5 竞赛复盘](/1317_ML_Tasks_TimeSeries_Eval_MCompetitions)
+    - [基线对比与显著性检验 Diebold-Mariano](/1315_ML_Tasks_TimeSeries_Eval_SignificanceTest)
   - Intro
     - [短期 中期 长期预测](/1197_ML_Tasks_TimeSeries_Intro_Horizon)
     - [模型选型决策树](/1205_ML_Tasks_TimeSeries_Intro_ModelSelection)
@@ -724,6 +728,13 @@
     - [工业设备预测性维护](/1202_ML_Tasks_TimeSeries_Scenario_Maintenance)
     - [医疗信号 ECG EEG 分类](/1204_ML_Tasks_TimeSeries_Scenario_Medical)
     - [零售与供应链需求预测](/1199_ML_Tasks_TimeSeries_Scenario_Retail)
+  - Tools
+    - [GluonTS 与 PyTorch Forecasting](/1322_ML_Tasks_TimeSeries_Tools_GluonTSPTF)
+    - [statsforecast 与 NeuralForecast](/1320_ML_Tasks_TimeSeries_Tools_Nixtla)
+    - [Time-Series-Library 复现](/1323_ML_Tasks_TimeSeries_Tools_TimeSeriesLibrary)
+    - [sktime 与 Darts](/1321_ML_Tasks_TimeSeries_Tools_sktimeDarts)
+    - [statsmodels 与 pmdarima](/1319_ML_Tasks_TimeSeries_Tools_statsmodels)
+    - [tsai 与 tslearn](/1324_ML_Tasks_TimeSeries_Tools_tsaitslearn)
 - [大模型](/0408_LM)
   - [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)
   - [Lifecycle](/0817_LM_Lifecycle)
@@ -1313,4 +1324,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1215331203</sub></kbd>
+<kbd><sub>@1222141203</sub></kbd>

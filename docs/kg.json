@@ -11359,6 +11359,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Eval SignificanceTest",
+      "group": 5,
+      "title": "基线对比与显著性检验 Diebold-Mariano",
+      "url": "https://junxnone.github.io/aiwiki/#/1315_ML_Tasks_TimeSeries_Eval_SignificanceTest",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Eval LTSFProtocol",
+      "group": 5,
+      "title": "长期预测基准协议 与 Drop-last 陷阱",
+      "url": "https://junxnone.github.io/aiwiki/#/1316_ML_Tasks_TimeSeries_Eval_LTSFProtocol",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Eval MCompetitions",
+      "group": 5,
+      "title": "M4 M5 竞赛复盘",
+      "url": "https://junxnone.github.io/aiwiki/#/1317_ML_Tasks_TimeSeries_Eval_MCompetitions",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Eval Ablation",
+      "group": 5,
+      "title": "消融实验与超参数公平比较",
+      "url": "https://junxnone.github.io/aiwiki/#/1318_ML_Tasks_TimeSeries_Eval_Ablation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Tools statsmodels",
+      "group": 5,
+      "title": "statsmodels 与 pmdarima",
+      "url": "https://junxnone.github.io/aiwiki/#/1319_ML_Tasks_TimeSeries_Tools_statsmodels",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Tools Nixtla",
+      "group": 5,
+      "title": "statsforecast 与 NeuralForecast",
+      "url": "https://junxnone.github.io/aiwiki/#/1320_ML_Tasks_TimeSeries_Tools_Nixtla",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Tools sktimeDarts",
+      "group": 5,
+      "title": "sktime 与 Darts",
+      "url": "https://junxnone.github.io/aiwiki/#/1321_ML_Tasks_TimeSeries_Tools_sktimeDarts",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Tools GluonTSPTF",
+      "group": 5,
+      "title": "GluonTS 与 PyTorch Forecasting",
+      "url": "https://junxnone.github.io/aiwiki/#/1322_ML_Tasks_TimeSeries_Tools_GluonTSPTF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Tools TimeSeriesLibrary",
+      "group": 5,
+      "title": "Time-Series-Library 复现",
+      "url": "https://junxnone.github.io/aiwiki/#/1323_ML_Tasks_TimeSeries_Tools_TimeSeriesLibrary",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Tools tsaitslearn",
+      "group": 5,
+      "title": "tsai 与 tslearn",
+      "url": "https://junxnone.github.io/aiwiki/#/1324_ML_Tasks_TimeSeries_Tools_tsaitslearn",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
