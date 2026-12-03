@@ -1214,6 +1214,7 @@
 
 #### **Updated**
 
+- 2026-12-03 11:26&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-03 11:26&nbsp;&nbsp; [VAR 向量自回归](/1244_ML_Tasks_TimeSeries_Classical_VAR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:VAR
 - 2026-12-03 11:26&nbsp;&nbsp; [状态空间与 Kalman 滤波预测](/1243_ML_Tasks_TimeSeries_Classical_StateSpace)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:StateSpace
 - 2026-12-03 11:26&nbsp;&nbsp; [Prophet 与可加模型](/1242_ML_Tasks_TimeSeries_Classical_Prophet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Prophet
@@ -1224,7 +1225,6 @@
 - 2026-12-03 11:25&nbsp;&nbsp; [模型定阶 ACF PACF 与信息准则](/1237_ML_Tasks_TimeSeries_Classical_OrderSelection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:OrderSelection
 - 2026-12-03 11:25&nbsp;&nbsp; [SARIMA 与 SARIMAX](/1236_ML_Tasks_TimeSeries_Classical_SARIMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:SARIMA
 - 2026-12-03 11:25&nbsp;&nbsp; [AR MA ARMA 的识别与估计](/1235_ML_Tasks_TimeSeries_Classical_ARMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ARMA
-- 2026-12-03 11:19&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-03 11:19&nbsp;&nbsp; [移动平均与加权平滑](/1234_ML_Tasks_TimeSeries_Classical_MovingAverage)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:MovingAverage
 - 2026-12-03 11:19&nbsp;&nbsp; [朴素 季节朴素 漂移基线](/1233_ML_Tasks_TimeSeries_Classical_Baselines)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Baselines
 - 2026-12-03 11:19&nbsp;&nbsp; [分层 分组序列的组织方式](/1232_ML_Tasks_TimeSeries_Data_Hierarchy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Hierarchy
