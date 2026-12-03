@@ -10549,6 +10549,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Data Outliers",
+      "group": 5,
+      "title": "异常值与突变点处理",
+      "url": "https://junxnone.github.io/aiwiki/#/1225_ML_Tasks_TimeSeries_Data_Outliers",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data Calendar",
+      "group": 5,
+      "title": "节假日与日历特征",
+      "url": "https://junxnone.github.io/aiwiki/#/1226_ML_Tasks_TimeSeries_Data_Calendar",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data Leakage",
+      "group": 5,
+      "title": "数据泄漏与前视偏差",
+      "url": "https://junxnone.github.io/aiwiki/#/1227_ML_Tasks_TimeSeries_Data_Leakage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data Transform",
+      "group": 5,
+      "title": "差分与对数变换 Box-Cox",
+      "url": "https://junxnone.github.io/aiwiki/#/1228_ML_Tasks_TimeSeries_Data_Transform",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data RevIN",
+      "group": 5,
+      "title": "RevIN 可逆实例归一化",
+      "url": "https://junxnone.github.io/aiwiki/#/1229_ML_Tasks_TimeSeries_Data_RevIN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data STL",
+      "group": 5,
+      "title": "季节 趋势分解 STL",
+      "url": "https://junxnone.github.io/aiwiki/#/1230_ML_Tasks_TimeSeries_Data_STL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data Windowing",
+      "group": 5,
+      "title": "滑窗与样本构造",
+      "url": "https://junxnone.github.io/aiwiki/#/1231_ML_Tasks_TimeSeries_Data_Windowing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data Hierarchy",
+      "group": 5,
+      "title": "分层 分组序列的组织方式",
+      "url": "https://junxnone.github.io/aiwiki/#/1232_ML_Tasks_TimeSeries_Data_Hierarchy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical Baselines",
+      "group": 5,
+      "title": "朴素 季节朴素 漂移基线",
+      "url": "https://junxnone.github.io/aiwiki/#/1233_ML_Tasks_TimeSeries_Classical_Baselines",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical MovingAverage",
+      "group": 5,
+      "title": "移动平均与加权平滑",
+      "url": "https://junxnone.github.io/aiwiki/#/1234_ML_Tasks_TimeSeries_Classical_MovingAverage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -16836,6 +16926,20 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Classical",
       "target": "aiwiki ML Tasks TimeSeries Classical ARIMA",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical Baselines",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical MovingAverage",
       "value": 5,
       "visible": true,
       "expand": true

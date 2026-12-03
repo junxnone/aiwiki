@@ -535,6 +535,8 @@
   - [时间序列模型发展时间线](/0611_ML_Tasks_TimeSeries_Timeline)
   - [经典统计时间序列模型](/0604_ML_Tasks_TimeSeries_Classical)
     - [ARIMA](/0624_ML_Tasks_TimeSeries_Classical_ARIMA)
+    - [朴素 季节朴素 漂移基线](/1233_ML_Tasks_TimeSeries_Classical_Baselines)
+    - [移动平均与加权平滑](/1234_ML_Tasks_TimeSeries_Classical_MovingAverage)
   - [机器学习时间序列模型](/0605_ML_Tasks_TimeSeries_ML)
     - [ROCKET](/0627_ML_Tasks_TimeSeries_ML_ROCKET)
     - [GBDT](/0658_ML_Tasks_TimeSeries_ML_GBDT)
@@ -600,11 +602,19 @@
   - [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)
   - Data
     - [异常检测基准 SMD MSL SWaT UCR-Anomaly](/1222_ML_Tasks_TimeSeries_Data_AnomalyBenchmarks)
+    - [节假日与日历特征](/1226_ML_Tasks_TimeSeries_Data_Calendar)
+    - [分层 分组序列的组织方式](/1232_ML_Tasks_TimeSeries_Data_Hierarchy)
     - [ETT Electricity Weather Traffic 长期预测基准](/1221_ML_Tasks_TimeSeries_Data_LTSFBenchmarks)
+    - [数据泄漏与前视偏差](/1227_ML_Tasks_TimeSeries_Data_Leakage)
     - [M3 M4 M5 预测竞赛数据](/1220_ML_Tasks_TimeSeries_Data_MCompetitions)
     - [缺失值与不规则采样](/1224_ML_Tasks_TimeSeries_Data_Missing)
+    - [异常值与突变点处理](/1225_ML_Tasks_TimeSeries_Data_Outliers)
     - [重采样 对齐与时区处理](/1223_ML_Tasks_TimeSeries_Data_Resampling)
+    - [RevIN 可逆实例归一化](/1229_ML_Tasks_TimeSeries_Data_RevIN)
+    - [季节 趋势分解 STL](/1230_ML_Tasks_TimeSeries_Data_STL)
+    - [差分与对数变换 Box-Cox](/1228_ML_Tasks_TimeSeries_Data_Transform)
     - [UCR 与 UEA 分类档案](/1219_ML_Tasks_TimeSeries_Data_UCRUEA)
+    - [滑窗与样本构造](/1231_ML_Tasks_TimeSeries_Data_Windowing)
   - Intro
     - [短期 中期 长期预测](/1197_ML_Tasks_TimeSeries_Intro_Horizon)
     - [模型选型决策树](/1205_ML_Tasks_TimeSeries_Intro_ModelSelection)
@@ -1222,4 +1232,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1111071203</sub></kbd>
+<kbd><sub>@1120211203</sub></kbd>
