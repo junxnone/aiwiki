@@ -531,6 +531,7 @@
     - [AIVAD 基于属性表示的视频异常检测](/0764_paper_AIVAD)
     - [FUVAS 少样本无监督视频异常分割](/0765_paper_FUVAS)
 - [时间序列模型](/0603_ML_Tasks_TimeSeries)
+  - [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)
   - [时间序列模型发展时间线](/0611_ML_Tasks_TimeSeries_Timeline)
   - [经典统计时间序列模型](/0604_ML_Tasks_TimeSeries_Classical)
     - [ARIMA](/0624_ML_Tasks_TimeSeries_Classical_ARIMA)
@@ -597,7 +598,6 @@
     - [TiRex](/0681_ML_Tasks_TimeSeries_Foundation_TiRex)
     - [Chronos2](/0682_ML_Tasks_TimeSeries_Foundation_Chronos2)
   - [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)
-  - [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)
 - [大模型](/0408_LM)
   - [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)
   - [Lifecycle](/0817_LM_Lifecycle)
@@ -1187,4 +1187,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1032281203</sub></kbd>
+<kbd><sub>@1033381203</sub></kbd>
