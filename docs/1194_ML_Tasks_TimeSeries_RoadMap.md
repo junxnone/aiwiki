@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries RoadMap
 -- | --
 Created @ | `2026-12-03T02:31:23Z`
-Updated @| `2026-12-03T02:51:51Z`
+Updated @| `2026-12-03T03:00:14Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
 
@@ -36,11 +36,11 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [云运维与容量规划](/1203_ML_Tasks_TimeSeries_Scenario_AIOps)
   - [x] [医疗信号 ECG EEG 分类](/1204_ML_Tasks_TimeSeries_Scenario_Medical)
 - 学习路径与项目
-  - [ ] 任务选型决策树 统计 机器学习 深度 基础模型
-  - [ ] 入门项目 电力负荷预测
-  - [ ] 进阶项目 多变量长期预测基准复现
-  - [ ] 工业项目 设备异常检测
-  - [ ] 论文复现与消融实验方法
+  - [x] [任务选型决策树 统计 机器学习 深度 基础模型](/1205_ML_Tasks_TimeSeries_Intro_ModelSelection)
+  - [x] [入门项目 电力负荷预测](/1206_ML_Tasks_TimeSeries_Project_Energy)
+  - [x] [进阶项目 多变量长期预测基准复现](/1207_ML_Tasks_TimeSeries_Project_LTSF)
+  - [x] [工业项目 设备异常检测](/1208_ML_Tasks_TimeSeries_Project_Anomaly)
+  - [x] [论文复现与消融实验方法](/1209_ML_Tasks_TimeSeries_Intro_Reproduction)
 
 ## 2 数学与统计基础
 
@@ -52,11 +52,11 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [马尔可夫过程进阶](https://junxnone.github.io/math/#/0018_概率论_随机过程初步_马尔可夫过程进阶)
   - [x] [高斯过程进阶](https://junxnone.github.io/math/#/0020_概率论_随机过程初步_高斯过程进阶)
   - [x] [隐马尔可夫模型](https://junxnone.github.io/math/#/0142_概率论_随机过程初步_隐马尔可夫模型)
-  - [ ] 白噪声与随机游走
-  - [ ] 自协方差与自相关函数
-  - [ ] 平稳性 弱平稳与严平稳
-  - [ ] 遍历性与单条序列估计
-  - [ ] 长记忆与分数差分
+  - [x] [白噪声与随机游走](/1210_ML_Tasks_TimeSeries_Math_WhiteNoiseRandomWalk)
+  - [x] [自协方差与自相关函数](/1211_ML_Tasks_TimeSeries_Math_ACF)
+  - [x] [平稳性 弱平稳与严平稳](/1212_ML_Tasks_TimeSeries_Math_Stationarity)
+  - [x] [遍历性与单条序列估计](/1212_ML_Tasks_TimeSeries_Math_Stationarity)
+  - [x] [长记忆与分数差分](/1213_ML_Tasks_TimeSeries_Math_LongMemory)
 - 数理统计
   - [x] [数理统计](https://junxnone.github.io/math/#/0068_数理统计)
   - [x] [点估计](https://junxnone.github.io/math/#/0070_数理统计_点估计)
@@ -68,7 +68,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [MCMC 采样](https://junxnone.github.io/math/#/0145_数理统计_贝叶斯统计_MCMC采样)
   - [x] [变分推断](https://junxnone.github.io/math/#/0146_数理统计_贝叶斯统计_变分推断)
   - [x] [重采样与非参数方法](https://junxnone.github.io/math/#/0075_数理统计_重采样与非参数方法)
-  - [ ] 单位根检验 ADF 与 KPSS
+  - [x] [单位根检验 ADF 与 KPSS](/1214_ML_Tasks_TimeSeries_Math_UnitRoot)
   - [ ] Ljung-Box 白噪声检验
   - [ ] 序列相关与异方差检验
 - 信号处理
@@ -392,5 +392,6 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [Pandas RoadMap](https://junxnone.github.io/xwiki/#/0338_Pandas_RoadMap)
   - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
+
 
 
