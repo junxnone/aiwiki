@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries RoadMap                            |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T02:31:23Z`                                 |
-| Updated @ | `2026-12-03T03:48:25Z`                                 |
+| Updated @ | `2026-12-03T03:54:13Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1194) |
 
@@ -253,24 +253,25 @@
       - [x] [PyTorch AMP 混合精度](/0596_Tools_Pytorch_Speed_AMP)
       - [x] [PyTorch 多卡 DDP](/0597_Tools_Pytorch_mGPUs_DDP)
       - [x] [滚动起点训练与验证集划分](/1274_ML_Tasks_TimeSeries_Deep_TrainingSplit)
-      - [ ] 学习率调度与早停
-      - [ ] 超参数搜索与 Optuna
+      - [x]
+        [学习率调度与早停](/1275_ML_Tasks_TimeSeries_Deep_LRScheduleEarlyStop)
+      - [x] [超参数搜索与 Optuna](/1276_ML_Tasks_TimeSeries_Deep_HPOOptuna)
 
 ## 7 深度学习 循环与卷积
 
   - RNN 系列
       - [x] [DeepAR](/0625_ML_Tasks_TimeSeries_Deep_DeepAR)
       - [x] [SegRNN](/0666_ML_Tasks_TimeSeries_Deep_SegRNN)
-      - [ ] LSTM 与 GRU 预测基线
-      - [ ] ES-RNN 统计与深度混合
+      - [x] [LSTM 与 GRU 预测基线](/1277_ML_Tasks_TimeSeries_Deep_LSTMGRU)
+      - [x] [ES-RNN 统计与深度混合](/1278_ML_Tasks_TimeSeries_Deep_ESRNN)
   - CNN 系列
       - [x] [TCN](/0626_ML_Tasks_TimeSeries_Deep_TCN)
       - [x] [SCINet](/0674_ML_Tasks_TimeSeries_Deep_SCINet)
       - [x] [MICN](/0683_ML_Tasks_TimeSeries_Deep_MICN)
       - [x] [TimesNet](/0631_ML_Tasks_TimeSeries_Deep_TimesNet)
       - [x] [LightTS](/0667_ML_Tasks_TimeSeries_Deep_LightTS)
-      - [ ] WaveNet
-      - [ ] LSTNet
+      - [x] [WaveNet](/1279_ML_Tasks_TimeSeries_Deep_WaveNet)
+      - [x] [LSTNet](/1280_ML_Tasks_TimeSeries_Deep_LSTNet)
 
 ## 8 深度学习 MLP 与线性
 
@@ -286,7 +287,8 @@
       - [x] [TSMixer](/0632_ML_Tasks_TimeSeries_Deep_TSMixer)
       - [x] [TimeMixer](/0633_ML_Tasks_TimeSeries_Deep_TimeMixer)
       - [x] [WPMixer](/0677_ML_Tasks_TimeSeries_Deep_WPMixer)
-      - [ ] MLP 与 Transformer 之争
+      - [x] [MLP 与 Transformer
+        之争](/1281_ML_Tasks_TimeSeries_Deep_MLPvsTransformer)
 
 ## 9 深度学习 Transformer
 
@@ -299,7 +301,7 @@
       - [x] [Pyraformer](/0684_ML_Tasks_TimeSeries_Deep_Pyraformer)
       - [x] [Non-stationary
         Transformer](/0669_ML_Tasks_TimeSeries_Deep_NonstationaryTransformer)
-      - [ ] LogTrans
+      - [x] [LogTrans](/1282_ML_Tasks_TimeSeries_Deep_LogTrans)
   - Patch 与通道建模
       - [x] [PatchTST](/0638_ML_Tasks_TimeSeries_Deep_PatchTST)
       - [x] [Crossformer](/0685_ML_Tasks_TimeSeries_Deep_Crossformer)
@@ -313,7 +315,8 @@
   - 协变量与可解释
       - [x] [TFT](/0634_ML_Tasks_TimeSeries_Deep_TFT)
       - [x] [MSGNet](/0675_ML_Tasks_TimeSeries_Deep_MSGNet)
-      - [ ] 图时空模型 STGCN 与 Graph WaveNet
+      - [x] [图时空模型 STGCN 与 Graph
+        WaveNet](/1283_ML_Tasks_TimeSeries_Deep_STGNN)
 
 ## 10 状态空间与 Mamba
 
@@ -323,7 +326,7 @@
       - [x] [S-Mamba](/0644_ML_Tasks_TimeSeries_Deep_SMamba)
       - [x] [单层 Mamba](/0687_ML_Tasks_TimeSeries_Deep_MambaSingleLayer)
       - [x] [LM 前沿 Mamba](/1169_LM_Frontier_Mamba)
-      - [ ] S5 与 LRU
+      - [x] [S5 与 LRU](/1284_ML_Tasks_TimeSeries_Deep_S5LRU)
       - [ ] SSM 与 Transformer 的取舍
 
 ## 11 表示学习与生成式模型
