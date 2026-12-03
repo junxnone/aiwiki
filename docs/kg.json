@@ -10369,6 +10369,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Intro ModelSelection",
+      "group": 5,
+      "title": "模型选型决策树",
+      "url": "https://junxnone.github.io/aiwiki/#/1205_ML_Tasks_TimeSeries_Intro_ModelSelection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Project Energy",
+      "group": 5,
+      "title": "入门项目 电力负荷预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1206_ML_Tasks_TimeSeries_Project_Energy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Project LTSF",
+      "group": 5,
+      "title": "进阶项目 多变量长期预测基准复现",
+      "url": "https://junxnone.github.io/aiwiki/#/1207_ML_Tasks_TimeSeries_Project_LTSF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Project Anomaly",
+      "group": 5,
+      "title": "工业项目 设备异常检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1208_ML_Tasks_TimeSeries_Project_Anomaly",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Intro Reproduction",
+      "group": 5,
+      "title": "论文复现与消融实验方法",
+      "url": "https://junxnone.github.io/aiwiki/#/1209_ML_Tasks_TimeSeries_Intro_Reproduction",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math WhiteNoiseRandomWalk",
+      "group": 5,
+      "title": "白噪声与随机游走",
+      "url": "https://junxnone.github.io/aiwiki/#/1210_ML_Tasks_TimeSeries_Math_WhiteNoiseRandomWalk",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math ACF",
+      "group": 5,
+      "title": "自协方差与自相关函数",
+      "url": "https://junxnone.github.io/aiwiki/#/1211_ML_Tasks_TimeSeries_Math_ACF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math Stationarity",
+      "group": 5,
+      "title": "平稳性 弱平稳与严平稳",
+      "url": "https://junxnone.github.io/aiwiki/#/1212_ML_Tasks_TimeSeries_Math_Stationarity",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math LongMemory",
+      "group": 5,
+      "title": "长记忆与分数差分",
+      "url": "https://junxnone.github.io/aiwiki/#/1213_ML_Tasks_TimeSeries_Math_LongMemory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math UnitRoot",
+      "group": 5,
+      "title": "单位根检验 ADF 与 KPSS",
+      "url": "https://junxnone.github.io/aiwiki/#/1214_ML_Tasks_TimeSeries_Math_UnitRoot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",

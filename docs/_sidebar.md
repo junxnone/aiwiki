@@ -600,9 +600,21 @@
   - [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)
   - Intro
     - [短期 中期 长期预测](/1197_ML_Tasks_TimeSeries_Intro_Horizon)
+    - [模型选型决策树](/1205_ML_Tasks_TimeSeries_Intro_ModelSelection)
     - [点预测与概率预测](/1196_ML_Tasks_TimeSeries_Intro_ProbForecast)
+    - [论文复现与消融实验方法](/1209_ML_Tasks_TimeSeries_Intro_Reproduction)
     - [时间序列任务对照](/1195_ML_Tasks_TimeSeries_Intro_TaskMap)
     - [单变量 多变量 与协变量](/1198_ML_Tasks_TimeSeries_Intro_Variates)
+  - Math
+    - [自协方差与自相关函数](/1211_ML_Tasks_TimeSeries_Math_ACF)
+    - [长记忆与分数差分](/1213_ML_Tasks_TimeSeries_Math_LongMemory)
+    - [平稳性 弱平稳与严平稳](/1212_ML_Tasks_TimeSeries_Math_Stationarity)
+    - [单位根检验 ADF 与 KPSS](/1214_ML_Tasks_TimeSeries_Math_UnitRoot)
+    - [白噪声与随机游走](/1210_ML_Tasks_TimeSeries_Math_WhiteNoiseRandomWalk)
+  - Project
+    - [工业项目 设备异常检测](/1208_ML_Tasks_TimeSeries_Project_Anomaly)
+    - [入门项目 电力负荷预测](/1206_ML_Tasks_TimeSeries_Project_Energy)
+    - [进阶项目 多变量长期预测基准复现](/1207_ML_Tasks_TimeSeries_Project_LTSF)
   - Scenario
     - [云运维与容量规划](/1203_ML_Tasks_TimeSeries_Scenario_AIOps)
     - [能源负荷与新能源出力预测](/1200_ML_Tasks_TimeSeries_Scenario_Energy)
@@ -1199,4 +1211,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1052281203</sub></kbd>
+<kbd><sub>@1100491203</sub></kbd>

@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-03 11:00&nbsp;&nbsp; [单位根检验 ADF 与 KPSS](/1214_ML_Tasks_TimeSeries_Math_UnitRoot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:UnitRoot
+- 2026-12-03 11:00&nbsp;&nbsp; [长记忆与分数差分](/1213_ML_Tasks_TimeSeries_Math_LongMemory)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:LongMemory
+- 2026-12-03 10:59&nbsp;&nbsp; [平稳性 弱平稳与严平稳](/1212_ML_Tasks_TimeSeries_Math_Stationarity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Stationarity
+- 2026-12-03 10:59&nbsp;&nbsp; [自协方差与自相关函数](/1211_ML_Tasks_TimeSeries_Math_ACF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ACF
+- 2026-12-03 10:59&nbsp;&nbsp; [白噪声与随机游走](/1210_ML_Tasks_TimeSeries_Math_WhiteNoiseRandomWalk)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:WhiteNoiseRandomWalk
+- 2026-12-03 10:59&nbsp;&nbsp; [论文复现与消融实验方法](/1209_ML_Tasks_TimeSeries_Intro_Reproduction)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Reproduction
+- 2026-12-03 10:59&nbsp;&nbsp; [工业项目 设备异常检测](/1208_ML_Tasks_TimeSeries_Project_Anomaly)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:Anomaly
+- 2026-12-03 10:59&nbsp;&nbsp; [进阶项目 多变量长期预测基准复现](/1207_ML_Tasks_TimeSeries_Project_LTSF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:LTSF
+- 2026-12-03 10:59&nbsp;&nbsp; [入门项目 电力负荷预测](/1206_ML_Tasks_TimeSeries_Project_Energy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:Energy
+- 2026-12-03 10:59&nbsp;&nbsp; [模型选型决策树](/1205_ML_Tasks_TimeSeries_Intro_ModelSelection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:ModelSelection
 - 2026-12-03 10:51&nbsp;&nbsp; [医疗信号 ECG EEG 分类](/1204_ML_Tasks_TimeSeries_Scenario_Medical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Medical
 - 2026-12-03 10:51&nbsp;&nbsp; [云运维与容量规划](/1203_ML_Tasks_TimeSeries_Scenario_AIOps)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:AIOps
 - 2026-12-03 10:51&nbsp;&nbsp; [工业设备预测性维护](/1202_ML_Tasks_TimeSeries_Scenario_Maintenance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Maintenance
@@ -1174,7 +1184,17 @@
 
 #### **Updated**
 
-- 2026-12-03 10:51&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 11:00&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 11:00&nbsp;&nbsp; [单位根检验 ADF 与 KPSS](/1214_ML_Tasks_TimeSeries_Math_UnitRoot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:UnitRoot
+- 2026-12-03 11:00&nbsp;&nbsp; [长记忆与分数差分](/1213_ML_Tasks_TimeSeries_Math_LongMemory)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:LongMemory
+- 2026-12-03 10:59&nbsp;&nbsp; [平稳性 弱平稳与严平稳](/1212_ML_Tasks_TimeSeries_Math_Stationarity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Stationarity
+- 2026-12-03 10:59&nbsp;&nbsp; [自协方差与自相关函数](/1211_ML_Tasks_TimeSeries_Math_ACF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ACF
+- 2026-12-03 10:59&nbsp;&nbsp; [白噪声与随机游走](/1210_ML_Tasks_TimeSeries_Math_WhiteNoiseRandomWalk)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:WhiteNoiseRandomWalk
+- 2026-12-03 10:59&nbsp;&nbsp; [论文复现与消融实验方法](/1209_ML_Tasks_TimeSeries_Intro_Reproduction)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Reproduction
+- 2026-12-03 10:59&nbsp;&nbsp; [工业项目 设备异常检测](/1208_ML_Tasks_TimeSeries_Project_Anomaly)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:Anomaly
+- 2026-12-03 10:59&nbsp;&nbsp; [进阶项目 多变量长期预测基准复现](/1207_ML_Tasks_TimeSeries_Project_LTSF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:LTSF
+- 2026-12-03 10:59&nbsp;&nbsp; [入门项目 电力负荷预测](/1206_ML_Tasks_TimeSeries_Project_Energy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:Energy
+- 2026-12-03 10:59&nbsp;&nbsp; [模型选型决策树](/1205_ML_Tasks_TimeSeries_Intro_ModelSelection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:ModelSelection
 - 2026-12-03 10:51&nbsp;&nbsp; [医疗信号 ECG EEG 分类](/1204_ML_Tasks_TimeSeries_Scenario_Medical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Medical
 - 2026-12-03 10:51&nbsp;&nbsp; [云运维与容量规划](/1203_ML_Tasks_TimeSeries_Scenario_AIOps)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:AIOps
 - 2026-12-03 10:51&nbsp;&nbsp; [工业设备预测性维护](/1202_ML_Tasks_TimeSeries_Scenario_Maintenance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Maintenance
