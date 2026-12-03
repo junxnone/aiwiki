@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-03 10:51&nbsp;&nbsp; [医疗信号 ECG EEG 分类](/1204_ML_Tasks_TimeSeries_Scenario_Medical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Medical
+- 2026-12-03 10:51&nbsp;&nbsp; [云运维与容量规划](/1203_ML_Tasks_TimeSeries_Scenario_AIOps)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:AIOps
+- 2026-12-03 10:51&nbsp;&nbsp; [工业设备预测性维护](/1202_ML_Tasks_TimeSeries_Scenario_Maintenance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Maintenance
+- 2026-12-03 10:51&nbsp;&nbsp; [金融波动率与风险](/1201_ML_Tasks_TimeSeries_Scenario_Finance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Finance
+- 2026-12-03 10:51&nbsp;&nbsp; [能源负荷与新能源出力预测](/1200_ML_Tasks_TimeSeries_Scenario_Energy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Energy
+- 2026-12-03 10:51&nbsp;&nbsp; [零售与供应链需求预测](/1199_ML_Tasks_TimeSeries_Scenario_Retail)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Retail
+- 2026-12-03 10:51&nbsp;&nbsp; [单变量 多变量 与协变量](/1198_ML_Tasks_TimeSeries_Intro_Variates)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Variates
+- 2026-12-03 10:51&nbsp;&nbsp; [短期 中期 长期预测](/1197_ML_Tasks_TimeSeries_Intro_Horizon)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Horizon
+- 2026-12-03 10:50&nbsp;&nbsp; [点预测与概率预测](/1196_ML_Tasks_TimeSeries_Intro_ProbForecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:ProbForecast
+- 2026-12-03 10:50&nbsp;&nbsp; [时间序列任务对照](/1195_ML_Tasks_TimeSeries_Intro_TaskMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:TaskMap
 - 2026-12-03 10:31&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-02 23:06&nbsp;&nbsp; [对抗蒸馏](/1193_MO_KD_LLM_Adversarial)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:LLM :bookmark:Adversarial
 - 2026-12-02 22:55&nbsp;&nbsp; [大模型评估总览](/1192_LM_Eval_Overview)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:Overview
@@ -1164,7 +1174,17 @@
 
 #### **Updated**
 
-- 2026-12-03 10:31&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 10:51&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 10:51&nbsp;&nbsp; [医疗信号 ECG EEG 分类](/1204_ML_Tasks_TimeSeries_Scenario_Medical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Medical
+- 2026-12-03 10:51&nbsp;&nbsp; [云运维与容量规划](/1203_ML_Tasks_TimeSeries_Scenario_AIOps)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:AIOps
+- 2026-12-03 10:51&nbsp;&nbsp; [工业设备预测性维护](/1202_ML_Tasks_TimeSeries_Scenario_Maintenance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Maintenance
+- 2026-12-03 10:51&nbsp;&nbsp; [金融波动率与风险](/1201_ML_Tasks_TimeSeries_Scenario_Finance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Finance
+- 2026-12-03 10:51&nbsp;&nbsp; [能源负荷与新能源出力预测](/1200_ML_Tasks_TimeSeries_Scenario_Energy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Energy
+- 2026-12-03 10:51&nbsp;&nbsp; [零售与供应链需求预测](/1199_ML_Tasks_TimeSeries_Scenario_Retail)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Retail
+- 2026-12-03 10:51&nbsp;&nbsp; [单变量 多变量 与协变量](/1198_ML_Tasks_TimeSeries_Intro_Variates)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Variates
+- 2026-12-03 10:51&nbsp;&nbsp; [短期 中期 长期预测](/1197_ML_Tasks_TimeSeries_Intro_Horizon)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Horizon
+- 2026-12-03 10:50&nbsp;&nbsp; [点预测与概率预测](/1196_ML_Tasks_TimeSeries_Intro_ProbForecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:ProbForecast
+- 2026-12-03 10:50&nbsp;&nbsp; [时间序列任务对照](/1195_ML_Tasks_TimeSeries_Intro_TaskMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:TaskMap
 - 2026-12-02 23:07&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
 - 2026-12-02 23:06&nbsp;&nbsp; [对抗蒸馏](/1193_MO_KD_LLM_Adversarial)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:LLM :bookmark:Adversarial
 - 2026-12-02 22:55&nbsp;&nbsp; [大模型评估总览](/1192_LM_Eval_Overview)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:Overview

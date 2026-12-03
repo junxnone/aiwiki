@@ -10279,6 +10279,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Intro TaskMap",
+      "group": 5,
+      "title": "时间序列任务对照",
+      "url": "https://junxnone.github.io/aiwiki/#/1195_ML_Tasks_TimeSeries_Intro_TaskMap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Intro ProbForecast",
+      "group": 5,
+      "title": "点预测与概率预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1196_ML_Tasks_TimeSeries_Intro_ProbForecast",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Intro Horizon",
+      "group": 5,
+      "title": "短期 中期 长期预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1197_ML_Tasks_TimeSeries_Intro_Horizon",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Intro Variates",
+      "group": 5,
+      "title": "单变量 多变量 与协变量",
+      "url": "https://junxnone.github.io/aiwiki/#/1198_ML_Tasks_TimeSeries_Intro_Variates",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Scenario Retail",
+      "group": 5,
+      "title": "零售与供应链需求预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1199_ML_Tasks_TimeSeries_Scenario_Retail",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Scenario Energy",
+      "group": 5,
+      "title": "能源负荷与新能源出力预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1200_ML_Tasks_TimeSeries_Scenario_Energy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Scenario Finance",
+      "group": 5,
+      "title": "金融波动率与风险",
+      "url": "https://junxnone.github.io/aiwiki/#/1201_ML_Tasks_TimeSeries_Scenario_Finance",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Scenario Maintenance",
+      "group": 5,
+      "title": "工业设备预测性维护",
+      "url": "https://junxnone.github.io/aiwiki/#/1202_ML_Tasks_TimeSeries_Scenario_Maintenance",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Scenario AIOps",
+      "group": 5,
+      "title": "云运维与容量规划",
+      "url": "https://junxnone.github.io/aiwiki/#/1203_ML_Tasks_TimeSeries_Scenario_AIOps",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Scenario Medical",
+      "group": 5,
+      "title": "医疗信号 ECG EEG 分类",
+      "url": "https://junxnone.github.io/aiwiki/#/1204_ML_Tasks_TimeSeries_Scenario_Medical",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",

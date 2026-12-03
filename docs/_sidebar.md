@@ -598,6 +598,18 @@
     - [TiRex](/0681_ML_Tasks_TimeSeries_Foundation_TiRex)
     - [Chronos2](/0682_ML_Tasks_TimeSeries_Foundation_Chronos2)
   - [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)
+  - Intro
+    - [短期 中期 长期预测](/1197_ML_Tasks_TimeSeries_Intro_Horizon)
+    - [点预测与概率预测](/1196_ML_Tasks_TimeSeries_Intro_ProbForecast)
+    - [时间序列任务对照](/1195_ML_Tasks_TimeSeries_Intro_TaskMap)
+    - [单变量 多变量 与协变量](/1198_ML_Tasks_TimeSeries_Intro_Variates)
+  - Scenario
+    - [云运维与容量规划](/1203_ML_Tasks_TimeSeries_Scenario_AIOps)
+    - [能源负荷与新能源出力预测](/1200_ML_Tasks_TimeSeries_Scenario_Energy)
+    - [金融波动率与风险](/1201_ML_Tasks_TimeSeries_Scenario_Finance)
+    - [工业设备预测性维护](/1202_ML_Tasks_TimeSeries_Scenario_Maintenance)
+    - [医疗信号 ECG EEG 分类](/1204_ML_Tasks_TimeSeries_Scenario_Medical)
+    - [零售与供应链需求预测](/1199_ML_Tasks_TimeSeries_Scenario_Retail)
 - [大模型](/0408_LM)
   - [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)
   - [Lifecycle](/0817_LM_Lifecycle)
@@ -1187,4 +1199,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1033381203</sub></kbd>
+<kbd><sub>@1052281203</sub></kbd>
