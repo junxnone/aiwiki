@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries RoadMap                            |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T02:31:23Z`                                 |
-| Updated @ | `2026-12-03T03:26:20Z`                                 |
+| Updated @ | `2026-12-03T03:34:38Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1194) |
 
@@ -178,22 +178,25 @@
         滤波预测](/1243_ML_Tasks_TimeSeries_Classical_StateSpace)
       - [x] [结构时间序列](/1243_ML_Tasks_TimeSeries_Classical_StateSpace)
       - [x] [VAR 向量自回归](/1244_ML_Tasks_TimeSeries_Classical_VAR)
-      - [ ] 协整与 VECM
-      - [ ] 动态因子模型
+      - [x] [协整与
+        VECM](/1245_ML_Tasks_TimeSeries_Classical_Cointegration)
+      - [x] [动态因子模型](/1246_ML_Tasks_TimeSeries_Classical_DynamicFactor)
   - 特殊数据与不确定性
-      - [ ] ARCH 与 GARCH 波动率
-      - [ ] 间歇需求 Croston 与 TSB
-      - [ ] 层级预测与协调
-      - [ ] 预测组合
-      - [ ] 共形预测与预测区间校准
+      - [x] [ARCH 与 GARCH
+        波动率](/1247_ML_Tasks_TimeSeries_Classical_GARCH)
+      - [x] [间歇需求 Croston 与
+        TSB](/1248_ML_Tasks_TimeSeries_Classical_Croston)
+      - [x] [层级预测与协调](/1249_ML_Tasks_TimeSeries_Classical_Hierarchical)
+      - [x] [预测组合](/1250_ML_Tasks_TimeSeries_Classical_Combination)
+      - [x] [共形预测与预测区间校准](/1251_ML_Tasks_TimeSeries_Classical_Conformal)
 
 ## 5 机器学习方法
 
   - 监督学习化
       - [x] [机器学习时间序列模型](/0605_ML_Tasks_TimeSeries_ML)
-      - [ ] 滑窗与多步预测四种策略
-      - [ ] 滞后 滚动 日历 傅里叶特征
-      - [ ] 时序交叉验证与泄漏
+      - [x] [滑窗与多步预测四种策略](/1252_ML_Tasks_TimeSeries_ML_Multistep)
+      - [x] [滞后 滚动 日历 傅里叶特征](/1253_ML_Tasks_TimeSeries_ML_Features)
+      - [x] [时序交叉验证与泄漏](/1254_ML_Tasks_TimeSeries_ML_TimeSeriesCV)
       - [ ] 全局模型与局部模型
       - [ ] 树模型为何不会外推
   - 集成与线性
