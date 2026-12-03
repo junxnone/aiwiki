@@ -1204,6 +1204,7 @@
 
 #### **Updated**
 
+- 2026-12-03 11:19&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-03 11:19&nbsp;&nbsp; [移动平均与加权平滑](/1234_ML_Tasks_TimeSeries_Classical_MovingAverage)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:MovingAverage
 - 2026-12-03 11:19&nbsp;&nbsp; [朴素 季节朴素 漂移基线](/1233_ML_Tasks_TimeSeries_Classical_Baselines)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Baselines
 - 2026-12-03 11:19&nbsp;&nbsp; [分层 分组序列的组织方式](/1232_ML_Tasks_TimeSeries_Data_Hierarchy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Hierarchy
@@ -1214,7 +1215,6 @@
 - 2026-12-03 11:19&nbsp;&nbsp; [数据泄漏与前视偏差](/1227_ML_Tasks_TimeSeries_Data_Leakage)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Leakage
 - 2026-12-03 11:18&nbsp;&nbsp; [节假日与日历特征](/1226_ML_Tasks_TimeSeries_Data_Calendar)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Calendar
 - 2026-12-03 11:18&nbsp;&nbsp; [异常值与突变点处理](/1225_ML_Tasks_TimeSeries_Data_Outliers)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Outliers
-- 2026-12-03 11:10&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-03 11:10&nbsp;&nbsp; [缺失值与不规则采样](/1224_ML_Tasks_TimeSeries_Data_Missing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Missing
 - 2026-12-03 11:10&nbsp;&nbsp; [重采样 对齐与时区处理](/1223_ML_Tasks_TimeSeries_Data_Resampling)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Resampling
 - 2026-12-03 11:10&nbsp;&nbsp; [异常检测基准 SMD MSL SWaT UCR-Anomaly](/1222_ML_Tasks_TimeSeries_Data_AnomalyBenchmarks)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:AnomalyBenchmarks
