@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries ML GlobalLocal                     |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T03:40:06Z`                                 |
-| Updated @ | `2026-12-03T03:40:06Z`                                 |
+| Updated @ | `2026-12-03T03:42:37Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1255) |
 
@@ -14,7 +14,7 @@
 面对成千上万条时间序列（每个
 SKU、每台设备、每个门店一条），有两种建模思路：**局部模型**（local）为**每条序列单独**拟合一个模型；**全局模型**（global）用**所有序列一起**训练**一个**模型。传统统计方法（ARIMA、ETS）天然是局部的；GBDT
 与深度学习天然适合全局。近年的竞赛（M4、M5）与大量工业实践表明：**序列多且有相似性时，全局模型往往更准、更省**。基础模型
-[基础模型预测方法](0609_ML_Tasks_TimeSeries_Foundation.md)
+[基础模型预测方法](0608_ML_Tasks_TimeSeries_Foundation.md)
 则是全局思想的极致。
 
 ## 两种范式
