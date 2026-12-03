@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-03 10:31&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-02 23:06&nbsp;&nbsp; [对抗蒸馏](/1193_MO_KD_LLM_Adversarial)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:LLM :bookmark:Adversarial
 - 2026-12-02 22:55&nbsp;&nbsp; [大模型评估总览](/1192_LM_Eval_Overview)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:Overview
 - 2026-12-02 21:10&nbsp;&nbsp; [大模型与知识图谱](/1191_LM_Frontier_KnowledgeGraph)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:KnowledgeGraph
@@ -1163,6 +1164,7 @@
 
 #### **Updated**
 
+- 2026-12-03 10:31&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-02 23:07&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
 - 2026-12-02 23:06&nbsp;&nbsp; [对抗蒸馏](/1193_MO_KD_LLM_Adversarial)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:LLM :bookmark:Adversarial
 - 2026-12-02 22:55&nbsp;&nbsp; [大模型评估总览](/1192_LM_Eval_Overview)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:Overview

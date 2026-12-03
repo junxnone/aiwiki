@@ -8956,6 +8956,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries RoadMap",
+      "group": 4,
+      "title": "[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)",
+      "url": "https://junxnone.github.io/aiwiki/#/",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification LeNet",
       "group": 5,
       "title": "LeNet",
@@ -15906,6 +15915,13 @@
     {
       "source": "aiwiki ML Tasks TimeSeries",
       "target": "aiwiki ML Tasks TimeSeries Timeline",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries",
+      "target": "aiwiki ML Tasks TimeSeries RoadMap",
       "value": 4,
       "visible": true,
       "expand": true
