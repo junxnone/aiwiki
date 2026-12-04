@@ -12214,6 +12214,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Classical BayesianStructuralTS",
+      "group": 5,
+      "title": "贝叶斯结构时间序列 BSTS",
+      "url": "https://junxnone.github.io/aiwiki/#/1410_ML_Tasks_TimeSeries_Classical_BayesianStructuralTS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical BayesianVAR",
+      "group": 5,
+      "title": "贝叶斯 VAR",
+      "url": "https://junxnone.github.io/aiwiki/#/1411_ML_Tasks_TimeSeries_Classical_BayesianVAR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical InterventionAnalysis",
+      "group": 5,
+      "title": "干预分析与传递函数模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1412_ML_Tasks_TimeSeries_Classical_InterventionAnalysis",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical CausalImpact",
+      "group": 5,
+      "title": "CausalImpact 与合成控制",
+      "url": "https://junxnone.github.io/aiwiki/#/1413_ML_Tasks_TimeSeries_Classical_CausalImpact",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical DiffInDiff",
+      "group": 5,
+      "title": "双重差分 DiD 与事件研究",
+      "url": "https://junxnone.github.io/aiwiki/#/1414_ML_Tasks_TimeSeries_Classical_DiffInDiff",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical StochasticVolatility",
+      "group": 5,
+      "title": "随机波动率模型 SV",
+      "url": "https://junxnone.github.io/aiwiki/#/1415_ML_Tasks_TimeSeries_Classical_StochasticVolatility",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical ARFIMA",
+      "group": 5,
+      "title": "ARFIMA 分数整合",
+      "url": "https://junxnone.github.io/aiwiki/#/1416_ML_Tasks_TimeSeries_Classical_ARFIMA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical ThresholdCointegration",
+      "group": 5,
+      "title": "门限协整",
+      "url": "https://junxnone.github.io/aiwiki/#/1417_ML_Tasks_TimeSeries_Classical_ThresholdCointegration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical PanelTimeSeries",
+      "group": 5,
+      "title": "面板时间序列",
+      "url": "https://junxnone.github.io/aiwiki/#/1418_ML_Tasks_TimeSeries_Classical_PanelTimeSeries",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical RobustARIMA",
+      "group": 5,
+      "title": "鲁棒 ARIMA 与异常值调整",
+      "url": "https://junxnone.github.io/aiwiki/#/1419_ML_Tasks_TimeSeries_Classical_RobustARIMA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -18704,6 +18794,76 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Classical",
       "target": "aiwiki ML Tasks TimeSeries Classical HiddenSemiMarkov",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical BayesianStructuralTS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical BayesianVAR",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical InterventionAnalysis",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical CausalImpact",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical DiffInDiff",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical StochasticVolatility",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical ARFIMA",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical ThresholdCointegration",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical PanelTimeSeries",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical RobustARIMA",
       "value": 5,
       "visible": true,
       "expand": true
