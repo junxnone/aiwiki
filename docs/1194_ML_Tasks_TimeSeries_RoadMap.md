@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries RoadMap
 -- | --
 Created @ | `2026-12-03T02:31:23Z`
-Updated @| `2026-12-04T10:08:10Z`
+Updated @| `2026-12-04T10:15:27Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
 
@@ -253,9 +253,9 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [面板时间序列](/1418_ML_Tasks_TimeSeries_Classical_PanelTimeSeries)
 - 鲁棒与自动化
   - [x] [鲁棒 ARIMA 与异常值调整](/1419_ML_Tasks_TimeSeries_Classical_RobustARIMA)
-  - [ ] 自动预测流程 auto.arima
-  - [ ] 预测区间的 bootstrap
-  - [ ] 非参数预测 核回归与 LOESS
+  - [x] [自动预测流程 auto.arima](/1420_ML_Tasks_TimeSeries_Classical_AutoForecasting)
+  - [x] [预测区间的 bootstrap](/1421_ML_Tasks_TimeSeries_Classical_BootstrapIntervals)
+  - [x] [非参数预测 核回归与 LOESS](/1422_ML_Tasks_TimeSeries_Classical_NonparametricForecast)
 
 ## 6 预测通用技术
 
@@ -302,14 +302,14 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [Isolation Forest](/0733_ML_OML_IsolationForest)
   - [x] [PCA](/0731_ML_OML_PCA)
 - 特征与可解释
-  - [ ] 特征选择与滚动重要性
-  - [ ] SHAP 与时序可解释
-  - [ ] 目标编码与类别特征
-  - [ ] 实体嵌入与序列 ID 嵌入
+  - [x] [特征选择与滚动重要性](/1423_ML_Tasks_TimeSeries_ML_FeatureSelection)
+  - [x] [SHAP 与时序可解释](/1424_ML_Tasks_TimeSeries_ML_SHAP)
+  - [x] [目标编码与类别特征](/1425_ML_Tasks_TimeSeries_ML_TargetEncoding)
+  - [x] [实体嵌入与序列 ID 嵌入](/1426_ML_Tasks_TimeSeries_ML_EntityEmbedding)
 - 更多模型
-  - [ ] XGBoost 时序实战
-  - [ ] CatBoost 预测
-  - [ ] 分位数随机森林与 ExtraTrees
+  - [x] [XGBoost 时序实战](/1427_ML_Tasks_TimeSeries_ML_XGBoost)
+  - [x] [CatBoost 预测](/1428_ML_Tasks_TimeSeries_ML_CatBoost)
+  - [x] [分位数随机森林与 ExtraTrees](/1429_ML_Tasks_TimeSeries_ML_QuantileForest)
   - [ ] 高斯过程回归预测
   - [ ] 核方法与随机傅里叶特征
   - [ ] 贝叶斯线性与动态回归
@@ -794,6 +794,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [Pandas RoadMap](https://junxnone.github.io/xwiki/#/0338_Pandas_RoadMap)
   - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
+
 
 
 
