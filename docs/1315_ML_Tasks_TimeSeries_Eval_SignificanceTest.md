@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Eval SignificanceTest
 -- | --
 Created @ | `2026-12-03T04:20:35Z`
-Updated @| `2026-12-03T04:20:35Z`
+Updated @| `2026-12-04T03:51:06Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1315)
 
@@ -125,7 +125,7 @@ stat, p = friedmanchisquare(*[scores_by_model[m] for m in models])   # scores: Â
 ## Reference
 
 - [Diebold & Mariano, Comparing Predictive Accuracy (Journal of Business & Economic Statistics, 1995)](https://doi.org/10.1080/07350015.1995.10524599)
-- [Harvey, Leybourne, Newbold, Testing the equality of prediction mean squared errors (IJF, 1997)](https://doi.org/10.1016/S0169-2070(96)00719-4)
+- [Harvey, Leybourne, Newbold, Testing the equality of prediction mean squared errors (IJF, 1997)](https://doi.org/10.1016/S0169-2070%2896%2900719-4)
 - [Hansen, Lunde, Nason, The Model Confidence Set (Econometrica, 2011)](https://doi.org/10.3982/ECTA5771)
 - [Dem≈°ar, Statistical Comparisons of Classifiers over Multiple Data Sets (JMLR, 2006)](https://jmlr.org/papers/v7/demsar06a.html)
 - [Giacomini & White, Tests of Conditional Predictive Ability (Econometrica, 2006)](https://doi.org/10.1111/j.1468-0262.2006.00718.x)
