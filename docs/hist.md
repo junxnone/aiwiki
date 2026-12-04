@@ -1319,6 +1319,31 @@
 
 #### **Updated**
 
+- 2026-12-04 11:50&nbsp;&nbsp; [批量预测与在线更新](/1326_ML_Tasks_TimeSeries_Engineering_BatchOnline)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:BatchOnline
+- 2026-12-04 11:50&nbsp;&nbsp; [滚动起点训练与验证集划分](/1274_ML_Tasks_TimeSeries_Deep_TrainingSplit)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TrainingSplit
+- 2026-12-04 11:50&nbsp;&nbsp; [S5 与 LRU](/1284_ML_Tasks_TimeSeries_Deep_S5LRU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:S5LRU
+- 2026-12-04 11:50&nbsp;&nbsp; [分位数损失与概率输出头](/1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:ProbabilisticHead
+- 2026-12-04 11:50&nbsp;&nbsp; [RevIN 可逆实例归一化](/1229_ML_Tasks_TimeSeries_Data_RevIN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:RevIN
+- 2026-12-04 11:50&nbsp;&nbsp; [M3 M4 M5 预测竞赛数据](/1220_ML_Tasks_TimeSeries_Data_MCompetitions)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:MCompetitions
+- 2026-12-04 11:50&nbsp;&nbsp; [数据泄漏与前视偏差](/1227_ML_Tasks_TimeSeries_Data_Leakage)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Leakage
+- 2026-12-04 11:50&nbsp;&nbsp; [分层 分组序列的组织方式](/1232_ML_Tasks_TimeSeries_Data_Hierarchy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Hierarchy
+- 2026-12-04 11:50&nbsp;&nbsp; [异常检测基准 SMD MSL SWaT UCR-Anomaly](/1222_ML_Tasks_TimeSeries_Data_AnomalyBenchmarks)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:AnomalyBenchmarks
+- 2026-12-04 11:50&nbsp;&nbsp; [VAR 向量自回归](/1244_ML_Tasks_TimeSeries_Classical_VAR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:VAR
+- 2026-12-04 11:50&nbsp;&nbsp; [Theta 方法](/1240_ML_Tasks_TimeSeries_Classical_Theta)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Theta
+- 2026-12-04 11:50&nbsp;&nbsp; [状态空间与 Kalman 滤波预测](/1243_ML_Tasks_TimeSeries_Classical_StateSpace)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:StateSpace
+- 2026-12-04 11:50&nbsp;&nbsp; [层级预测与协调](/1249_ML_Tasks_TimeSeries_Classical_Hierarchical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Hierarchical
+- 2026-12-04 11:50&nbsp;&nbsp; [ARCH 与 GARCH 波动率](/1247_ML_Tasks_TimeSeries_Classical_GARCH)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:GARCH
+- 2026-12-04 11:50&nbsp;&nbsp; [ETS 状态空间框架](/1335_ML_Tasks_TimeSeries_Classical_ETSStateSpace)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ETSStateSpace
+- 2026-12-04 11:50&nbsp;&nbsp; [间歇需求 Croston 与 TSB](/1248_ML_Tasks_TimeSeries_Classical_Croston)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Croston
+- 2026-12-04 11:50&nbsp;&nbsp; [共形预测与预测区间校准](/1251_ML_Tasks_TimeSeries_Classical_Conformal)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Conformal
+- 2026-12-04 11:50&nbsp;&nbsp; [预测组合](/1250_ML_Tasks_TimeSeries_Classical_Combination)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Combination
+- 2026-12-04 11:50&nbsp;&nbsp; [协整与 VECM](/1245_ML_Tasks_TimeSeries_Classical_Cointegration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Cointegration
+- 2026-12-04 11:49&nbsp;&nbsp; [朴素 季节朴素 漂移基线](/1233_ML_Tasks_TimeSeries_Classical_Baselines)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Baselines
+- 2026-12-04 11:49&nbsp;&nbsp; [阈值选择 POT 与动态阈值](/1307_ML_Tasks_TimeSeries_Anomaly_Threshold)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:Threshold
+- 2026-12-04 11:49&nbsp;&nbsp; [PCA 与残差方法](/1301_ML_Tasks_TimeSeries_Anomaly_PCAResidual)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:PCAResidual
+- 2026-12-04 11:49&nbsp;&nbsp; [点调整 PA 的陷阱与 VUS 指标](/1306_ML_Tasks_TimeSeries_Anomaly_PointAdjust)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:PointAdjust
+- 2026-12-04 11:49&nbsp;&nbsp; [基准 TSB-AD 与数据质量问题](/1308_ML_Tasks_TimeSeries_Anomaly_TSBAD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:TSBAD
+- 2026-12-04 11:49&nbsp;&nbsp; [告警降噪与根因分析](/1309_ML_Tasks_TimeSeries_Anomaly_AlertReduction)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:AlertReduction
 - 2026-12-04 11:46&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-04 11:46&nbsp;&nbsp; [TNC 时间邻域编码](/1349_ML_Tasks_TimeSeries_Generative_TNC)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TNC
 - 2026-12-04 11:46&nbsp;&nbsp; [LRU 线性循环单元](/1348_ML_Tasks_TimeSeries_Deep_LRU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LRU
@@ -1363,14 +1388,12 @@
 - 2026-12-04 10:55&nbsp;&nbsp; [经典统计时间序列模型](/0604_ML_Tasks_TimeSeries_Classical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical
 - 2026-12-04 10:55&nbsp;&nbsp; [时间序列模型](/0603_ML_Tasks_TimeSeries)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries
 - 2026-12-04 10:54&nbsp;&nbsp; [kNN 与 动态时间规整 DTW](/1260_ML_Tasks_TimeSeries_ML_DTW)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:DTW
-- 2026-12-04 10:54&nbsp;&nbsp; [状态空间与 Kalman 滤波预测](/1243_ML_Tasks_TimeSeries_Classical_StateSpace)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:StateSpace
 - 2026-12-04 10:54&nbsp;&nbsp; [简单 Holt Holt-Winters 指数平滑与 ETS](/1239_ML_Tasks_TimeSeries_Classical_ExpSmoothing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ExpSmoothing
 - 2026-12-04 10:54&nbsp;&nbsp; [季节 趋势分解 STL](/1230_ML_Tasks_TimeSeries_Data_STL)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:STL
 - 2026-12-04 10:54&nbsp;&nbsp; [Ljung-Box 白噪声检验与序列相关检验](/1215_ML_Tasks_TimeSeries_Math_ResidualTests)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ResidualTests
 - 2026-12-04 10:54&nbsp;&nbsp; [平稳性 弱平稳与严平稳](/1212_ML_Tasks_TimeSeries_Math_Stationarity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Stationarity
 - 2026-12-04 10:52&nbsp;&nbsp; [DTW 算法与约束](/1337_ML_Tasks_TimeSeries_ML_DTWAlgorithm)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:DTWAlgorithm
 - 2026-12-04 10:52&nbsp;&nbsp; [结构时间序列](/1336_ML_Tasks_TimeSeries_Classical_StructuralTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:StructuralTS
-- 2026-12-04 10:52&nbsp;&nbsp; [ETS 状态空间框架](/1335_ML_Tasks_TimeSeries_Classical_ETSStateSpace)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ETSStateSpace
 - 2026-12-04 10:52&nbsp;&nbsp; [X-13 与 MSTL 分解](/1334_ML_Tasks_TimeSeries_Data_X13MSTL)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:X13MSTL
 - 2026-12-04 10:52&nbsp;&nbsp; [序列相关与异方差检验](/1333_ML_Tasks_TimeSeries_Math_SerialCorrelationTests)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:SerialCorrelationTests
 - 2026-12-04 10:52&nbsp;&nbsp; [遍历性与单条序列估计](/1332_ML_Tasks_TimeSeries_Math_Ergodicity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Ergodicity
@@ -1379,7 +1402,6 @@
 - 2026-12-03 12:26&nbsp;&nbsp; [概念漂移与再训练策略](/1329_ML_Tasks_TimeSeries_Engineering_Drift)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Drift
 - 2026-12-03 12:26&nbsp;&nbsp; [特征管道与特征存储](/1328_ML_Tasks_TimeSeries_Engineering_FeatureStore)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:FeatureStore
 - 2026-12-03 12:26&nbsp;&nbsp; [边缘端与流式推理](/1327_ML_Tasks_TimeSeries_Engineering_EdgeStreaming)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:EdgeStreaming
-- 2026-12-03 12:25&nbsp;&nbsp; [批量预测与在线更新](/1326_ML_Tasks_TimeSeries_Engineering_BatchOnline)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:BatchOnline
 - 2026-12-03 12:25&nbsp;&nbsp; [OpenVINO 部署时序模型](/1325_ML_Tasks_TimeSeries_Engineering_OpenVINO)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:OpenVINO
 - 2026-12-03 12:21&nbsp;&nbsp; [tsai 与 tslearn](/1324_ML_Tasks_TimeSeries_Tools_tsaitslearn)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:tsaitslearn
 - 2026-12-03 12:21&nbsp;&nbsp; [Time-Series-Library 复现](/1323_ML_Tasks_TimeSeries_Tools_TimeSeriesLibrary)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:TimeSeriesLibrary
@@ -1396,15 +1418,10 @@
 - 2026-12-03 12:14&nbsp;&nbsp; [分位数损失 覆盖率 与 CRPS](/1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:QuantileCoverage
 - 2026-12-03 12:14&nbsp;&nbsp; [MAPE sMAPE MASE](/1311_ML_Tasks_TimeSeries_Metrics_MAPEMASE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:MAPEMASE
 - 2026-12-03 12:14&nbsp;&nbsp; [MAE MSE RMSE 与尺度问题](/1310_ML_Tasks_TimeSeries_Metrics_MAEMSE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:MAEMSE
-- 2026-12-03 12:14&nbsp;&nbsp; [告警降噪与根因分析](/1309_ML_Tasks_TimeSeries_Anomaly_AlertReduction)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:AlertReduction
-- 2026-12-03 12:14&nbsp;&nbsp; [基准 TSB-AD 与数据质量问题](/1308_ML_Tasks_TimeSeries_Anomaly_TSBAD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:TSBAD
-- 2026-12-03 12:14&nbsp;&nbsp; [阈值选择 POT 与动态阈值](/1307_ML_Tasks_TimeSeries_Anomaly_Threshold)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:Threshold
-- 2026-12-03 12:14&nbsp;&nbsp; [点调整 PA 的陷阱与 VUS 指标](/1306_ML_Tasks_TimeSeries_Anomaly_PointAdjust)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:PointAdjust
 - 2026-12-03 12:13&nbsp;&nbsp; [LLM 零样本异常检测](/1305_ML_Tasks_TimeSeries_Anomaly_LLMZeroShot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:LLMZeroShot
 - 2026-12-03 12:07&nbsp;&nbsp; [预测类 与 对比学习类](/1304_ML_Tasks_TimeSeries_Anomaly_PredictionContrastive)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:PredictionContrastive
 - 2026-12-03 12:07&nbsp;&nbsp; [重构类 USAD 与 LSTM-AE](/1303_ML_Tasks_TimeSeries_Anomaly_Reconstruction)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:Reconstruction
 - 2026-12-03 12:07&nbsp;&nbsp; [Matrix Profile 子序列异常](/1302_ML_Tasks_TimeSeries_Anomaly_MatrixProfile)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:MatrixProfile
-- 2026-12-03 12:07&nbsp;&nbsp; [PCA 与残差方法](/1301_ML_Tasks_TimeSeries_Anomaly_PCAResidual)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:PCAResidual
 - 2026-12-03 12:07&nbsp;&nbsp; [距离与密度方法 LOF kNN](/1300_ML_Tasks_TimeSeries_Anomaly_DistanceDensity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DistanceDensity
 - 2026-12-03 12:07&nbsp;&nbsp; [控制图 3σ CUSUM EWMA](/1299_ML_Tasks_TimeSeries_Anomaly_ControlChart)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:ControlChart
 - 2026-12-03 12:07&nbsp;&nbsp; [基础模型选型与部署成本](/1298_ML_Tasks_TimeSeries_Foundation_SelectionCost)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:SelectionCost
@@ -1421,7 +1438,6 @@
 - 2026-12-03 11:59&nbsp;&nbsp; [TF-C 时频一致性对比](/1287_ML_Tasks_TimeSeries_Generative_TFC)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TFC
 - 2026-12-03 11:59&nbsp;&nbsp; [CoST 与 TNC](/1286_ML_Tasks_TimeSeries_Generative_CoSTTNC)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:CoSTTNC
 - 2026-12-03 11:59&nbsp;&nbsp; [SSM 与 Transformer 的取舍](/1285_ML_Tasks_TimeSeries_Deep_SSMvsTransformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SSMvsTransformer
-- 2026-12-03 11:54&nbsp;&nbsp; [S5 与 LRU](/1284_ML_Tasks_TimeSeries_Deep_S5LRU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:S5LRU
 - 2026-12-03 11:54&nbsp;&nbsp; [图时空模型 STGCN 与 Graph WaveNet](/1283_ML_Tasks_TimeSeries_Deep_STGNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:STGNN
 - 2026-12-03 11:53&nbsp;&nbsp; [LogTrans](/1282_ML_Tasks_TimeSeries_Deep_LogTrans)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LogTrans
 - 2026-12-03 11:53&nbsp;&nbsp; [MLP 与 Transformer 之争](/1281_ML_Tasks_TimeSeries_Deep_MLPvsTransformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MLPvsTransformer
@@ -1431,13 +1447,11 @@
 - 2026-12-03 11:53&nbsp;&nbsp; [LSTM 与 GRU 预测基线](/1277_ML_Tasks_TimeSeries_Deep_LSTMGRU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LSTMGRU
 - 2026-12-03 11:53&nbsp;&nbsp; [超参数搜索与 Optuna](/1276_ML_Tasks_TimeSeries_Deep_HPOOptuna)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:HPOOptuna
 - 2026-12-03 11:53&nbsp;&nbsp; [学习率调度与早停](/1275_ML_Tasks_TimeSeries_Deep_LRScheduleEarlyStop)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LRScheduleEarlyStop
-- 2026-12-03 11:48&nbsp;&nbsp; [滚动起点训练与验证集划分](/1274_ML_Tasks_TimeSeries_Deep_TrainingSplit)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TrainingSplit
 - 2026-12-03 11:48&nbsp;&nbsp; [小数据与过拟合](/1273_ML_Tasks_TimeSeries_Deep_SmallData)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SmallData
 - 2026-12-03 11:48&nbsp;&nbsp; [复杂度对比 RNN CNN 注意力 SSM](/1272_ML_Tasks_TimeSeries_Deep_Complexity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Complexity
 - 2026-12-03 11:48&nbsp;&nbsp; [回看窗口长度的选择](/1271_ML_Tasks_TimeSeries_Deep_LookbackWindow)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LookbackWindow
 - 2026-12-03 11:47&nbsp;&nbsp; [通道独立与通道混合](/1270_ML_Tasks_TimeSeries_Deep_ChannelIndependence)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:ChannelIndependence
 - 2026-12-03 11:47&nbsp;&nbsp; [Token 化 点 token patch token 变量 token](/1269_ML_Tasks_TimeSeries_Deep_Tokenization)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Tokenization
-- 2026-12-03 11:47&nbsp;&nbsp; [分位数损失与概率输出头](/1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:ProbabilisticHead
 - 2026-12-03 11:47&nbsp;&nbsp; [因果卷积与膨胀卷积](/1267_ML_Tasks_TimeSeries_Deep_CausalDilated)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:CausalDilated
 - 2026-12-03 11:47&nbsp;&nbsp; [时间序列聚类与原型](/1266_ML_Tasks_TimeSeries_ML_Clustering)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Clustering
 - 2026-12-03 11:47&nbsp;&nbsp; [符号化 SAX 与 BOSS](/1265_ML_Tasks_TimeSeries_ML_SAX)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:SAX
@@ -1453,35 +1467,21 @@
 - 2026-12-03 11:34&nbsp;&nbsp; [时序交叉验证与泄漏](/1254_ML_Tasks_TimeSeries_ML_TimeSeriesCV)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:TimeSeriesCV
 - 2026-12-03 11:34&nbsp;&nbsp; [滞后 滚动 日历与傅里叶特征](/1253_ML_Tasks_TimeSeries_ML_Features)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Features
 - 2026-12-03 11:34&nbsp;&nbsp; [滑窗与多步预测策略](/1252_ML_Tasks_TimeSeries_ML_Multistep)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Multistep
-- 2026-12-03 11:34&nbsp;&nbsp; [共形预测与预测区间校准](/1251_ML_Tasks_TimeSeries_Classical_Conformal)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Conformal
-- 2026-12-03 11:34&nbsp;&nbsp; [预测组合](/1250_ML_Tasks_TimeSeries_Classical_Combination)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Combination
-- 2026-12-03 11:34&nbsp;&nbsp; [层级预测与协调](/1249_ML_Tasks_TimeSeries_Classical_Hierarchical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Hierarchical
-- 2026-12-03 11:33&nbsp;&nbsp; [间歇需求 Croston 与 TSB](/1248_ML_Tasks_TimeSeries_Classical_Croston)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Croston
-- 2026-12-03 11:33&nbsp;&nbsp; [ARCH 与 GARCH 波动率](/1247_ML_Tasks_TimeSeries_Classical_GARCH)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:GARCH
 - 2026-12-03 11:33&nbsp;&nbsp; [动态因子模型](/1246_ML_Tasks_TimeSeries_Classical_DynamicFactor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:DynamicFactor
-- 2026-12-03 11:33&nbsp;&nbsp; [协整与 VECM](/1245_ML_Tasks_TimeSeries_Classical_Cointegration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Cointegration
-- 2026-12-03 11:26&nbsp;&nbsp; [VAR 向量自回归](/1244_ML_Tasks_TimeSeries_Classical_VAR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:VAR
 - 2026-12-03 11:26&nbsp;&nbsp; [Prophet 与可加模型](/1242_ML_Tasks_TimeSeries_Classical_Prophet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Prophet
 - 2026-12-03 11:25&nbsp;&nbsp; [TBATS 与多季节](/1241_ML_Tasks_TimeSeries_Classical_TBATS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:TBATS
-- 2026-12-03 11:25&nbsp;&nbsp; [Theta 方法](/1240_ML_Tasks_TimeSeries_Classical_Theta)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Theta
 - 2026-12-03 11:25&nbsp;&nbsp; [残差诊断](/1238_ML_Tasks_TimeSeries_Classical_Diagnostics)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Diagnostics
 - 2026-12-03 11:25&nbsp;&nbsp; [模型定阶 ACF PACF 与信息准则](/1237_ML_Tasks_TimeSeries_Classical_OrderSelection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:OrderSelection
 - 2026-12-03 11:25&nbsp;&nbsp; [SARIMA 与 SARIMAX](/1236_ML_Tasks_TimeSeries_Classical_SARIMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:SARIMA
 - 2026-12-03 11:25&nbsp;&nbsp; [AR MA ARMA 的识别与估计](/1235_ML_Tasks_TimeSeries_Classical_ARMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ARMA
 - 2026-12-03 11:19&nbsp;&nbsp; [移动平均与加权平滑](/1234_ML_Tasks_TimeSeries_Classical_MovingAverage)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:MovingAverage
-- 2026-12-03 11:19&nbsp;&nbsp; [朴素 季节朴素 漂移基线](/1233_ML_Tasks_TimeSeries_Classical_Baselines)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Baselines
-- 2026-12-03 11:19&nbsp;&nbsp; [分层 分组序列的组织方式](/1232_ML_Tasks_TimeSeries_Data_Hierarchy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Hierarchy
 - 2026-12-03 11:19&nbsp;&nbsp; [滑窗与样本构造](/1231_ML_Tasks_TimeSeries_Data_Windowing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Windowing
-- 2026-12-03 11:19&nbsp;&nbsp; [RevIN 可逆实例归一化](/1229_ML_Tasks_TimeSeries_Data_RevIN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:RevIN
 - 2026-12-03 11:19&nbsp;&nbsp; [差分与对数变换 Box-Cox](/1228_ML_Tasks_TimeSeries_Data_Transform)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Transform
-- 2026-12-03 11:19&nbsp;&nbsp; [数据泄漏与前视偏差](/1227_ML_Tasks_TimeSeries_Data_Leakage)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Leakage
 - 2026-12-03 11:18&nbsp;&nbsp; [节假日与日历特征](/1226_ML_Tasks_TimeSeries_Data_Calendar)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Calendar
 - 2026-12-03 11:18&nbsp;&nbsp; [异常值与突变点处理](/1225_ML_Tasks_TimeSeries_Data_Outliers)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Outliers
 - 2026-12-03 11:10&nbsp;&nbsp; [缺失值与不规则采样](/1224_ML_Tasks_TimeSeries_Data_Missing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Missing
 - 2026-12-03 11:10&nbsp;&nbsp; [重采样 对齐与时区处理](/1223_ML_Tasks_TimeSeries_Data_Resampling)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Resampling
-- 2026-12-03 11:10&nbsp;&nbsp; [异常检测基准 SMD MSL SWaT UCR-Anomaly](/1222_ML_Tasks_TimeSeries_Data_AnomalyBenchmarks)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:AnomalyBenchmarks
 - 2026-12-03 11:10&nbsp;&nbsp; [ETT Electricity Weather Traffic 长期预测基准](/1221_ML_Tasks_TimeSeries_Data_LTSFBenchmarks)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:LTSFBenchmarks
-- 2026-12-03 11:09&nbsp;&nbsp; [M3 M4 M5 预测竞赛数据](/1220_ML_Tasks_TimeSeries_Data_MCompetitions)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:MCompetitions
 - 2026-12-03 11:09&nbsp;&nbsp; [UCR 与 UEA 分类档案](/1219_ML_Tasks_TimeSeries_Data_UCRUEA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:UCRUEA
 - 2026-12-03 11:09&nbsp;&nbsp; [动态模态分解 DMD 与 Koopman 视角](/1218_ML_Tasks_TimeSeries_Math_DMDKoopman)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:DMDKoopman
 - 2026-12-03 11:09&nbsp;&nbsp; [自适应滤波与平滑](/1217_ML_Tasks_TimeSeries_Math_AdaptiveFilter)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:AdaptiveFilter
