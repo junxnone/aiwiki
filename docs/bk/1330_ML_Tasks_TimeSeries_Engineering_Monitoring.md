@@ -3,13 +3,19 @@
 | Title     | ML Tasks TimeSeries Engineering Monitoring             |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T04:26:18Z`                                 |
-| Updated @ | `2026-12-03T04:26:18Z`                                 |
+| Updated @ | `2026-12-04T03:50:58Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1330) |
 
 -----
 
 # 预测监控与回溯评估
+
+> **生产运行系列**：[批量预测与在线更新](1326_ML_Tasks_TimeSeries_Engineering_BatchOnline.md)（管线与更新）→
+> [特征管道与特征存储](1328_ML_Tasks_TimeSeries_Engineering_FeatureStore.md)（特征一致性）→
+> [概念漂移与再训练策略](1329_ML_Tasks_TimeSeries_Engineering_Drift.md)（漂移与重训）→
+> [预测监控与回溯评估](1330_ML_Tasks_TimeSeries_Engineering_Monitoring.md)（线上监控）→
+> [预测结果与业务决策的衔接](1331_ML_Tasks_TimeSeries_Engineering_Decision.md)（决策）。
 
 模型上线不是终点。**线上预测的真实表现**取决于数据质量、漂移、业务变化，而不是离线回测的那个数字。**预测监控**持续回答三个问题：**数据管线是否健康？预测精度（与不确定性校准）是否仍达标？模型是否需要干预？**配合**回溯评估**（把存下的历史预测与事后到达的实际值对账），可以形成"监控
 → 诊断 → 再训练/修复"的闭环。漂移与重训见
