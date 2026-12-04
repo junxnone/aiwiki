@@ -2,14 +2,18 @@
 Title | ML Tasks TimeSeries Classical Conformal
 -- | --
 Created @ | `2026-12-03T03:34:12Z`
-Updated @| `2026-12-03T03:34:12Z`
+Updated @| `2026-12-04T03:50:07Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1251)
 
 ---
 # 共形预测与预测区间校准
 
+> **概率预测系列**：[点预测与概率预测的区别](1196_ML_Tasks_TimeSeries_Intro_ProbForecast.md)（概念）→ [分位数回归与 NGBoost](1258_ML_Tasks_TimeSeries_ML_QuantileRegression.md)（GBDT）→ [分位数损失与概率输出头](1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead.md)（深度模型）→ [上下文长度与概率输出](1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput.md)（基础模型）→ [分位数损失 覆盖率 与 CRPS](1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage.md)（实用指标）→ [概率预测评估 CRPS](1293_ML_Tasks_TimeSeries_Generative_CRPS.md)（评分规则）→ [共形预测与预测区间校准](1251_ML_Tasks_TimeSeries_Classical_Conformal.md)（校准）。
+
 预测区间的承诺是"**未来值有 $1-\alpha$ 的概率落在区间内**"。但很多模型给出的区间**并不可靠**：深度模型根本没有区间；ARIMA 的高斯区间在残差厚尾时失效；GBDT 的分位数回归常常**覆盖不足**。**共形预测**（conformal prediction）是一种**模型无关、分布无关**的方法：给任意点预测器加上区间，并在**有限样本**下提供**覆盖率保证**（在数据可交换的假设下）。它是目前最实用的区间校准手段之一。区间概念见 [点预测与概率预测的区别](1196_ML_Tasks_TimeSeries_Intro_ProbForecast.md)。
+
+> **延伸阅读**：针对时间序列的自适应共形推断（ACI）、EnbPI 与加权共形，见 [时序共形 ACI 与 EnbPI](1339_ML_Tasks_TimeSeries_Classical_ConformalTimeSeries.md)。
 
 ## 核心思想：分裂共形（Split Conformal）
 
