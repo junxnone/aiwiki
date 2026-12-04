@@ -2,12 +2,14 @@
 Title | ML Tasks TimeSeries Metrics QuantileCoverage
 -- | --
 Created @ | `2026-12-03T04:14:34Z`
-Updated @| `2026-12-03T04:14:34Z`
+Updated @| `2026-12-04T03:52:18Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1312)
 
 ---
 # 分位数损失 覆盖率 与 CRPS
+
+> **概率预测系列**：[点预测与概率预测的区别](1196_ML_Tasks_TimeSeries_Intro_ProbForecast.md)（概念）→ [分位数回归与 NGBoost](1258_ML_Tasks_TimeSeries_ML_QuantileRegression.md)（GBDT）→ [分位数损失与概率输出头](1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead.md)（深度模型）→ [上下文长度与概率输出](1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput.md)（基础模型）→ [分位数损失 覆盖率 与 CRPS](1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage.md)（实用指标）→ [概率预测评估 CRPS](1293_ML_Tasks_TimeSeries_Generative_CRPS.md)（评分规则）→ [共形预测与预测区间校准](1251_ML_Tasks_TimeSeries_Classical_Conformal.md)（校准）。
 
 当预测以**分位数或区间**的形式给出时，评估要回答三个问题：**每个分位数是否准确（分位数损失）**、**区间是否可靠（覆盖率/校准）**、**整体分布质量如何（CRPS）**。本文把三类指标放在一起，给出它们的定义、关系与使用方式。更深入的概率评分规则见 [概率预测评估 CRPS](1293_ML_Tasks_TimeSeries_Generative_CRPS.md)，输出头设计见 [分位数损失与概率输出头](1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead.md)。
 
