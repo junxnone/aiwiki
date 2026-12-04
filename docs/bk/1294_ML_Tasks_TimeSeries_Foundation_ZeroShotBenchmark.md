@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Foundation ZeroShotBenchmark       |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T04:00:36Z`                                 |
-| Updated @ | `2026-12-03T04:00:36Z`                                 |
+| Updated @ | `2026-12-04T03:51:25Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1294) |
 
@@ -16,6 +16,9 @@ forecasting）：不在目标数据集上做任何训练或微调，直接用预
 等基准正是为解决这些问题而设计。基础模型总览见
 [基础模型预测方法](0608_ML_Tasks_TimeSeries_Foundation.md)，具体模型见
 [Chronos](0660_ML_Tasks_TimeSeries_Foundation_Chronos.md)、[MOMENT](0659_ML_Tasks_TimeSeries_Foundation_MOMENT.md)。
+
+> **延伸阅读**：GIFT-Eval 基准的组成、特征分组与榜单解读，见 [GIFT-Eval
+> 基准详解](1347_ML_Tasks_TimeSeries_Foundation_GIFTEval.md)。
 
 ## 零样本评估的要点
 

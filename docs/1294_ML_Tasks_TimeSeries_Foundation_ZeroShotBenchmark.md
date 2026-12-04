@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Foundation ZeroShotBenchmark
 -- | --
 Created @ | `2026-12-03T04:00:36Z`
-Updated @| `2026-12-03T04:00:36Z`
+Updated @| `2026-12-04T03:51:25Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1294)
 
@@ -10,6 +10,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1294)
 # 零样本评估与基准 GIFT-Eval
 
 **零样本预测**（zero-shot forecasting）：不在目标数据集上做任何训练或微调，直接用预训练**基础模型**预测。它大大降低了使用门槛（没有历史也能预测、不需要训练管线），但也带来一个关键的评估难题：**怎么保证评测是公平的？**预训练语料可能包含了测试数据（**数据泄漏**），不同论文用不同数据集、不同指标，结果不可比。**GIFT-Eval** 等基准正是为解决这些问题而设计。基础模型总览见 [基础模型预测方法](0608_ML_Tasks_TimeSeries_Foundation.md)，具体模型见 [Chronos](0660_ML_Tasks_TimeSeries_Foundation_Chronos.md)、[MOMENT](0659_ML_Tasks_TimeSeries_Foundation_MOMENT.md)。
+
+> **延伸阅读**：GIFT-Eval 基准的组成、特征分组与榜单解读，见 [GIFT-Eval 基准详解](1347_ML_Tasks_TimeSeries_Foundation_GIFTEval.md)。
 
 ## 零样本评估的要点
 
