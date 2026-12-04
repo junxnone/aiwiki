@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Anomaly                           |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-10T09:17:31Z`                                |
-| Updated @ | `2026-11-23T06:15:58Z`                                |
+| Updated @ | `2026-12-04T02:55:56Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/609) |
 
@@ -12,6 +12,29 @@
 # 时间序列-异常检测
 
 > 配套文档：[总览](0603_ML_Tasks_TimeSeries)｜[经典统计模型](0604_ML_Tasks_TimeSeries_Classical)｜[机器学习](0605_ML_Tasks_TimeSeries_ML)｜[深度学习](0606_ML_Tasks_TimeSeries_Deep)｜[生成式](0607_ML_Tasks_TimeSeries_Generative)｜[基础模型](0608_ML_Tasks_TimeSeries_Foundation)｜[评估指标](0610_ML_Tasks_TimeSeries_Metrics)｜[时间线](0611_ML_Tasks_TimeSeries_Timeline)。
+
+## 专题文章导航
+
+本文是综述；各主题的详细文章见 [TimeSeries
+RoadMap](1194_ML_Tasks_TimeSeries_RoadMap.md)，主要有：
+
+  - [控制图 3σ CUSUM
+    EWMA](1299_ML_Tasks_TimeSeries_Anomaly_ControlChart.md)
+  - [距离与密度方法 LOF
+    kNN](1300_ML_Tasks_TimeSeries_Anomaly_DistanceDensity.md)
+  - [PCA 与残差方法](1301_ML_Tasks_TimeSeries_Anomaly_PCAResidual.md)
+  - [Matrix Profile
+    子序列异常](1302_ML_Tasks_TimeSeries_Anomaly_MatrixProfile.md)
+  - [重构类 USAD 与
+    LSTM-AE](1303_ML_Tasks_TimeSeries_Anomaly_Reconstruction.md)
+  - [预测类 与
+    对比学习类](1304_ML_Tasks_TimeSeries_Anomaly_PredictionContrastive.md)
+  - [LLM 零样本异常检测](1305_ML_Tasks_TimeSeries_Anomaly_LLMZeroShot.md)
+  - [点调整 PA 的陷阱与 VUS
+    指标](1306_ML_Tasks_TimeSeries_Anomaly_PointAdjust.md)
+  - [阈值选择 POT 与动态阈值](1307_ML_Tasks_TimeSeries_Anomaly_Threshold.md)
+  - [基准 TSB-AD 与数据质量问题](1308_ML_Tasks_TimeSeries_Anomaly_TSBAD.md)
+  - [告警降噪与根因分析](1309_ML_Tasks_TimeSeries_Anomaly_AlertReduction.md)
 
 ## 0\. 先看全景
 
