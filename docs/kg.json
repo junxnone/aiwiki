@@ -12034,6 +12034,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Data QuantileTransform",
+      "group": 5,
+      "title": "分位数变换与经验分布",
+      "url": "https://junxnone.github.io/aiwiki/#/1390_ML_Tasks_TimeSeries_Data_QuantileTransform",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data PeriodDetection",
+      "group": 5,
+      "title": "周期检测与季节长度估计",
+      "url": "https://junxnone.github.io/aiwiki/#/1391_ML_Tasks_TimeSeries_Data_PeriodDetection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data MultiScaleFeatures",
+      "group": 5,
+      "title": "多尺度分解与特征",
+      "url": "https://junxnone.github.io/aiwiki/#/1392_ML_Tasks_TimeSeries_Data_MultiScaleFeatures",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data AugmentationPipeline",
+      "group": 5,
+      "title": "增强管线设计",
+      "url": "https://junxnone.github.io/aiwiki/#/1393_ML_Tasks_TimeSeries_Data_AugmentationPipeline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Metrics PITReliability",
+      "group": 5,
+      "title": "PIT 直方图与可靠性图",
+      "url": "https://junxnone.github.io/aiwiki/#/1394_ML_Tasks_TimeSeries_Metrics_PITReliability",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Metrics QuantileCrossing",
+      "group": 5,
+      "title": "分位数交叉与修正",
+      "url": "https://junxnone.github.io/aiwiki/#/1395_ML_Tasks_TimeSeries_Metrics_QuantileCrossing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Metrics EnergyScore",
+      "group": 5,
+      "title": "多变量能量得分与 Variogram",
+      "url": "https://junxnone.github.io/aiwiki/#/1396_ML_Tasks_TimeSeries_Metrics_EnergyScore",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Metrics WinklerMSIS",
+      "group": 5,
+      "title": "区间评分 Winkler 与 MSIS",
+      "url": "https://junxnone.github.io/aiwiki/#/1397_ML_Tasks_TimeSeries_Metrics_WinklerMSIS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Eval ForecastValueAdded",
+      "group": 5,
+      "title": "预测价值 FVA",
+      "url": "https://junxnone.github.io/aiwiki/#/1398_ML_Tasks_TimeSeries_Eval_ForecastValueAdded",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Eval ModelConfidenceSet",
+      "group": 5,
+      "title": "模型置信集 MCS",
+      "url": "https://junxnone.github.io/aiwiki/#/1399_ML_Tasks_TimeSeries_Eval_ModelConfidenceSet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -19399,6 +19489,34 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Metrics",
       "target": "aiwiki ML Tasks TimeSeries Metrics Hierarchical",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Metrics",
+      "target": "aiwiki ML Tasks TimeSeries Metrics PITReliability",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Metrics",
+      "target": "aiwiki ML Tasks TimeSeries Metrics QuantileCrossing",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Metrics",
+      "target": "aiwiki ML Tasks TimeSeries Metrics EnergyScore",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Metrics",
+      "target": "aiwiki ML Tasks TimeSeries Metrics WinklerMSIS",
       "value": 5,
       "visible": true,
       "expand": true

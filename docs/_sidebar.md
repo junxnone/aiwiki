@@ -552,6 +552,10 @@
       - [生成式时间序列模型](/0607_ML_Tasks_TimeSeries_Generative)
       - [时间序列-Foundation Model](/0608_ML_Tasks_TimeSeries_Foundation)
       - [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)
+        - [多变量能量得分与 Variogram](/1396_ML_Tasks_TimeSeries_Metrics_EnergyScore)
+        - [PIT 直方图与可靠性图](/1394_ML_Tasks_TimeSeries_Metrics_PITReliability)
+        - [分位数交叉与修正](/1395_ML_Tasks_TimeSeries_Metrics_QuantileCrossing)
+        - [区间评分 Winkler 与 MSIS](/1397_ML_Tasks_TimeSeries_Metrics_WinklerMSIS)
       - [时间序列模型发展时间线](/0611_ML_Tasks_TimeSeries_Timeline)
     - 任务与场景
       - [时间序列任务对照](/1195_ML_Tasks_TimeSeries_Intro_TaskMap)
@@ -824,19 +828,26 @@
   - 23 竞赛与案例
   - 24 相关 RoadMap
   - Data
+    - [增强管线设计](/1393_ML_Tasks_TimeSeries_Data_AugmentationPipeline)
     - [工业退化数据集 C-MAPSS](/1380_ML_Tasks_TimeSeries_Data_CMAPSS)
     - [趋势估计与去趋势](/1389_ML_Tasks_TimeSeries_Data_Detrending)
     - [日志与事件数据转时序](/1387_ML_Tasks_TimeSeries_Data_LogsToSeries)
     - [时空数据集 METR-LA 与 PEMS](/1381_ML_Tasks_TimeSeries_Data_METRLAPEMS)
     - [金融行情数据源](/1379_ML_Tasks_TimeSeries_Data_MarketData)
+    - [多尺度分解与特征](/1392_ML_Tasks_TimeSeries_Data_MultiScaleFeatures)
     - [多源数据时间对齐与融合](/1384_ML_Tasks_TimeSeries_Data_MultiSourceFusion)
     - [Parquet 与时序数据存储](/1383_ML_Tasks_TimeSeries_Data_ParquetStorage)
+    - [周期检测与季节长度估计](/1391_ML_Tasks_TimeSeries_Data_PeriodDetection)
     - [医疗生理信号数据集 PhysioNet](/1378_ML_Tasks_TimeSeries_Data_PhysioNet)
     - [能源 气象 交通公开数据集](/1377_ML_Tasks_TimeSeries_Data_PublicDatasets)
     - [数据质量评分与监控](/1388_ML_Tasks_TimeSeries_Data_QualityScore)
+    - [分位数变换与经验分布](/1390_ML_Tasks_TimeSeries_Data_QuantileTransform)
     - [采样率转换与抗混叠](/1385_ML_Tasks_TimeSeries_Data_SampleRateConversion)
     - [传感器漂移与校准](/1386_ML_Tasks_TimeSeries_Data_SensorDrift)
     - [时序数据库 InfluxDB 与 TimescaleDB](/1382_ML_Tasks_TimeSeries_Data_TimeSeriesDatabase)
+  - Eval
+    - [预测价值 FVA](/1398_ML_Tasks_TimeSeries_Eval_ForecastValueAdded)
+    - [模型置信集 MCS](/1399_ML_Tasks_TimeSeries_Eval_ModelConfidenceSet)
   - Intro
     - [时序术语表与符号约定](/1355_ML_Tasks_TimeSeries_Intro_Glossary)
     - [综述与经典论文阅读清单](/1356_ML_Tasks_TimeSeries_Intro_ReadingList)
@@ -1456,4 +1467,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1748371204</sub></kbd>
+<kbd><sub>@1754511204</sub></kbd>

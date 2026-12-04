@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-04 17:54&nbsp;&nbsp; [模型置信集 MCS](/1399_ML_Tasks_TimeSeries_Eval_ModelConfidenceSet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:ModelConfidenceSet
+- 2026-12-04 17:54&nbsp;&nbsp; [预测价值 FVA](/1398_ML_Tasks_TimeSeries_Eval_ForecastValueAdded)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:ForecastValueAdded
+- 2026-12-04 17:53&nbsp;&nbsp; [区间评分 Winkler 与 MSIS](/1397_ML_Tasks_TimeSeries_Metrics_WinklerMSIS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:WinklerMSIS
+- 2026-12-04 17:53&nbsp;&nbsp; [多变量能量得分与 Variogram](/1396_ML_Tasks_TimeSeries_Metrics_EnergyScore)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:EnergyScore
+- 2026-12-04 17:53&nbsp;&nbsp; [分位数交叉与修正](/1395_ML_Tasks_TimeSeries_Metrics_QuantileCrossing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:QuantileCrossing
+- 2026-12-04 17:53&nbsp;&nbsp; [PIT 直方图与可靠性图](/1394_ML_Tasks_TimeSeries_Metrics_PITReliability)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:PITReliability
+- 2026-12-04 17:53&nbsp;&nbsp; [增强管线设计](/1393_ML_Tasks_TimeSeries_Data_AugmentationPipeline)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:AugmentationPipeline
+- 2026-12-04 17:53&nbsp;&nbsp; [多尺度分解与特征](/1392_ML_Tasks_TimeSeries_Data_MultiScaleFeatures)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:MultiScaleFeatures
+- 2026-12-04 17:53&nbsp;&nbsp; [周期检测与季节长度估计](/1391_ML_Tasks_TimeSeries_Data_PeriodDetection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:PeriodDetection
+- 2026-12-04 17:53&nbsp;&nbsp; [分位数变换与经验分布](/1390_ML_Tasks_TimeSeries_Data_QuantileTransform)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:QuantileTransform
 - 2026-12-04 17:47&nbsp;&nbsp; [趋势估计与去趋势](/1389_ML_Tasks_TimeSeries_Data_Detrending)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Detrending
 - 2026-12-04 17:47&nbsp;&nbsp; [数据质量评分与监控](/1388_ML_Tasks_TimeSeries_Data_QualityScore)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:QualityScore
 - 2026-12-04 17:47&nbsp;&nbsp; [日志与事件数据转时序](/1387_ML_Tasks_TimeSeries_Data_LogsToSeries)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:LogsToSeries
@@ -1359,7 +1369,17 @@
 
 #### **Updated**
 
-- 2026-12-04 17:47&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-04 17:54&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-04 17:54&nbsp;&nbsp; [模型置信集 MCS](/1399_ML_Tasks_TimeSeries_Eval_ModelConfidenceSet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:ModelConfidenceSet
+- 2026-12-04 17:54&nbsp;&nbsp; [预测价值 FVA](/1398_ML_Tasks_TimeSeries_Eval_ForecastValueAdded)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:ForecastValueAdded
+- 2026-12-04 17:53&nbsp;&nbsp; [区间评分 Winkler 与 MSIS](/1397_ML_Tasks_TimeSeries_Metrics_WinklerMSIS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:WinklerMSIS
+- 2026-12-04 17:53&nbsp;&nbsp; [多变量能量得分与 Variogram](/1396_ML_Tasks_TimeSeries_Metrics_EnergyScore)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:EnergyScore
+- 2026-12-04 17:53&nbsp;&nbsp; [分位数交叉与修正](/1395_ML_Tasks_TimeSeries_Metrics_QuantileCrossing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:QuantileCrossing
+- 2026-12-04 17:53&nbsp;&nbsp; [PIT 直方图与可靠性图](/1394_ML_Tasks_TimeSeries_Metrics_PITReliability)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:PITReliability
+- 2026-12-04 17:53&nbsp;&nbsp; [增强管线设计](/1393_ML_Tasks_TimeSeries_Data_AugmentationPipeline)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:AugmentationPipeline
+- 2026-12-04 17:53&nbsp;&nbsp; [多尺度分解与特征](/1392_ML_Tasks_TimeSeries_Data_MultiScaleFeatures)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:MultiScaleFeatures
+- 2026-12-04 17:53&nbsp;&nbsp; [周期检测与季节长度估计](/1391_ML_Tasks_TimeSeries_Data_PeriodDetection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:PeriodDetection
+- 2026-12-04 17:53&nbsp;&nbsp; [分位数变换与经验分布](/1390_ML_Tasks_TimeSeries_Data_QuantileTransform)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:QuantileTransform
 - 2026-12-04 17:47&nbsp;&nbsp; [趋势估计与去趋势](/1389_ML_Tasks_TimeSeries_Data_Detrending)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Detrending
 - 2026-12-04 17:47&nbsp;&nbsp; [数据质量评分与监控](/1388_ML_Tasks_TimeSeries_Data_QualityScore)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:QualityScore
 - 2026-12-04 17:47&nbsp;&nbsp; [日志与事件数据转时序](/1387_ML_Tasks_TimeSeries_Data_LogsToSeries)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:LogsToSeries
