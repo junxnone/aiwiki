@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Classical Cointegration            |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T03:33:40Z`                                 |
-| Updated @ | `2026-12-03T03:33:40Z`                                 |
+| Updated @ | `2026-12-04T03:50:02Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1245) |
 
@@ -147,8 +147,8 @@ fc = vecm.predict(steps=10, alpha=0.2)
     representation, estimation, and testing
     (Econometrica, 1987)](https://doi.org/10.2307/1913236)
   - [Johansen, Statistical analysis of cointegration vectors
-    (JEDC, 1988)](https://doi.org/10.1016/0165-1889\(88\)90041-3)
+    (JEDC, 1988)](https://doi.org/10.1016/0165-1889%2888%2990041-3)
   - [Granger & Newbold, Spurious regressions in econometrics (Journal of
-    Econometrics, 1974)](https://doi.org/10.1016/0304-4076\(74\)90034-7)
+    Econometrics, 1974)](https://doi.org/10.1016/0304-4076%2874%2990034-7)
   - [statsmodels - VECM /
     Johansen](https://www.statsmodels.org/stable/vector_ar.html)
