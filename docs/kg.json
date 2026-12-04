@@ -11854,6 +11854,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Math HilbertTransform",
+      "group": 5,
+      "title": "希尔伯特变换与包络",
+      "url": "https://junxnone.github.io/aiwiki/#/1370_ML_Tasks_TimeSeries_Math_HilbertTransform",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",

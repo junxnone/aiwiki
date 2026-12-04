@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-04 17:39&nbsp;&nbsp; [希尔伯特变换与包络](/1370_ML_Tasks_TimeSeries_Math_HilbertTransform)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:HilbertTransform
 - 2026-12-04 17:34&nbsp;&nbsp; [奇异谱分析 SSA](/1369_ML_Tasks_TimeSeries_Math_SSA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:SSA
 - 2026-12-04 17:34&nbsp;&nbsp; [小波变换与多分辨率分析](/1368_ML_Tasks_TimeSeries_Math_Wavelet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Wavelet
 - 2026-12-04 17:34&nbsp;&nbsp; [经验模态分解 EMD 与 VMD](/1367_ML_Tasks_TimeSeries_Math_EMDVMD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:EMDVMD
@@ -1339,6 +1340,7 @@
 
 #### **Updated**
 
+- 2026-12-04 17:39&nbsp;&nbsp; [希尔伯特变换与包络](/1370_ML_Tasks_TimeSeries_Math_HilbertTransform)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:HilbertTransform
 - 2026-12-04 17:34&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-04 17:34&nbsp;&nbsp; [奇异谱分析 SSA](/1369_ML_Tasks_TimeSeries_Math_SSA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:SSA
 - 2026-12-04 17:34&nbsp;&nbsp; [小波变换与多分辨率分析](/1368_ML_Tasks_TimeSeries_Math_Wavelet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Wavelet

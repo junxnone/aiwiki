@@ -832,6 +832,7 @@
     - [经验模态分解 EMD 与 VMD](/1367_ML_Tasks_TimeSeries_Math_EMDVMD)
     - [极值理论 GEV 与 GPD](/1359_ML_Tasks_TimeSeries_Math_ExtremeValue)
     - [格兰杰因果检验](/1364_ML_Tasks_TimeSeries_Math_GrangerTest)
+    - [希尔伯特变换与包络](/1370_ML_Tasks_TimeSeries_Math_HilbertTransform)
     - [信息论 熵与互信息](/1361_ML_Tasks_TimeSeries_Math_InformationTheory)
     - [非参数核回归与 LOESS](/1366_ML_Tasks_TimeSeries_Math_KernelRegressionLOESS)
     - [马尔可夫链与平稳分布](/1357_ML_Tasks_TimeSeries_Math_MarkovChain)
@@ -1435,4 +1436,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1735231204</sub></kbd>
+<kbd><sub>@1740591204</sub></kbd>
