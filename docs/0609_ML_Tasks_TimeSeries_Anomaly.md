@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Anomaly
 -- | --
 Created @ | `2026-11-10T09:17:31Z`
-Updated @| `2026-12-04T02:55:56Z`
+Updated @| `2026-12-04T03:52:53Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/609)
 
@@ -27,6 +27,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/609)
 - [阈值选择 POT 与动态阈值](1307_ML_Tasks_TimeSeries_Anomaly_Threshold.md)
 - [基准 TSB-AD 与数据质量问题](1308_ML_Tasks_TimeSeries_Anomaly_TSBAD.md)
 - [告警降噪与根因分析](1309_ML_Tasks_TimeSeries_Anomaly_AlertReduction.md)
+
 
 ## 0. 先看全景
 
@@ -466,6 +467,7 @@ Wu & Keogh（[V]，见 §1.7）指出流行基准的缺陷并提出 UCR 异常�
 **待核实**：MacGregor & Kourti 1995；NAB（Lavin & Ahmad 2015）；RRCF（Guha et al. 2016）；OmniAnomaly、USAD、DAGMM 的书目与内部机制；affiliation 指标；EVT/POT 阈值在深度异常检测中的具体出处；SMD、SWaT、WADI、PSM 的来源；Wu & Keogh 所述四类缺陷的具体内容；Schmidl et al. 的具体结论；TSB-AD、TSB-UAD、TimeEval 的书目与功能；Anomaly Transformer、TranAD 的内部结构与公式细节；Hundman et al. 动态阈值的目标函数细节；各工具库的当前版本与接口。
 
 **构造的例子与标准结果**：CUSUM 的算例（$\mu_0=0,k=0.5,h=4$ 与五个观测值）为说明概念构造；CUSUM、EWMA、PCA 的 $T^2$/SPE、重构与分数聚合公式为标准形式，由编者整理。
+
 
 
 

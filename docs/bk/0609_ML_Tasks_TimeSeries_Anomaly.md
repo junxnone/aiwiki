@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Anomaly                           |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-10T09:17:31Z`                                |
-| Updated @ | `2026-12-04T02:55:56Z`                                |
+| Updated @ | `2026-12-04T03:52:53Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/609) |
 
