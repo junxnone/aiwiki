@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Math HilbertTransform              |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-04T09:39:59Z`                                 |
-| Updated @ | `2026-12-04T09:39:59Z`                                 |
+| Updated @ | `2026-12-04T09:42:47Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1370) |
 
@@ -79,7 +79,7 @@ flowchart LR
 ```
 
 图中：带通 → 包络 → 频谱，得到**包络谱**。结论：包络谱把"高频共振的调制规律"转到低频，直接给出故障周期；细节见 [振动分析
-包络谱](0220_ML_Tasks_TimeSeries_Maintenance_VibrationAnalysis.md)。
+包络谱](1589_ML_Tasks_TimeSeries_Maintenance_VibrationAnalysis.md)。
 
 | 应用          | 说明                                 |
 | ----------- | ---------------------------------- |
@@ -105,7 +105,7 @@ $$
 | 短时傅里叶    | 时间-频率能量    | 固定分辨率                                                           |
 | 小波       | 多尺度时频      | 分辨率折中，见 [小波变换与多分辨率分析](1368_ML_Tasks_TimeSeries_Math_Wavelet.md) |
 | **希尔伯特** | 瞬时幅度/相位/频率 | 要求单分量/窄带                                                        |
-| 谱图       | 能量谱随时间     | 见 [谱图与时频图](0003_ML_Tasks_TimeSeries_Math_Spectrogram.md)        |
+| 谱图       | 能量谱随时间     | 见 [谱图与时频图](1372_ML_Tasks_TimeSeries_Math_Spectrogram.md)        |
 
 ## 实务建议
 
