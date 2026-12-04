@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries ML
 -- | --
 Created @ | `2026-11-10T09:17:22Z`
-Updated @| `2026-11-23T06:17:46Z`
+Updated @| `2026-12-04T02:55:37Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/605)
 
@@ -13,6 +13,27 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/605)
 > 配套文档：[总览](0603_ML_Tasks_TimeSeries)｜[经典统计模型](0604_ML_Tasks_TimeSeries_Classical)｜[评估指标](0610_ML_Tasks_TimeSeries_Metrics)｜[深度学习](0606_ML_Tasks_TimeSeries_Deep)｜[生成式](0607_ML_Tasks_TimeSeries_Generative)｜[基础模型](0608_ML_Tasks_TimeSeries_Foundation)｜[时间线](0611_ML_Tasks_TimeSeries_Timeline)。
 >
 
+
+## 专题文章导航
+
+本文是综述；各主题的详细文章见 [TimeSeries RoadMap](1194_ML_Tasks_TimeSeries_RoadMap.md)，主要有：
+
+- [滑窗与多步预测策略](1252_ML_Tasks_TimeSeries_ML_Multistep.md)
+- [滞后 滚动 日历与傅里叶特征](1253_ML_Tasks_TimeSeries_ML_Features.md)
+- [时序交叉验证与泄漏](1254_ML_Tasks_TimeSeries_ML_TimeSeriesCV.md)
+- [全局模型与局部模型](1255_ML_Tasks_TimeSeries_ML_GlobalLocal.md)
+- [树模型为何不会外推](1256_ML_Tasks_TimeSeries_ML_Extrapolation.md)
+- [LightGBM 全局预测实战](1257_ML_Tasks_TimeSeries_ML_LightGBM.md)
+- [分位数回归与 NGBoost](1258_ML_Tasks_TimeSeries_ML_QuantileRegression.md)
+- [岭回归与 SVR](1259_ML_Tasks_TimeSeries_ML_RidgeSVR.md)
+- [kNN 与 动态时间规整 DTW](1260_ML_Tasks_TimeSeries_ML_DTW.md)
+- [MiniRocket 与 MultiRocket](1261_ML_Tasks_TimeSeries_ML_MiniRocket.md)
+- [HIVE-COTE 与区间 字典方法](1262_ML_Tasks_TimeSeries_ML_HIVECOTE.md)
+- [tsfresh 与 catch22 特征](1263_ML_Tasks_TimeSeries_ML_TsfreshCatch22.md)
+- [Matrix Profile 与 Shapelet](1264_ML_Tasks_TimeSeries_ML_MatrixProfile.md)
+- [符号化 SAX 与 BOSS](1265_ML_Tasks_TimeSeries_ML_SAX.md)
+- [时间序列聚类与原型](1266_ML_Tasks_TimeSeries_ML_Clustering.md)
+- [DTW 算法与约束](1337_ML_Tasks_TimeSeries_ML_DTWAlgorithm.md)
 
 ## 0. 先看全景
 
@@ -467,5 +488,6 @@ Audibert et al.（*Do Deep Neural Networks Contribute to Multivariate Time Serie
 **待核实**：LightGBM 原论文（NIPS 2017）及其 GOSS/EFB 的具体表述（Crossref 命中为 CRAN 包条目）；ROCKET 的默认核数；kNN-DTW 在 Bake off 中的具体设置；Makridakis et al. 2018 的结论细节；M5 中各方法的具体名次；早期（1990–2000 年代）机器学习预测文献；各工具库的当前版本与接口；mlforecast、aeon、stumpy 等库的功能细节。
 
 **构造的例子**：§3.1 的外推失败算例（水平范围 80–120 与 130–170）是为说明概念构造的，不是实测结果。
+
 
 
