@@ -1319,6 +1319,8 @@
 
 #### **Updated**
 
+- 2026-12-04 11:52&nbsp;&nbsp; [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics
+- 2026-12-04 11:52&nbsp;&nbsp; [时间序列-异常检测](/0609_ML_Tasks_TimeSeries_Anomaly)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly
 - 2026-12-04 11:52&nbsp;&nbsp; [时间序列-Foundation Model](/0608_ML_Tasks_TimeSeries_Foundation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation
 - 2026-12-04 11:52&nbsp;&nbsp; [生成式时间序列模型](/0607_ML_Tasks_TimeSeries_Generative)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative
 - 2026-12-04 11:52&nbsp;&nbsp; [深度学习时间序列模型](/0606_ML_Tasks_TimeSeries_Deep)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep
@@ -1411,8 +1413,6 @@
 - 2026-12-04 10:58&nbsp;&nbsp; [单变量 多变量 与协变量](/1198_ML_Tasks_TimeSeries_Intro_Variates)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Variates
 - 2026-12-04 10:58&nbsp;&nbsp; [短期 中期 长期预测](/1197_ML_Tasks_TimeSeries_Intro_Horizon)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Horizon
 - 2026-12-04 10:58&nbsp;&nbsp; [时间序列任务对照](/1195_ML_Tasks_TimeSeries_Intro_TaskMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:TaskMap
-- 2026-12-04 10:56&nbsp;&nbsp; [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics
-- 2026-12-04 10:55&nbsp;&nbsp; [时间序列-异常检测](/0609_ML_Tasks_TimeSeries_Anomaly)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly
 - 2026-12-04 10:55&nbsp;&nbsp; [时间序列模型](/0603_ML_Tasks_TimeSeries)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries
 - 2026-12-04 10:54&nbsp;&nbsp; [简单 Holt Holt-Winters 指数平滑与 ETS](/1239_ML_Tasks_TimeSeries_Classical_ExpSmoothing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ExpSmoothing
 - 2026-12-04 10:54&nbsp;&nbsp; [季节 趋势分解 STL](/1230_ML_Tasks_TimeSeries_Data_STL)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:STL
