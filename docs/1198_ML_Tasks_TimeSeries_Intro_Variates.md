@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Intro Variates
 -- | --
 Created @ | `2026-12-03T02:51:08Z`
-Updated @| `2026-12-03T02:51:08Z`
+Updated @| `2026-12-04T02:58:41Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1198)
 
@@ -76,6 +76,48 @@ flowchart TD
 3. 多变量并不总比单变量好：变量间无稳定关系时，CI 模型往往更稳；
 4. 静态属性用类别编码或嵌入，见 [滞后 滚动 日历 傅里叶特征](1253_ML_Tasks_TimeSeries_ML_Features.md)；
 5. 变量尺度差异大时先分别归一化，见 [RevIN 可逆实例归一化](1229_ML_Tasks_TimeSeries_Data_RevIN.md)。
+
+## 变量之间的依赖怎么量化
+
+多变量建模前，先量化变量间的依赖，才能判断值不值得做通道混合：
+
+$$
+\rho_{xy}(k)=\frac{\text{Cov}(x_t,\,y_{t+k})}{\sigma_x\sigma_y}
+$$
+
+其中：
+
+- $\rho_{xy}(k)$：**互相关函数**，$k>0$ 表示 $x$ **领先** $y$ $k$ 步；
+- 峰值位置给出**滞后关系**（如气温领先用电 2 小时），峰值大小给出相关强度；
+- 相关不等于因果，因果检验见 [向量自回归 VAR](1244_ML_Tasks_TimeSeries_Classical_VAR.md) 与格兰杰因果检验。
+
+| 依赖类型 | 判断方法 | 建模含义 |
+| -- | -- | -- |
+| 同期相关 | 互相关在 $k=0$ 处高 | 通道混合可能有用 |
+| 领先-滞后 | 互相关峰值在 $k\ne0$ | 用对方的滞后值作协变量 |
+| 长期共同趋势 | 协整检验，见 [协整与误差修正模型](1245_ML_Tasks_TimeSeries_Classical_Cointegration.md) | 差分后会丢失长期关系 |
+| 弱相关 | 互相关接近 0 | 通道独立更稳，见 [通道独立与通道混合](1270_ML_Tasks_TimeSeries_Deep_ChannelIndependence.md) |
+
+表后说明：先用互相关与协整判断依赖的形态，再决定模型的变量交互方式。
+
+## 协变量使用的检查清单
+
+1. 协变量在预测时点**是否已知**？未来未知的只能用历史；
+2. 数据的**可用时间**是否早于预测原点？见 [特征管道与特征存储](1328_ML_Tasks_TimeSeries_Engineering_FeatureStore.md)；
+3. 回测时是否使用了**当时的预报**而非事后实际值？
+4. 协变量缺失或延迟时有无降级策略？
+5. 是否做了**消融**：去掉协变量后性能下降多少？
+
+## 数据形态转换
+
+```python
+import pandas as pd
+
+wide = df.pivot(index="ds", columns="unique_id", values="y")        # 长表 → 宽表（行为时间，列为变量）
+long = wide.reset_index().melt(id_vars="ds", var_name="unique_id", value_name="y")   # 宽表 → 长表
+corr = wide.corr()                                                  # 同期相关
+lagcorr = {k: wide["a"].corr(wide["b"].shift(-k)) for k in range(-12, 13)}   # 互相关
+```
 
 ## Reference
 
