@@ -11944,6 +11944,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Data CMAPSS",
+      "group": 5,
+      "title": "工业退化数据集 C-MAPSS",
+      "url": "https://junxnone.github.io/aiwiki/#/1380_ML_Tasks_TimeSeries_Data_CMAPSS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data METRLAPEMS",
+      "group": 5,
+      "title": "时空数据集 METR-LA 与 PEMS",
+      "url": "https://junxnone.github.io/aiwiki/#/1381_ML_Tasks_TimeSeries_Data_METRLAPEMS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data TimeSeriesDatabase",
+      "group": 5,
+      "title": "时序数据库 InfluxDB 与 TimescaleDB",
+      "url": "https://junxnone.github.io/aiwiki/#/1382_ML_Tasks_TimeSeries_Data_TimeSeriesDatabase",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data ParquetStorage",
+      "group": 5,
+      "title": "Parquet 与时序数据存储",
+      "url": "https://junxnone.github.io/aiwiki/#/1383_ML_Tasks_TimeSeries_Data_ParquetStorage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data MultiSourceFusion",
+      "group": 5,
+      "title": "多源数据时间对齐与融合",
+      "url": "https://junxnone.github.io/aiwiki/#/1384_ML_Tasks_TimeSeries_Data_MultiSourceFusion",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data SampleRateConversion",
+      "group": 5,
+      "title": "采样率转换与抗混叠",
+      "url": "https://junxnone.github.io/aiwiki/#/1385_ML_Tasks_TimeSeries_Data_SampleRateConversion",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data SensorDrift",
+      "group": 5,
+      "title": "传感器漂移与校准",
+      "url": "https://junxnone.github.io/aiwiki/#/1386_ML_Tasks_TimeSeries_Data_SensorDrift",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data LogsToSeries",
+      "group": 5,
+      "title": "日志与事件数据转时序",
+      "url": "https://junxnone.github.io/aiwiki/#/1387_ML_Tasks_TimeSeries_Data_LogsToSeries",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data QualityScore",
+      "group": 5,
+      "title": "数据质量评分与监控",
+      "url": "https://junxnone.github.io/aiwiki/#/1388_ML_Tasks_TimeSeries_Data_QualityScore",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data Detrending",
+      "group": 5,
+      "title": "趋势估计与去趋势",
+      "url": "https://junxnone.github.io/aiwiki/#/1389_ML_Tasks_TimeSeries_Data_Detrending",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
