@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Classical ExpSmoothing
 -- | --
 Created @ | `2026-12-03T03:25:45Z`
-Updated @| `2026-12-03T03:25:45Z`
+Updated @| `2026-12-04T02:54:33Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1239)
 
@@ -78,6 +78,8 @@ $$
 - 用最大似然估计 $\alpha,\beta,\gamma,\phi$ 与初始状态；
 - 用 AIC/AICc 在 18 种结构间**自动选择**；
 - 得到**理论预测区间**（点预测与 SES 相同，但区间可解析计算）。
+
+> **延伸阅读**：30 种 ETS 组合的状态方程、似然与 AICc、预测分布与 ARIMA 的对应关系，见 [ETS 状态空间框架](1335_ML_Tasks_TimeSeries_Classical_ETSStateSpace.md)。
 
 ```mermaid
 flowchart LR
