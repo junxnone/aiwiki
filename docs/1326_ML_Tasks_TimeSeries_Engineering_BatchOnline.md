@@ -2,12 +2,14 @@
 Title | ML Tasks TimeSeries Engineering BatchOnline
 -- | --
 Created @ | `2026-12-03T04:25:57Z`
-Updated @| `2026-12-03T04:25:57Z`
+Updated @| `2026-12-04T03:50:48Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1326)
 
 ---
 # 批量预测与在线更新
+
+> **生产运行系列**：[批量预测与在线更新](1326_ML_Tasks_TimeSeries_Engineering_BatchOnline.md)（管线与更新）→ [特征管道与特征存储](1328_ML_Tasks_TimeSeries_Engineering_FeatureStore.md)（特征一致性）→ [概念漂移与再训练策略](1329_ML_Tasks_TimeSeries_Engineering_Drift.md)（漂移与重训）→ [预测监控与回溯评估](1330_ML_Tasks_TimeSeries_Engineering_Monitoring.md)（线上监控）→ [预测结果与业务决策的衔接](1331_ML_Tasks_TimeSeries_Engineering_Decision.md)（决策）。
 
 预测系统进入生产后，要回答两个工程问题：**怎么给成千上万条序列按时产出预测（批量预测）**，以及**随着新数据到来怎么更新模型和预测（在线更新）**。常见需求包括：每天凌晨为全部 SKU 预测未来 28 天、每 5 分钟为所有监控指标滚动预测。本文讲**批处理管线设计、重训/更新策略、增量与在线学习**。模型层面的漂移见 [概念漂移与再训练策略](1329_ML_Tasks_TimeSeries_Engineering_Drift.md)，监控见 [预测监控与回溯评估](1330_ML_Tasks_TimeSeries_Engineering_Monitoring.md)。
 
