@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Generative CoSTTNC
 -- | --
 Created @ | `2026-12-03T03:59:53Z`
-Updated @| `2026-12-03T03:59:53Z`
+Updated @| `2026-12-04T03:51:27Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1286)
 
@@ -10,6 +10,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1286)
 # CoST 与 TNC
 
 时间序列的**自监督表示学习**要解决：没有标签时，如何得到对分类、预测、异常检测都有用的表示？核心是设计**对比任务**——让"应相似"的片段靠近，"应不相似"的远离。**TNC** 利用**时间邻域的平稳性**定义正负样本；**CoST** 把表示拆成**趋势**与**季节**两部分，分别在**时域**与**频域**做对比，面向**预测**任务。同类方法见 [TS2Vec](0646_ML_Tasks_TimeSeries_Generative_TS2Vec.md)、[TF-C 时频一致性对比](1287_ML_Tasks_TimeSeries_Generative_TFC.md)。
+
+> **延伸阅读**：TNC 的邻域定义与 PU 学习目标，见 [TNC 时间邻域编码](1349_ML_Tasks_TimeSeries_Generative_TNC.md)。
 
 ## 对比学习通用框架
 

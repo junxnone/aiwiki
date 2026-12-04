@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Generative CoSTTNC                 |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T03:59:53Z`                                 |
-| Updated @ | `2026-12-03T03:59:53Z`                                 |
+| Updated @ | `2026-12-04T03:51:27Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1286) |
 
@@ -16,6 +16,9 @@
 把表示拆成**趋势**与**季节**两部分，分别在**时域**与**频域**做对比，面向**预测**任务。同类方法见
 [TS2Vec](0646_ML_Tasks_TimeSeries_Generative_TS2Vec.md)、[TF-C
 时频一致性对比](1287_ML_Tasks_TimeSeries_Generative_TFC.md)。
+
+> **延伸阅读**：TNC 的邻域定义与 PU 学习目标，见 [TNC
+> 时间邻域编码](1349_ML_Tasks_TimeSeries_Generative_TNC.md)。
 
 ## 对比学习通用框架
 
