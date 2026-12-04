@@ -823,23 +823,33 @@
       - [预测结果与业务决策的衔接](/1331_ML_Tasks_TimeSeries_Engineering_Decision)
   - 23 竞赛与案例
   - 24 相关 RoadMap
+  - Data
+    - [金融行情数据源](/1379_ML_Tasks_TimeSeries_Data_MarketData)
+    - [医疗生理信号数据集 PhysioNet](/1378_ML_Tasks_TimeSeries_Data_PhysioNet)
+    - [能源 气象 交通公开数据集](/1377_ML_Tasks_TimeSeries_Data_PublicDatasets)
   - Intro
     - [时序术语表与符号约定](/1355_ML_Tasks_TimeSeries_Intro_Glossary)
     - [综述与经典论文阅读清单](/1356_ML_Tasks_TimeSeries_Intro_ReadingList)
   - Math
+    - [ADMM 与凸优化](/1376_ML_Tasks_TimeSeries_Math_ADMM)
     - [贝叶斯层次模型](/1363_ML_Tasks_TimeSeries_Math_BayesHierarchical)
     - [块自助法与时序自助法](/1362_ML_Tasks_TimeSeries_Math_BlockBootstrap)
+    - [数字滤波器设计 FIR IIR](/1371_ML_Tasks_TimeSeries_Math_DigitalFilter)
     - [经验模态分解 EMD 与 VMD](/1367_ML_Tasks_TimeSeries_Math_EMDVMD)
     - [极值理论 GEV 与 GPD](/1359_ML_Tasks_TimeSeries_Math_ExtremeValue)
     - [格兰杰因果检验](/1364_ML_Tasks_TimeSeries_Math_GrangerTest)
     - [希尔伯特变换与包络](/1370_ML_Tasks_TimeSeries_Math_HilbertTransform)
     - [信息论 熵与互信息](/1361_ML_Tasks_TimeSeries_Math_InformationTheory)
     - [非参数核回归与 LOESS](/1366_ML_Tasks_TimeSeries_Math_KernelRegressionLOESS)
+    - [低秩近似与张量分解](/1373_ML_Tasks_TimeSeries_Math_LowRankTensor)
     - [马尔可夫链与平稳分布](/1357_ML_Tasks_TimeSeries_Math_MarkovChain)
     - [鞅与随机游走检验](/1360_ML_Tasks_TimeSeries_Math_Martingale)
+    - [最优传输与 Wasserstein 距离](/1375_ML_Tasks_TimeSeries_Math_OptimalTransport)
     - [泊松过程与点过程](/1358_ML_Tasks_TimeSeries_Math_PoissonProcess)
     - [因果推断基础 潜在结果](/1365_ML_Tasks_TimeSeries_Math_PotentialOutcomes)
     - [奇异谱分析 SSA](/1369_ML_Tasks_TimeSeries_Math_SSA)
+    - [稀疏表示与 Lasso 路径](/1374_ML_Tasks_TimeSeries_Math_SparseLasso)
+    - [谱图与时频图](/1372_ML_Tasks_TimeSeries_Math_Spectrogram)
     - [小波变换与多分辨率分析](/1368_ML_Tasks_TimeSeries_Math_Wavelet)
   - Project
     - [项目 基础模型零样本对比实验](/1353_ML_Tasks_TimeSeries_Project_FoundationModelCompare)
@@ -1436,4 +1446,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1740591204</sub></kbd>
+<kbd><sub>@1742151204</sub></kbd>

@@ -4,6 +4,15 @@
 
 #### **Created**
 
+- 2026-12-04 17:41&nbsp;&nbsp; [金融行情数据源](/1379_ML_Tasks_TimeSeries_Data_MarketData)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:MarketData
+- 2026-12-04 17:41&nbsp;&nbsp; [医疗生理信号数据集 PhysioNet](/1378_ML_Tasks_TimeSeries_Data_PhysioNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:PhysioNet
+- 2026-12-04 17:41&nbsp;&nbsp; [能源 气象 交通公开数据集](/1377_ML_Tasks_TimeSeries_Data_PublicDatasets)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:PublicDatasets
+- 2026-12-04 17:41&nbsp;&nbsp; [ADMM 与凸优化](/1376_ML_Tasks_TimeSeries_Math_ADMM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ADMM
+- 2026-12-04 17:41&nbsp;&nbsp; [最优传输与 Wasserstein 距离](/1375_ML_Tasks_TimeSeries_Math_OptimalTransport)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:OptimalTransport
+- 2026-12-04 17:40&nbsp;&nbsp; [稀疏表示与 Lasso 路径](/1374_ML_Tasks_TimeSeries_Math_SparseLasso)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:SparseLasso
+- 2026-12-04 17:40&nbsp;&nbsp; [低秩近似与张量分解](/1373_ML_Tasks_TimeSeries_Math_LowRankTensor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:LowRankTensor
+- 2026-12-04 17:40&nbsp;&nbsp; [谱图与时频图](/1372_ML_Tasks_TimeSeries_Math_Spectrogram)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Spectrogram
+- 2026-12-04 17:40&nbsp;&nbsp; [数字滤波器设计 FIR IIR](/1371_ML_Tasks_TimeSeries_Math_DigitalFilter)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:DigitalFilter
 - 2026-12-04 17:39&nbsp;&nbsp; [希尔伯特变换与包络](/1370_ML_Tasks_TimeSeries_Math_HilbertTransform)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:HilbertTransform
 - 2026-12-04 17:34&nbsp;&nbsp; [奇异谱分析 SSA](/1369_ML_Tasks_TimeSeries_Math_SSA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:SSA
 - 2026-12-04 17:34&nbsp;&nbsp; [小波变换与多分辨率分析](/1368_ML_Tasks_TimeSeries_Math_Wavelet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Wavelet
@@ -1340,8 +1349,17 @@
 
 #### **Updated**
 
+- 2026-12-04 17:41&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-04 17:41&nbsp;&nbsp; [金融行情数据源](/1379_ML_Tasks_TimeSeries_Data_MarketData)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:MarketData
+- 2026-12-04 17:41&nbsp;&nbsp; [医疗生理信号数据集 PhysioNet](/1378_ML_Tasks_TimeSeries_Data_PhysioNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:PhysioNet
+- 2026-12-04 17:41&nbsp;&nbsp; [能源 气象 交通公开数据集](/1377_ML_Tasks_TimeSeries_Data_PublicDatasets)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:PublicDatasets
+- 2026-12-04 17:41&nbsp;&nbsp; [ADMM 与凸优化](/1376_ML_Tasks_TimeSeries_Math_ADMM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ADMM
+- 2026-12-04 17:41&nbsp;&nbsp; [最优传输与 Wasserstein 距离](/1375_ML_Tasks_TimeSeries_Math_OptimalTransport)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:OptimalTransport
+- 2026-12-04 17:40&nbsp;&nbsp; [稀疏表示与 Lasso 路径](/1374_ML_Tasks_TimeSeries_Math_SparseLasso)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:SparseLasso
+- 2026-12-04 17:40&nbsp;&nbsp; [低秩近似与张量分解](/1373_ML_Tasks_TimeSeries_Math_LowRankTensor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:LowRankTensor
+- 2026-12-04 17:40&nbsp;&nbsp; [谱图与时频图](/1372_ML_Tasks_TimeSeries_Math_Spectrogram)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Spectrogram
+- 2026-12-04 17:40&nbsp;&nbsp; [数字滤波器设计 FIR IIR](/1371_ML_Tasks_TimeSeries_Math_DigitalFilter)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:DigitalFilter
 - 2026-12-04 17:39&nbsp;&nbsp; [希尔伯特变换与包络](/1370_ML_Tasks_TimeSeries_Math_HilbertTransform)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:HilbertTransform
-- 2026-12-04 17:34&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-04 17:34&nbsp;&nbsp; [奇异谱分析 SSA](/1369_ML_Tasks_TimeSeries_Math_SSA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:SSA
 - 2026-12-04 17:34&nbsp;&nbsp; [小波变换与多分辨率分析](/1368_ML_Tasks_TimeSeries_Math_Wavelet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Wavelet
 - 2026-12-04 17:34&nbsp;&nbsp; [经验模态分解 EMD 与 VMD](/1367_ML_Tasks_TimeSeries_Math_EMDVMD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:EMDVMD

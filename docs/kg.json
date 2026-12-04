@@ -11863,6 +11863,87 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Math DigitalFilter",
+      "group": 5,
+      "title": "数字滤波器设计 FIR IIR",
+      "url": "https://junxnone.github.io/aiwiki/#/1371_ML_Tasks_TimeSeries_Math_DigitalFilter",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math Spectrogram",
+      "group": 5,
+      "title": "谱图与时频图",
+      "url": "https://junxnone.github.io/aiwiki/#/1372_ML_Tasks_TimeSeries_Math_Spectrogram",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math LowRankTensor",
+      "group": 5,
+      "title": "低秩近似与张量分解",
+      "url": "https://junxnone.github.io/aiwiki/#/1373_ML_Tasks_TimeSeries_Math_LowRankTensor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math SparseLasso",
+      "group": 5,
+      "title": "稀疏表示与 Lasso 路径",
+      "url": "https://junxnone.github.io/aiwiki/#/1374_ML_Tasks_TimeSeries_Math_SparseLasso",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math OptimalTransport",
+      "group": 5,
+      "title": "最优传输与 Wasserstein 距离",
+      "url": "https://junxnone.github.io/aiwiki/#/1375_ML_Tasks_TimeSeries_Math_OptimalTransport",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math ADMM",
+      "group": 5,
+      "title": "ADMM 与凸优化",
+      "url": "https://junxnone.github.io/aiwiki/#/1376_ML_Tasks_TimeSeries_Math_ADMM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data PublicDatasets",
+      "group": 5,
+      "title": "能源 气象 交通公开数据集",
+      "url": "https://junxnone.github.io/aiwiki/#/1377_ML_Tasks_TimeSeries_Data_PublicDatasets",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data PhysioNet",
+      "group": 5,
+      "title": "医疗生理信号数据集 PhysioNet",
+      "url": "https://junxnone.github.io/aiwiki/#/1378_ML_Tasks_TimeSeries_Data_PhysioNet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data MarketData",
+      "group": 5,
+      "title": "金融行情数据源",
+      "url": "https://junxnone.github.io/aiwiki/#/1379_ML_Tasks_TimeSeries_Data_MarketData",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
