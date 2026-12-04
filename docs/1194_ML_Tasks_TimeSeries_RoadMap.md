@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries RoadMap
 -- | --
 Created @ | `2026-12-03T02:31:23Z`
-Updated @| `2026-12-03T05:00:49Z`
+Updated @| `2026-12-04T02:47:40Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
 
@@ -10,8 +10,11 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
 # [TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)
 
 > 时间序列模型的学习路线：从任务与数学基础，到经典统计、机器学习、深度学习（RNN/CNN、MLP、Transformer、SSM）、生成式与基础模型，再到异常检测、评估协议与工程部署。已有文章直接链接，`[ ]` 是规划中尚未成文的内容。
+>
+> 建议阅读顺序：1 入门 → 2 数学 → 3 数据 → **4 评估协议（先于模型，避免数据泄漏与不公平对比）** → 5–13 各类模型 → 14–20 任务与专题 → 21 工程部署。
 
 ## 1 入门与全局
+
 
 - 总览
   - [x] [时间序列模型](/0603_ML_Tasks_TimeSeries)
@@ -52,6 +55,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
 
 ## 2 数学与统计基础
 
+
 - 概率与随机过程
   - [x] [概率论](https://junxnone.github.io/math/#/0059_概率论)
   - [x] [高斯分布进阶](https://junxnone.github.io/math/#/0005_概率论_常见分布_高斯分布进阶)
@@ -63,7 +67,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [白噪声与随机游走](/1210_ML_Tasks_TimeSeries_Math_WhiteNoiseRandomWalk)
   - [x] [自协方差与自相关函数](/1211_ML_Tasks_TimeSeries_Math_ACF)
   - [x] [平稳性 弱平稳与严平稳](/1212_ML_Tasks_TimeSeries_Math_Stationarity)
-  - [x] [遍历性与单条序列估计](/1212_ML_Tasks_TimeSeries_Math_Stationarity)
+  - [ ] 遍历性与单条序列估计
   - [x] [长记忆与分数差分](/1213_ML_Tasks_TimeSeries_Math_LongMemory)
 - 数理统计
   - [x] [数理统计](https://junxnone.github.io/math/#/0068_数理统计)
@@ -78,7 +82,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [重采样与非参数方法](https://junxnone.github.io/math/#/0075_数理统计_重采样与非参数方法)
   - [x] [单位根检验 ADF 与 KPSS](/1214_ML_Tasks_TimeSeries_Math_UnitRoot)
   - [x] [Ljung-Box 白噪声检验](/1215_ML_Tasks_TimeSeries_Math_ResidualTests)
-  - [x] [序列相关与异方差检验](/1215_ML_Tasks_TimeSeries_Math_ResidualTests)
+  - [ ] 序列相关与异方差检验
 - 信号处理
   - [x] [信号与傅里叶变换](https://junxnone.github.io/math/#/0098_信号与傅里叶变换)
   - [x] [卷积](https://junxnone.github.io/math/#/0100_信号与傅里叶变换_卷积)
@@ -121,6 +125,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] ADMM 与凸优化
 
 ## 3 数据与预处理
+
 
 - 数据集与工具
   - [x] [时间序列数据集](/0623_Datasets_TS)
@@ -167,13 +172,46 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 多尺度分解与特征
   - [ ] 增强管线设计
 
-## 4 经典统计模型
+## 4 评估与实验方法
+
+
+- 指标
+  - [x] [评估指标总览](/0610_ML_Tasks_TimeSeries_Metrics)
+  - [x] [回归指标](/0710_ML_Metrics_Regression)
+  - [x] [统计指标](/0720_ML_Metrics_Statistics)
+  - [x] [MAE MSE RMSE 与尺度问题](/1310_ML_Tasks_TimeSeries_Metrics_MAEMSE)
+  - [x] [MAPE sMAPE MASE](/1311_ML_Tasks_TimeSeries_Metrics_MAPEMASE)
+  - [x] [分位数损失 覆盖率 与 CRPS](/1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage)
+  - [x] [分层预测的一致性指标](/1313_ML_Tasks_TimeSeries_Metrics_Hierarchical)
+- 协议
+  - [x] [交叉验证](/0249_ML_Metrics_CrossValidation)
+  - [x] [滚动起点回测 expanding rolling](/1314_ML_Tasks_TimeSeries_Eval_Backtesting)
+  - [x] [基线对比与显著性检验 Diebold-Mariano](/1315_ML_Tasks_TimeSeries_Eval_SignificanceTest)
+  - [x] [长期预测基准协议 与 Drop-last 陷阱](/1316_ML_Tasks_TimeSeries_Eval_LTSFProtocol)
+  - [x] [M4 M5 竞赛复盘](/1317_ML_Tasks_TimeSeries_Eval_MCompetitions)
+  - [x] [消融实验与超参数公平比较](/1318_ML_Tasks_TimeSeries_Eval_Ablation)
+- 概率与校准评估
+  - [ ] PIT 直方图与可靠性图
+  - [ ] 分位数交叉与修正
+  - [ ] 多变量能量得分与 Variogram
+  - [ ] 区间评分 Winkler 与 MSIS
+- 评估框架补充
+  - [ ] 预测价值 FVA
+  - [ ] 模型置信集 MCS
+  - [ ] Friedman Nemenyi 与 CD 图
+  - [ ] 鲁棒性评估 噪声与扰动
+  - [ ] 评估数据污染检查
+  - [ ] 因果评估 A/B 与 Uplift
+  - [ ] 可解释性评估
+
+## 5 经典统计模型
+
 
 - 基线与分解
   - [x] [经典统计模型全景](/0604_ML_Tasks_TimeSeries_Classical)
   - [x] [朴素 季节朴素 漂移基线](/1233_ML_Tasks_TimeSeries_Classical_Baselines)
   - [x] [移动平均与加权平滑](/1234_ML_Tasks_TimeSeries_Classical_MovingAverage)
-  - [x] [STL 与 X-13 分解](/1230_ML_Tasks_TimeSeries_Data_STL)
+  - [ ] X-13 与 MSTL 分解
 - 线性随机模型
   - [x] [ARIMA](/0624_ML_Tasks_TimeSeries_Classical_ARIMA)
   - [x] [AR MA ARMA 的识别与估计](/1235_ML_Tasks_TimeSeries_Classical_ARMA)
@@ -182,13 +220,13 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [残差诊断](/1238_ML_Tasks_TimeSeries_Classical_Diagnostics)
 - 指数平滑与成分模型
   - [x] [简单 Holt Holt-Winters 指数平滑](/1239_ML_Tasks_TimeSeries_Classical_ExpSmoothing)
-  - [x] [ETS 状态空间框架](/1239_ML_Tasks_TimeSeries_Classical_ExpSmoothing)
+  - [ ] ETS 状态空间框架
   - [x] [Theta 方法](/1240_ML_Tasks_TimeSeries_Classical_Theta)
   - [x] [TBATS 与多季节](/1241_ML_Tasks_TimeSeries_Classical_TBATS)
   - [x] [Prophet 与可加模型](/1242_ML_Tasks_TimeSeries_Classical_Prophet)
 - 状态空间与多变量
   - [x] [状态空间与 Kalman 滤波预测](/1243_ML_Tasks_TimeSeries_Classical_StateSpace)
-  - [x] [结构时间序列](/1243_ML_Tasks_TimeSeries_Classical_StateSpace)
+  - [ ] 结构时间序列
   - [x] [VAR 向量自回归](/1244_ML_Tasks_TimeSeries_Classical_VAR)
   - [x] [协整与 VECM](/1245_ML_Tasks_TimeSeries_Classical_Cointegration)
   - [x] [动态因子模型](/1246_ML_Tasks_TimeSeries_Classical_DynamicFactor)
@@ -222,7 +260,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 预测区间的 bootstrap
   - [ ] 非参数预测 核回归与 LOESS
 
-## 5 机器学习方法
+## 6 机器学习方法
+
 
 - 监督学习化
   - [x] [机器学习时间序列模型](/0605_ML_Tasks_TimeSeries_ML)
@@ -247,7 +286,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [HIVE-COTE 与区间 字典方法](/1262_ML_Tasks_TimeSeries_ML_HIVECOTE)
   - [x] [tsfresh 与 catch22 特征](/1263_ML_Tasks_TimeSeries_ML_TsfreshCatch22)
 - 相似度与模式
-  - [x] [动态时间规整 DTW](/1260_ML_Tasks_TimeSeries_ML_DTW)
+  - [ ] DTW 算法与约束
   - [x] [Matrix Profile 与 Shapelet](/1264_ML_Tasks_TimeSeries_ML_MatrixProfile)
   - [x] [符号化 SAX 与 BOSS](/1265_ML_Tasks_TimeSeries_ML_SAX)
   - [x] [聚类与原型](/1266_ML_Tasks_TimeSeries_ML_Clustering)
@@ -271,7 +310,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 元学习与模型选择
   - [ ] 神经架构搜索 时序
 
-## 6 深度学习基础
+## 7 深度学习基础
+
 
 - 基础算子
   - [x] [循环算子 RNN LSTM GRU](/0618_ML_Op_Recurrent)
@@ -313,7 +353,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 多步预测的训练目标
   - [ ] 随机种子与方差评估
 
-## 7 深度学习 循环与卷积
+## 8 深度学习 循环与卷积
+
 
 - RNN 系列
   - [x] [DeepAR](/0625_ML_Tasks_TimeSeries_Deep_DeepAR)
@@ -336,7 +377,10 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 双向模型与填补
   - [ ] xLSTM 与时序
 
-## 8 深度学习 MLP 与线性
+## 9 深度学习 MLP 与线性
+
+- 总览与争论
+  - [x] [MLP 与 Transformer 之争](/1281_ML_Tasks_TimeSeries_Deep_MLPvsTransformer)
 
 - 线性与分解
   - [x] [DLinear](/0630_ML_Tasks_TimeSeries_Deep_DLinear)
@@ -350,7 +394,6 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [TSMixer](/0632_ML_Tasks_TimeSeries_Deep_TSMixer)
   - [x] [TimeMixer](/0633_ML_Tasks_TimeSeries_Deep_TimeMixer)
   - [x] [WPMixer](/0677_ML_Tasks_TimeSeries_Deep_WPMixer)
-  - [x] [MLP 与 Transformer 之争](/1281_ML_Tasks_TimeSeries_Deep_MLPvsTransformer)
 - 近年轻量模型
   - [ ] FITS 频域低参数模型
   - [ ] SparseTSF
@@ -359,7 +402,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] TimeBase 极简基线
   - [ ] TimeKAN 与 KAN 时序
 
-## 9 深度学习 Transformer
+## 10 深度学习 Transformer
+
 
 - 早期长序列 Transformer
   - [x] [Informer](/0635_ML_Tasks_TimeSeries_Deep_Informer)
@@ -396,7 +440,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 变量位置编码
   - [ ] Transformer 预测的失败案例
 
-## 10 状态空间与 Mamba
+## 11 状态空间与 Mamba
+
 
 - SSM 家族
   - [x] [S4](/0642_ML_Tasks_TimeSeries_Deep_S4)
@@ -414,7 +459,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] RWKV 与线性 RNN 预测
   - [ ] SSM 的不规则采样
 
-## 11 表示学习与生成式模型
+## 12 表示学习与生成式模型
+
 
 - 表示学习
   - [x] [生成式总览](/0607_ML_Tasks_TimeSeries_Generative)
@@ -446,7 +492,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 差分隐私合成
   - [ ] 合成数据评估 TSTR
 
-## 12 基础模型与大模型
+## 13 基础模型与大模型
+
 
 - 从零预训练的时序基础模型
   - [x] [基础模型总览](/0608_ML_Tasks_TimeSeries_Foundation)
@@ -502,7 +549,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] LLM Agent 预测
   - [ ] 预测报告自动生成
 
-## 13 异常检测
+## 14 异常检测
+
 
 - 传统方法
   - [x] [异常检测总览](/0609_ML_Tasks_TimeSeries_Anomaly)
@@ -546,38 +594,129 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 基础模型异常检测 MOMENT
   - [ ] 扩散与流模型异常检测
 
-## 14 评估与实验方法
+## 15 时序分类与回归
 
-- 指标
-  - [x] [评估指标总览](/0610_ML_Tasks_TimeSeries_Metrics)
-  - [x] [回归指标](/0710_ML_Metrics_Regression)
-  - [x] [统计指标](/0720_ML_Metrics_Statistics)
-  - [x] [MAE MSE RMSE 与尺度问题](/1310_ML_Tasks_TimeSeries_Metrics_MAEMSE)
-  - [x] [MAPE sMAPE MASE](/1311_ML_Tasks_TimeSeries_Metrics_MAPEMASE)
-  - [x] [分位数损失 覆盖率 与 CRPS](/1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage)
-  - [x] [分层预测的一致性指标](/1313_ML_Tasks_TimeSeries_Metrics_Hierarchical)
-- 协议
-  - [x] [交叉验证](/0249_ML_Metrics_CrossValidation)
-  - [x] [滚动起点回测 expanding rolling](/1314_ML_Tasks_TimeSeries_Eval_Backtesting)
-  - [x] [基线对比与显著性检验 Diebold-Mariano](/1315_ML_Tasks_TimeSeries_Eval_SignificanceTest)
-  - [x] [长期预测基准协议 与 Drop-last 陷阱](/1316_ML_Tasks_TimeSeries_Eval_LTSFProtocol)
-  - [x] [M4 M5 竞赛复盘](/1317_ML_Tasks_TimeSeries_Eval_MCompetitions)
-  - [x] [消融实验与超参数公平比较](/1318_ML_Tasks_TimeSeries_Eval_Ablation)
-- 概率与校准评估
-  - [ ] PIT 直方图与可靠性图
-  - [ ] 分位数交叉与修正
-  - [ ] 多变量能量得分与 Variogram
-  - [ ] 区间评分 Winkler 与 MSIS
-- 评估框架补充
-  - [ ] 预测价值 FVA
-  - [ ] 模型置信集 MCS
-  - [ ] Friedman Nemenyi 与 CD 图
-  - [ ] 鲁棒性评估 噪声与扰动
-  - [ ] 评估数据污染检查
-  - [ ] 因果评估 A/B 与 Uplift
-  - [ ] 可解释性评估
 
-## 15 工程与部署
+- 任务与评估
+  - [ ] 分类 回归 聚类的任务定义
+  - [ ] UCR UEA 评估协议与 CD 图
+  - [ ] 多变量分类数据与基准
+  - [ ] 早期分类
+  - [ ] 类别不平衡与代价敏感
+- 深度分类方法
+  - [ ] InceptionTime 与 ResNet 分类
+  - [ ] Transformer 分类 TST
+  - [ ] Hydra 与 ROCKET 变体
+  - [ ] Shapelet 学习
+  - [ ] 区间方法 CIF 与 DrCIF
+  - [ ] 字典方法 TDE 与 WEASEL
+- 回归与迁移
+  - [ ] 时序外生回归 TSER
+  - [ ] 预训练迁移分类
+  - [ ] 半监督分类
+  - [ ] 分类数据增强
+- 可解释分类
+  - [ ] CAM 与关键子序列
+  - [ ] SHAP 分类解释
+  - [ ] 反事实解释
+
+## 16 插补与补全
+
+
+- 缺失机制与评估
+  - [ ] MCAR MAR MNAR 缺失机制
+  - [ ] 插补评估与掩码协议
+  - [ ] 插补对下游任务的影响
+- 传统插补
+  - [ ] 线性与样条插值
+  - [ ] 卡尔曼平滑插补
+  - [ ] 低秩与矩阵补全
+  - [ ] EM 与多重插补
+- 深度插补
+  - [ ] GRU-D 与 BRITS
+  - [ ] SAITS
+  - [ ] GP-VAE
+  - [ ] 扩散插补 CSDI 进阶
+  - [ ] 基础模型插补
+- 重构与超分
+  - [ ] 时间序列超分辨率
+  - [ ] 虚拟传感器与重构
+  - [ ] 去噪自编码器
+
+## 17 因果与可解释
+
+
+- 因果发现
+  - [ ] 格兰杰因果进阶
+  - [ ] PCMCI 与 tigramite
+  - [ ] 传递熵
+  - [ ] VAR-LiNGAM
+  - [ ] 神经格兰杰
+- 因果推断
+  - [ ] 干预效应与反事实预测
+  - [ ] 合成控制进阶
+  - [ ] 时变处理效应
+  - [ ] 因果表示与不变性
+- 可解释预测
+  - [ ] 特征归因 IG 与 SHAP 时序
+  - [ ] 注意力解释的局限
+  - [ ] 分解式可解释预测
+  - [ ] 概念与规则提取
+
+## 18 时空与多模态
+
+
+- 时空预测
+  - [ ] 时空数据基础
+  - [ ] ConvLSTM 与 PredRNN
+  - [ ] Earthformer
+  - [ ] 交通预测 DCRNN MTGNN AGCRN
+  - [ ] 空间插值与克里金
+  - [ ] 神经气象模型
+- 事件序列与点过程
+  - [ ] Hawkes 过程
+  - [ ] 神经点过程
+  - [ ] 事件序列预测
+- 多模态融合
+  - [ ] 文本与时序融合
+  - [ ] 图像与时序 卫星
+  - [ ] 日志 指标 追踪联合
+  - [ ] 时序问答基准
+
+## 19 预测性维护与 RUL
+
+
+- 退化与健康
+  - [ ] 退化轨迹与 Wiener 过程
+  - [ ] 健康指标构造
+  - [ ] 振动分析 包络谱
+  - [ ] 故障诊断与分类
+- 剩余寿命预测
+  - [ ] RUL 经典模型
+  - [ ] 深度 RUL 预测
+  - [ ] RUL 不确定性
+  - [ ] C-MAPSS 基准复现
+- 维护决策
+  - [ ] 维护策略与成本优化
+  - [ ] 备件需求与库存联动
+
+## 20 金融与量化时序
+
+
+- 金融时序基础
+  - [ ] 收益率风格化事实
+  - [ ] HAR-RV 已实现波动率
+  - [ ] 高频数据与微观结构
+  - [ ] 风险度量 VaR 与 ES
+- 策略与回测
+  - [ ] 回测框架与过拟合陷阱
+  - [ ] 因子模型与 Alpha
+  - [ ] 配对交易与协整
+  - [ ] 组合优化 Markowitz
+  - [ ] 深度金融预测的局限
+
+## 21 工程与部署
+
 
 - 库与框架
   - [x] [statsmodels 与 pmdarima](/1319_ML_Tasks_TimeSeries_Tools_statsmodels)
@@ -616,122 +755,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 对抗攻击与鲁棒预测
   - [ ] 数据合规与审计
 
-## 16 时序分类与回归
-
-- 任务与评估
-  - [ ] 分类 回归 聚类的任务定义
-  - [ ] UCR UEA 评估协议与 CD 图
-  - [ ] 多变量分类数据与基准
-  - [ ] 早期分类
-  - [ ] 类别不平衡与代价敏感
-- 深度分类方法
-  - [ ] InceptionTime 与 ResNet 分类
-  - [ ] Transformer 分类 TST
-  - [ ] Hydra 与 ROCKET 变体
-  - [ ] Shapelet 学习
-  - [ ] 区间方法 CIF 与 DrCIF
-  - [ ] 字典方法 TDE 与 WEASEL
-- 回归与迁移
-  - [ ] 时序外生回归 TSER
-  - [ ] 预训练迁移分类
-  - [ ] 半监督分类
-  - [ ] 分类数据增强
-- 可解释分类
-  - [ ] CAM 与关键子序列
-  - [ ] SHAP 分类解释
-  - [ ] 反事实解释
-
-## 17 插补与补全
-
-- 缺失机制与评估
-  - [ ] MCAR MAR MNAR 缺失机制
-  - [ ] 插补评估与掩码协议
-  - [ ] 插补对下游任务的影响
-- 传统插补
-  - [ ] 线性与样条插值
-  - [ ] 卡尔曼平滑插补
-  - [ ] 低秩与矩阵补全
-  - [ ] EM 与多重插补
-- 深度插补
-  - [ ] GRU-D 与 BRITS
-  - [ ] SAITS
-  - [ ] GP-VAE
-  - [ ] 扩散插补 CSDI 进阶
-  - [ ] 基础模型插补
-- 重构与超分
-  - [ ] 时间序列超分辨率
-  - [ ] 虚拟传感器与重构
-  - [ ] 去噪自编码器
-
-## 18 因果与可解释
-
-- 因果发现
-  - [ ] 格兰杰因果进阶
-  - [ ] PCMCI 与 tigramite
-  - [ ] 传递熵
-  - [ ] VAR-LiNGAM
-  - [ ] 神经格兰杰
-- 因果推断
-  - [ ] 干预效应与反事实预测
-  - [ ] 合成控制进阶
-  - [ ] 时变处理效应
-  - [ ] 因果表示与不变性
-- 可解释预测
-  - [ ] 特征归因 IG 与 SHAP 时序
-  - [ ] 注意力解释的局限
-  - [ ] 分解式可解释预测
-  - [ ] 概念与规则提取
-
-## 19 时空与多模态
-
-- 时空预测
-  - [ ] 时空数据基础
-  - [ ] ConvLSTM 与 PredRNN
-  - [ ] Earthformer
-  - [ ] 交通预测 DCRNN MTGNN AGCRN
-  - [ ] 空间插值与克里金
-  - [ ] 神经气象模型
-- 事件序列与点过程
-  - [ ] Hawkes 过程
-  - [ ] 神经点过程
-  - [ ] 事件序列预测
-- 多模态融合
-  - [ ] 文本与时序融合
-  - [ ] 图像与时序 卫星
-  - [ ] 日志 指标 追踪联合
-  - [ ] 时序问答基准
-
-## 20 预测性维护与 RUL
-
-- 退化与健康
-  - [ ] 退化轨迹与 Wiener 过程
-  - [ ] 健康指标构造
-  - [ ] 振动分析 包络谱
-  - [ ] 故障诊断与分类
-- 剩余寿命预测
-  - [ ] RUL 经典模型
-  - [ ] 深度 RUL 预测
-  - [ ] RUL 不确定性
-  - [ ] C-MAPSS 基准复现
-- 维护决策
-  - [ ] 维护策略与成本优化
-  - [ ] 备件需求与库存联动
-
-## 21 金融与量化时序
-
-- 金融时序基础
-  - [ ] 收益率风格化事实
-  - [ ] HAR-RV 已实现波动率
-  - [ ] 高频数据与微观结构
-  - [ ] 风险度量 VaR 与 ES
-- 策略与回测
-  - [ ] 回测框架与过拟合陷阱
-  - [ ] 因子模型与 Alpha
-  - [ ] 配对交易与协整
-  - [ ] 组合优化 Markowitz
-  - [ ] 深度金融预测的局限
-
 ## 22 竞赛与案例
+
 
 - 竞赛方案复盘
   - [ ] M5 冠军方案 LightGBM 复盘
@@ -746,6 +771,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
 
 ## 23 相关 RoadMap
 
+
 - 相关路线
   - [x] [AI RoadMap](/0855_RoadMap)
   - [x] [LM RoadMap](/0858_LM_RoadMap)
@@ -753,5 +779,4 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [Pandas RoadMap](https://junxnone.github.io/xwiki/#/0338_Pandas_RoadMap)
   - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
-
 
