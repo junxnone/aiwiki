@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Generative
 -- | --
 Created @ | `2026-11-10T09:17:26Z`
-Updated @| `2026-11-23T06:17:36Z`
+Updated @| `2026-12-04T02:55:46Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/607)
 
@@ -12,6 +12,19 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/607)
 > 配套文档：[总览](0603_ML_Tasks_TimeSeries)｜[经典统计模型](0604_ML_Tasks_TimeSeries_Classical)｜[机器学习](0605_ML_Tasks_TimeSeries_ML)｜[深度学习](0606_ML_Tasks_TimeSeries_Deep)｜[基础模型](0608_ML_Tasks_TimeSeries_Foundation)｜[评估指标](0610_ML_Tasks_TimeSeries_Metrics)｜[时间线](0611_ML_Tasks_TimeSeries_Timeline)。
 >
 
+
+## 专题文章导航
+
+本文是综述；各主题的详细文章见 [TimeSeries RoadMap](1194_ML_Tasks_TimeSeries_RoadMap.md)，主要有：
+
+- [CoST 与 TNC](1286_ML_Tasks_TimeSeries_Generative_CoSTTNC.md)
+- [TF-C 时频一致性对比](1287_ML_Tasks_TimeSeries_Generative_TFC.md)
+- [SimMTM 掩码重构预训练](1288_ML_Tasks_TimeSeries_Generative_SimMTM.md)
+- [TimeVAE 与 TimeGAN](1289_ML_Tasks_TimeSeries_Generative_TimeVAETimeGAN.md)
+- [扩散模型 TSDiff 与 DiffusionTS](1290_ML_Tasks_TimeSeries_Generative_DiffusionTS.md)
+- [流匹配与时间序列](1291_ML_Tasks_TimeSeries_Generative_FlowMatching.md)
+- [合成数据与数据增强](1292_ML_Tasks_TimeSeries_Generative_SyntheticData.md)
+- [概率预测评估 CRPS](1293_ML_Tasks_TimeSeries_Generative_CRPS.md)
 
 ## 0. 先看全景
 
@@ -421,5 +434,6 @@ $$x_t=(1-t)\,x_0+t\,x_1,\ \ x_0\sim\mathcal N(0,I),\ x_1\sim p_{\text{data}},\qq
 **待核实**：TimeGAN（NeurIPS 2019）、基于 copula 的多变量预测（NeurIPS 2019）的书目与内部机制；TimeGrad、GP-VAE、条件流预测等的**内部结构描述**（仅摘要层面核对）；合成数据评估指标（判别式得分、TSTR、多变量 CRPS 求和形式）的具体定义；流匹配的标准形式与 Sundial 的 TimeFlow Loss 的精确定义；"TSDiff 合成数据的下游优势"的比较对象；各工具库的版本与接口。
 
 **构造的例子与标准结果**：VAE 的 ELBO、GAN 的目标、流的变量替换公式、DDPM 的前向与反向公式为标准形式，由编者整理；"路径级依赖"的说明为概念性例子。
+
 
 

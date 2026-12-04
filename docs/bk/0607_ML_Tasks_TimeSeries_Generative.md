@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Generative                        |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-10T09:17:26Z`                                |
-| Updated @ | `2026-11-23T06:17:36Z`                                |
+| Updated @ | `2026-12-04T02:55:46Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/607) |
 
@@ -12,6 +12,22 @@
 # 生成式时间序列模型
 
 > 配套文档：[总览](0603_ML_Tasks_TimeSeries)｜[经典统计模型](0604_ML_Tasks_TimeSeries_Classical)｜[机器学习](0605_ML_Tasks_TimeSeries_ML)｜[深度学习](0606_ML_Tasks_TimeSeries_Deep)｜[基础模型](0608_ML_Tasks_TimeSeries_Foundation)｜[评估指标](0610_ML_Tasks_TimeSeries_Metrics)｜[时间线](0611_ML_Tasks_TimeSeries_Timeline)。
+
+## 专题文章导航
+
+本文是综述；各主题的详细文章见 [TimeSeries
+RoadMap](1194_ML_Tasks_TimeSeries_RoadMap.md)，主要有：
+
+  - [CoST 与 TNC](1286_ML_Tasks_TimeSeries_Generative_CoSTTNC.md)
+  - [TF-C 时频一致性对比](1287_ML_Tasks_TimeSeries_Generative_TFC.md)
+  - [SimMTM 掩码重构预训练](1288_ML_Tasks_TimeSeries_Generative_SimMTM.md)
+  - [TimeVAE 与
+    TimeGAN](1289_ML_Tasks_TimeSeries_Generative_TimeVAETimeGAN.md)
+  - [扩散模型 TSDiff 与
+    DiffusionTS](1290_ML_Tasks_TimeSeries_Generative_DiffusionTS.md)
+  - [流匹配与时间序列](1291_ML_Tasks_TimeSeries_Generative_FlowMatching.md)
+  - [合成数据与数据增强](1292_ML_Tasks_TimeSeries_Generative_SyntheticData.md)
+  - [概率预测评估 CRPS](1293_ML_Tasks_TimeSeries_Generative_CRPS.md)
 
 ## 0\. 先看全景
 
