@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Foundation Chronos2               |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-20T09:20:05Z`                                |
-| Updated @ | `2026-11-20T09:20:05Z`                                |
+| Updated @ | `2026-12-04T03:01:33Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/682) |
 
@@ -212,6 +212,23 @@ $Q={0.01,0.05,0.1,\\dots,0.9,0.95,0.99}$（现有预训练模型常用 ${0.1,\\d
     个分位数的多步预测，并面向多变量/协变量；与
     TiRex（xLSTM、单变量）相比，Chronos-2
     的优势主要体现在协变量任务；具体数值请以论文与榜单为准。
+
+## 8\. 选用建议与注意事项 \[解读\]
+
+| 需求                       | 建议                                                                                 |
+| ------------------------ | ---------------------------------------------------------------------------------- |
+| 只有目标序列、追求最快              | 单变量零样本模型（如 Chronos-Bolt、TimesFM）可能已够用                                              |
+| **有已知未来协变量**（价格、促销、天气预报） | Chronos-2 的组注意力原生支持，见 [协变量与多变量支持](/1296_ML_Tasks_TimeSeries_Foundation_Covariates) |
+| 多条相关序列需联合预测              | 把它们放入同一组，利用跨序列信息                                                                   |
+| 需要概率区间                   | 21 个分位数输出，校准用共形，见 [共形预测与预测区间校准](/1251_ML_Tasks_TimeSeries_Classical_Conformal)     |
+| 需要微调                     | 见 [微调 全参数 LoRA 线性探测](/1295_ML_Tasks_TimeSeries_Foundation_FineTuning)              |
+
+表中：根据模型能力整理的选型建议，说明其"同一模型无需改结构即可处理单变量/多变量/协变量"的价值。
+
+  - **验证**：协变量是否真被利用要做**消融**（去掉协变量看性能变化），见
+    [消融实验与超参数公平比较](/1318_ML_Tasks_TimeSeries_Eval_Ablation)；
+  - **污染**：评估基础模型时要确认测试数据不在预训练语料中，见 [零样本评估与基准
+    GIFT-Eval](/1294_ML_Tasks_TimeSeries_Foundation_ZeroShotBenchmark)。
 
 ## Reference
 
