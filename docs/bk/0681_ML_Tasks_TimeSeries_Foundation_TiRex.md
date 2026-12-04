@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Foundation TiRex                  |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-20T09:18:39Z`                                |
-| Updated @ | `2026-11-20T09:18:51Z`                                |
+| Updated @ | `2026-12-04T03:01:31Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/681) |
 
@@ -187,6 +187,24 @@ m\_{out}$ 次，使掩码长度还原到 $T$。
   - TiRex 的两个关键点：用**可状态追踪的循环骨干（sLSTM）**代替纯 Transformer；用**CPM 训练 +
     缺失值推理**代替"点估计回灌"的自回归，保持长预测中的不确定性传播；
   - 模型相对小，却在零样本榜单上超过更大的 Transformer 模型；具体数值请以论文与榜单为准。
+
+## 7\. 对比与选用建议 \[解读\]
+
+| 模型                                                         | 骨架                             | 状态与长程                 | 概率输出    | 备注          |
+| ---------------------------------------------------------- | ------------------------------ | --------------------- | ------- | ----------- |
+| [Chronos](/0660_ML_Tasks_TimeSeries_Foundation_Chronos)    | T5 Transformer，量化 token        | 注意力，窗口有限              | 采样      | 经典，推理较慢     |
+| [TimesFM](/0654_ML_Tasks_TimeSeries_Foundation_TimesFM)    | decoder-only Transformer，patch | 注意力                   | 分位数     | 更快          |
+| **TiRex**                                                  | **sLSTM**（真正的循环状态）             | **状态跨块传播**，长预测中保留不确定性 | 9 个分位数  | 以循环结构做上下文学习 |
+| [Chronos-2](/0682_ML_Tasks_TimeSeries_Foundation_Chronos2) | 组注意力 Transformer               | 注意力                   | 21 个分位数 | 支持协变量与多变量   |
+
+表中：依据各模型一句话概括整理，TiRex 的差异在于用带状态跟踪能力的 xLSTM 代替注意力。
+
+  - **适合**：长预测、对状态跟踪与不确定性传播有要求的零样本场景；
+  - **选型** `[经验]`：先在目标数据上做零样本回测，见 [零样本评估与基准
+    GIFT-Eval](/1294_ML_Tasks_TimeSeries_Foundation_ZeroShotBenchmark)，并比较延迟与成本，见
+    [基础模型选型与部署成本](/1298_ML_Tasks_TimeSeries_Foundation_SelectionCost)；
+  - 需要协变量时优先支持协变量的模型，见
+    [协变量与多变量支持](/1296_ML_Tasks_TimeSeries_Foundation_Covariates)。
 
 ## Reference
 
