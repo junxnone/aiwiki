@@ -3,13 +3,24 @@
 | Title     | ML Tasks TimeSeries Deep ProbabilisticHead             |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T03:47:45Z`                                 |
-| Updated @ | `2026-12-03T03:47:45Z`                                 |
+| Updated @ | `2026-12-04T03:50:40Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1268) |
 
 -----
 
 # 分位数损失与概率输出头
+
+> **概率预测系列**：[点预测与概率预测的区别](1196_ML_Tasks_TimeSeries_Intro_ProbForecast.md)（概念）→
+> [分位数回归与
+> NGBoost](1258_ML_Tasks_TimeSeries_ML_QuantileRegression.md)（GBDT）→
+> [分位数损失与概率输出头](1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead.md)（深度模型）→
+> [上下文长度与概率输出](1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput.md)（基础模型）→
+> [分位数损失 覆盖率 与
+> CRPS](1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage.md)（实用指标）→
+> [概率预测评估
+> CRPS](1293_ML_Tasks_TimeSeries_Generative_CRPS.md)（评分规则）→
+> [共形预测与预测区间校准](1251_ML_Tasks_TimeSeries_Classical_Conformal.md)（校准）。
 
 深度预测模型默认输出**一个数**（均值），用 MSE
 训练。要让模型给出**不确定性**，有两条路线：①**分位数输出头**：同时输出若干分位数，用分位数损失（pinball）训练；②**分布输出头**：输出某种分布的**参数**（高斯
