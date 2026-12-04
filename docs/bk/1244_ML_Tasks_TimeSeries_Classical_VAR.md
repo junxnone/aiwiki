@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Classical VAR                      |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T03:26:12Z`                                 |
-| Updated @ | `2026-12-03T03:26:12Z`                                 |
+| Updated @ | `2026-12-04T03:50:25Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1244) |
 
@@ -16,6 +16,9 @@
 AutoRegression，Sims
 1980）是最基础的多变量时间序列模型：**每个变量都对所有变量的过去值做回归**。它简单、灵活，既能预测，也能分析变量之间的**动态影响**（格兰杰因果、脉冲响应、方差分解）。变量有长期均衡关系时，进一步用
 [协整与 VECM](1245_ML_Tasks_TimeSeries_Classical_Cointegration.md)。
+
+> **延伸阅读**：脉冲响应函数、识别问题与预测误差方差分解，见 [VAR
+> 脉冲响应与方差分解](1340_ML_Tasks_TimeSeries_Classical_VARImpulseResponse.md)。
 
 ## 模型
 
