@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries ML DTW
 -- | --
 Created @ | `2026-12-03T03:40:33Z`
-Updated @| `2026-12-04T02:54:38Z`
+Updated @| `2026-12-04T03:51:48Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1260)
 
@@ -50,15 +50,11 @@ $$
 
 | 技术 | 做法 | 作用 |
 | -- | -- | -- |
-| **Sakoe-Chiba 带** | 只允许 $\lvert i-j\rvert\le w$ | 限制弹性幅度，**降复杂度到 $O(nw)$**；也常**提升精度**（避免病态对齐） |
-| Itakura 平行四边形 | 斜率约束 | 限制拉伸比 |
-| **LB_Keogh 下界** | 用包络线廉价计算 DTW 的下界，先剪枝 | 最近邻搜索的核心加速 |
-| LB_Kim、LB_Improved | 更紧的下界 | 级联剪枝 |
-| FastDTW | 多分辨率近似 | 近似，精度略损 |
-| 提前终止（early abandon） | 累计超过当前最优就停止 | 搜索加速 |
-| UCR Suite | 上述技巧的集成 | 亿级子序列精确搜索 |
-| **DDTW / WDTW** | 对导数或加权相位惩罚 | 避免过度弯曲 |
-| soft-DTW | 可微分松弛 | 用于深度学习的损失与聚类 |
+| **Sakoe-Chiba 带** | 只允许 $vert i-jverte w$ | 限制弹性幅度，降复杂度到 $O(nw)$，也常提升精度 |
+| **LB_Keogh 下界** | 用包络线廉价估计 DTW 下界，先剪枝 | 最近邻搜索的核心加速 |
+| 提前终止 | 累计超过当前最优就停止 | 搜索加速 |
+
+表后说明：其余约束（Itakura、DDTW/WDTW）、FastDTW、UCR Suite 与 soft-DTW 的细节见 [DTW 算法与约束](1337_ML_Tasks_TimeSeries_ML_DTWAlgorithm.md)。
 
 > **延伸阅读**：动态规划细节、窗口与步进约束、LB_Kim/LB_Keogh 级联剪枝、soft-DTW 公式与代码，见 [DTW 算法与约束](1337_ML_Tasks_TimeSeries_ML_DTWAlgorithm.md)。
 
