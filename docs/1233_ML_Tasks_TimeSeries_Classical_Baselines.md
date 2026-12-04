@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Classical Baselines
 -- | --
 Created @ | `2026-12-03T03:19:32Z`
-Updated @| `2026-12-03T03:19:32Z`
+Updated @| `2026-12-04T03:49:59Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1233)
 
@@ -115,6 +115,33 @@ $$
 - 季节朴素对噪声敏感，用多周期平均改善；
 - 有缺失时先处理，见 [缺失值与不规则采样](1224_ML_Tasks_TimeSeries_Data_Missing.md)；
 - 零膨胀（间歇需求）序列上，朴素法预测零或最后一次需求都会很差，见 [间歇需求 Croston 与 TSB](1248_ML_Tasks_TimeSeries_Classical_Croston.md)。
+
+## 基线选择矩阵
+
+不同数据特征对应不同的"最低要超过的线"：
+
+| 数据特征 | 首选基线 | 备选 | 如何判断 |
+| -- | -- | -- | -- |
+| 无趋势、无季节，波动小 | Naive / 均值 | 简单指数平滑 | ACF 无显著峰 |
+| 强季节（日、周） | **季节朴素** | 季节窗口平均 | 周期处 ACF 峰明显 |
+| 有稳定趋势 | 漂移法 | Holt | 差分后平稳 |
+| 趋势 + 季节 | 季节朴素 + 漂移 | ETS、Theta | STL 趋势/季节强度均高 |
+| 间歇需求 | 全 0、历史均值 | Croston/TSB | 零值占比高，见 [间歇需求 Croston 与 TSB](1248_ML_Tasks_TimeSeries_Classical_Croston.md) |
+| 很多序列 | 每条序列的季节朴素 | 统计模型组合 | 先用最便宜的 |
+| 概率预测 | 经验分位数 + 季节朴素 | 共形区间 | 见 [共形预测与预测区间校准](1251_ML_Tasks_TimeSeries_Classical_Conformal.md) |
+
+表后说明：基线选择要**与数据特征匹配**，否则会拿一个不合适的基线"证明"模型有效；强季节数据上拿朴素预测当基线是常见的不公平比较。
+
+## 用基线判断问题是否值得建模
+
+| 基线表现 | 含义 | 下一步 |
+| -- | -- | -- |
+| 季节朴素已很好（MASE 接近 0.5 以下） | 序列高度可预测，剩余空间小 | 复杂模型难有显著收益，重点在稳健与成本 |
+| 季节朴素与模型差距小且在噪声内 | 增益不显著 | 做 DM 检验，见 [基线对比与显著性检验 Diebold-Mariano](1315_ML_Tasks_TimeSeries_Eval_SignificanceTest.md) |
+| 所有模型都不如季节朴素 | 过拟合或存在漂移/泄漏诊断问题 | 回头检查数据与协议 |
+| 朴素基线很差（MASE 远大于 1） | 序列噪声大/结构复杂 | 引入协变量、全局模型 |
+
+表后说明：MASE 以朴素预测为尺度，天然适合作"是否值得"的判据，见 [MAPE sMAPE MASE](1311_ML_Tasks_TimeSeries_Metrics_MAPEMASE.md)。
 
 ## Reference
 
