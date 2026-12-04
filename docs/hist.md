@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-04 18:15&nbsp;&nbsp; [分位数随机森林与 ExtraTrees](/1429_ML_Tasks_TimeSeries_ML_QuantileForest)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:QuantileForest
+- 2026-12-04 18:15&nbsp;&nbsp; [CatBoost 预测](/1428_ML_Tasks_TimeSeries_ML_CatBoost)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:CatBoost
+- 2026-12-04 18:15&nbsp;&nbsp; [XGBoost 时序实战](/1427_ML_Tasks_TimeSeries_ML_XGBoost)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:XGBoost
+- 2026-12-04 18:15&nbsp;&nbsp; [实体嵌入与序列 ID 嵌入](/1426_ML_Tasks_TimeSeries_ML_EntityEmbedding)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:EntityEmbedding
+- 2026-12-04 18:14&nbsp;&nbsp; [目标编码与类别特征](/1425_ML_Tasks_TimeSeries_ML_TargetEncoding)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:TargetEncoding
+- 2026-12-04 18:14&nbsp;&nbsp; [SHAP 与时序可解释](/1424_ML_Tasks_TimeSeries_ML_SHAP)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:SHAP
+- 2026-12-04 18:14&nbsp;&nbsp; [特征选择与滚动重要性](/1423_ML_Tasks_TimeSeries_ML_FeatureSelection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:FeatureSelection
+- 2026-12-04 18:14&nbsp;&nbsp; [非参数预测 核回归与 LOESS](/1422_ML_Tasks_TimeSeries_Classical_NonparametricForecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:NonparametricForecast
+- 2026-12-04 18:14&nbsp;&nbsp; [预测区间的 bootstrap](/1421_ML_Tasks_TimeSeries_Classical_BootstrapIntervals)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:BootstrapIntervals
+- 2026-12-04 18:14&nbsp;&nbsp; [自动预测流程 auto.arima](/1420_ML_Tasks_TimeSeries_Classical_AutoForecasting)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:AutoForecasting
 - 2026-12-04 18:08&nbsp;&nbsp; [鲁棒 ARIMA 与异常值调整](/1419_ML_Tasks_TimeSeries_Classical_RobustARIMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:RobustARIMA
 - 2026-12-04 18:07&nbsp;&nbsp; [面板时间序列](/1418_ML_Tasks_TimeSeries_Classical_PanelTimeSeries)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:PanelTimeSeries
 - 2026-12-04 18:07&nbsp;&nbsp; [门限协整](/1417_ML_Tasks_TimeSeries_Classical_ThresholdCointegration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ThresholdCointegration
@@ -1389,7 +1399,17 @@
 
 #### **Updated**
 
-- 2026-12-04 18:08&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-04 18:15&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-04 18:15&nbsp;&nbsp; [分位数随机森林与 ExtraTrees](/1429_ML_Tasks_TimeSeries_ML_QuantileForest)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:QuantileForest
+- 2026-12-04 18:15&nbsp;&nbsp; [CatBoost 预测](/1428_ML_Tasks_TimeSeries_ML_CatBoost)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:CatBoost
+- 2026-12-04 18:15&nbsp;&nbsp; [XGBoost 时序实战](/1427_ML_Tasks_TimeSeries_ML_XGBoost)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:XGBoost
+- 2026-12-04 18:15&nbsp;&nbsp; [实体嵌入与序列 ID 嵌入](/1426_ML_Tasks_TimeSeries_ML_EntityEmbedding)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:EntityEmbedding
+- 2026-12-04 18:14&nbsp;&nbsp; [目标编码与类别特征](/1425_ML_Tasks_TimeSeries_ML_TargetEncoding)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:TargetEncoding
+- 2026-12-04 18:14&nbsp;&nbsp; [SHAP 与时序可解释](/1424_ML_Tasks_TimeSeries_ML_SHAP)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:SHAP
+- 2026-12-04 18:14&nbsp;&nbsp; [特征选择与滚动重要性](/1423_ML_Tasks_TimeSeries_ML_FeatureSelection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:FeatureSelection
+- 2026-12-04 18:14&nbsp;&nbsp; [非参数预测 核回归与 LOESS](/1422_ML_Tasks_TimeSeries_Classical_NonparametricForecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:NonparametricForecast
+- 2026-12-04 18:14&nbsp;&nbsp; [预测区间的 bootstrap](/1421_ML_Tasks_TimeSeries_Classical_BootstrapIntervals)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:BootstrapIntervals
+- 2026-12-04 18:14&nbsp;&nbsp; [自动预测流程 auto.arima](/1420_ML_Tasks_TimeSeries_Classical_AutoForecasting)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:AutoForecasting
 - 2026-12-04 18:08&nbsp;&nbsp; [鲁棒 ARIMA 与异常值调整](/1419_ML_Tasks_TimeSeries_Classical_RobustARIMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:RobustARIMA
 - 2026-12-04 18:07&nbsp;&nbsp; [面板时间序列](/1418_ML_Tasks_TimeSeries_Classical_PanelTimeSeries)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:PanelTimeSeries
 - 2026-12-04 18:07&nbsp;&nbsp; [门限协整](/1417_ML_Tasks_TimeSeries_Classical_ThresholdCointegration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ThresholdCointegration

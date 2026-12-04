@@ -12304,6 +12304,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Classical AutoForecasting",
+      "group": 5,
+      "title": "自动预测流程 auto.arima",
+      "url": "https://junxnone.github.io/aiwiki/#/1420_ML_Tasks_TimeSeries_Classical_AutoForecasting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical BootstrapIntervals",
+      "group": 5,
+      "title": "预测区间的 bootstrap",
+      "url": "https://junxnone.github.io/aiwiki/#/1421_ML_Tasks_TimeSeries_Classical_BootstrapIntervals",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical NonparametricForecast",
+      "group": 5,
+      "title": "非参数预测 核回归与 LOESS",
+      "url": "https://junxnone.github.io/aiwiki/#/1422_ML_Tasks_TimeSeries_Classical_NonparametricForecast",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML FeatureSelection",
+      "group": 5,
+      "title": "特征选择与滚动重要性",
+      "url": "https://junxnone.github.io/aiwiki/#/1423_ML_Tasks_TimeSeries_ML_FeatureSelection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML SHAP",
+      "group": 5,
+      "title": "SHAP 与时序可解释",
+      "url": "https://junxnone.github.io/aiwiki/#/1424_ML_Tasks_TimeSeries_ML_SHAP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML TargetEncoding",
+      "group": 5,
+      "title": "目标编码与类别特征",
+      "url": "https://junxnone.github.io/aiwiki/#/1425_ML_Tasks_TimeSeries_ML_TargetEncoding",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML EntityEmbedding",
+      "group": 5,
+      "title": "实体嵌入与序列 ID 嵌入",
+      "url": "https://junxnone.github.io/aiwiki/#/1426_ML_Tasks_TimeSeries_ML_EntityEmbedding",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML XGBoost",
+      "group": 5,
+      "title": "XGBoost 时序实战",
+      "url": "https://junxnone.github.io/aiwiki/#/1427_ML_Tasks_TimeSeries_ML_XGBoost",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML CatBoost",
+      "group": 5,
+      "title": "CatBoost 预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1428_ML_Tasks_TimeSeries_ML_CatBoost",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML QuantileForest",
+      "group": 5,
+      "title": "分位数随机森林与 ExtraTrees",
+      "url": "https://junxnone.github.io/aiwiki/#/1429_ML_Tasks_TimeSeries_ML_QuantileForest",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -18869,6 +18959,27 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical AutoForecasting",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical BootstrapIntervals",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical NonparametricForecast",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML Tasks TimeSeries ML",
       "target": "aiwiki ML Tasks TimeSeries ML ROCKET",
       "value": 5,
@@ -19011,6 +19122,55 @@
     {
       "source": "aiwiki ML Tasks TimeSeries ML",
       "target": "aiwiki ML Tasks TimeSeries ML MultiRocket",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML FeatureSelection",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML SHAP",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML TargetEncoding",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML EntityEmbedding",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML XGBoost",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML CatBoost",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML QuantileForest",
       "value": 5,
       "visible": true,
       "expand": true
