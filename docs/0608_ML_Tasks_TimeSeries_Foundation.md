@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Foundation
 -- | --
 Created @ | `2026-11-10T09:17:29Z`
-Updated @| `2026-12-04T02:55:51Z`
+Updated @| `2026-12-04T03:52:49Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/608)
 
@@ -20,6 +20,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/608)
 - [协变量与多变量支持](1296_ML_Tasks_TimeSeries_Foundation_Covariates.md)
 - [上下文长度与概率输出](1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput.md)
 - [基础模型选型与部署成本](1298_ML_Tasks_TimeSeries_Foundation_SelectionCost.md)
+- [GIFT-Eval 基准详解](1347_ML_Tasks_TimeSeries_Foundation_GIFTEval.md)
+
 
 ## 0. 先看全景
 
@@ -434,6 +436,7 @@ $g$ 是路由器，$E_i$ 是第 $i$ 个专家。Time-MoE（arXiv:2409.16040 [V]�
 **待核实**：各模型的内部结构细节（TimesFM 的概率头与输入输出 patch 长度、Moirai 的混合分布族、Lag-Llama 的分布、Chronos 的缩放公式与词表大小、Time-MoE 的 tokenization、MOMENT 的预训练目标、Sundial 的输入 patch）；TimeGPT-1 的交付形式；Chronos Benchmark II 的内容；各模型的最新版本与开源许可；TSPulse、UniTS、TEMPO、LLM4TS、S²IP-LLM 的方法描述；各工具与评测库的当前版本与接口。
 
 **构造的例子与标准结果**：滚动解码步数 $\lceil H/P\rceil$、MoE 路由公式、patch 数、零样本与微调的形式化为标准或概念性表述，由编者整理。
+
 
 
 

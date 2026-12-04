@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Foundation                        |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-10T09:17:29Z`                                |
-| Updated @ | `2026-12-04T02:55:51Z`                                |
+| Updated @ | `2026-12-04T03:52:49Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/608) |
 
@@ -25,6 +25,7 @@ RoadMap](1194_ML_Tasks_TimeSeries_RoadMap.md)，主要有：
   - [协变量与多变量支持](1296_ML_Tasks_TimeSeries_Foundation_Covariates.md)
   - [上下文长度与概率输出](1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput.md)
   - [基础模型选型与部署成本](1298_ML_Tasks_TimeSeries_Foundation_SelectionCost.md)
+  - [GIFT-Eval 基准详解](1347_ML_Tasks_TimeSeries_Foundation_GIFTEval.md)
 
 ## 0\. 先看全景
 
