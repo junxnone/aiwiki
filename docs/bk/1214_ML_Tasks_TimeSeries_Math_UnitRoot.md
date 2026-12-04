@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Math UnitRoot                      |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T03:00:07Z`                                 |
-| Updated @ | `2026-12-03T03:00:07Z`                                 |
+| Updated @ | `2026-12-04T03:51:43Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1214) |
 
@@ -150,7 +150,7 @@ flowchart LR
     (JASA, 1979)](https://doi.org/10.1080/01621459.1979.10482531)
   - [Kwiatkowski et al., Testing the null hypothesis of stationarity
     against the alternative of a unit root (Journal of
-    Econometrics, 1992)](https://doi.org/10.1016/0304-4076\(92\)90104-Y)
+    Econometrics, 1992)](https://doi.org/10.1016/0304-4076%2892%2990104-Y)
   - [statsmodels - adfuller /
     kpss](https://www.statsmodels.org/stable/tsa.html)
   - [Forecasting: Principles and Practice - Unit root
