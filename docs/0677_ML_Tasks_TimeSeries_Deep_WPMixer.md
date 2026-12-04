@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Deep WPMixer
 -- | --
 Created @ | `2026-11-20T09:15:03Z`
-Updated @| `2026-11-20T09:15:03Z`
+Updated @| `2026-12-04T03:01:21Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/677)
 
@@ -200,6 +200,21 @@ $$
 - WPMixer 的亮点是用"小波分解 + 独立分辨率分支"替代 TimeMixer 的移动平均分解与跨尺度混合，从而在保留各频带信息的同时降低计算量；
 - 局限：小波类型与分解级数需要逐数据集搜索；具体数值与实验设置请以论文为准。
 
+## 7. 优缺点与选用建议 [解读]
+
+| 方面 | 优点 | 局限 |
+| --- | --- | --- |
+| 精度 | 多级小波同时利用时频信息，论文报告优于 TimeMixer 等 MLP-Mixer 路线 | 需按数据集搜索小波类型与分解级数 |
+| 效率 | 分块降低计算，论文报告 GFLOPs 不到 TimeMixer 的十分之一 | 分支数 $m+1$ 随级数增加 |
+| 稳定性 | 三个种子下标准差更低 | 超参数多，需要 Optuna 一类搜索，见 [超参数搜索与 Optuna](/1276_ML_Tasks_TimeSeries_Deep_HPOOptuna) |
+| 可解释性 | 各分辨率系数有清晰的频带含义 | 分解与重构只在首尾各做一次，中间仍是黑箱 |
+
+表中：优缺点依据论文实验与结构整理；WPMixer 的特色是"各分辨率分支独立，不做跨尺度混合"，由此换来更低的信息损失与计算量。
+
+- **适合**：有明显多频带结构（日、周、突刺）且需要轻量模型的多变量长期预测；
+- **与 TimeMixer 的取舍**：想要更强的多尺度混合表达选 [TimeMixer](/0633_ML_Tasks_TimeSeries_Deep_TimeMixer)，想要更小的计算量与更稳的结果选 WPMixer `[解读]`；
+- **复现提示** `[经验]`：小波库（如 PyWavelets）与边界处理（padding 模式）会影响结果，需固定并记录。
+
 ## Reference
 
 - Murad M M N, Aktukmak M, Yilmaz Y. WPMixer: Efficient Multi-Resolution Mixing for Long-Term Time Series Forecasting. AAAI 2025. arXiv:2412.17176
@@ -207,4 +222,5 @@ $$
 - Chen S-A 等. TSMixer: An All-MLP Architecture for Time Series Forecasting. 2023.
 - Nie Y 等. A Time Series is Worth 64 Words: Long-term Forecasting with Transformers (PatchTST). ICLR 2023.
 - Tolstikhin I 等. MLP-Mixer: An all-MLP Architecture for Vision. NeurIPS 2021.
+
 
