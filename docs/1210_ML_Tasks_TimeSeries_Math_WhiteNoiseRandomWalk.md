@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Math WhiteNoiseRandomWalk
 -- | --
 Created @ | `2026-12-03T02:59:46Z`
-Updated @| `2026-12-03T02:59:46Z`
+Updated @| `2026-12-04T03:51:39Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1210)
 
@@ -112,6 +112,6 @@ AR(1)：$y_t=\phi y_{t-1}+\varepsilon_t$。当 $|\phi|<1$ 时平稳，序列围�
 ## Reference
 
 - [Forecasting: Principles and Practice - Stationarity and differencing](https://otexts.com/fpp3/stationarity.html)
-- [Granger & Newbold, Spurious regressions in econometrics (Journal of Econometrics, 1974)](https://doi.org/10.1016/0304-4076(74)90034-7)
+- [Granger & Newbold, Spurious regressions in econometrics (Journal of Econometrics, 1974)](https://doi.org/10.1016/0304-4076%2874%2990034-7)
 - [经典统计时间序列模型](0604_ML_Tasks_TimeSeries_Classical.md)
 
