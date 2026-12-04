@@ -3,13 +3,21 @@
 | Title     | ML Tasks TimeSeries Deep TrainingSplit                 |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T03:48:17Z`                                 |
-| Updated @ | `2026-12-03T03:48:17Z`                                 |
+| Updated @ | `2026-12-04T03:50:46Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1274) |
 
 -----
 
 # 滚动起点训练与验证集划分
+
+> **时间切分与评估系列**：[数据泄漏与前视偏差](1227_ML_Tasks_TimeSeries_Data_Leakage.md)（泄漏类型）→
+> [时序交叉验证与泄漏](1254_ML_Tasks_TimeSeries_ML_TimeSeriesCV.md)（切分方法）→
+> [滚动起点回测 expanding
+> rolling](1314_ML_Tasks_TimeSeries_Eval_Backtesting.md)（评估协议）→
+> [滚动起点训练与验证集划分](1274_ML_Tasks_TimeSeries_Deep_TrainingSplit.md)（深度模型）→
+> [长期预测基准协议 与 Drop-last
+> 陷阱](1316_ML_Tasks_TimeSeries_Eval_LTSFProtocol.md)（基准协议）。
 
 深度模型需要**训练集 / 验证集 /
 测试集**三段：训练集拟合参数，验证集用于早停与调参，测试集给出最终无偏评估。时间序列的划分必须**按时间顺序**，并且要处理好**窗口重叠、gap、归一化统计量、滚动重训练**等细节。本文是深度预测的划分与评估协议；通用的交叉验证方法见
@@ -79,19 +87,8 @@ Drop-last 陷阱](1316_ML_Tasks_TimeSeries_Eval_LTSFProtocol.md)。
 | **微调更新**      | 在新数据上少量步数微调 | 中  | 折中，见 [概念漂移与再训练策略](1329_ML_Tasks_TimeSeries_Engineering_Drift.md) |
 | 在线学习          | 逐样本更新       | 低  | 需要稳定性控制                                                          |
 
-滚动误差：
-
-$$
-\\text{Err}=\\frac{1}{K}\\sum\_{k=1}^{K}\\text{Metric}\\Bigl(y\_{t\_k+1:t\_k+H},\\
-\\hat y^{(k)}\_{t\_k+1:t\_k+H}\\Bigr) $$
-
-其中：
-
-  - $K$：起点个数；$t\_k$：第 $k$ 个预测起点；
-  - $\\hat y^{(k)}$：用 $t\_k$ 之前的数据训练的模型对未来 $H$ 步的预测；
-  - Metric 可为 MAE、MASE、CRPS 等，见 [MAPE sMAPE
-    MASE](1311_ML_Tasks_TimeSeries_Metrics_MAPEMASE.md)；
-  - 还应报告各起点误差的分布（方差、最差情况），而非只给均值。
+多个起点的误差汇总方式（按步长汇总、各起点误差的分布、与基线的相对技能）见 [滚动起点回测 expanding
+rolling](1314_ML_Tasks_TimeSeries_Eval_Backtesting.md)，本文不重复。深度模型的特殊之处在于：**重训成本高**，因此上表的选择要与回测起点数、重训频率一起权衡。
 
 ## 多序列时的划分
 
@@ -149,6 +146,6 @@ test_loader = DataLoader(test, batch_size=64, shuffle=False, drop_last=False)
     arXiv 2403.20150)](https://arxiv.org/abs/2403.20150)
   - [Tashman, Out-of-sample tests of forecasting accuracy: an analysis
     and review
-    (IJF, 2000)](https://doi.org/10.1016/S0169-2070\(00\)00065-0)
+    (IJF, 2000)](https://doi.org/10.1016/S0169-2070%2800%2900065-0)
   - [Forecasting: Principles and Practice - Evaluating forecast
     accuracy](https://otexts.com/fpp3/accuracy.html)
