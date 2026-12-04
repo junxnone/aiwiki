@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries RoadMap                            |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T02:31:23Z`                                 |
-| Updated @ | `2026-12-04T09:54:18Z`                                 |
+| Updated @ | `2026-12-04T10:01:42Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1194) |
 
@@ -262,11 +262,13 @@
         FVA](/1398_ML_Tasks_TimeSeries_Eval_ForecastValueAdded)
       - [x] [模型置信集
         MCS](/1399_ML_Tasks_TimeSeries_Eval_ModelConfidenceSet)
-      - [ ] Friedman Nemenyi 与 CD 图
-      - [ ] 鲁棒性评估 噪声与扰动
-      - [ ] 评估数据污染检查
-      - [ ] 因果评估 A/B 与 Uplift
-      - [ ] 可解释性评估
+      - [x] [Friedman Nemenyi 与 CD
+        图](/1400_ML_Tasks_TimeSeries_Eval_FriedmanNemenyi)
+      - [x] [鲁棒性评估 噪声与扰动](/1401_ML_Tasks_TimeSeries_Eval_Robustness)
+      - [x] [评估数据污染检查](/1402_ML_Tasks_TimeSeries_Eval_Contamination)
+      - [x] [因果评估 A/B 与
+        Uplift](/1403_ML_Tasks_TimeSeries_Eval_ABTestUplift)
+      - [x] [可解释性评估](/1404_ML_Tasks_TimeSeries_Eval_ExplainabilityEval)
 
 ## 5 经典统计模型
 
@@ -308,11 +310,16 @@
       - [x] [ARCH 与 GARCH
         波动率](/1247_ML_Tasks_TimeSeries_Classical_GARCH)
   - 变点与区制
-      - [ ] 变点检测 PELT 与 BOCPD
-      - [ ] 结构突变检验 Chow 与 Bai-Perron
-      - [ ] Markov switching 区制转换
-      - [ ] 阈值自回归 TAR 与 STAR
-      - [ ] 隐半马尔可夫模型
+      - [x] [变点检测 PELT 与
+        BOCPD](/1405_ML_Tasks_TimeSeries_Classical_ChangePoint)
+      - [x] [结构突变检验 Chow 与
+        Bai-Perron](/1406_ML_Tasks_TimeSeries_Classical_StructuralBreakTests)
+      - [x] [Markov switching
+        区制转换](/1407_ML_Tasks_TimeSeries_Classical_MarkovSwitching)
+      - [x] [阈值自回归 TAR 与
+        STAR](/1408_ML_Tasks_TimeSeries_Classical_ThresholdAR)
+      - [x]
+        [隐半马尔可夫模型](/1409_ML_Tasks_TimeSeries_Classical_HiddenSemiMarkov)
   - 贝叶斯与因果
       - [ ] 贝叶斯结构时间序列 BSTS
       - [ ] 贝叶斯 VAR
