@@ -2,12 +2,14 @@
 Title | ML Tasks TimeSeries Classical Hierarchical
 -- | --
 Created @ | `2026-12-03T03:34:02Z`
-Updated @| `2026-12-03T03:34:02Z`
+Updated @| `2026-12-04T03:50:18Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1249)
 
 ---
 # 层级预测与协调
+
+> **层级预测系列**：[分层 分组序列的组织方式](1232_ML_Tasks_TimeSeries_Data_Hierarchy.md)（数据与汇总矩阵）→ [层级预测与协调](1249_ML_Tasks_TimeSeries_Classical_Hierarchical.md)（协调方法）→ [分层预测的一致性指标](1313_ML_Tasks_TimeSeries_Metrics_Hierarchical.md)（评估）。
 
 当序列具有**汇总结构**（商品 → 品类 → 总量；门店 → 区域 → 全国）时，对每个节点**独立预测**，结果往往**互不一致**：各门店预测之和不等于区域预测。业务需要的是**一致（coherent）**的预测——**下层之和等于上层**。**层级预测协调**（forecast reconciliation）先独立产生各层的"基础预测"，再用数学方法**调整**使它们满足汇总约束，通常还**提高精度**。数据组织见 [分层 分组序列的组织方式](1232_ML_Tasks_TimeSeries_Data_Hierarchy.md)，评估见 [分层预测的一致性指标](1313_ML_Tasks_TimeSeries_Metrics_Hierarchical.md)。
 
