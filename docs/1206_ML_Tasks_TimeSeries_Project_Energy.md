@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Project Energy
 -- | --
 Created @ | `2026-12-03T02:59:25Z`
-Updated @| `2026-12-03T02:59:25Z`
+Updated @| `2026-12-04T03:51:59Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1206)
 
@@ -101,6 +101,19 @@ y_hat = df["load"].shift(168)
 
 - 换成多变量长期预测基准复现，见 [进阶项目 多变量长期预测基准复现](1207_ML_Tasks_TimeSeries_Project_LTSF.md)；
 - 加概率预测与误差监控，见 [预测监控与回溯评估](1330_ML_Tasks_TimeSeries_Engineering_Monitoring.md)。
+
+## 验收标准
+
+| 检查项 | 达标线（建议） |
+| -- | -- |
+| 数据划分 | 严格按时间，测试集未参与任何调参 |
+| 基线 | 季节朴素（日/周）已计算并作为门槛 |
+| 精度 | 在测试期 MASE 低于季节朴素，且改善通过显著性检验 |
+| 概率预测 | 80% 区间覆盖率在 75%–85% 内 |
+| 节假日 | 节假日与非节假日分别汇报，节假日误差有解释 |
+| 可复现 | 固定种子、记录数据版本与特征列表 |
+
+表后说明：验收标准在项目开始前约定，能避免"做完再找指标"的偏差。
 
 ## Reference
 
