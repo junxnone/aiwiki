@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Project LTSF
 -- | --
 Created @ | `2026-12-03T02:59:31Z`
-Updated @| `2026-12-03T02:59:31Z`
+Updated @| `2026-12-04T03:52:01Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1207)
 
@@ -91,6 +91,18 @@ flowchart TD
 - 多个数据集（ETT 系）高度相关，不是独立证据；
 - 简单线性模型（DLinear）在这些基准上表现很强，说明基准里**可学习的结构有限**，见 [MLP 与 Transformer 之争](1281_ML_Tasks_TimeSeries_Deep_MLPvsTransformer.md)；
 - 与业务场景（预测 24 小时、带协变量、需要概率）的差距很大，**不要把基准排名直接当选型依据**，见 [模型选型决策树](1205_ML_Tasks_TimeSeries_Intro_ModelSelection.md)。
+
+## 验收标准
+
+| 检查项 | 达标线（建议） |
+| -- | -- |
+| 协议 | 数据划分、回看窗口、预测长度与论文一致；评估使用 `drop_last=False` |
+| 种子 | 至少 3 个种子，报告均值与标准差 |
+| 基线 | 含线性模型（DLinear/NLinear）和季节朴素 |
+| 复现差距 | 与论文值的差距在种子方差之内，或给出明确的已知差异 |
+| 报告 | 对每个数据集与预测长度给出完整表格，不选择性展示 |
+
+表后说明：这些标准让复现结果可以被他人验证和比较。
 
 ## Reference
 
