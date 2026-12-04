@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Scenario Retail
 -- | --
 Created @ | `2026-12-03T02:51:14Z`
-Updated @| `2026-12-03T02:51:14Z`
+Updated @| `2026-12-04T02:58:43Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1199)
 
@@ -63,6 +63,41 @@ flowchart TD
 ## 与决策的衔接
 
 预测只是输入，补货决策还需要提前期、最小起订量、保质期、库存上限。**预测→库存优化**常通过仿真或解析公式（报童、(s,S) 策略）完成，见 [预测结果与业务决策的衔接](1331_ML_Tasks_TimeSeries_Engineering_Decision.md)。
+
+## 一个完整的需求预测流水线
+
+```mermaid
+flowchart LR
+    A["POS 与库存数据"] --> B["清洗 缺货期标记 删失"]
+    B --> C["特征 滞后 价格 促销 日历"]
+    C --> D["全局 GBDT 加 层级协调"]
+    D --> E["分位数预测 提前期累计需求"]
+    E --> F["补货优化 安全库存"]
+    F --> G["回测 与 业务指标 缺货率 库存周转"]
+```
+
+图中：从数据到补货决策的完整链路。结论：**缺货期销量被截断**（删失）和**提前期累计需求**是零售预测与一般预测的两个特殊点。
+
+### 价格弹性
+
+促销与价格对需求的影响常用**对数-对数模型**：
+
+$$
+\ln q_t=\alpha+\varepsilon_p\ln p_t+\boldsymbol\beta^{\top}\mathbf x_t+u_t
+$$
+
+其中 $q_t$ 为销量，$p_t$ 为价格，$\varepsilon_p$ 为**价格弹性**（价格上涨 1%，销量变化 $\varepsilon_p$%，通常为负），$\mathbf x_t$ 为日历/促销特征。树模型虽能学到非线性，但可借助这个先验做**特征（价格比、折扣率）**。
+
+### 新品与冷启动
+
+| 场景 | 做法 |
+| -- | -- |
+| 无历史的新品 | 用同品类相似商品的全局模型预测，或基础模型零样本，见 [零样本评估与基准 GIFT-Eval](1294_ML_Tasks_TimeSeries_Foundation_ZeroShotBenchmark.md) |
+| 历史很短 | 全局 GBDT + 静态特征（品类、价格带） |
+| 促销首次出现 | 以相似促销的提升系数作先验 |
+| 淘汰商品 | TSB 等处理陈旧，见 [间歇需求 Croston 与 TSB](1248_ML_Tasks_TimeSeries_Classical_Croston.md) |
+
+表后说明：冷启动的共同思路是**借用相似序列的信息**，这也是全局模型的核心价值，见 [全局模型与局部模型](1255_ML_Tasks_TimeSeries_ML_GlobalLocal.md)。
 
 ## Reference
 
