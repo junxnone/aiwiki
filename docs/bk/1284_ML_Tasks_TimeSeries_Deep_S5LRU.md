@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Deep S5LRU                         |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T03:54:06Z`                                 |
-| Updated @ | `2026-12-03T03:54:06Z`                                 |
+| Updated @ | `2026-12-04T03:50:43Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1284) |
 
@@ -18,6 +18,9 @@ SSM，并用**并行扫描**计算；**LRU**（Orvieto et al., ICML
 2023）则表明，只要对**线性 RNN** 做**对角化、复数、稳定指数参数化与归一化**，就能达到 S4 的性能。它们是
 Mamba 之前的重要过渡，见
 [S4](0642_ML_Tasks_TimeSeries_Deep_S4.md)、[Mamba](0643_ML_Tasks_TimeSeries_Deep_Mamba.md)。
+
+> **延伸阅读**：LRU 的五个设计步骤与稳定参数化，见 [LRU
+> 线性循环单元](1348_ML_Tasks_TimeSeries_Deep_LRU.md)。
 
 ## 线性状态空间回顾
 
