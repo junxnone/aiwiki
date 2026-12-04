@@ -2,12 +2,14 @@
 Title | ML Tasks TimeSeries Anomaly TSBAD
 -- | --
 Created @ | `2026-12-03T04:14:13Z`
-Updated @| `2026-12-03T04:14:13Z`
+Updated @| `2026-12-04T03:49:50Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1308)
 
 ---
 # 基准 TSB-AD 与数据质量问题
+
+> **异常检测评估与落地系列**：[异常检测基准 SMD MSL SWaT UCR-Anomaly](1222_ML_Tasks_TimeSeries_Data_AnomalyBenchmarks.md)（数据集清单）→ [基准 TSB-AD 与数据质量问题](1308_ML_Tasks_TimeSeries_Anomaly_TSBAD.md)（基准缺陷）→ [点调整 PA 的陷阱与 VUS 指标](1306_ML_Tasks_TimeSeries_Anomaly_PointAdjust.md)（指标）→ [阈值选择 POT 与动态阈值](1307_ML_Tasks_TimeSeries_Anomaly_Threshold.md)（阈值）→ [告警降噪与根因分析](1309_ML_Tasks_TimeSeries_Anomaly_AlertReduction.md)（告警）。
 
 要知道一个异常检测方法"到底好不好"，需要**可靠的基准**。然而，Wu & Keogh（TKDE 2021）的著名批评指出：**广泛使用的时序异常检测基准（Yahoo、NASA SMAP/MSL、SMD、SWaT 等）存在严重缺陷——标注错误、"琐碎"到一行代码即可解决、异常密度不合理、运行偏置**——造成"进步的幻觉"。**TSB-UAD / TSB-AD**（Paparrizos、Liu 等）通过**大规模、经过清洗与分类的基准 + 一致的评估协议（VUS）**应对。本文总结常见基准、已知问题与评估注意事项。评估指标见 [点调整 PA 的陷阱与 VUS 指标](1306_ML_Tasks_TimeSeries_Anomaly_PointAdjust.md)。
 

@@ -3,13 +3,22 @@
 | Title     | ML Tasks TimeSeries Anomaly TSBAD                      |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T04:14:13Z`                                 |
-| Updated @ | `2026-12-03T04:14:13Z`                                 |
+| Updated @ | `2026-12-04T03:49:50Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1308) |
 
 -----
 
 # 基准 TSB-AD 与数据质量问题
+
+> **异常检测评估与落地系列**：[异常检测基准 SMD MSL SWaT
+> UCR-Anomaly](1222_ML_Tasks_TimeSeries_Data_AnomalyBenchmarks.md)（数据集清单）→
+> [基准 TSB-AD 与数据质量问题](1308_ML_Tasks_TimeSeries_Anomaly_TSBAD.md)（基准缺陷）→
+> [点调整 PA 的陷阱与 VUS
+> 指标](1306_ML_Tasks_TimeSeries_Anomaly_PointAdjust.md)（指标）→
+> [阈值选择 POT
+> 与动态阈值](1307_ML_Tasks_TimeSeries_Anomaly_Threshold.md)（阈值）→
+> [告警降噪与根因分析](1309_ML_Tasks_TimeSeries_Anomaly_AlertReduction.md)（告警）。
 
 要知道一个异常检测方法"到底好不好"，需要**可靠的基准**。然而，Wu & Keogh（TKDE
 2021）的著名批评指出：**广泛使用的时序异常检测基准（Yahoo、NASA
