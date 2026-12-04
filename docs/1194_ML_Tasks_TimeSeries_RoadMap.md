@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries RoadMap
 -- | --
 Created @ | `2026-12-03T02:31:23Z`
-Updated @| `2026-12-04T03:46:55Z`
+Updated @| `2026-12-04T03:53:32Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
 
@@ -11,7 +11,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
 
 > 时间序列模型的学习路线：从任务与数学基础，到经典统计、机器学习、深度学习（RNN/CNN、MLP、Transformer、SSM）、生成式与基础模型，再到异常检测、评估协议与工程部署。已有文章直接链接，`[ ]` 是规划中尚未成文的内容。
 >
-> 建议阅读顺序：1 入门 → 2 数学 → 3 数据 → **4 评估协议（先于模型，避免数据泄漏与不公平对比）** → 5–13 各类模型 → 14–20 任务与专题 → 21 工程部署。
+> 建议阅读顺序：1 入门 → 2 数学 → 3 数据 → **4 评估协议（先于模型，避免数据泄漏与不公平对比）** → 5–14 各类模型（含第 6 章通用技术）→ 15–21 任务与专题 → 22 工程部署 → 23 竞赛案例。
 
 ## 1 入门与全局
 
@@ -233,11 +233,6 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [动态因子模型](/1246_ML_Tasks_TimeSeries_Classical_DynamicFactor)
 - 特殊数据与不确定性
   - [x] [ARCH 与 GARCH 波动率](/1247_ML_Tasks_TimeSeries_Classical_GARCH)
-  - [x] [间歇需求 Croston 与 TSB](/1248_ML_Tasks_TimeSeries_Classical_Croston)
-  - [x] [层级预测与协调](/1249_ML_Tasks_TimeSeries_Classical_Hierarchical)
-  - [x] [预测组合](/1250_ML_Tasks_TimeSeries_Classical_Combination)
-  - [x] [共形预测与预测区间校准](/1251_ML_Tasks_TimeSeries_Classical_Conformal)
-  - [x] [时序共形 ACI 与 EnbPI](/1339_ML_Tasks_TimeSeries_Classical_ConformalTimeSeries)
 - 变点与区制
   - [ ] 变点检测 PELT 与 BOCPD
   - [ ] 结构突变检验 Chow 与 Bai-Perron
@@ -262,7 +257,18 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 预测区间的 bootstrap
   - [ ] 非参数预测 核回归与 LOESS
 
-## 6 机器学习方法
+## 6 预测通用技术
+
+- 不确定性与校准
+  - [x] [共形预测与预测区间校准](/1251_ML_Tasks_TimeSeries_Classical_Conformal)
+  - [x] [时序共形 ACI 与 EnbPI](/1339_ML_Tasks_TimeSeries_Classical_ConformalTimeSeries)
+- 组合与层级
+  - [x] [预测组合](/1250_ML_Tasks_TimeSeries_Classical_Combination)
+  - [x] [层级预测与协调](/1249_ML_Tasks_TimeSeries_Classical_Hierarchical)
+- 特殊需求
+  - [x] [间歇需求 Croston 与 TSB](/1248_ML_Tasks_TimeSeries_Classical_Croston)
+
+## 7 机器学习方法
 
 
 - 监督学习化
@@ -313,7 +319,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 元学习与模型选择
   - [ ] 神经架构搜索 时序
 
-## 7 深度学习基础
+## 8 深度学习基础
 
 
 - 基础算子
@@ -356,7 +362,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 多步预测的训练目标
   - [ ] 随机种子与方差评估
 
-## 8 深度学习 循环与卷积
+## 9 深度学习 循环与卷积
 
 
 - RNN 系列
@@ -380,7 +386,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 双向模型与填补
   - [ ] xLSTM 与时序
 
-## 9 深度学习 MLP 与线性
+## 10 深度学习 MLP 与线性
 
 - 总览与争论
   - [x] [MLP 与 Transformer 之争](/1281_ML_Tasks_TimeSeries_Deep_MLPvsTransformer)
@@ -405,7 +411,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] TimeBase 极简基线
   - [ ] TimeKAN 与 KAN 时序
 
-## 10 深度学习 Transformer
+## 11 深度学习 Transformer
 
 
 - 早期长序列 Transformer
@@ -443,7 +449,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 变量位置编码
   - [ ] Transformer 预测的失败案例
 
-## 11 状态空间与 Mamba
+## 12 状态空间与 Mamba
 
 
 - SSM 家族
@@ -463,7 +469,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] RWKV 与线性 RNN 预测
   - [ ] SSM 的不规则采样
 
-## 12 表示学习与生成式模型
+## 13 表示学习与生成式模型
 
 
 - 表示学习
@@ -497,7 +503,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 差分隐私合成
   - [ ] 合成数据评估 TSTR
 
-## 13 基础模型与大模型
+## 14 基础模型与大模型
 
 
 - 从零预训练的时序基础模型
@@ -555,7 +561,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] LLM Agent 预测
   - [ ] 预测报告自动生成
 
-## 14 异常检测
+## 15 异常检测
 
 
 - 传统方法
@@ -600,7 +606,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 基础模型异常检测 MOMENT
   - [ ] 扩散与流模型异常检测
 
-## 15 时序分类与回归
+## 16 时序分类与回归
 
 
 - 任务与评估
@@ -626,7 +632,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] SHAP 分类解释
   - [ ] 反事实解释
 
-## 16 插补与补全
+## 17 插补与补全
 
 
 - 缺失机制与评估
@@ -649,7 +655,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 虚拟传感器与重构
   - [ ] 去噪自编码器
 
-## 17 因果与可解释
+## 18 因果与可解释
 
 
 - 因果发现
@@ -669,7 +675,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 分解式可解释预测
   - [ ] 概念与规则提取
 
-## 18 时空与多模态
+## 19 时空与多模态
 
 
 - 时空预测
@@ -689,7 +695,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 日志 指标 追踪联合
   - [ ] 时序问答基准
 
-## 19 预测性维护与 RUL
+## 20 预测性维护与 RUL
 
 
 - 退化与健康
@@ -706,7 +712,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 维护策略与成本优化
   - [ ] 备件需求与库存联动
 
-## 20 金融与量化时序
+## 21 金融与量化时序
 
 
 - 金融时序基础
@@ -721,7 +727,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 组合优化 Markowitz
   - [ ] 深度金融预测的局限
 
-## 21 工程与部署
+## 22 工程与部署
 
 
 - 库与框架
@@ -764,7 +770,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] 对抗攻击与鲁棒预测
   - [ ] 数据合规与审计
 
-## 22 竞赛与案例
+## 23 竞赛与案例
 
 
 - 竞赛方案复盘
@@ -778,7 +784,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] AIOps 竞赛案例
   - [ ] 案例复盘模板
 
-## 23 相关 RoadMap
+## 24 相关 RoadMap
 
 
 - 相关路线
@@ -788,6 +794,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [Pandas RoadMap](https://junxnone.github.io/xwiki/#/0338_Pandas_RoadMap)
   - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
+
 
 
 
