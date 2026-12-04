@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Foundation                        |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-10T09:17:29Z`                                |
-| Updated @ | `2026-11-23T06:17:24Z`                                |
+| Updated @ | `2026-12-04T02:55:51Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/608) |
 
@@ -12,6 +12,19 @@
 # 时间序列-Foundation Model
 
 > 配套文档：[总览](0603_ML_Tasks_TimeSeries)｜[经典统计模型](0604_ML_Tasks_TimeSeries_Classical)｜[机器学习](0605_ML_Tasks_TimeSeries_ML)｜[深度学习](0606_ML_Tasks_TimeSeries_Deep)｜[生成式](0607_ML_Tasks_TimeSeries_Generative)｜[评估指标](0610_ML_Tasks_TimeSeries_Metrics)｜[时间线](0611_ML_Tasks_TimeSeries_Timeline)。
+
+## 专题文章导航
+
+本文是综述；各主题的详细文章见 [TimeSeries
+RoadMap](1194_ML_Tasks_TimeSeries_RoadMap.md)，主要有：
+
+  - [零样本评估与基准
+    GIFT-Eval](1294_ML_Tasks_TimeSeries_Foundation_ZeroShotBenchmark.md)
+  - [微调 全参数 LoRA
+    线性探测](1295_ML_Tasks_TimeSeries_Foundation_FineTuning.md)
+  - [协变量与多变量支持](1296_ML_Tasks_TimeSeries_Foundation_Covariates.md)
+  - [上下文长度与概率输出](1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput.md)
+  - [基础模型选型与部署成本](1298_ML_Tasks_TimeSeries_Foundation_SelectionCost.md)
 
 ## 0\. 先看全景
 
