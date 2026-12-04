@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-04 17:27&nbsp;&nbsp; [时序术语表与符号约定](/1355_ML_Tasks_TimeSeries_Intro_Glossary)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Glossary
+- 2026-12-04 17:27&nbsp;&nbsp; [项目 时序分类 UCR 基准](/1354_ML_Tasks_TimeSeries_Project_UCRClassification)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:UCRClassification
+- 2026-12-04 17:27&nbsp;&nbsp; [项目 基础模型零样本对比实验](/1353_ML_Tasks_TimeSeries_Project_FoundationModelCompare)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:FoundationModelCompare
+- 2026-12-04 17:27&nbsp;&nbsp; [项目 金融波动率预测与回测](/1352_ML_Tasks_TimeSeries_Project_VolatilityBacktest)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:VolatilityBacktest
+- 2026-12-04 17:27&nbsp;&nbsp; [项目 交通流量时空预测](/1351_ML_Tasks_TimeSeries_Project_TrafficForecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:TrafficForecast
+- 2026-12-04 17:27&nbsp;&nbsp; [项目 零售需求预测与补货仿真](/1350_ML_Tasks_TimeSeries_Project_RetailForecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:RetailForecast
 - 2026-12-04 11:46&nbsp;&nbsp; [TNC 时间邻域编码](/1349_ML_Tasks_TimeSeries_Generative_TNC)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TNC
 - 2026-12-04 11:46&nbsp;&nbsp; [LRU 线性循环单元](/1348_ML_Tasks_TimeSeries_Deep_LRU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LRU
 - 2026-12-04 11:45&nbsp;&nbsp; [GIFT-Eval 基准详解](/1347_ML_Tasks_TimeSeries_Foundation_GIFTEval)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:GIFTEval
@@ -1319,6 +1325,12 @@
 
 #### **Updated**
 
+- 2026-12-04 17:27&nbsp;&nbsp; [时序术语表与符号约定](/1355_ML_Tasks_TimeSeries_Intro_Glossary)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Glossary
+- 2026-12-04 17:27&nbsp;&nbsp; [项目 时序分类 UCR 基准](/1354_ML_Tasks_TimeSeries_Project_UCRClassification)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:UCRClassification
+- 2026-12-04 17:27&nbsp;&nbsp; [项目 基础模型零样本对比实验](/1353_ML_Tasks_TimeSeries_Project_FoundationModelCompare)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:FoundationModelCompare
+- 2026-12-04 17:27&nbsp;&nbsp; [项目 金融波动率预测与回测](/1352_ML_Tasks_TimeSeries_Project_VolatilityBacktest)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:VolatilityBacktest
+- 2026-12-04 17:27&nbsp;&nbsp; [项目 交通流量时空预测](/1351_ML_Tasks_TimeSeries_Project_TrafficForecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:TrafficForecast
+- 2026-12-04 17:27&nbsp;&nbsp; [项目 零售需求预测与补货仿真](/1350_ML_Tasks_TimeSeries_Project_RetailForecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:RetailForecast
 - 2026-12-04 11:53&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-04 11:52&nbsp;&nbsp; [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics
 - 2026-12-04 11:52&nbsp;&nbsp; [时间序列-异常检测](/0609_ML_Tasks_TimeSeries_Anomaly)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly

@@ -823,6 +823,14 @@
       - [预测结果与业务决策的衔接](/1331_ML_Tasks_TimeSeries_Engineering_Decision)
   - 23 竞赛与案例
   - 24 相关 RoadMap
+  - Intro
+    - [时序术语表与符号约定](/1355_ML_Tasks_TimeSeries_Intro_Glossary)
+  - Project
+    - [项目 基础模型零样本对比实验](/1353_ML_Tasks_TimeSeries_Project_FoundationModelCompare)
+    - [项目 零售需求预测与补货仿真](/1350_ML_Tasks_TimeSeries_Project_RetailForecast)
+    - [项目 交通流量时空预测](/1351_ML_Tasks_TimeSeries_Project_TrafficForecast)
+    - [项目 时序分类 UCR 基准](/1354_ML_Tasks_TimeSeries_Project_UCRClassification)
+    - [项目 金融波动率预测与回测](/1352_ML_Tasks_TimeSeries_Project_VolatilityBacktest)
 - [大模型](/0408_LM)
   - [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)
   - [Lifecycle](/0817_LM_Lifecycle)
@@ -1412,4 +1420,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1155381204</sub></kbd>
+<kbd><sub>@1728361204</sub></kbd>

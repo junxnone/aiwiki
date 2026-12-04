@@ -11674,6 +11674,60 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Project RetailForecast",
+      "group": 5,
+      "title": "项目 零售需求预测与补货仿真",
+      "url": "https://junxnone.github.io/aiwiki/#/1350_ML_Tasks_TimeSeries_Project_RetailForecast",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Project TrafficForecast",
+      "group": 5,
+      "title": "项目 交通流量时空预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1351_ML_Tasks_TimeSeries_Project_TrafficForecast",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Project VolatilityBacktest",
+      "group": 5,
+      "title": "项目 金融波动率预测与回测",
+      "url": "https://junxnone.github.io/aiwiki/#/1352_ML_Tasks_TimeSeries_Project_VolatilityBacktest",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Project FoundationModelCompare",
+      "group": 5,
+      "title": "项目 基础模型零样本对比实验",
+      "url": "https://junxnone.github.io/aiwiki/#/1353_ML_Tasks_TimeSeries_Project_FoundationModelCompare",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Project UCRClassification",
+      "group": 5,
+      "title": "项目 时序分类 UCR 基准",
+      "url": "https://junxnone.github.io/aiwiki/#/1354_ML_Tasks_TimeSeries_Project_UCRClassification",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Intro Glossary",
+      "group": 5,
+      "title": "时序术语表与符号约定",
+      "url": "https://junxnone.github.io/aiwiki/#/1355_ML_Tasks_TimeSeries_Intro_Glossary",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
