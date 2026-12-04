@@ -3,13 +3,22 @@
 | Title     | ML Tasks TimeSeries Data AnomalyBenchmarks             |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T03:10:06Z`                                 |
-| Updated @ | `2026-12-03T03:10:06Z`                                 |
+| Updated @ | `2026-12-04T03:50:27Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1222) |
 
 -----
 
 # 异常检测基准 SMD MSL SWaT UCR-Anomaly
+
+> **异常检测评估与落地系列**：[异常检测基准 SMD MSL SWaT
+> UCR-Anomaly](1222_ML_Tasks_TimeSeries_Data_AnomalyBenchmarks.md)（数据集清单）→
+> [基准 TSB-AD 与数据质量问题](1308_ML_Tasks_TimeSeries_Anomaly_TSBAD.md)（基准缺陷）→
+> [点调整 PA 的陷阱与 VUS
+> 指标](1306_ML_Tasks_TimeSeries_Anomaly_PointAdjust.md)（指标）→
+> [阈值选择 POT
+> 与动态阈值](1307_ML_Tasks_TimeSeries_Anomaly_Threshold.md)（阈值）→
+> [告警降噪与根因分析](1309_ML_Tasks_TimeSeries_Anomaly_AlertReduction.md)（告警）。
 
 时间序列异常检测论文通常在一批公开数据集上比较：**SMD、MSL、SMAP、SWaT、WADI、PSM、UCR Anomaly
 Archive、NAB、Yahoo**
