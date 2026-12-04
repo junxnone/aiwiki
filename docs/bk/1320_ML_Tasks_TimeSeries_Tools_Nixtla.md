@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Tools Nixtla                       |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T04:21:01Z`                                 |
-| Updated @ | `2026-12-03T04:21:01Z`                                 |
+| Updated @ | `2026-12-04T03:51:01Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1320) |
 
@@ -17,6 +17,11 @@
 自动特征）、**neuralforecast**（NHITS、NBEATS、PatchTST、TFT、iTransformer
 等深度模型）、**hierarchicalforecast**（层级协调）、**utilsforecast**（评估与工具）。它们共享同一种**长表数据格式**与
 API 风格（`fit` / `predict` / `cross_validation`），非常适合搭建**基线 + 对比**流水线。
+
+> **延伸阅读**：三个库各有详解：[statsforecast
+> 详解](1341_ML_Tasks_TimeSeries_Tools_statsforecast.md)、[mlforecast
+> 详解](1342_ML_Tasks_TimeSeries_Tools_mlforecast.md)、[neuralforecast
+> 详解](1343_ML_Tasks_TimeSeries_Tools_neuralforecast.md)；本文保留总览与选型。
 
 ## 数据格式
 
