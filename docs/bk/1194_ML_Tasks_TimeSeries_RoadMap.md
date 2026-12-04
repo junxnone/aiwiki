@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries RoadMap                            |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T02:31:23Z`                                 |
-| Updated @ | `2026-12-04T10:01:42Z`                                 |
+| Updated @ | `2026-12-04T10:08:10Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1194) |
 
@@ -321,20 +321,28 @@
       - [x]
         [隐半马尔可夫模型](/1409_ML_Tasks_TimeSeries_Classical_HiddenSemiMarkov)
   - 贝叶斯与因果
-      - [ ] 贝叶斯结构时间序列 BSTS
-      - [ ] 贝叶斯 VAR
-      - [ ] 干预分析与传递函数模型
-      - [ ] CausalImpact 与合成控制
-      - [ ] 双重差分 DiD 与事件研究
+      - [x] [贝叶斯结构时间序列
+        BSTS](/1410_ML_Tasks_TimeSeries_Classical_BayesianStructuralTS)
+      - [x] [贝叶斯 VAR](/1411_ML_Tasks_TimeSeries_Classical_BayesianVAR)
+      - [x]
+        [干预分析与传递函数模型](/1412_ML_Tasks_TimeSeries_Classical_InterventionAnalysis)
+      - [x] [CausalImpact
+        与合成控制](/1413_ML_Tasks_TimeSeries_Classical_CausalImpact)
+      - [x] [双重差分 DiD
+        与事件研究](/1414_ML_Tasks_TimeSeries_Classical_DiffInDiff)
   - 多变量与波动率扩展
       - [x] [DCC 与 BEKK 多元
         GARCH](/1338_ML_Tasks_TimeSeries_Classical_MultivariateGARCH)
-      - [ ] 随机波动率模型 SV
-      - [ ] ARFIMA 分数整合
-      - [ ] 门限协整
-      - [ ] 面板时间序列
+      - [x] [随机波动率模型
+        SV](/1415_ML_Tasks_TimeSeries_Classical_StochasticVolatility)
+      - [x] [ARFIMA 分数整合](/1416_ML_Tasks_TimeSeries_Classical_ARFIMA)
+      - [x]
+        [门限协整](/1417_ML_Tasks_TimeSeries_Classical_ThresholdCointegration)
+      - [x]
+        [面板时间序列](/1418_ML_Tasks_TimeSeries_Classical_PanelTimeSeries)
   - 鲁棒与自动化
-      - [ ] 鲁棒 ARIMA 与异常值调整
+      - [x] [鲁棒 ARIMA
+        与异常值调整](/1419_ML_Tasks_TimeSeries_Classical_RobustARIMA)
       - [ ] 自动预测流程 auto.arima
       - [ ] 预测区间的 bootstrap
       - [ ] 非参数预测 核回归与 LOESS
