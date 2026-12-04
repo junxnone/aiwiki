@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries
 -- | --
 Created @ | `2026-11-10T09:17:17Z`
-Updated @| `2026-11-23T06:15:04Z`
+Updated @| `2026-12-04T02:55:27Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/603)
 
@@ -26,6 +26,76 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/603)
 表中：「专文」是各专题文章的链接，「内容」概括其覆盖范围；本文为总览，需要公式推导与详细对比时跳转到对应专文。
 
 ---
+
+## 专题文章导航
+
+完整学习路线见 [TimeSeries RoadMap](1194_ML_Tasks_TimeSeries_RoadMap.md)。各部分的详细文章：
+
+**入门与场景**
+
+- [时间序列任务对照](1195_ML_Tasks_TimeSeries_Intro_TaskMap.md)
+- [点预测与概率预测](1196_ML_Tasks_TimeSeries_Intro_ProbForecast.md)
+- [短期 中期 长期预测](1197_ML_Tasks_TimeSeries_Intro_Horizon.md)
+- [单变量 多变量 与协变量](1198_ML_Tasks_TimeSeries_Intro_Variates.md)
+- [零售与供应链需求预测](1199_ML_Tasks_TimeSeries_Scenario_Retail.md)
+- [能源负荷与新能源出力预测](1200_ML_Tasks_TimeSeries_Scenario_Energy.md)
+- [金融波动率与风险](1201_ML_Tasks_TimeSeries_Scenario_Finance.md)
+- [工业设备预测性维护](1202_ML_Tasks_TimeSeries_Scenario_Maintenance.md)
+- [云运维与容量规划](1203_ML_Tasks_TimeSeries_Scenario_AIOps.md)
+- [医疗信号 ECG EEG 分类](1204_ML_Tasks_TimeSeries_Scenario_Medical.md)
+- [模型选型决策树](1205_ML_Tasks_TimeSeries_Intro_ModelSelection.md)
+- [入门项目 电力负荷预测](1206_ML_Tasks_TimeSeries_Project_Energy.md)
+- [进阶项目 多变量长期预测基准复现](1207_ML_Tasks_TimeSeries_Project_LTSF.md)
+- [工业项目 设备异常检测](1208_ML_Tasks_TimeSeries_Project_Anomaly.md)
+- [论文复现与消融实验方法](1209_ML_Tasks_TimeSeries_Intro_Reproduction.md)
+
+**数学基础**
+
+- [白噪声与随机游走](1210_ML_Tasks_TimeSeries_Math_WhiteNoiseRandomWalk.md)
+- [自协方差与自相关函数](1211_ML_Tasks_TimeSeries_Math_ACF.md)
+- [平稳性 弱平稳与严平稳](1212_ML_Tasks_TimeSeries_Math_Stationarity.md)
+- [长记忆与分数差分](1213_ML_Tasks_TimeSeries_Math_LongMemory.md)
+- [单位根检验 ADF 与 KPSS](1214_ML_Tasks_TimeSeries_Math_UnitRoot.md)
+- [Ljung-Box 白噪声检验与序列相关检验](1215_ML_Tasks_TimeSeries_Math_ResidualTests.md)
+- [功率谱与周期图](1216_ML_Tasks_TimeSeries_Math_Spectrum.md)
+- [自适应滤波与平滑](1217_ML_Tasks_TimeSeries_Math_AdaptiveFilter.md)
+- [动态模态分解 DMD 与 Koopman 视角](1218_ML_Tasks_TimeSeries_Math_DMDKoopman.md)
+- [遍历性与单条序列估计](1332_ML_Tasks_TimeSeries_Math_Ergodicity.md)
+- [序列相关与异方差检验](1333_ML_Tasks_TimeSeries_Math_SerialCorrelationTests.md)
+
+**数据与预处理**
+
+- [UCR 与 UEA 分类档案](1219_ML_Tasks_TimeSeries_Data_UCRUEA.md)
+- [M3 M4 M5 预测竞赛数据](1220_ML_Tasks_TimeSeries_Data_MCompetitions.md)
+- [ETT Electricity Weather Traffic 长期预测基准](1221_ML_Tasks_TimeSeries_Data_LTSFBenchmarks.md)
+- [异常检测基准 SMD MSL SWaT UCR-Anomaly](1222_ML_Tasks_TimeSeries_Data_AnomalyBenchmarks.md)
+- [重采样 对齐与时区处理](1223_ML_Tasks_TimeSeries_Data_Resampling.md)
+- [缺失值与不规则采样](1224_ML_Tasks_TimeSeries_Data_Missing.md)
+- [异常值与突变点处理](1225_ML_Tasks_TimeSeries_Data_Outliers.md)
+- [节假日与日历特征](1226_ML_Tasks_TimeSeries_Data_Calendar.md)
+- [数据泄漏与前视偏差](1227_ML_Tasks_TimeSeries_Data_Leakage.md)
+- [差分与对数变换 Box-Cox](1228_ML_Tasks_TimeSeries_Data_Transform.md)
+- [RevIN 可逆实例归一化](1229_ML_Tasks_TimeSeries_Data_RevIN.md)
+- [季节 趋势分解 STL](1230_ML_Tasks_TimeSeries_Data_STL.md)
+- [滑窗与样本构造](1231_ML_Tasks_TimeSeries_Data_Windowing.md)
+- [分层 分组序列的组织方式](1232_ML_Tasks_TimeSeries_Data_Hierarchy.md)
+- [X-13 与 MSTL 分解](1334_ML_Tasks_TimeSeries_Data_X13MSTL.md)
+
+**工具与工程**
+
+- [statsmodels 与 pmdarima](1319_ML_Tasks_TimeSeries_Tools_statsmodels.md)
+- [statsforecast 与 NeuralForecast](1320_ML_Tasks_TimeSeries_Tools_Nixtla.md)
+- [sktime 与 Darts](1321_ML_Tasks_TimeSeries_Tools_sktimeDarts.md)
+- [GluonTS 与 PyTorch Forecasting](1322_ML_Tasks_TimeSeries_Tools_GluonTSPTF.md)
+- [Time-Series-Library 复现](1323_ML_Tasks_TimeSeries_Tools_TimeSeriesLibrary.md)
+- [tsai 与 tslearn](1324_ML_Tasks_TimeSeries_Tools_tsaitslearn.md)
+- [OpenVINO 部署时序模型](1325_ML_Tasks_TimeSeries_Engineering_OpenVINO.md)
+- [批量预测与在线更新](1326_ML_Tasks_TimeSeries_Engineering_BatchOnline.md)
+- [边缘端与流式推理](1327_ML_Tasks_TimeSeries_Engineering_EdgeStreaming.md)
+- [特征管道与特征存储](1328_ML_Tasks_TimeSeries_Engineering_FeatureStore.md)
+- [概念漂移与再训练策略](1329_ML_Tasks_TimeSeries_Engineering_Drift.md)
+- [预测监控与回溯评估](1330_ML_Tasks_TimeSeries_Engineering_Monitoring.md)
+- [预测结果与业务决策的衔接](1331_ML_Tasks_TimeSeries_Engineering_Decision.md)
 
 ## 0. 问题与分类
 
@@ -513,5 +583,6 @@ Bai 等人的实证研究 [V: 1803.01271] 表明，因果膨胀卷积的通用 T
 
 - 本文所有 arXiv 条目：2026-11-04 通过 `https://export.arxiv.org/api/query?id_list=…` 核对编号、标题、年份 [V]。
 - 未联网核对（标"待核实"）：Box–Jenkins 专著、Theta、Prophet、RevIN、ES-RNN/M4/M5、statsforecast 等工具现状、共形预测、各基础模型的最新版本。
+
 
 
