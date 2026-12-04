@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Scenario Finance
 -- | --
 Created @ | `2026-12-03T02:51:26Z`
-Updated @| `2026-12-04T02:58:48Z`
+Updated @| `2026-12-04T03:52:03Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1201)
 
@@ -117,7 +117,7 @@ $$
 
 ## Reference
 
-- [Bollerslev, Generalized autoregressive conditional heteroskedasticity (Journal of Econometrics, 1986)](https://doi.org/10.1016/0304-4076(86)90063-1)
+- [Bollerslev, Generalized autoregressive conditional heteroskedasticity (Journal of Econometrics, 1986)](https://doi.org/10.1016/0304-4076%2886%2990063-1)
 - [Corsi, A simple approximate long-memory model of realized volatility (J. Financial Econometrics, 2009)](https://doi.org/10.1093/jjfinec/nbp001)
 - [Forecasting: Principles and Practice](https://otexts.com/fpp3/)
 
