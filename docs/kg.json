@@ -11764,6 +11764,78 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Math Martingale",
+      "group": 5,
+      "title": "鞅与随机游走检验",
+      "url": "https://junxnone.github.io/aiwiki/#/1360_ML_Tasks_TimeSeries_Math_Martingale",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math InformationTheory",
+      "group": 5,
+      "title": "信息论 熵与互信息",
+      "url": "https://junxnone.github.io/aiwiki/#/1361_ML_Tasks_TimeSeries_Math_InformationTheory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math BlockBootstrap",
+      "group": 5,
+      "title": "块自助法与时序自助法",
+      "url": "https://junxnone.github.io/aiwiki/#/1362_ML_Tasks_TimeSeries_Math_BlockBootstrap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math BayesHierarchical",
+      "group": 5,
+      "title": "贝叶斯层次模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1363_ML_Tasks_TimeSeries_Math_BayesHierarchical",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math GrangerTest",
+      "group": 5,
+      "title": "格兰杰因果检验",
+      "url": "https://junxnone.github.io/aiwiki/#/1364_ML_Tasks_TimeSeries_Math_GrangerTest",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math PotentialOutcomes",
+      "group": 5,
+      "title": "因果推断基础 潜在结果",
+      "url": "https://junxnone.github.io/aiwiki/#/1365_ML_Tasks_TimeSeries_Math_PotentialOutcomes",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math KernelRegressionLOESS",
+      "group": 5,
+      "title": "非参数核回归与 LOESS",
+      "url": "https://junxnone.github.io/aiwiki/#/1366_ML_Tasks_TimeSeries_Math_KernelRegressionLOESS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math EMDVMD",
+      "group": 5,
+      "title": "经验模态分解 EMD 与 VMD",
+      "url": "https://junxnone.github.io/aiwiki/#/1367_ML_Tasks_TimeSeries_Math_EMDVMD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",

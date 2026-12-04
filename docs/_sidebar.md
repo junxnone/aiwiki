@@ -827,9 +827,17 @@
     - [时序术语表与符号约定](/1355_ML_Tasks_TimeSeries_Intro_Glossary)
     - [综述与经典论文阅读清单](/1356_ML_Tasks_TimeSeries_Intro_ReadingList)
   - Math
+    - [贝叶斯层次模型](/1363_ML_Tasks_TimeSeries_Math_BayesHierarchical)
+    - [块自助法与时序自助法](/1362_ML_Tasks_TimeSeries_Math_BlockBootstrap)
+    - [经验模态分解 EMD 与 VMD](/1367_ML_Tasks_TimeSeries_Math_EMDVMD)
     - [极值理论 GEV 与 GPD](/1359_ML_Tasks_TimeSeries_Math_ExtremeValue)
+    - [格兰杰因果检验](/1364_ML_Tasks_TimeSeries_Math_GrangerTest)
+    - [信息论 熵与互信息](/1361_ML_Tasks_TimeSeries_Math_InformationTheory)
+    - [非参数核回归与 LOESS](/1366_ML_Tasks_TimeSeries_Math_KernelRegressionLOESS)
     - [马尔可夫链与平稳分布](/1357_ML_Tasks_TimeSeries_Math_MarkovChain)
+    - [鞅与随机游走检验](/1360_ML_Tasks_TimeSeries_Math_Martingale)
     - [泊松过程与点过程](/1358_ML_Tasks_TimeSeries_Math_PoissonProcess)
+    - [因果推断基础 潜在结果](/1365_ML_Tasks_TimeSeries_Math_PotentialOutcomes)
   - Project
     - [项目 基础模型零样本对比实验](/1353_ML_Tasks_TimeSeries_Project_FoundationModelCompare)
     - [项目 零售需求预测与补货仿真](/1350_ML_Tasks_TimeSeries_Project_RetailForecast)
@@ -1425,4 +1433,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1729091204</sub></kbd>
+<kbd><sub>@1734521204</sub></kbd>
