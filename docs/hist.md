@@ -1389,6 +1389,7 @@
 
 #### **Updated**
 
+- 2026-12-04 18:08&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-04 18:08&nbsp;&nbsp; [鲁棒 ARIMA 与异常值调整](/1419_ML_Tasks_TimeSeries_Classical_RobustARIMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:RobustARIMA
 - 2026-12-04 18:07&nbsp;&nbsp; [面板时间序列](/1418_ML_Tasks_TimeSeries_Classical_PanelTimeSeries)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:PanelTimeSeries
 - 2026-12-04 18:07&nbsp;&nbsp; [门限协整](/1417_ML_Tasks_TimeSeries_Classical_ThresholdCointegration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ThresholdCointegration
@@ -1399,7 +1400,6 @@
 - 2026-12-04 18:07&nbsp;&nbsp; [干预分析与传递函数模型](/1412_ML_Tasks_TimeSeries_Classical_InterventionAnalysis)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:InterventionAnalysis
 - 2026-12-04 18:07&nbsp;&nbsp; [贝叶斯 VAR](/1411_ML_Tasks_TimeSeries_Classical_BayesianVAR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:BayesianVAR
 - 2026-12-04 18:07&nbsp;&nbsp; [贝叶斯结构时间序列 BSTS](/1410_ML_Tasks_TimeSeries_Classical_BayesianStructuralTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:BayesianStructuralTS
-- 2026-12-04 18:01&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-04 18:01&nbsp;&nbsp; [隐半马尔可夫模型](/1409_ML_Tasks_TimeSeries_Classical_HiddenSemiMarkov)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:HiddenSemiMarkov
 - 2026-12-04 18:01&nbsp;&nbsp; [阈值自回归 TAR 与 STAR](/1408_ML_Tasks_TimeSeries_Classical_ThresholdAR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ThresholdAR
 - 2026-12-04 18:01&nbsp;&nbsp; [Markov switching 区制转换](/1407_ML_Tasks_TimeSeries_Classical_MarkovSwitching)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:MarkovSwitching
