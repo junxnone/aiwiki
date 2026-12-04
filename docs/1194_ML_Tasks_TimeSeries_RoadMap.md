@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries RoadMap
 -- | --
 Created @ | `2026-12-03T02:31:23Z`
-Updated @| `2026-12-04T03:44:22Z`
+Updated @| `2026-12-04T03:45:28Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
 
@@ -228,7 +228,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [状态空间与 Kalman 滤波预测](/1243_ML_Tasks_TimeSeries_Classical_StateSpace)
   - [x] [结构时间序列](/1336_ML_Tasks_TimeSeries_Classical_StructuralTS)
   - [x] [VAR 向量自回归](/1244_ML_Tasks_TimeSeries_Classical_VAR)
-  - [ ] VAR 脉冲响应与方差分解
+  - [x] [VAR 脉冲响应与方差分解](/1340_ML_Tasks_TimeSeries_Classical_VARImpulseResponse)
   - [x] [协整与 VECM](/1245_ML_Tasks_TimeSeries_Classical_Cointegration)
   - [x] [动态因子模型](/1246_ML_Tasks_TimeSeries_Classical_DynamicFactor)
 - 特殊数据与不确定性
@@ -237,7 +237,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [层级预测与协调](/1249_ML_Tasks_TimeSeries_Classical_Hierarchical)
   - [x] [预测组合](/1250_ML_Tasks_TimeSeries_Classical_Combination)
   - [x] [共形预测与预测区间校准](/1251_ML_Tasks_TimeSeries_Classical_Conformal)
-  - [ ] 时序共形 ACI 与 EnbPI
+  - [x] [时序共形 ACI 与 EnbPI](/1339_ML_Tasks_TimeSeries_Classical_ConformalTimeSeries)
 - 变点与区制
   - [ ] 变点检测 PELT 与 BOCPD
   - [ ] 结构突变检验 Chow 与 Bai-Perron
@@ -251,7 +251,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] CausalImpact 与合成控制
   - [ ] 双重差分 DiD 与事件研究
 - 多变量与波动率扩展
-  - [ ] DCC 与 BEKK 多元 GARCH
+  - [x] [DCC 与 BEKK 多元 GARCH](/1338_ML_Tasks_TimeSeries_Classical_MultivariateGARCH)
   - [ ] 随机波动率模型 SV
   - [ ] ARFIMA 分数整合
   - [ ] 门限协整
@@ -285,7 +285,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [ROCKET](/0627_ML_Tasks_TimeSeries_ML_ROCKET)
   - [x] [kNN 与 DTW](/1260_ML_Tasks_TimeSeries_ML_DTW)
   - [x] [MiniRocket 与 MultiRocket](/1261_ML_Tasks_TimeSeries_ML_MiniRocket)
-  - [ ] MultiRocket 多池化算子
+  - [x] [MultiRocket 多池化算子](/1346_ML_Tasks_TimeSeries_ML_MultiRocket)
   - [x] [HIVE-COTE 与区间 字典方法](/1262_ML_Tasks_TimeSeries_ML_HIVECOTE)
   - [x] [tsfresh 与 catch22 特征](/1263_ML_Tasks_TimeSeries_ML_TsfreshCatch22)
 - 相似度与模式
@@ -521,7 +521,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [Tokenizer](/0822_LM_Train_Tokenizer)
   - [x] [LoRA](/0406_LM_FT_LoRA)
   - [x] [零样本评估与基准 GIFT-Eval](/1294_ML_Tasks_TimeSeries_Foundation_ZeroShotBenchmark)
-  - [ ] GIFT-Eval 基准详解
+  - [x] [GIFT-Eval 基准详解](/1347_ML_Tasks_TimeSeries_Foundation_GIFTEval)
   - [x] [微调 全参数 LoRA 线性探测](/1295_ML_Tasks_TimeSeries_Foundation_FineTuning)
   - [x] [协变量与多变量支持](/1296_ML_Tasks_TimeSeries_Foundation_Covariates)
   - [x] [上下文长度与概率输出](/1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput)
@@ -614,8 +614,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [ ] Transformer 分类 TST
   - [ ] Hydra 与 ROCKET 变体
   - [ ] Shapelet 学习
-  - [ ] 区间方法 CIF 与 DrCIF
-  - [ ] 字典方法 TDE 与 WEASEL
+  - [x] [区间方法 CIF 与 DrCIF](/1344_ML_Tasks_TimeSeries_ML_IntervalClassifiers)
+  - [x] [字典方法 TDE 与 WEASEL](/1345_ML_Tasks_TimeSeries_ML_DictionaryClassifiers)
 - 回归与迁移
   - [ ] 时序外生回归 TSER
   - [ ] 预训练迁移分类
@@ -727,9 +727,9 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
 - 库与框架
   - [x] [statsmodels 与 pmdarima](/1319_ML_Tasks_TimeSeries_Tools_statsmodels)
   - [x] [statsforecast 与 NeuralForecast](/1320_ML_Tasks_TimeSeries_Tools_Nixtla)
-  - [ ] statsforecast 详解
-  - [ ] mlforecast 详解
-  - [ ] neuralforecast 详解
+  - [x] [statsforecast 详解](/1341_ML_Tasks_TimeSeries_Tools_statsforecast)
+  - [x] [mlforecast 详解](/1342_ML_Tasks_TimeSeries_Tools_mlforecast)
+  - [x] [neuralforecast 详解](/1343_ML_Tasks_TimeSeries_Tools_neuralforecast)
   - [x] [sktime 与 Darts](/1321_ML_Tasks_TimeSeries_Tools_sktimeDarts)
   - [x] [GluonTS 与 PyTorch Forecasting](/1322_ML_Tasks_TimeSeries_Tools_GluonTSPTF)
   - [x] [Time-Series-Library 复现](/1323_ML_Tasks_TimeSeries_Tools_TimeSeriesLibrary)
@@ -788,6 +788,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [Pandas RoadMap](https://junxnone.github.io/xwiki/#/0338_Pandas_RoadMap)
   - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
+
 
 
 
