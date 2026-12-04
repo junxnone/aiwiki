@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Classical
 -- | --
 Created @ | `2026-11-10T09:17:20Z`
-Updated @| `2026-11-23T06:17:00Z`
+Updated @| `2026-12-04T02:55:32Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/604)
 
@@ -11,6 +11,40 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/604)
 
 > 配套文档：[survey](0603_ML_Tasks_TimeSeries)（总览）、[metrics](0610_ML_Tasks_TimeSeries_Metrics)（评估指标）、[timeline](0611_ML_Tasks_TimeSeries_Timeline)（时间线）。
 
+
+## 专题文章导航
+
+本文是综述；各主题的详细文章见 [TimeSeries RoadMap](1194_ML_Tasks_TimeSeries_RoadMap.md)，主要有：
+
+- [自协方差与自相关函数](1211_ML_Tasks_TimeSeries_Math_ACF.md)
+- [平稳性 弱平稳与严平稳](1212_ML_Tasks_TimeSeries_Math_Stationarity.md)
+- [单位根检验 ADF 与 KPSS](1214_ML_Tasks_TimeSeries_Math_UnitRoot.md)
+- [Ljung-Box 白噪声检验与序列相关检验](1215_ML_Tasks_TimeSeries_Math_ResidualTests.md)
+- [季节 趋势分解 STL](1230_ML_Tasks_TimeSeries_Data_STL.md)
+- [朴素 季节朴素 漂移基线](1233_ML_Tasks_TimeSeries_Classical_Baselines.md)
+- [移动平均与加权平滑](1234_ML_Tasks_TimeSeries_Classical_MovingAverage.md)
+- [AR MA ARMA 的识别与估计](1235_ML_Tasks_TimeSeries_Classical_ARMA.md)
+- [SARIMA 与 SARIMAX](1236_ML_Tasks_TimeSeries_Classical_SARIMA.md)
+- [模型定阶 ACF PACF 与信息准则](1237_ML_Tasks_TimeSeries_Classical_OrderSelection.md)
+- [残差诊断](1238_ML_Tasks_TimeSeries_Classical_Diagnostics.md)
+- [简单 Holt Holt-Winters 指数平滑与 ETS](1239_ML_Tasks_TimeSeries_Classical_ExpSmoothing.md)
+- [Theta 方法](1240_ML_Tasks_TimeSeries_Classical_Theta.md)
+- [TBATS 与多季节](1241_ML_Tasks_TimeSeries_Classical_TBATS.md)
+- [Prophet 与可加模型](1242_ML_Tasks_TimeSeries_Classical_Prophet.md)
+- [状态空间与 Kalman 滤波预测](1243_ML_Tasks_TimeSeries_Classical_StateSpace.md)
+- [VAR 向量自回归](1244_ML_Tasks_TimeSeries_Classical_VAR.md)
+- [协整与 VECM](1245_ML_Tasks_TimeSeries_Classical_Cointegration.md)
+- [动态因子模型](1246_ML_Tasks_TimeSeries_Classical_DynamicFactor.md)
+- [ARCH 与 GARCH 波动率](1247_ML_Tasks_TimeSeries_Classical_GARCH.md)
+- [间歇需求 Croston 与 TSB](1248_ML_Tasks_TimeSeries_Classical_Croston.md)
+- [层级预测与协调](1249_ML_Tasks_TimeSeries_Classical_Hierarchical.md)
+- [预测组合](1250_ML_Tasks_TimeSeries_Classical_Combination.md)
+- [共形预测与预测区间校准](1251_ML_Tasks_TimeSeries_Classical_Conformal.md)
+- [遍历性与单条序列估计](1332_ML_Tasks_TimeSeries_Math_Ergodicity.md)
+- [序列相关与异方差检验](1333_ML_Tasks_TimeSeries_Math_SerialCorrelationTests.md)
+- [X-13 与 MSTL 分解](1334_ML_Tasks_TimeSeries_Data_X13MSTL.md)
+- [ETS 状态空间框架](1335_ML_Tasks_TimeSeries_Classical_ETSStateSpace.md)
+- [结构时间序列](1336_ML_Tasks_TimeSeries_Classical_StructuralTS.md)
 
 ## 0. 先看全景
 
@@ -898,5 +932,6 @@ Box–Jenkins 的识别、估计、诊断需要专家反复试错；Hyndman & Kh
 **待核实（未核对或无法确认）**：Stone 1977、Granger & Newbold 1974（伪回归）、Minnesota 先验的具体参数化形式、ACI 更新公式细节、"部分 GP 核可转为状态空间"的说法、"参数估计使区间偏窄"的量级、Rangapuram et al. 2018、可微层级协调与概率层级预测的相关工作、statsforecast 的性能数字、Box & Jenkins 1970 专著、Yule 1927、Slutsky、Wold 1938、Brown 的指数平滑原始出处、STL（Cleveland et al. 1990；本次检索未命中原文）、Theta 等价结果的具体形式、SBA 偏差修正、FFORMA、GJR/EGARCH 细节、"组合谜题"的说法、M3/M4/M5 中各方法的具体名次与结论、Prophet 的精度比较、各工具库的当前版本与接口、阻尼趋势在比较中表现稳健的具体研究。
 
 **例子**：SES 的 $\ell_1=11$、AR(1) 的 $\phi=0.8$ 预测序列、组合预测算例（$\sigma=1,\rho=0.5$，方差 0.75）是为说明概念构造的或为教科书结论的数值化演示。
+
 
 

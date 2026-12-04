@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Classical                         |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-10T09:17:20Z`                                |
-| Updated @ | `2026-11-23T06:17:00Z`                                |
+| Updated @ | `2026-12-04T02:55:32Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/604) |
 
@@ -12,6 +12,45 @@
 # 经典统计时间序列模型
 
 > 配套文档：[survey](0603_ML_Tasks_TimeSeries)（总览）、[metrics](0610_ML_Tasks_TimeSeries_Metrics)（评估指标）、[timeline](0611_ML_Tasks_TimeSeries_Timeline)（时间线）。
+
+## 专题文章导航
+
+本文是综述；各主题的详细文章见 [TimeSeries
+RoadMap](1194_ML_Tasks_TimeSeries_RoadMap.md)，主要有：
+
+  - [自协方差与自相关函数](1211_ML_Tasks_TimeSeries_Math_ACF.md)
+  - [平稳性 弱平稳与严平稳](1212_ML_Tasks_TimeSeries_Math_Stationarity.md)
+  - [单位根检验 ADF 与 KPSS](1214_ML_Tasks_TimeSeries_Math_UnitRoot.md)
+  - [Ljung-Box
+    白噪声检验与序列相关检验](1215_ML_Tasks_TimeSeries_Math_ResidualTests.md)
+  - [季节 趋势分解 STL](1230_ML_Tasks_TimeSeries_Data_STL.md)
+  - [朴素 季节朴素 漂移基线](1233_ML_Tasks_TimeSeries_Classical_Baselines.md)
+  - [移动平均与加权平滑](1234_ML_Tasks_TimeSeries_Classical_MovingAverage.md)
+  - [AR MA ARMA 的识别与估计](1235_ML_Tasks_TimeSeries_Classical_ARMA.md)
+  - [SARIMA 与 SARIMAX](1236_ML_Tasks_TimeSeries_Classical_SARIMA.md)
+  - [模型定阶 ACF PACF
+    与信息准则](1237_ML_Tasks_TimeSeries_Classical_OrderSelection.md)
+  - [残差诊断](1238_ML_Tasks_TimeSeries_Classical_Diagnostics.md)
+  - [简单 Holt Holt-Winters 指数平滑与
+    ETS](1239_ML_Tasks_TimeSeries_Classical_ExpSmoothing.md)
+  - [Theta 方法](1240_ML_Tasks_TimeSeries_Classical_Theta.md)
+  - [TBATS 与多季节](1241_ML_Tasks_TimeSeries_Classical_TBATS.md)
+  - [Prophet 与可加模型](1242_ML_Tasks_TimeSeries_Classical_Prophet.md)
+  - [状态空间与 Kalman
+    滤波预测](1243_ML_Tasks_TimeSeries_Classical_StateSpace.md)
+  - [VAR 向量自回归](1244_ML_Tasks_TimeSeries_Classical_VAR.md)
+  - [协整与 VECM](1245_ML_Tasks_TimeSeries_Classical_Cointegration.md)
+  - [动态因子模型](1246_ML_Tasks_TimeSeries_Classical_DynamicFactor.md)
+  - [ARCH 与 GARCH 波动率](1247_ML_Tasks_TimeSeries_Classical_GARCH.md)
+  - [间歇需求 Croston 与 TSB](1248_ML_Tasks_TimeSeries_Classical_Croston.md)
+  - [层级预测与协调](1249_ML_Tasks_TimeSeries_Classical_Hierarchical.md)
+  - [预测组合](1250_ML_Tasks_TimeSeries_Classical_Combination.md)
+  - [共形预测与预测区间校准](1251_ML_Tasks_TimeSeries_Classical_Conformal.md)
+  - [遍历性与单条序列估计](1332_ML_Tasks_TimeSeries_Math_Ergodicity.md)
+  - [序列相关与异方差检验](1333_ML_Tasks_TimeSeries_Math_SerialCorrelationTests.md)
+  - [X-13 与 MSTL 分解](1334_ML_Tasks_TimeSeries_Data_X13MSTL.md)
+  - [ETS 状态空间框架](1335_ML_Tasks_TimeSeries_Classical_ETSStateSpace.md)
+  - [结构时间序列](1336_ML_Tasks_TimeSeries_Classical_StructuralTS.md)
 
 ## 0\. 先看全景
 
