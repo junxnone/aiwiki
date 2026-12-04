@@ -3,13 +3,32 @@
 | Title     | ML Tasks TimeSeries Metrics                           |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-10T09:17:33Z`                                |
-| Updated @ | `2026-11-23T06:17:58Z`                                |
+| Updated @ | `2026-12-04T02:56:00Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/610) |
 
 -----
 
 # 时间序列模型评估指标
+
+## 专题文章导航
+
+本文是综述；各主题的详细文章见 [TimeSeries
+RoadMap](1194_ML_Tasks_TimeSeries_RoadMap.md)，主要有：
+
+  - [MAE MSE RMSE 与尺度问题](1310_ML_Tasks_TimeSeries_Metrics_MAEMSE.md)
+  - [MAPE sMAPE MASE](1311_ML_Tasks_TimeSeries_Metrics_MAPEMASE.md)
+  - [分位数损失 覆盖率 与
+    CRPS](1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage.md)
+  - [分层预测的一致性指标](1313_ML_Tasks_TimeSeries_Metrics_Hierarchical.md)
+  - [滚动起点回测 expanding
+    rolling](1314_ML_Tasks_TimeSeries_Eval_Backtesting.md)
+  - [基线对比与显著性检验
+    Diebold-Mariano](1315_ML_Tasks_TimeSeries_Eval_SignificanceTest.md)
+  - [长期预测基准协议 与 Drop-last
+    陷阱](1316_ML_Tasks_TimeSeries_Eval_LTSFProtocol.md)
+  - [M4 M5 竞赛复盘](1317_ML_Tasks_TimeSeries_Eval_MCompetitions.md)
+  - [消融实验与超参数公平比较](1318_ML_Tasks_TimeSeries_Eval_Ablation.md)
 
 ## 0\. 记号与先选对问题
 
