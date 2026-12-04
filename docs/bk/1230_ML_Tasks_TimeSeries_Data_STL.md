@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Data STL                           |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T03:19:15Z`                                 |
-| Updated @ | `2026-12-03T03:19:15Z`                                 |
+| Updated @ | `2026-12-04T02:54:31Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1230) |
 
@@ -121,6 +121,9 @@ print(fc.forecast(24))
   - Python 通过 `statsmodels.tsa.x13` 调用外部二进制，或使用 R 的 `seasonal` 包。
 
 适合**月度/季度经济指标**的官方级季节调整；对高频（小时/分钟）多季节数据，用 MSTL 更合适。
+
+> **延伸阅读**：regARIMA 预调整、X-11 与 SEATS、质量诊断，以及 MSTL 的算法与代码，见 [X-13 与 MSTL
+> 分解](1334_ML_Tasks_TimeSeries_Data_X13MSTL.md)。
 
 ## 注意事项
 
