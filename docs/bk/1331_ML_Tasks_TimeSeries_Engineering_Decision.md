@@ -3,13 +3,19 @@
 | Title     | ML Tasks TimeSeries Engineering Decision               |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T04:26:23Z`                                 |
-| Updated @ | `2026-12-03T04:26:23Z`                                 |
+| Updated @ | `2026-12-04T03:50:51Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1331) |
 
 -----
 
 # 预测结果与业务决策的衔接
+
+> **生产运行系列**：[批量预测与在线更新](1326_ML_Tasks_TimeSeries_Engineering_BatchOnline.md)（管线与更新）→
+> [特征管道与特征存储](1328_ML_Tasks_TimeSeries_Engineering_FeatureStore.md)（特征一致性）→
+> [概念漂移与再训练策略](1329_ML_Tasks_TimeSeries_Engineering_Drift.md)（漂移与重训）→
+> [预测监控与回溯评估](1330_ML_Tasks_TimeSeries_Engineering_Monitoring.md)（线上监控）→
+> [预测结果与业务决策的衔接](1331_ML_Tasks_TimeSeries_Engineering_Decision.md)（决策）。
 
 预测本身不产生价值，**基于预测做出的决策**才产生价值：补多少货、开多少机组、何时检修、报警还是不报警。**预测精度最高的模型，不一定带来最好的决策**——决策依赖的是**不确定性**与**成本结构**（缺货的代价远大于积压？误报的代价大于漏报？）。本文讨论如何把预测（点、分位数、分布）转成决策，以及如何用**决策质量**而非仅精度来评价预测系统。评估见
 [预测监控与回溯评估](1330_ML_Tasks_TimeSeries_Engineering_Monitoring.md)，概率预测见
@@ -142,7 +148,7 @@ Tobit/生存模型）或排除，见 [缺失值与不规则采样](1224_ML_Tasks
     arXiv 2012.03854)](https://arxiv.org/abs/2012.03854)
   - [Fildes, Goodwin, Lawrence, The design features of forecasting
     support systems and their effectiveness (Decision Support
-    Systems, 2006)](https://doi.org/10.1016/j.dss.2005.05.028)
+    Systems, 2006)](https://doi.org/10.1016/j.dss.2005.01.003)
   - [Hyndman & Athanasopoulos, Forecasting: Principles and
     Practice](https://otexts.com/fpp3/)
   - [Ban & Rudin, The Big Data Newsvendor: Practical Insights from
