@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Classical GARCH                    |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T03:33:51Z`                                 |
-| Updated @ | `2026-12-03T03:33:51Z`                                 |
+| Updated @ | `2026-12-04T03:50:15Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1247) |
 
@@ -16,6 +16,9 @@
 1986）让**条件方差随时间变化**，并能预测未来波动，是风险管理（VaR）、期权定价、仓位控制的基石。Engle
 因 ARCH 获 2003 年诺贝尔经济学奖。场景背景见
 [金融波动率与风险](1201_ML_Tasks_TimeSeries_Scenario_Finance.md)。
+
+> **延伸阅读**：多资产的条件协方差与动态相关（BEKK、DCC），见 [DCC 与 BEKK 多元
+> GARCH](1338_ML_Tasks_TimeSeries_Classical_MultivariateGARCH.md)。
 
 ## 为什么需要
 
@@ -150,7 +153,7 @@ GARCH 不只用于金融：
     (Econometrica, 1982)](https://doi.org/10.2307/1912773)
   - [Bollerslev, Generalized autoregressive conditional
     heteroskedasticity (Journal of
-    Econometrics, 1986)](https://doi.org/10.1016/0304-4076\(86\)90063-1)
+    Econometrics, 1986)](https://doi.org/10.1016/0304-4076%2886%2990063-1)
   - [arch - Python 波动率建模库](https://arch.readthedocs.io/)
   - [Forecasting: Principles and Practice -
     条件波动率相关讨论](https://otexts.com/fpp3/)
