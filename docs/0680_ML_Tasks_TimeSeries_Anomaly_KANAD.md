@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Anomaly KANAD
 -- | --
 Created @ | `2026-11-20T09:17:38Z`
-Updated @| `2026-11-20T09:17:38Z`
+Updated @| `2026-12-04T03:01:28Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/680)
 
@@ -130,9 +130,25 @@ $$
 - KAN-AD 的关键是"把拟合局部扰动的能力主动限制住"：用光滑的傅里叶基 + 极少的系数，让模型只能学到全局的、光滑的正常模式，局部异常自然表现为较大的残差；
 - 局限：论文主要面向单变量序列，多变量只做了补充评估；周期性不明显的序列上傅里叶基是否同样有效，需要看具体数据；详细数值请以论文为准。
 
+## 6. 对比与落地建议 [解读]
+
+| 方法族 | 代表 | 对局部噪声 | 参数量 | 备注 |
+| --- | --- | --- | --- | --- |
+| 统计/控制图 | 3σ、CUSUM、EWMA | 稳健但表达力弱 | 极少 | 必备基线，见 [控制图 3σ CUSUM EWMA](/1299_ML_Tasks_TimeSeries_Anomaly_ControlChart) |
+| 重构类 | USAD、LSTM-AE | 易过拟合含噪训练数据 | 中 | 见 [重构类 USAD 与 LSTM-AE](/1303_ML_Tasks_TimeSeries_Anomaly_Reconstruction) |
+| 预测类/对比类 | TranAD、Anomaly Transformer | 取决于训练数据质量 | 大 | 见 [预测类 与 对比学习类](/1304_ML_Tasks_TimeSeries_Anomaly_PredictionContrastive) |
+| **KAN-AD** | 傅里叶基 + 小卷积 | **主动限制拟合局部扰动** | 约 $10^{2}$ 量级 | 单变量，论文报告含噪训练数据上优势明显 |
+
+表中：KAN-AD 的定位是"极轻量、对含噪训练数据鲁棒的单变量预测式检测器"，与深度重构/预测类相比参数极少。
+
+- **适合**：单变量、周期性明显、训练数据含噪或含未标注异常、需要边缘部署的指标监控；
+- **不适合**：无明显周期、多变量强耦合的场景；
+- **评估提示**：论文主要用事件级 F1，而非点调整，这更接近真实表现，见 [点调整 PA 的陷阱与 VUS 指标](/1306_ML_Tasks_TimeSeries_Anomaly_PointAdjust)；自己评估时同样要报告 VUS 与延迟，并与简单基线对比，见 [基准 TSB-AD 与数据质量问题](/1308_ML_Tasks_TimeSeries_Anomaly_TSBAD)。
+
 ## Reference
 
 - Zhou Q, Pei C, Sun F, Han J, Gao Z, Zhang H, Xie G, Pei D, Li J. KAN-AD: Time Series Anomaly Detection with Kolmogorov-Arnold Networks. ICML 2025. arXiv:2411.00278
 - Liu Z 等. KAN: Kolmogorov-Arnold Networks. ICLR 2025.
 - Wu H 等. TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis. ICLR 2023.
+
 
