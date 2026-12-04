@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries ML HIVECOTE                        |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T03:40:44Z`                                 |
-| Updated @ | `2026-12-03T03:40:44Z`                                 |
+| Updated @ | `2026-12-04T03:51:50Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1262) |
 
@@ -17,6 +17,10 @@ Ensembles）把各家族的最强分类器**集成**起来，长期占据
 UCR 基准的**精度榜首\*\*。理解各家族能帮助你判断：数据里"判别信息"是什么形态。快速基线见
 [ROCKET](0627_ML_Tasks_TimeSeries_ML_ROCKET.md)、[MiniRocket 与
 MultiRocket](1261_ML_Tasks_TimeSeries_ML_MiniRocket.md)。
+
+> **延伸阅读**：两个家族的单独详解：[区间方法 CIF 与
+> DrCIF](1344_ML_Tasks_TimeSeries_ML_IntervalClassifiers.md)、[字典方法 TDE 与
+> WEASEL](1345_ML_Tasks_TimeSeries_ML_DictionaryClassifiers.md)。
 
 ## 六大家族概览
 
