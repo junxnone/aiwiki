@@ -11512,6 +11512,60 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Math Ergodicity",
+      "group": 5,
+      "title": "遍历性与单条序列估计",
+      "url": "https://junxnone.github.io/aiwiki/#/1332_ML_Tasks_TimeSeries_Math_Ergodicity",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math SerialCorrelationTests",
+      "group": 5,
+      "title": "序列相关与异方差检验",
+      "url": "https://junxnone.github.io/aiwiki/#/1333_ML_Tasks_TimeSeries_Math_SerialCorrelationTests",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data X13MSTL",
+      "group": 5,
+      "title": "X-13 与 MSTL 分解",
+      "url": "https://junxnone.github.io/aiwiki/#/1334_ML_Tasks_TimeSeries_Data_X13MSTL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical ETSStateSpace",
+      "group": 5,
+      "title": "ETS 状态空间框架",
+      "url": "https://junxnone.github.io/aiwiki/#/1335_ML_Tasks_TimeSeries_Classical_ETSStateSpace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical StructuralTS",
+      "group": 5,
+      "title": "结构时间序列",
+      "url": "https://junxnone.github.io/aiwiki/#/1336_ML_Tasks_TimeSeries_Classical_StructuralTS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML DTWAlgorithm",
+      "group": 5,
+      "title": "DTW 算法与约束",
+      "url": "https://junxnone.github.io/aiwiki/#/1337_ML_Tasks_TimeSeries_ML_DTWAlgorithm",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -17937,6 +17991,20 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical ETSStateSpace",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical StructuralTS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML Tasks TimeSeries ML",
       "target": "aiwiki ML Tasks TimeSeries ML ROCKET",
       "value": 5,
@@ -18051,6 +18119,13 @@
     {
       "source": "aiwiki ML Tasks TimeSeries ML",
       "target": "aiwiki ML Tasks TimeSeries ML Clustering",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML DTWAlgorithm",
       "value": 5,
       "visible": true,
       "expand": true
