@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries RoadMap
 -- | --
 Created @ | `2026-12-03T02:31:23Z`
-Updated @| `2026-12-04T03:53:32Z`
+Updated @| `2026-12-04T09:28:28Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
 
@@ -45,13 +45,13 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [工业项目 设备异常检测](/1208_ML_Tasks_TimeSeries_Project_Anomaly)
   - [x] [论文复现与消融实验方法](/1209_ML_Tasks_TimeSeries_Intro_Reproduction)
 - 实战案例与阅读
-  - [ ] 项目 零售需求预测与补货仿真
-  - [ ] 项目 交通流量时空预测
-  - [ ] 项目 金融波动率预测与回测
-  - [ ] 项目 基础模型零样本对比实验
-  - [ ] 项目 时序分类 UCR 基准
-  - [ ] 时序术语表与符号约定
-  - [ ] 综述与经典论文阅读清单
+  - [x] [项目 零售需求预测与补货仿真](/1350_ML_Tasks_TimeSeries_Project_RetailForecast)
+  - [x] [项目 交通流量时空预测](/1351_ML_Tasks_TimeSeries_Project_TrafficForecast)
+  - [x] [项目 金融波动率预测与回测](/1352_ML_Tasks_TimeSeries_Project_VolatilityBacktest)
+  - [x] [项目 基础模型零样本对比实验](/1353_ML_Tasks_TimeSeries_Project_FoundationModelCompare)
+  - [x] [项目 时序分类 UCR 基准](/1354_ML_Tasks_TimeSeries_Project_UCRClassification)
+  - [x] [时序术语表与符号约定](/1355_ML_Tasks_TimeSeries_Intro_Glossary)
+  - [x] [综述与经典论文阅读清单](/1356_ML_Tasks_TimeSeries_Intro_ReadingList)
 
 ## 2 数学与统计基础
 
@@ -100,9 +100,9 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [一阶方法与随机梯度](https://junxnone.github.io/math/#/0081_优化理论_一阶方法与随机梯度)
   - [x] [动态模态分解 DMD 与 Koopman 视角](/1218_ML_Tasks_TimeSeries_Math_DMDKoopman)
 - 随机过程补充
-  - [ ] 马尔可夫链与平稳分布
-  - [ ] 泊松过程与点过程
-  - [ ] 极值理论 GEV 与 GPD
+  - [x] [马尔可夫链与平稳分布](/1357_ML_Tasks_TimeSeries_Math_MarkovChain)
+  - [x] [泊松过程与点过程](/1358_ML_Tasks_TimeSeries_Math_PoissonProcess)
+  - [x] [极值理论 GEV 与 GPD](/1359_ML_Tasks_TimeSeries_Math_ExtremeValue)
   - [ ] 鞅与随机游走检验
   - [ ] 信息论 熵与互信息
 - 统计推断补充
@@ -794,6 +794,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [Pandas RoadMap](https://junxnone.github.io/xwiki/#/0338_Pandas_RoadMap)
   - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
+
 
 
 
