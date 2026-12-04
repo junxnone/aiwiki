@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Scenario AIOps                     |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T02:51:38Z`                                 |
-| Updated @ | `2026-12-03T02:51:38Z`                                 |
+| Updated @ | `2026-12-04T02:58:52Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1203) |
 
@@ -96,6 +96,51 @@ $$ N = \\left\\lceil
     [概念漂移与再训练策略](1329_ML_Tasks_TimeSeries_Engineering_Drift.md)；
 4.  与决策衔接（扩缩容、采购），见
     [预测结果与业务决策的衔接](1331_ML_Tasks_TimeSeries_Engineering_Decision.md)。
+
+## 容量规划：利用率与延迟的非线性
+
+服务延迟随利用率非线性上升。以最简单的 M/M/1 排队为例，平均响应时间为：
+
+$$ W=\\frac{1}{\\mu-\\lambda}=\\frac{1/\\mu}{1-\\rho},\\qquad
+\\rho=\\frac{\\lambda}{\\mu} $$
+
+其中 $\\lambda$ 为到达率，$\\mu$ 为服务率，$\\rho$ 为利用率。$\\rho\\to1$
+时延迟趋于无穷；$\\rho=0.5$ 时 $W=2/\\mu$，$\\rho=0.9$ 时
+$W=10/\\mu$，$\\rho=0.95$ 时
+$W=20/\\mu$。含义：**不能把容量刚好配到预测的峰值**，必须留出余量（headroom）。
+
+容量需求的一个常用公式：
+
+$$
+C\_{\\text{need}}=\\frac{\\hat\\lambda\_{p}}{\\rho\_{\\text{target}}\\cdot\\mu\_{\\text{inst}}}
+$$
+
+其中 $\\hat\\lambda\_p$ 为预测流量的高分位数（如 P95），$\\rho\_{\\text{target}}$
+为目标利用率（如 0.6\~0.7），$\\mu\_{\\text{inst}}$
+为单实例处理能力。因此运维预测**必须输出高分位数**，而不是均值，见
+[分位数损失与概率输出头](1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead.md)。
+
+## 弹性伸缩的控制环
+
+``` mermaid
+flowchart LR
+    M["指标 流量 CPU"] --> P["预测 未来 5 至 60 分钟"]
+    P --> D["决策 扩缩容 数量"]
+    D --> A["执行 冷启动 延迟"]
+    A --> M
+```
+
+图中：预测驱动的扩缩容形成闭环，执行存在冷启动延迟。结论：预测提前量必须**大于实例冷启动时间**，否则预测再准也来不及扩容；还要用**滞回与冷却**避免频繁抖动，见
+[告警降噪与根因分析](1309_ML_Tasks_TimeSeries_Anomaly_AlertReduction.md)。
+
+| 流量类型        | 预测要点                                                                      |
+| ----------- | ------------------------------------------------------------------------- |
+| 日/周周期       | 季节模型或全局 GBDT                                                              |
+| 突发（促销、热点事件） | 事件日历 + 实时监控兜底                                                             |
+| 缓慢增长        | 趋势外推，注意树模型不外推，见 [树模型为何不会外推](1256_ML_Tasks_TimeSeries_ML_Extrapolation.md) |
+| 发布/变更引起的台阶  | 变更事件特征，变点检测，见 [异常值与突变点处理](1225_ML_Tasks_TimeSeries_Data_Outliers.md)      |
+
+表后说明：不同流量形态对应不同的建模手段，任何预测都需要实时监控作为兜底。
 
 ## Reference
 
