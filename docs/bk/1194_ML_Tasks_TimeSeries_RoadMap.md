@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries RoadMap                            |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T02:31:23Z`                                 |
-| Updated @ | `2026-12-04T03:45:28Z`                                 |
+| Updated @ | `2026-12-04T03:46:55Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1194) |
 
@@ -517,7 +517,7 @@
       - [x] [单层 Mamba](/0687_ML_Tasks_TimeSeries_Deep_MambaSingleLayer)
       - [x] [LM 前沿 Mamba](/1169_LM_Frontier_Mamba)
       - [x] [S5 与 LRU](/1284_ML_Tasks_TimeSeries_Deep_S5LRU)
-      - [ ] LRU 线性循环单元
+      - [x] [LRU 线性循环单元](/1348_ML_Tasks_TimeSeries_Deep_LRU)
       - [x] [SSM 与 Transformer
         的取舍](/1285_ML_Tasks_TimeSeries_Deep_SSMvsTransformer)
   - SSM 与线性 RNN 补充
@@ -534,7 +534,7 @@
       - [x] [生成式总览](/0607_ML_Tasks_TimeSeries_Generative)
       - [x] [TS2Vec](/0646_ML_Tasks_TimeSeries_Generative_TS2Vec)
       - [x] [CoST 与 TNC](/1286_ML_Tasks_TimeSeries_Generative_CoSTTNC)
-      - [ ] TNC 时间邻域编码
+      - [x] [TNC 时间邻域编码](/1349_ML_Tasks_TimeSeries_Generative_TNC)
       - [x] [TF-C 时频一致性对比](/1287_ML_Tasks_TimeSeries_Generative_TFC)
       - [x] [SimMTM
         掩码重构预训练](/1288_ML_Tasks_TimeSeries_Generative_SimMTM)
