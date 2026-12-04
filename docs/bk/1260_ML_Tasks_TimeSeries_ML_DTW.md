@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries ML DTW                             |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T03:40:33Z`                                 |
-| Updated @ | `2026-12-03T03:40:33Z`                                 |
+| Updated @ | `2026-12-04T02:54:38Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1260) |
 
@@ -67,6 +67,9 @@ D(i-1,j-1)\\bigr} $$
 | UCR Suite            | 上述技巧的集成                        | 亿级子序列精确搜索                                   |
 | **DDTW / WDTW**      | 对导数或加权相位惩罚                     | 避免过度弯曲                                      |
 | soft-DTW             | 可微分松弛                          | 用于深度学习的损失与聚类                                |
+
+> **延伸阅读**：动态规划细节、窗口与步进约束、LB\_Kim/LB\_Keogh 级联剪枝、soft-DTW 公式与代码，见 [DTW
+> 算法与约束](1337_ML_Tasks_TimeSeries_ML_DTWAlgorithm.md)。
 
 ## kNN + DTW 分类
 
