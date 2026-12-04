@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries RoadMap
 -- | --
 Created @ | `2026-12-03T02:31:23Z`
-Updated @| `2026-12-04T09:41:34Z`
+Updated @| `2026-12-04T09:42:52Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
 
@@ -115,7 +115,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [经验模态分解 EMD 与 VMD](/1367_ML_Tasks_TimeSeries_Math_EMDVMD)
   - [x] [小波变换与多分辨率分析](/1368_ML_Tasks_TimeSeries_Math_Wavelet)
   - [x] [奇异谱分析 SSA](/1369_ML_Tasks_TimeSeries_Math_SSA)
-  - [ ] 希尔伯特变换与包络
+  - [x] [希尔伯特变换与包络](/1370_ML_Tasks_TimeSeries_Math_HilbertTransform)
   - [x] [数字滤波器设计 FIR IIR](/1371_ML_Tasks_TimeSeries_Math_DigitalFilter)
   - [x] [谱图与时频图](/1372_ML_Tasks_TimeSeries_Math_Spectrogram)
 - 优化与矩阵补充
@@ -794,6 +794,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [Pandas RoadMap](https://junxnone.github.io/xwiki/#/0338_Pandas_RoadMap)
   - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
+
 
 
 
