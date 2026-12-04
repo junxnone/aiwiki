@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Data RevIN
 -- | --
 Created @ | `2026-12-03T03:19:10Z`
-Updated @| `2026-12-03T03:19:10Z`
+Updated @| `2026-12-04T03:50:37Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1229)
 
@@ -120,6 +120,30 @@ RevIN 的统计量**只来自输入窗口本身**（过去的数据），不使�
 - 平稳性概念，见 [平稳性](1212_ML_Tasks_TimeSeries_Math_Stationarity.md)；
 - 通道独立设置下，每个变量单独归一化，见 [通道独立与通道混合](1270_ML_Tasks_TimeSeries_Deep_ChannelIndependence.md)；
 - 在线概念漂移应对，见 [概念漂移与再训练策略](1329_ML_Tasks_TimeSeries_Engineering_Drift.md)。
+
+## 与其他分布漂移处理方法比较
+
+RevIN 只是处理分布漂移的一类方法。几种常见方案的对比：
+
+| 方法 | 做法 | 处理的漂移 | 局限 |
+| -- | -- | -- | -- |
+| **RevIN** | 对每个输入窗口按自身均值/方差归一，输出再还原；带可学习仿射 | 窗口间的水平与尺度差异 | 窗口内的漂移不处理；极短窗口统计不稳 |
+| **Dish-TS** | 区分**输入内**与**输入-输出间**两类分布漂移，分别估计系数 | 输入与预测段之间的分布差异 | 增加参数；系数估计依赖数据 |
+| **Non-stationary Transformers** | 去平稳化后，在注意力里"补回"非平稳信息 | 过度平稳化造成的信息损失 | 与特定骨架绑定，见 [Non-stationary Transformer](0669_ML_Tasks_TimeSeries_Deep_NonstationaryTransformer.md) |
+| **窗口差分 / NLinear 的减去末值** | 输入减去最后一个观测，输出加回 | 水平偏移 | 不处理尺度，见 [DLinear](0630_ML_Tasks_TimeSeries_Deep_DLinear.md) |
+| **全局标准化** | 用训练集统计量 | 序列间尺度差异 | 对时间漂移无效 |
+| **自适应在线更新** | 持续更新统计量或模型 | 缓慢漂移 | 需要在线管线，见 [概念漂移与再训练策略](1329_ML_Tasks_TimeSeries_Engineering_Drift.md) |
+
+表后说明：RevIN 解决的是"每个窗口自己的水平和尺度"，是最便宜的一档；若漂移发生在预测段内部或有结构性切换，需要更强的方法或重训。
+
+## 何时 RevIN 会失败
+
+1. **窗口太短**：均值方差估计噪声大，归一化后的表示不稳定；
+2. **窗口包含异常点/突变**：统计量被少数点主导，正常模式被压扁；
+3. **目标的绝对水平本身有信息**（如价格水平决定行为）：归一化丢掉水平，需要把水平作为额外特征；
+4. **分类任务**：去除幅度可能删除判别信息，要谨慎；
+5. **与外生变量不一致**：协变量未同步归一化，造成目标与协变量的尺度不匹配；
+6. **极端稀疏/间歇序列**：方差接近 0，除法数值不稳，需要下界保护。
 
 ## Reference
 
