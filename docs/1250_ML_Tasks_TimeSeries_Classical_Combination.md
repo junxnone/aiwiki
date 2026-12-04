@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Classical Combination
 -- | --
 Created @ | `2026-12-03T03:34:07Z`
-Updated @| `2026-12-03T03:34:07Z`
+Updated @| `2026-12-04T03:50:04Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1250)
 
@@ -138,7 +138,7 @@ fc["comb"] = fc[["AutoETS", "AutoARIMA", "Theta"]].mean(axis=1)
 ## Reference
 
 - [Bates & Granger, The combination of forecasts (Operational Research Quarterly, 1969)](https://doi.org/10.1057/jors.1969.103)
-- [Timmermann, Forecast combinations (Handbook of Economic Forecasting, 2006)](https://doi.org/10.1016/S1574-0706(05)01004-9)
+- [Timmermann, Forecast combinations (Handbook of Economic Forecasting, 2006)](https://doi.org/10.1016/S1574-0706%2805%2901004-9)
 - [Wang, Hyndman, Li, Kang, Forecast combinations: an over 50-year review (IJF, 2023)](https://doi.org/10.1016/j.ijforecast.2022.11.005)
 - [Forecasting: Principles and Practice - Combination forecasting](https://otexts.com/fpp3/combinations.html)
 
