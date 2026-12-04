@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Math ResidualTests                 |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T03:09:30Z`                                 |
-| Updated @ | `2026-12-03T03:09:30Z`                                 |
+| Updated @ | `2026-12-04T02:54:28Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1215) |
 
@@ -28,6 +28,10 @@
 | Jarque-Bera / Shapiro-Wilk | 正态性                 | 残差正态        | 区间的高斯假设                                                                |
 
 表后说明：各行依次为检验名、检验对象、原假设和用途。注意**原假设都是"没问题"**，所以 p 值**小**才是模型有问题的信号。
+
+> **延伸阅读**：Durbin-Watson、Breusch-Godfrey、ARCH-LM、McLeod-Li、Breusch-Pagan/White、Jarque-Bera
+> 与 BDS 的公式、适用条件与处理方式，见
+> [序列相关与异方差检验](1333_ML_Tasks_TimeSeries_Math_SerialCorrelationTests.md)。
 
 ## Ljung-Box 检验
 
