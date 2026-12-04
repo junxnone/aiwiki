@@ -545,20 +545,12 @@
   - [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)
   - 1 入门与全局
     - 总览
+      - [时间序列模型](/0603_ML_Tasks_TimeSeries)
       - [经典统计时间序列模型](/0604_ML_Tasks_TimeSeries_Classical)
-        - [时序共形 ACI 与 EnbPI](/1339_ML_Tasks_TimeSeries_Classical_ConformalTimeSeries)
-        - [DCC 与 BEKK 多元 GARCH](/1338_ML_Tasks_TimeSeries_Classical_MultivariateGARCH)
-        - [VAR 脉冲响应与方差分解](/1340_ML_Tasks_TimeSeries_Classical_VARImpulseResponse)
       - [机器学习时间序列模型](/0605_ML_Tasks_TimeSeries_ML)
-        - [字典方法 TDE 与 WEASEL](/1345_ML_Tasks_TimeSeries_ML_DictionaryClassifiers)
-        - [区间方法 CIF 与 DrCIF](/1344_ML_Tasks_TimeSeries_ML_IntervalClassifiers)
-        - [MultiRocket 多池化算子](/1346_ML_Tasks_TimeSeries_ML_MultiRocket)
       - [深度学习时间序列模型](/0606_ML_Tasks_TimeSeries_Deep)
-        - [LRU 线性循环单元](/1348_ML_Tasks_TimeSeries_Deep_LRU)
       - [生成式时间序列模型](/0607_ML_Tasks_TimeSeries_Generative)
-        - [TNC 时间邻域编码](/1349_ML_Tasks_TimeSeries_Generative_TNC)
       - [时间序列-Foundation Model](/0608_ML_Tasks_TimeSeries_Foundation)
-        - [GIFT-Eval 基准详解](/1347_ML_Tasks_TimeSeries_Foundation_GIFTEval)
       - [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)
       - [时间序列模型发展时间线](/0611_ML_Tasks_TimeSeries_Timeline)
     - 任务与场景
@@ -610,7 +602,6 @@
       - [差分与对数变换 Box-Cox](/1228_ML_Tasks_TimeSeries_Data_Transform)
       - [RevIN 可逆实例归一化](/1229_ML_Tasks_TimeSeries_Data_RevIN)
       - [季节 趋势分解 STL](/1230_ML_Tasks_TimeSeries_Data_STL)
-      - [X-13 与 MSTL 分解](/1334_ML_Tasks_TimeSeries_Data_X13MSTL)
       - [滑窗与样本构造](/1231_ML_Tasks_TimeSeries_Data_Windowing)
       - [分层 分组序列的组织方式](/1232_ML_Tasks_TimeSeries_Data_Hierarchy)
   - 4 评估与实验方法
@@ -629,6 +620,7 @@
     - 基线与分解
       - [朴素 季节朴素 漂移基线](/1233_ML_Tasks_TimeSeries_Classical_Baselines)
       - [移动平均与加权平滑](/1234_ML_Tasks_TimeSeries_Classical_MovingAverage)
+      - [X-13 与 MSTL 分解](/1334_ML_Tasks_TimeSeries_Data_X13MSTL)
     - 线性随机模型
       - [ARIMA](/0624_ML_Tasks_TimeSeries_Classical_ARIMA)
       - [AR MA ARMA 的识别与估计](/1235_ML_Tasks_TimeSeries_Classical_ARMA)
@@ -645,15 +637,23 @@
       - [状态空间与 Kalman 滤波预测](/1243_ML_Tasks_TimeSeries_Classical_StateSpace)
       - [结构时间序列](/1336_ML_Tasks_TimeSeries_Classical_StructuralTS)
       - [VAR 向量自回归](/1244_ML_Tasks_TimeSeries_Classical_VAR)
+      - [VAR 脉冲响应与方差分解](/1340_ML_Tasks_TimeSeries_Classical_VARImpulseResponse)
       - [协整与 VECM](/1245_ML_Tasks_TimeSeries_Classical_Cointegration)
       - [动态因子模型](/1246_ML_Tasks_TimeSeries_Classical_DynamicFactor)
     - 特殊数据与不确定性
       - [ARCH 与 GARCH 波动率](/1247_ML_Tasks_TimeSeries_Classical_GARCH)
-      - [间歇需求 Croston 与 TSB](/1248_ML_Tasks_TimeSeries_Classical_Croston)
-      - [层级预测与协调](/1249_ML_Tasks_TimeSeries_Classical_Hierarchical)
-      - [预测组合](/1250_ML_Tasks_TimeSeries_Classical_Combination)
+    - 多变量与波动率扩展
+      - [DCC 与 BEKK 多元 GARCH](/1338_ML_Tasks_TimeSeries_Classical_MultivariateGARCH)
+  - 6 预测通用技术
+    - 不确定性与校准
       - [共形预测与预测区间校准](/1251_ML_Tasks_TimeSeries_Classical_Conformal)
-  - 6 机器学习方法
+      - [时序共形 ACI 与 EnbPI](/1339_ML_Tasks_TimeSeries_Classical_ConformalTimeSeries)
+    - 组合与层级
+      - [预测组合](/1250_ML_Tasks_TimeSeries_Classical_Combination)
+      - [层级预测与协调](/1249_ML_Tasks_TimeSeries_Classical_Hierarchical)
+    - 特殊需求
+      - [间歇需求 Croston 与 TSB](/1248_ML_Tasks_TimeSeries_Classical_Croston)
+  - 7 机器学习方法
     - 监督学习化
       - [滑窗与多步预测策略](/1252_ML_Tasks_TimeSeries_ML_Multistep)
       - [滞后 滚动 日历与傅里叶特征](/1253_ML_Tasks_TimeSeries_ML_Features)
@@ -668,15 +668,16 @@
     - 分类与表示
       - [ROCKET](/0627_ML_Tasks_TimeSeries_ML_ROCKET)
       - [kNN 与 动态时间规整 DTW](/1260_ML_Tasks_TimeSeries_ML_DTW)
-      - [DTW 算法与约束](/1337_ML_Tasks_TimeSeries_ML_DTWAlgorithm)
       - [MiniRocket 与 MultiRocket](/1261_ML_Tasks_TimeSeries_ML_MiniRocket)
+      - [MultiRocket 多池化算子](/1346_ML_Tasks_TimeSeries_ML_MultiRocket)
       - [HIVE-COTE 与区间 字典方法](/1262_ML_Tasks_TimeSeries_ML_HIVECOTE)
       - [tsfresh 与 catch22 特征](/1263_ML_Tasks_TimeSeries_ML_TsfreshCatch22)
     - 相似度与模式
+      - [DTW 算法与约束](/1337_ML_Tasks_TimeSeries_ML_DTWAlgorithm)
       - [Matrix Profile 与 Shapelet](/1264_ML_Tasks_TimeSeries_ML_MatrixProfile)
       - [符号化 SAX 与 BOSS](/1265_ML_Tasks_TimeSeries_ML_SAX)
       - [时间序列聚类与原型](/1266_ML_Tasks_TimeSeries_ML_Clustering)
-  - 7 深度学习基础
+  - 8 深度学习基础
     - 基础算子
       - [因果卷积与膨胀卷积](/1267_ML_Tasks_TimeSeries_Deep_CausalDilated)
       - [分位数损失与概率输出头](/1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead)
@@ -690,7 +691,7 @@
       - [滚动起点训练与验证集划分](/1274_ML_Tasks_TimeSeries_Deep_TrainingSplit)
       - [学习率调度与早停](/1275_ML_Tasks_TimeSeries_Deep_LRScheduleEarlyStop)
       - [超参数搜索与 Optuna](/1276_ML_Tasks_TimeSeries_Deep_HPOOptuna)
-  - 8 深度学习 循环与卷积
+  - 9 深度学习 循环与卷积
     - RNN 系列
       - [DeepAR](/0625_ML_Tasks_TimeSeries_Deep_DeepAR)
       - [SegRNN](/0666_ML_Tasks_TimeSeries_Deep_SegRNN)
@@ -704,7 +705,7 @@
       - [LightTS](/0667_ML_Tasks_TimeSeries_Deep_LightTS)
       - [WaveNet](/1279_ML_Tasks_TimeSeries_Deep_WaveNet)
       - [LSTNet](/1280_ML_Tasks_TimeSeries_Deep_LSTNet)
-  - 9 深度学习 MLP 与线性
+  - 10 深度学习 MLP 与线性
     - 总览与争论
       - [MLP 与 Transformer 之争](/1281_ML_Tasks_TimeSeries_Deep_MLPvsTransformer)
     - 线性与分解
@@ -719,7 +720,7 @@
       - [TSMixer](/0632_ML_Tasks_TimeSeries_Deep_TSMixer)
       - [TimeMixer](/0633_ML_Tasks_TimeSeries_Deep_TimeMixer)
       - [WPMixer](/0677_ML_Tasks_TimeSeries_Deep_WPMixer)
-  - 10 深度学习 Transformer
+  - 11 深度学习 Transformer
     - 早期长序列 Transformer
       - [Informer](/0635_ML_Tasks_TimeSeries_Deep_Informer)
       - [Autoformer](/0636_ML_Tasks_TimeSeries_Deep_Autoformer)
@@ -742,18 +743,20 @@
       - [TFT](/0634_ML_Tasks_TimeSeries_Deep_TFT)
       - [MSGNet](/0675_ML_Tasks_TimeSeries_Deep_MSGNet)
       - [图时空模型 STGCN 与 Graph WaveNet](/1283_ML_Tasks_TimeSeries_Deep_STGNN)
-  - 11 状态空间与 Mamba
+  - 12 状态空间与 Mamba
     - SSM 家族
       - [S4](/0642_ML_Tasks_TimeSeries_Deep_S4)
       - [Mamba](/0643_ML_Tasks_TimeSeries_Deep_Mamba)
       - [S-Mamba](/0644_ML_Tasks_TimeSeries_Deep_SMamba)
       - [MambaSingleLayer](/0687_ML_Tasks_TimeSeries_Deep_MambaSingleLayer)
       - [S5 与 LRU](/1284_ML_Tasks_TimeSeries_Deep_S5LRU)
+      - [LRU 线性循环单元](/1348_ML_Tasks_TimeSeries_Deep_LRU)
       - [SSM 与 Transformer 的取舍](/1285_ML_Tasks_TimeSeries_Deep_SSMvsTransformer)
-  - 12 表示学习与生成式模型
+  - 13 表示学习与生成式模型
     - 表示学习
       - [TS2Vec](/0646_ML_Tasks_TimeSeries_Generative_TS2Vec)
       - [CoST 与 TNC](/1286_ML_Tasks_TimeSeries_Generative_CoSTTNC)
+      - [TNC 时间邻域编码](/1349_ML_Tasks_TimeSeries_Generative_TNC)
       - [TF-C 时频一致性对比](/1287_ML_Tasks_TimeSeries_Generative_TFC)
       - [SimMTM 掩码重构预训练](/1288_ML_Tasks_TimeSeries_Generative_SimMTM)
     - 生成式预测与填补
@@ -764,7 +767,7 @@
       - [流匹配与时间序列](/1291_ML_Tasks_TimeSeries_Generative_FlowMatching)
       - [合成数据与数据增强](/1292_ML_Tasks_TimeSeries_Generative_SyntheticData)
       - [概率预测评估 CRPS](/1293_ML_Tasks_TimeSeries_Generative_CRPS)
-  - 13 基础模型与大模型
+  - 14 基础模型与大模型
     - 从零预训练的时序基础模型
       - [TimesFM](/0654_ML_Tasks_TimeSeries_Foundation_TimesFM)
       - [Chronos](/0660_ML_Tasks_TimeSeries_Foundation_Chronos)
@@ -783,21 +786,28 @@
       - [Time-LLM](/0651_ML_Tasks_TimeSeries_Foundation_TimeLLM)
       - [LLM 对时序预测有用吗](/0661_ML_Tasks_TimeSeries_Foundation_LLMUseful)
       - [零样本评估与基准 GIFT-Eval](/1294_ML_Tasks_TimeSeries_Foundation_ZeroShotBenchmark)
+      - [GIFT-Eval 基准详解](/1347_ML_Tasks_TimeSeries_Foundation_GIFTEval)
       - [微调 全参数 LoRA 线性探测](/1295_ML_Tasks_TimeSeries_Foundation_FineTuning)
       - [协变量与多变量支持](/1296_ML_Tasks_TimeSeries_Foundation_Covariates)
       - [上下文长度与概率输出](/1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput)
       - [基础模型选型与部署成本](/1298_ML_Tasks_TimeSeries_Foundation_SelectionCost)
-  - 14 异常检测
-  - 15 时序分类与回归
-  - 16 插补与补全
-  - 17 因果与可解释
-  - 18 时空与多模态
-  - 19 预测性维护与 RUL
-  - 20 金融与量化时序
-  - 21 工程与部署
+  - 15 异常检测
+  - 16 时序分类与回归
+    - 深度分类方法
+      - [区间方法 CIF 与 DrCIF](/1344_ML_Tasks_TimeSeries_ML_IntervalClassifiers)
+      - [字典方法 TDE 与 WEASEL](/1345_ML_Tasks_TimeSeries_ML_DictionaryClassifiers)
+  - 17 插补与补全
+  - 18 因果与可解释
+  - 19 时空与多模态
+  - 20 预测性维护与 RUL
+  - 21 金融与量化时序
+  - 22 工程与部署
     - 库与框架
       - [statsmodels 与 pmdarima](/1319_ML_Tasks_TimeSeries_Tools_statsmodels)
       - [statsforecast 与 NeuralForecast](/1320_ML_Tasks_TimeSeries_Tools_Nixtla)
+      - [statsforecast 详解](/1341_ML_Tasks_TimeSeries_Tools_statsforecast)
+      - [mlforecast 详解](/1342_ML_Tasks_TimeSeries_Tools_mlforecast)
+      - [neuralforecast 详解](/1343_ML_Tasks_TimeSeries_Tools_neuralforecast)
       - [sktime 与 Darts](/1321_ML_Tasks_TimeSeries_Tools_sktimeDarts)
       - [GluonTS 与 PyTorch Forecasting](/1322_ML_Tasks_TimeSeries_Tools_GluonTSPTF)
       - [Time-Series-Library 复现](/1323_ML_Tasks_TimeSeries_Tools_TimeSeriesLibrary)
@@ -811,12 +821,8 @@
       - [概念漂移与再训练策略](/1329_ML_Tasks_TimeSeries_Engineering_Drift)
       - [预测监控与回溯评估](/1330_ML_Tasks_TimeSeries_Engineering_Monitoring)
       - [预测结果与业务决策的衔接](/1331_ML_Tasks_TimeSeries_Engineering_Decision)
-  - 22 竞赛与案例
-  - 23 相关 RoadMap
-  - Tools
-    - [mlforecast 详解](/1342_ML_Tasks_TimeSeries_Tools_mlforecast)
-    - [neuralforecast 详解](/1343_ML_Tasks_TimeSeries_Tools_neuralforecast)
-    - [statsforecast 详解](/1341_ML_Tasks_TimeSeries_Tools_statsforecast)
+  - 23 竞赛与案例
+  - 24 相关 RoadMap
 - [大模型](/0408_LM)
   - [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)
   - [Lifecycle](/0817_LM_Lifecycle)
@@ -1406,4 +1412,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1151351204</sub></kbd>
+<kbd><sub>@1154181204</sub></kbd>
