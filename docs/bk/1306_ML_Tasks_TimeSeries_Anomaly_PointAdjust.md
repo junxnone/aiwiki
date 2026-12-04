@@ -3,13 +3,22 @@
 | Title     | ML Tasks TimeSeries Anomaly PointAdjust                |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T04:14:02Z`                                 |
-| Updated @ | `2026-12-03T04:14:02Z`                                 |
+| Updated @ | `2026-12-04T03:49:52Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1306) |
 
 -----
 
 # 点调整 PA 的陷阱与 VUS 指标
+
+> **异常检测评估与落地系列**：[异常检测基准 SMD MSL SWaT
+> UCR-Anomaly](1222_ML_Tasks_TimeSeries_Data_AnomalyBenchmarks.md)（数据集清单）→
+> [基准 TSB-AD 与数据质量问题](1308_ML_Tasks_TimeSeries_Anomaly_TSBAD.md)（基准缺陷）→
+> [点调整 PA 的陷阱与 VUS
+> 指标](1306_ML_Tasks_TimeSeries_Anomaly_PointAdjust.md)（指标）→
+> [阈值选择 POT
+> 与动态阈值](1307_ML_Tasks_TimeSeries_Anomaly_Threshold.md)（阈值）→
+> [告警降噪与根因分析](1309_ML_Tasks_TimeSeries_Anomaly_AlertReduction.md)（告警）。
 
 时序异常检测的论文几乎都报告 **F1 分数**，而其中大量使用一种叫\*\*点调整（Point Adjustment,
 PA）\*\*的评估协议。2022 年起，Kim et al.（"Towards a Rigorous
