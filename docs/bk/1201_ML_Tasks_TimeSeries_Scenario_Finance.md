@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Scenario Finance                   |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T02:51:26Z`                                 |
-| Updated @ | `2026-12-03T02:51:26Z`                                 |
+| Updated @ | `2026-12-04T02:58:48Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1201) |
 
@@ -88,6 +88,44 @@ flowchart LR
 4.  注意**制度突变**（危机、政策），用滚动窗口或状态切换；
 5.  严格防泄漏，见
     [数据泄漏与前视偏差](1227_ML_Tasks_TimeSeries_Data_Leakage.md)、[滚动起点回测](1314_ML_Tasks_TimeSeries_Eval_Backtesting.md)。
+
+## 已实现波动率与 HAR 模型
+
+用高频收益率直接构造**已实现波动率**（realized variance）：
+
+$$ \\text{RV}*t=\\sum*{i=1}^{M}r\_{t,i}^{2} $$
+
+其中 $r\_{t,i}$ 为第 $t$ 日第 $i$ 个日内收益率，$M$ 为日内采样数（如 5 分钟线
+$M=78$）。**HAR-RV**（Corsi, 2009）用日、周、月三个尺度的平均 RV 回归：
+
+$$
+\\text{RV}\_{t+1}=\\beta\_0+\\beta\_d,\\text{RV}\_t+\\beta\_w,\\overline{\\text{RV}}^{(5)}\_t+\\beta\_m,\\overline{\\text{RV}}^{(22)}*t+\\epsilon*{t+1}
+$$
+
+其中 $\\overline{\\text{RV}}^{(5)}\_t,\\overline{\\text{RV}}^{(22)}\_t$
+为最近 5 日与 22 日的平均已实现波动率；该线性模型能近似长记忆（见
+[长记忆与分数差分](1213_ML_Tasks_TimeSeries_Math_LongMemory.md)），且简单稳健，常是波动率预测的强基线。
+
+## VaR 的回测
+
+风险价值 $\\text{VaR}*\\alpha$ 满足
+$P(r\_t\<-\\text{VaR}*\\alpha)=\\alpha$。回测统计违例次数 $N$：
+
+$$
+\\text{LR}\_{uc}=-2\\ln\\frac{(1-\\alpha)^{T-N}\\alpha^{N}}{(1-N/T)^{T-N}(N/T)^{N}}\\
+\\sim\\ \\chi^2(1) $$
+
+其中 $T$ 为回测天数，$N$ 为违例天数，$\\alpha$ 为名义违例率；这是 **Kupiec 无条件覆盖检验**：违例频率应接近
+$\\alpha$。还需检验违例是否**成簇**（Christoffersen 独立性检验）。
+
+| 检验             | 检验内容              |
+| -------------- | ----------------- |
+| Kupiec         | 违例率是否等于 $\\alpha$ |
+| Christoffersen | 违例是否独立（不成簇）       |
+| 条件覆盖           | 两者联合              |
+
+表后说明：只通过无条件检验的模型可能在高波动期连续违例，所以需同时检验独立性。更多方法见 [ARCH 与 GARCH
+波动率](1247_ML_Tasks_TimeSeries_Classical_GARCH.md)。
 
 ## Reference
 
