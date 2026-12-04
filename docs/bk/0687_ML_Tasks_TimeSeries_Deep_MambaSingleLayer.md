@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Deep MambaSingleLayer             |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-20T09:27:09Z`                                |
-| Updated @ | `2026-11-20T09:27:09Z`                                |
+| Updated @ | `2026-12-04T03:01:45Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/687) |
 
@@ -165,6 +165,24 @@ w\_{t}=\\mathrm{Softmax}*t\\Big(\\mathrm{MaxPool}*{heads}\\big(W\_g,m\_t+b\_g\\b
     搬到时间序列分类时，**应当按数据特性做减法与模块化**——一层足够，时变性可关、跳连可去，关键改进在输入感受野与输出汇聚方式；
   - 局限：结论建立在 UEA 分类基准与作者的超参数搜索之上；不同任务（预测、异常检测）是否同样适用需要另行验证；作者实现依赖
     mamba-ssm 与 causal-conv1d，安装较为麻烦。
+
+## 5\. 对比与选用建议 \[解读\]
+
+这篇文章讨论的是**单层 Mamba 用于时序分类**，与前面预测向的 SSM 文章用途不同：
+
+| 方法                                                             | 任务 | 骨架                      | 特点       |
+| -------------------------------------------------------------- | -- | ----------------------- | -------- |
+| [ROCKET / MiniRocket](/1261_ML_Tasks_TimeSeries_ML_MiniRocket) | 分类 | 随机卷积核 + 线性              | 极快，强基线   |
+| InceptionTime                                                  | 分类 | 多尺度 CNN 集成              | 精度高，训练较重 |
+| [S-Mamba / Mamba](/0643_ML_Tasks_TimeSeries_Deep_Mamba)        | 预测 | 多层 SSM                  | 线性复杂度    |
+| **单层 Mamba 分类**                                                | 分类 | 一层可配置时变性的 Mamba + 自适应池化 | 结构极简、可分析 |
+
+表中：说明单层 Mamba 在分类任务中的位置——它更像是对"SSM 最少需要多少层/多少时变性"的研究，而不是追求最高精度的方案。
+
+  - **适合**：想理解 SSM 在序列分类中最小可用结构的研究，或资源受限的分类任务；
+  - **选型** `[经验]`：做实际分类任务时先用 MiniRocket 做基线，再对比该方法，见 [UCR UEA
+    时序数据集](/1219_ML_Tasks_TimeSeries_Data_UCRUEA)、[SSM 与
+    Transformer 的取舍](/1285_ML_Tasks_TimeSeries_Deep_SSMvsTransformer)。
 
 ## Reference
 
