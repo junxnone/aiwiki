@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Deep
 -- | --
 Created @ | `2026-11-10T09:17:24Z`
-Updated @| `2026-11-23T06:17:13Z`
+Updated @| `2026-12-04T02:55:42Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/606)
 
@@ -10,6 +10,30 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/606)
 # 深度学习时间序列模型
 
 > 配套文档：[总览](0603_ML_Tasks_TimeSeries)｜[经典统计模型](0604_ML_Tasks_TimeSeries_Classical)｜[机器学习](0605_ML_Tasks_TimeSeries_ML)｜[评估指标](0610_ML_Tasks_TimeSeries_Metrics)｜[生成式](0607_ML_Tasks_TimeSeries_Generative)｜[基础模型](0608_ML_Tasks_TimeSeries_Foundation)｜[时间线](0611_ML_Tasks_TimeSeries_Timeline)。
+
+## 专题文章导航
+
+本文是综述；各主题的详细文章见 [TimeSeries RoadMap](1194_ML_Tasks_TimeSeries_RoadMap.md)，主要有：
+
+- [因果卷积与膨胀卷积](1267_ML_Tasks_TimeSeries_Deep_CausalDilated.md)
+- [分位数损失与概率输出头](1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead.md)
+- [Token 化 点 token patch token 变量 token](1269_ML_Tasks_TimeSeries_Deep_Tokenization.md)
+- [通道独立与通道混合](1270_ML_Tasks_TimeSeries_Deep_ChannelIndependence.md)
+- [回看窗口长度的选择](1271_ML_Tasks_TimeSeries_Deep_LookbackWindow.md)
+- [复杂度对比 RNN CNN 注意力 SSM](1272_ML_Tasks_TimeSeries_Deep_Complexity.md)
+- [小数据与过拟合](1273_ML_Tasks_TimeSeries_Deep_SmallData.md)
+- [滚动起点训练与验证集划分](1274_ML_Tasks_TimeSeries_Deep_TrainingSplit.md)
+- [学习率调度与早停](1275_ML_Tasks_TimeSeries_Deep_LRScheduleEarlyStop.md)
+- [超参数搜索与 Optuna](1276_ML_Tasks_TimeSeries_Deep_HPOOptuna.md)
+- [LSTM 与 GRU 预测基线](1277_ML_Tasks_TimeSeries_Deep_LSTMGRU.md)
+- [ES-RNN 统计与深度混合](1278_ML_Tasks_TimeSeries_Deep_ESRNN.md)
+- [WaveNet](1279_ML_Tasks_TimeSeries_Deep_WaveNet.md)
+- [LSTNet](1280_ML_Tasks_TimeSeries_Deep_LSTNet.md)
+- [MLP 与 Transformer 之争](1281_ML_Tasks_TimeSeries_Deep_MLPvsTransformer.md)
+- [LogTrans](1282_ML_Tasks_TimeSeries_Deep_LogTrans.md)
+- [图时空模型 STGCN 与 Graph WaveNet](1283_ML_Tasks_TimeSeries_Deep_STGNN.md)
+- [S5 与 LRU](1284_ML_Tasks_TimeSeries_Deep_S5LRU.md)
+- [SSM 与 Transformer 的取舍](1285_ML_Tasks_TimeSeries_Deep_SSMvsTransformer.md)
 
 ## 0. 先看全景
 
@@ -567,5 +591,6 @@ $$\mathcal L_{\text{InfoNCE}}=-\log\frac{\exp\bigl(\mathrm{sim}(z,z^{+})/\tau\bi
 **待核实**：RevIN（Kim et al., ICLR 2022，本次 Crossref 未命中）；DeepAR 的输入缩放公式；LSTNet、TimesNet、TFT、N-BEATS 可解释版本、Informer ProbSparse、Autoformer 自相关、Anomaly Transformer 关联差异的**内部结构与公式细节**（仅标题或摘要层面核对）；S4 的 HiPPO 初始化与离散化细节；Koopa 的方法描述（仅核对标题）；对比学习与掩码预训练各方法的内部机制；各工具库的当前版本与接口。
 
 **构造的例子与标准结果**：RNN/LSTM/GRU、注意力、TCN 感受野、ZOH 离散化、InfoNCE 等公式为教科书或原文的标准形式，由编者整理；复杂度表为渐近量级的归纳。
+
 
 
