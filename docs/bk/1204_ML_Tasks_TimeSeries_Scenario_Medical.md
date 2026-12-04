@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Scenario Medical                   |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T02:51:43Z`                                 |
-| Updated @ | `2026-12-03T02:51:43Z`                                 |
+| Updated @ | `2026-12-04T02:58:54Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1204) |
 
@@ -91,6 +91,41 @@ flowchart LR
   - **TUH EEG（癫痫）**、CHB-MIT 头皮 EEG、Sleep-EDF 睡眠数据；
   - UCR/UEA 档案中的 ECG200、ECG5000 等小型分类数据，见 [UCR 与 UEA
     分类档案](1219_ML_Tasks_TimeSeries_Data_UCRUEA.md)。
+
+## 信号预处理与关键特征
+
+| 信号        | 有用频带                    | 常见预处理                            |
+| --------- | ----------------------- | -------------------------------- |
+| ECG（心电）   | 0.5–40 Hz               | 带通滤波、基线漂移去除、工频陷波（50/60 Hz）、R 波检测 |
+| EEG（脑电）   | 0.5–45 Hz（δ θ α β γ 频段） | 带通、伪迹（眨眼、肌电）去除、重参考               |
+| PPG（光电容积） | 0.5–8 Hz                | 运动伪迹去除                           |
+| EMG（肌电）   | 20–450 Hz               | 整流、包络                            |
+
+表后说明：不同信号频带不同，滤波器的设计应保留诊断信息的频段（见
+[滤波器](https://junxnone.github.io/math/#/0104_信号与傅里叶变换_滤波器)）。
+
+心率变异性（HRV）是 ECG 衍生的重要特征，基于相邻 R-R 间期 $RR\_i$：
+
+$$
+\\text{SDNN}=\\sqrt{\\frac{1}{N-1}\\sum\_{i}\\bigl(RR\_i-\\overline{RR}\\bigr)^{2}},\\qquad
+\\text{RMSSD}=\\sqrt{\\frac{1}{N-1}\\sum\_{i}\\bigl(RR\_{i+1}-RR\_i\\bigr)^{2}}
+$$
+
+其中 $N$ 为间期个数，$\\overline{RR}$ 为平均间期；SDNN 反映总体变异，RMSSD 反映短期（副交感）变异。EEG
+常用各频段功率（对功率谱积分），见
+[功率谱与周期图](1216_ML_Tasks_TimeSeries_Math_Spectrum.md)。
+
+## 评估必须按受试者划分
+
+医疗数据中同一受试者的样本高度相关，如果随机划分，会造成**受试者泄漏**，使准确率虚高。应使用\*\*留一受试者（leave-one-subject-out）\*\*或受试者分组的交叉验证：
+
+$$
+\\text{Acc}*{\\text{LOSO}}=\\frac1S\\sum*{s=1}^{S}\\text{Acc}\\bigl(f\_{-s};\\
+\\text{受试者 }s\\bigr) $$
+
+其中 $S$ 为受试者数，$f\_{-s}$ 为不含受试者 $s$ 的训练集所训练的模型。另外类别通常不平衡（如房颤样本少），应报告宏
+F1、AUC-PR，并按事件而非单个窗口汇报，见
+[时序交叉验证与泄漏](1254_ML_Tasks_TimeSeries_ML_TimeSeriesCV.md)、[时序评估指标](0610_ML_Tasks_TimeSeries_Metrics.md)。
 
 ## Reference
 
