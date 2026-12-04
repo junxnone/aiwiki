@@ -3,13 +3,24 @@
 | Title     | ML Tasks TimeSeries Generative CRPS                    |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T04:00:31Z`                                 |
-| Updated @ | `2026-12-03T04:00:31Z`                                 |
+| Updated @ | `2026-12-04T03:51:29Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1293) |
 
 -----
 
 # 概率预测评估 CRPS
+
+> **概率预测系列**：[点预测与概率预测的区别](1196_ML_Tasks_TimeSeries_Intro_ProbForecast.md)（概念）→
+> [分位数回归与
+> NGBoost](1258_ML_Tasks_TimeSeries_ML_QuantileRegression.md)（GBDT）→
+> [分位数损失与概率输出头](1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead.md)（深度模型）→
+> [上下文长度与概率输出](1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput.md)（基础模型）→
+> [分位数损失 覆盖率 与
+> CRPS](1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage.md)（实用指标）→
+> [概率预测评估
+> CRPS](1293_ML_Tasks_TimeSeries_Generative_CRPS.md)（评分规则）→
+> [共形预测与预测区间校准](1251_ML_Tasks_TimeSeries_Classical_Conformal.md)（校准）。
 
 概率预测给出的是**一个分布**而不是一个数，评估它要同时考虑两点：**校准（calibration）**——预测的"90% 区间"是否真的在
 90%
@@ -60,29 +71,11 @@ d\\tau,\\qquad \\rho\_\\tau(u)=\\max(\\tau u,(\\tau-1)u) $$
 0.9）的\*\*加权分位数损失（WQL）\*\*近似 CRPS，见
 [分位数损失与概率输出头](1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead.md)。
 
-| 指标                           | 定义                                                    | 说明                                                                       |
-| ---------------------------- | ----------------------------------------------------- | ------------------------------------------------------------------------ |
-| **CRPS**                     | 完整分布                                                  | 适当评分规则，单位与 $y$ 同                                                         |
-| **WQL / wQuantileLoss**      | 若干分位的 pinball 损失，除以真值绝对值之和                            | CRPS 的离散近似，**无量纲**，便于跨序列汇总                                               |
-| **sCRPS**                    | CRPS / 真值尺度                                           | 尺度化                                                                      |
-| **MSIS**                     | 区间评分：宽度 + 未覆盖惩罚，按朴素误差归一                               | M4 概率预测指标                                                                |
-| **Winkler / Interval score** | $(u-l)+\\tfrac2\\alpha(l-y)*++\\tfrac2\\alpha(y-u)*+$ | 单个区间的得分                                                                  |
-| **对数得分（NLL）**                | $-\\log p(y)$                                         | 适当，但对尾部极敏感，对分布误设很严苛                                                      |
-| **覆盖率 / PICP**               | 落入区间的比例                                               | 校准，不看宽度，见 [共形预测与预测区间校准](1251_ML_Tasks_TimeSeries_Classical_Conformal.md) |
-| **PIT 直方图**                  | $F(y)$ 的分布应近似均匀                                       | 诊断校准偏差（U 形=过窄，倒 U=过宽，偏斜=有偏）                                              |
-| **能量得分 / Variogram score**   | 多元 CRPS 推广                                            | 评估联合分布，见下文                                                               |
-
-``` mermaid
-flowchart TD
-    P["概率预测 分布 F"] --> C["校准 覆盖率 PIT"]
-    P --> S["锐度 区间宽度"]
-    P --> R["综合 CRPS WQL 对数得分 区间得分"]
-    C --> D["诊断 偏高 偏低 过宽 过窄"]
-    R --> M["模型比较 与 显著性检验"]
-```
-
-图中：先分别看校准与锐度做诊断，再用适当评分规则做综合比较。结论：**覆盖率不是唯一指标**——无限宽的区间也能 100%
-覆盖，必须配合宽度或综合评分。
+其他常用的概率评估指标（WQL、覆盖率与宽度、Winkler 区间得分、MSIS、PIT 直方图、对数得分）的定义与诊断方法见 [分位数损失
+覆盖率 与
+CRPS](1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage.md)；本文聚焦
+**CRPS 本身及其多变量推广**。需要记住的原则：**覆盖率不是唯一指标**——无限宽的区间也能 100% 覆盖，必须配合宽度或 CRPS
+等综合评分。
 
 ## 多变量与多步
 
