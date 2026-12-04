@@ -1307,6 +1307,12 @@
 
 #### **Updated**
 
+- 2026-12-04 10:54&nbsp;&nbsp; [kNN 与 动态时间规整 DTW](/1260_ML_Tasks_TimeSeries_ML_DTW)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:DTW
+- 2026-12-04 10:54&nbsp;&nbsp; [状态空间与 Kalman 滤波预测](/1243_ML_Tasks_TimeSeries_Classical_StateSpace)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:StateSpace
+- 2026-12-04 10:54&nbsp;&nbsp; [简单 Holt Holt-Winters 指数平滑与 ETS](/1239_ML_Tasks_TimeSeries_Classical_ExpSmoothing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ExpSmoothing
+- 2026-12-04 10:54&nbsp;&nbsp; [季节 趋势分解 STL](/1230_ML_Tasks_TimeSeries_Data_STL)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:STL
+- 2026-12-04 10:54&nbsp;&nbsp; [Ljung-Box 白噪声检验与序列相关检验](/1215_ML_Tasks_TimeSeries_Math_ResidualTests)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ResidualTests
+- 2026-12-04 10:54&nbsp;&nbsp; [平稳性 弱平稳与严平稳](/1212_ML_Tasks_TimeSeries_Math_Stationarity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Stationarity
 - 2026-12-04 10:53&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-04 10:52&nbsp;&nbsp; [DTW 算法与约束](/1337_ML_Tasks_TimeSeries_ML_DTWAlgorithm)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:DTWAlgorithm
 - 2026-12-04 10:52&nbsp;&nbsp; [结构时间序列](/1336_ML_Tasks_TimeSeries_Classical_StructuralTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:StructuralTS
@@ -1386,7 +1392,6 @@
 - 2026-12-03 11:40&nbsp;&nbsp; [tsfresh 与 catch22 特征](/1263_ML_Tasks_TimeSeries_ML_TsfreshCatch22)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:TsfreshCatch22
 - 2026-12-03 11:40&nbsp;&nbsp; [HIVE-COTE 与区间 字典方法](/1262_ML_Tasks_TimeSeries_ML_HIVECOTE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:HIVECOTE
 - 2026-12-03 11:40&nbsp;&nbsp; [MiniRocket 与 MultiRocket](/1261_ML_Tasks_TimeSeries_ML_MiniRocket)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:MiniRocket
-- 2026-12-03 11:40&nbsp;&nbsp; [kNN 与 动态时间规整 DTW](/1260_ML_Tasks_TimeSeries_ML_DTW)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:DTW
 - 2026-12-03 11:40&nbsp;&nbsp; [岭回归与 SVR](/1259_ML_Tasks_TimeSeries_ML_RidgeSVR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:RidgeSVR
 - 2026-12-03 11:40&nbsp;&nbsp; [分位数回归与 NGBoost](/1258_ML_Tasks_TimeSeries_ML_QuantileRegression)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:QuantileRegression
 - 2026-12-03 11:40&nbsp;&nbsp; [LightGBM 全局预测实战](/1257_ML_Tasks_TimeSeries_ML_LightGBM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:LightGBM
@@ -1402,11 +1407,9 @@
 - 2026-12-03 11:33&nbsp;&nbsp; [动态因子模型](/1246_ML_Tasks_TimeSeries_Classical_DynamicFactor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:DynamicFactor
 - 2026-12-03 11:33&nbsp;&nbsp; [协整与 VECM](/1245_ML_Tasks_TimeSeries_Classical_Cointegration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Cointegration
 - 2026-12-03 11:26&nbsp;&nbsp; [VAR 向量自回归](/1244_ML_Tasks_TimeSeries_Classical_VAR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:VAR
-- 2026-12-03 11:26&nbsp;&nbsp; [状态空间与 Kalman 滤波预测](/1243_ML_Tasks_TimeSeries_Classical_StateSpace)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:StateSpace
 - 2026-12-03 11:26&nbsp;&nbsp; [Prophet 与可加模型](/1242_ML_Tasks_TimeSeries_Classical_Prophet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Prophet
 - 2026-12-03 11:25&nbsp;&nbsp; [TBATS 与多季节](/1241_ML_Tasks_TimeSeries_Classical_TBATS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:TBATS
 - 2026-12-03 11:25&nbsp;&nbsp; [Theta 方法](/1240_ML_Tasks_TimeSeries_Classical_Theta)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Theta
-- 2026-12-03 11:25&nbsp;&nbsp; [简单 Holt Holt-Winters 指数平滑与 ETS](/1239_ML_Tasks_TimeSeries_Classical_ExpSmoothing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ExpSmoothing
 - 2026-12-03 11:25&nbsp;&nbsp; [残差诊断](/1238_ML_Tasks_TimeSeries_Classical_Diagnostics)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Diagnostics
 - 2026-12-03 11:25&nbsp;&nbsp; [模型定阶 ACF PACF 与信息准则](/1237_ML_Tasks_TimeSeries_Classical_OrderSelection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:OrderSelection
 - 2026-12-03 11:25&nbsp;&nbsp; [SARIMA 与 SARIMAX](/1236_ML_Tasks_TimeSeries_Classical_SARIMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:SARIMA
@@ -1415,7 +1418,6 @@
 - 2026-12-03 11:19&nbsp;&nbsp; [朴素 季节朴素 漂移基线](/1233_ML_Tasks_TimeSeries_Classical_Baselines)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Baselines
 - 2026-12-03 11:19&nbsp;&nbsp; [分层 分组序列的组织方式](/1232_ML_Tasks_TimeSeries_Data_Hierarchy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Hierarchy
 - 2026-12-03 11:19&nbsp;&nbsp; [滑窗与样本构造](/1231_ML_Tasks_TimeSeries_Data_Windowing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Windowing
-- 2026-12-03 11:19&nbsp;&nbsp; [季节 趋势分解 STL](/1230_ML_Tasks_TimeSeries_Data_STL)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:STL
 - 2026-12-03 11:19&nbsp;&nbsp; [RevIN 可逆实例归一化](/1229_ML_Tasks_TimeSeries_Data_RevIN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:RevIN
 - 2026-12-03 11:19&nbsp;&nbsp; [差分与对数变换 Box-Cox](/1228_ML_Tasks_TimeSeries_Data_Transform)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Transform
 - 2026-12-03 11:19&nbsp;&nbsp; [数据泄漏与前视偏差](/1227_ML_Tasks_TimeSeries_Data_Leakage)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Leakage
@@ -1430,10 +1432,8 @@
 - 2026-12-03 11:09&nbsp;&nbsp; [动态模态分解 DMD 与 Koopman 视角](/1218_ML_Tasks_TimeSeries_Math_DMDKoopman)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:DMDKoopman
 - 2026-12-03 11:09&nbsp;&nbsp; [自适应滤波与平滑](/1217_ML_Tasks_TimeSeries_Math_AdaptiveFilter)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:AdaptiveFilter
 - 2026-12-03 11:09&nbsp;&nbsp; [功率谱与周期图](/1216_ML_Tasks_TimeSeries_Math_Spectrum)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Spectrum
-- 2026-12-03 11:09&nbsp;&nbsp; [Ljung-Box 白噪声检验与序列相关检验](/1215_ML_Tasks_TimeSeries_Math_ResidualTests)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ResidualTests
 - 2026-12-03 11:02&nbsp;&nbsp; [长记忆与分数差分](/1213_ML_Tasks_TimeSeries_Math_LongMemory)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:LongMemory
 - 2026-12-03 11:00&nbsp;&nbsp; [单位根检验 ADF 与 KPSS](/1214_ML_Tasks_TimeSeries_Math_UnitRoot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:UnitRoot
-- 2026-12-03 10:59&nbsp;&nbsp; [平稳性 弱平稳与严平稳](/1212_ML_Tasks_TimeSeries_Math_Stationarity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Stationarity
 - 2026-12-03 10:59&nbsp;&nbsp; [自协方差与自相关函数](/1211_ML_Tasks_TimeSeries_Math_ACF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ACF
 - 2026-12-03 10:59&nbsp;&nbsp; [白噪声与随机游走](/1210_ML_Tasks_TimeSeries_Math_WhiteNoiseRandomWalk)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:WhiteNoiseRandomWalk
 - 2026-12-03 10:59&nbsp;&nbsp; [论文复现与消融实验方法](/1209_ML_Tasks_TimeSeries_Intro_Reproduction)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Reproduction
