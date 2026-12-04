@@ -11836,6 +11836,24 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Math Wavelet",
+      "group": 5,
+      "title": "小波变换与多分辨率分析",
+      "url": "https://junxnone.github.io/aiwiki/#/1368_ML_Tasks_TimeSeries_Math_Wavelet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math SSA",
+      "group": 5,
+      "title": "奇异谱分析 SSA",
+      "url": "https://junxnone.github.io/aiwiki/#/1369_ML_Tasks_TimeSeries_Math_SSA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",

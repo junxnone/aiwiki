@@ -838,6 +838,8 @@
     - [鞅与随机游走检验](/1360_ML_Tasks_TimeSeries_Math_Martingale)
     - [泊松过程与点过程](/1358_ML_Tasks_TimeSeries_Math_PoissonProcess)
     - [因果推断基础 潜在结果](/1365_ML_Tasks_TimeSeries_Math_PotentialOutcomes)
+    - [奇异谱分析 SSA](/1369_ML_Tasks_TimeSeries_Math_SSA)
+    - [小波变换与多分辨率分析](/1368_ML_Tasks_TimeSeries_Math_Wavelet)
   - Project
     - [项目 基础模型零样本对比实验](/1353_ML_Tasks_TimeSeries_Project_FoundationModelCompare)
     - [项目 零售需求预测与补货仿真](/1350_ML_Tasks_TimeSeries_Project_RetailForecast)
@@ -1433,4 +1435,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1734521204</sub></kbd>
+<kbd><sub>@1735231204</sub></kbd>

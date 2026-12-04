@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-12-04 17:34&nbsp;&nbsp; [奇异谱分析 SSA](/1369_ML_Tasks_TimeSeries_Math_SSA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:SSA
+- 2026-12-04 17:34&nbsp;&nbsp; [小波变换与多分辨率分析](/1368_ML_Tasks_TimeSeries_Math_Wavelet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Wavelet
 - 2026-12-04 17:34&nbsp;&nbsp; [经验模态分解 EMD 与 VMD](/1367_ML_Tasks_TimeSeries_Math_EMDVMD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:EMDVMD
 - 2026-12-04 17:34&nbsp;&nbsp; [非参数核回归与 LOESS](/1366_ML_Tasks_TimeSeries_Math_KernelRegressionLOESS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:KernelRegressionLOESS
 - 2026-12-04 17:34&nbsp;&nbsp; [因果推断基础 潜在结果](/1365_ML_Tasks_TimeSeries_Math_PotentialOutcomes)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:PotentialOutcomes
@@ -1337,6 +1339,9 @@
 
 #### **Updated**
 
+- 2026-12-04 17:34&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-04 17:34&nbsp;&nbsp; [奇异谱分析 SSA](/1369_ML_Tasks_TimeSeries_Math_SSA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:SSA
+- 2026-12-04 17:34&nbsp;&nbsp; [小波变换与多分辨率分析](/1368_ML_Tasks_TimeSeries_Math_Wavelet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Wavelet
 - 2026-12-04 17:34&nbsp;&nbsp; [经验模态分解 EMD 与 VMD](/1367_ML_Tasks_TimeSeries_Math_EMDVMD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:EMDVMD
 - 2026-12-04 17:34&nbsp;&nbsp; [非参数核回归与 LOESS](/1366_ML_Tasks_TimeSeries_Math_KernelRegressionLOESS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:KernelRegressionLOESS
 - 2026-12-04 17:34&nbsp;&nbsp; [因果推断基础 潜在结果](/1365_ML_Tasks_TimeSeries_Math_PotentialOutcomes)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:PotentialOutcomes
@@ -1345,7 +1350,6 @@
 - 2026-12-04 17:33&nbsp;&nbsp; [块自助法与时序自助法](/1362_ML_Tasks_TimeSeries_Math_BlockBootstrap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:BlockBootstrap
 - 2026-12-04 17:33&nbsp;&nbsp; [信息论 熵与互信息](/1361_ML_Tasks_TimeSeries_Math_InformationTheory)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:InformationTheory
 - 2026-12-04 17:33&nbsp;&nbsp; [鞅与随机游走检验](/1360_ML_Tasks_TimeSeries_Math_Martingale)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Martingale
-- 2026-12-04 17:28&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-04 17:28&nbsp;&nbsp; [极值理论 GEV 与 GPD](/1359_ML_Tasks_TimeSeries_Math_ExtremeValue)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ExtremeValue
 - 2026-12-04 17:28&nbsp;&nbsp; [泊松过程与点过程](/1358_ML_Tasks_TimeSeries_Math_PoissonProcess)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:PoissonProcess
 - 2026-12-04 17:28&nbsp;&nbsp; [马尔可夫链与平稳分布](/1357_ML_Tasks_TimeSeries_Math_MarkovChain)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:MarkovChain
