@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Deep                              |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-10T09:17:24Z`                                |
-| Updated @ | `2026-12-04T02:55:42Z`                                |
+| Updated @ | `2026-12-04T03:52:40Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/606) |
 
@@ -41,6 +41,7 @@ RoadMap](1194_ML_Tasks_TimeSeries_RoadMap.md)，主要有：
   - [S5 与 LRU](1284_ML_Tasks_TimeSeries_Deep_S5LRU.md)
   - [SSM 与 Transformer
     的取舍](1285_ML_Tasks_TimeSeries_Deep_SSMvsTransformer.md)
+  - [LRU 线性循环单元](1348_ML_Tasks_TimeSeries_Deep_LRU.md)
 
 ## 0\. 先看全景
 

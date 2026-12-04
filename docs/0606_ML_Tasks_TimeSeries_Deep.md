@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Deep
 -- | --
 Created @ | `2026-11-10T09:17:24Z`
-Updated @| `2026-12-04T02:55:42Z`
+Updated @| `2026-12-04T03:52:40Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/606)
 
@@ -34,6 +34,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/606)
 - [图时空模型 STGCN 与 Graph WaveNet](1283_ML_Tasks_TimeSeries_Deep_STGNN.md)
 - [S5 与 LRU](1284_ML_Tasks_TimeSeries_Deep_S5LRU.md)
 - [SSM 与 Transformer 的取舍](1285_ML_Tasks_TimeSeries_Deep_SSMvsTransformer.md)
+- [LRU 线性循环单元](1348_ML_Tasks_TimeSeries_Deep_LRU.md)
+
 
 ## 0. 先看全景
 
@@ -591,6 +593,7 @@ $$\mathcal L_{\text{InfoNCE}}=-\log\frac{\exp\bigl(\mathrm{sim}(z,z^{+})/\tau\bi
 **待核实**：RevIN（Kim et al., ICLR 2022，本次 Crossref 未命中）；DeepAR 的输入缩放公式；LSTNet、TimesNet、TFT、N-BEATS 可解释版本、Informer ProbSparse、Autoformer 自相关、Anomaly Transformer 关联差异的**内部结构与公式细节**（仅标题或摘要层面核对）；S4 的 HiPPO 初始化与离散化细节；Koopa 的方法描述（仅核对标题）；对比学习与掩码预训练各方法的内部机制；各工具库的当前版本与接口。
 
 **构造的例子与标准结果**：RNN/LSTM/GRU、注意力、TCN 感受野、ZOH 离散化、InfoNCE 等公式为教科书或原文的标准形式，由编者整理；复杂度表为渐近量级的归纳。
+
 
 
 
