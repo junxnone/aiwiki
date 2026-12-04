@@ -1319,6 +1319,7 @@
 
 #### **Updated**
 
+- 2026-12-04 11:53&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-04 11:52&nbsp;&nbsp; [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics
 - 2026-12-04 11:52&nbsp;&nbsp; [时间序列-异常检测](/0609_ML_Tasks_TimeSeries_Anomaly)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly
 - 2026-12-04 11:52&nbsp;&nbsp; [时间序列-Foundation Model](/0608_ML_Tasks_TimeSeries_Foundation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation
@@ -1381,7 +1382,6 @@
 - 2026-12-04 11:49&nbsp;&nbsp; [点调整 PA 的陷阱与 VUS 指标](/1306_ML_Tasks_TimeSeries_Anomaly_PointAdjust)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:PointAdjust
 - 2026-12-04 11:49&nbsp;&nbsp; [基准 TSB-AD 与数据质量问题](/1308_ML_Tasks_TimeSeries_Anomaly_TSBAD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:TSBAD
 - 2026-12-04 11:49&nbsp;&nbsp; [告警降噪与根因分析](/1309_ML_Tasks_TimeSeries_Anomaly_AlertReduction)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:AlertReduction
-- 2026-12-04 11:46&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-04 11:46&nbsp;&nbsp; [TNC 时间邻域编码](/1349_ML_Tasks_TimeSeries_Generative_TNC)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TNC
 - 2026-12-04 11:46&nbsp;&nbsp; [LRU 线性循环单元](/1348_ML_Tasks_TimeSeries_Deep_LRU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LRU
 - 2026-12-04 11:45&nbsp;&nbsp; [GIFT-Eval 基准详解](/1347_ML_Tasks_TimeSeries_Foundation_GIFTEval)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:GIFTEval
