@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Metrics
 -- | --
 Created @ | `2026-11-10T09:17:33Z`
-Updated @| `2026-12-04T02:56:00Z`
+Updated @| `2026-12-04T03:52:57Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/610)
 
@@ -24,6 +24,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/610)
 - [长期预测基准协议 与 Drop-last 陷阱](1316_ML_Tasks_TimeSeries_Eval_LTSFProtocol.md)
 - [M4 M5 竞赛复盘](1317_ML_Tasks_TimeSeries_Eval_MCompetitions.md)
 - [消融实验与超参数公平比较](1318_ML_Tasks_TimeSeries_Eval_Ablation.md)
+
 
 ## 0. 记号与先选对问题
 
@@ -472,6 +473,7 @@ $$\mathrm{Agg}=\exp\!\Bigl(\frac1K\sum_{k=1}^{K}\ln\frac{S_k}{S_k^{\text{base}}}
 **待核实**：Hyndman & Koehler 2006（MASE）、Gneiting & Raftery 2007（CRPS）、Theil's $U$、M3/M4/M5 的官方指标定义（OWA、WRMSSE、WSPL）、Tatbul 2018、Huet 2022、Paparrizos 2022、Lavin & Ahmad 2015、PA%K 的原始出处、LTSF 各数据集的切分比例、GIFT-Eval 与 Chronos 的具体指标与汇总方式、wQL 的归一化系数。
 
 **构造的例子**：MAE/RMSE 对比、MASE 0.75、补货 3/1、PA 的 100 点异常、故障段 200/1 万点、覆盖率 60%/80% 等数值是为说明概念设计的，不是实测结果。
+
 
 
 
