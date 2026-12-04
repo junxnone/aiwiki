@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Deep Crossformer
 -- | --
 Created @ | `2026-11-20T09:23:52Z`
-Updated @| `2026-11-20T09:23:52Z`
+Updated @| `2026-12-04T03:01:40Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/685)
 
@@ -143,9 +143,23 @@ $$
 - Crossformer 是较早明确同时建模"时间依赖 + 变量间依赖"的 Transformer 预测模型，router 机制把跨维注意力的代价压到线性；
 - 局限：嵌入的位置参数随变量数 $D$ 与片段数增长；之后的研究（如 PatchTST）表明在不少基准上通道独立的简单模型也很强，是否需要跨维度建模取决于数据，Crossformer 的优势主要体现在变量相关性强的数据上。
 
+## 6. 对比与选用建议 [解读]
+
+| 方法 | token 粒度 | 变量间依赖 | 复杂度 |
+| --- | --- | --- | --- |
+| [PatchTST](/0638_ML_Tasks_TimeSeries_Deep_PatchTST) | patch，通道独立 | 无 | $O((L/S)^2)$ |
+| [iTransformer](/0639_ML_Tasks_TimeSeries_Deep_iTransformer) | 变量 token | 变量间注意力 | $O(C^2)$ |
+| **Crossformer** | 维度-片段 | **两阶段注意力**：先时间、再维度（经路由器） | 路由器降低维度阶段成本 |
+
+表中：Crossformer 的维度阶段用少量"路由器"中转信息，把通道间注意力从 $O(C^2)$ 降为与 $C$ 线性相关。
+
+- **适合**：变量数较多、变量之间存在明确依赖的多变量预测；
+- **不适合**：变量近似独立的数据，此时通道独立更稳，见 [通道独立与通道混合](/1270_ML_Tasks_TimeSeries_Deep_ChannelIndependence)。
+
 ## Reference
 
 - Zhang Y, Yan J. Crossformer: Transformer Utilizing Cross-Dimension Dependency for Multivariate Time Series Forecasting. ICLR 2023. https://openreview.net/pdf?id=vSVLM2j9eie
 - 官方代码：https://github.com/Thinklab-SJTU/Crossformer
 - Time-Series-Library 的 Crossformer 实现：https://github.com/thuml/Time-Series-Library/blob/main/models/Crossformer.py
+
 
