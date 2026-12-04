@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Generative
 -- | --
 Created @ | `2026-11-10T09:17:26Z`
-Updated @| `2026-12-04T02:55:46Z`
+Updated @| `2026-12-04T03:52:44Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/607)
 
@@ -25,6 +25,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/607)
 - [流匹配与时间序列](1291_ML_Tasks_TimeSeries_Generative_FlowMatching.md)
 - [合成数据与数据增强](1292_ML_Tasks_TimeSeries_Generative_SyntheticData.md)
 - [概率预测评估 CRPS](1293_ML_Tasks_TimeSeries_Generative_CRPS.md)
+- [TNC 时间邻域编码](1349_ML_Tasks_TimeSeries_Generative_TNC.md)
+
 
 ## 0. 先看全景
 
@@ -434,6 +436,7 @@ $$x_t=(1-t)\,x_0+t\,x_1,\ \ x_0\sim\mathcal N(0,I),\ x_1\sim p_{\text{data}},\qq
 **待核实**：TimeGAN（NeurIPS 2019）、基于 copula 的多变量预测（NeurIPS 2019）的书目与内部机制；TimeGrad、GP-VAE、条件流预测等的**内部结构描述**（仅摘要层面核对）；合成数据评估指标（判别式得分、TSTR、多变量 CRPS 求和形式）的具体定义；流匹配的标准形式与 Sundial 的 TimeFlow Loss 的精确定义；"TSDiff 合成数据的下游优势"的比较对象；各工具库的版本与接口。
 
 **构造的例子与标准结果**：VAE 的 ELBO、GAN 的目标、流的变量替换公式、DDPM 的前向与反向公式为标准形式，由编者整理；"路径级依赖"的说明为概念性例子。
+
 
 
 

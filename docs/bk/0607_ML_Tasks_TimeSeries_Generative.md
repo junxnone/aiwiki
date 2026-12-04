@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Generative                        |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-10T09:17:26Z`                                |
-| Updated @ | `2026-12-04T02:55:46Z`                                |
+| Updated @ | `2026-12-04T03:52:44Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/607) |
 
@@ -28,6 +28,7 @@ RoadMap](1194_ML_Tasks_TimeSeries_RoadMap.md)，主要有：
   - [流匹配与时间序列](1291_ML_Tasks_TimeSeries_Generative_FlowMatching.md)
   - [合成数据与数据增强](1292_ML_Tasks_TimeSeries_Generative_SyntheticData.md)
   - [概率预测评估 CRPS](1293_ML_Tasks_TimeSeries_Generative_CRPS.md)
+  - [TNC 时间邻域编码](1349_ML_Tasks_TimeSeries_Generative_TNC.md)
 
 ## 0\. 先看全景
 
