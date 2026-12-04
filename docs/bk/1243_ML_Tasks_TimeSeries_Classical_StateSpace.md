@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Classical StateSpace               |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T03:26:06Z`                                 |
-| Updated @ | `2026-12-04T02:54:35Z`                                 |
+| Updated @ | `2026-12-04T03:50:20Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1243) |
 
@@ -105,40 +105,12 @@ flowchart LR
 
 ## 结构时间序列（Structural Time Series）
 
-显式把序列拆为可解释成分，每个成分是一个状态：
-
-$$ y\_t=\\mu\_t+\\gamma\_t+c\_t+\\boldsymbol\\beta\_t^{\\top}\\mathbf
-x\_t+\\varepsilon\_t $$
-
-其中：
-
-  - $\\mu\_t$：趋势（局部水平 / 局部线性趋势，状态随机演化）；
-  - $\\gamma\_t$：季节（虚拟变量式或傅里叶式，可随时间缓慢变化）；
-  - $c\_t$：周期（循环成分，如经济周期）；
-  - $\\boldsymbol\\beta\_t^{\\top}\\mathbf x\_t$：回归项（系数可固定或时变）；
-  - $\\varepsilon\_t$：观测噪声。
-
-各成分的**噪声方差**（$\\sigma\_\\eta^2,\\sigma\_\\xi^2,\\sigma\_\\omega^2$）由最大似然估计，决定成分"变化多快"：方差为
-0 即该成分固定。
-
-> **延伸阅读**：各成分状态方程、扩散初始化、滤波与平滑，以及 BSTS 与 CausalImpact，见
-> [结构时间序列](1336_ML_Tasks_TimeSeries_Classical_StructuralTS.md)。
-
-``` python
-import statsmodels.api as sm
-
-mod = sm.tsa.UnobservedComponents(y, level="local linear trend", seasonal=12,
-                                  autoregressive=1, exog=X)         # 局部线性趋势 + 12 期季节 + AR(1)
-res = mod.fit(disp=False)
-print(res.summary())
-res.plot_components()                                               # 趋势、季节等成分的平滑估计
-fc = res.get_forecast(steps=24, exog=X_future)
-pred, ci = fc.predicted_mean, fc.conf_int(alpha=0.2)
-filtered = res.filtered_state[0]; smoothed = res.smoothed_state[0]  # 滤波 vs 平滑
-```
-
-其他工具：`statsmodels.tsa.statespace.MLEModel`（自定义模型）、`pykalman`、`dynamax`（JAX）、`TensorFlow
-Probability STS`、R 的 `KFAS`、`bsts`（贝叶斯结构时间序列，Google CausalImpact 使用）。
+把序列显式拆为可解释成分之和：$y\_t=mu\_t+gamma\_t+c\_t+&#8;oldsymbol&#8;eta^{
+op}mathbf x\_t+varepsilon\_t$，其中 $mu\_t$ 为趋势（局部水平/局部线性趋势）、$gamma\_t$
+为季节、$c\_t$ 为周期、$&#8;oldsymbol&#8;eta^{ op}mathbf x\_t$
+为回归项、$varepsilon\_t$ 为观测噪声；各成分的扰动方差由极大似然估计，决定成分"变化多快"（方差为 0
+即固定）。成分的状态方程、扩散初始化、滤波与平滑、BSTS 与 CausalImpact 的完整介绍见
+[结构时间序列](1336_ML_Tasks_TimeSeries_Classical_StructuralTS.md)。
 
 ## 优势与局限
 
