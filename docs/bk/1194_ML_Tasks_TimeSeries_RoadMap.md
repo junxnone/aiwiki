@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries RoadMap                            |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T02:31:23Z`                                 |
-| Updated @ | `2026-12-04T09:47:55Z`                                 |
+| Updated @ | `2026-12-04T09:54:18Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1194) |
 
@@ -216,10 +216,14 @@
       - [x] [数据质量评分与监控](/1388_ML_Tasks_TimeSeries_Data_QualityScore)
   - 变换补充
       - [x] [趋势估计与去趋势](/1389_ML_Tasks_TimeSeries_Data_Detrending)
-      - [ ] 分位数变换与经验分布
-      - [ ] 周期检测与季节长度估计
-      - [ ] 多尺度分解与特征
-      - [ ] 增强管线设计
+      - [x]
+        [分位数变换与经验分布](/1390_ML_Tasks_TimeSeries_Data_QuantileTransform)
+      - [x]
+        [周期检测与季节长度估计](/1391_ML_Tasks_TimeSeries_Data_PeriodDetection)
+      - [x]
+        [多尺度分解与特征](/1392_ML_Tasks_TimeSeries_Data_MultiScaleFeatures)
+      - [x]
+        [增强管线设计](/1393_ML_Tasks_TimeSeries_Data_AugmentationPipeline)
 
 ## 4 评估与实验方法
 
@@ -245,13 +249,19 @@
       - [x] [M4 M5 竞赛复盘](/1317_ML_Tasks_TimeSeries_Eval_MCompetitions)
       - [x] [消融实验与超参数公平比较](/1318_ML_Tasks_TimeSeries_Eval_Ablation)
   - 概率与校准评估
-      - [ ] PIT 直方图与可靠性图
-      - [ ] 分位数交叉与修正
-      - [ ] 多变量能量得分与 Variogram
-      - [ ] 区间评分 Winkler 与 MSIS
+      - [x] [PIT
+        直方图与可靠性图](/1394_ML_Tasks_TimeSeries_Metrics_PITReliability)
+      - [x]
+        [分位数交叉与修正](/1395_ML_Tasks_TimeSeries_Metrics_QuantileCrossing)
+      - [x] [多变量能量得分与
+        Variogram](/1396_ML_Tasks_TimeSeries_Metrics_EnergyScore)
+      - [x] [区间评分 Winkler 与
+        MSIS](/1397_ML_Tasks_TimeSeries_Metrics_WinklerMSIS)
   - 评估框架补充
-      - [ ] 预测价值 FVA
-      - [ ] 模型置信集 MCS
+      - [x] [预测价值
+        FVA](/1398_ML_Tasks_TimeSeries_Eval_ForecastValueAdded)
+      - [x] [模型置信集
+        MCS](/1399_ML_Tasks_TimeSeries_Eval_ModelConfidenceSet)
       - [ ] Friedman Nemenyi 与 CD 图
       - [ ] 鲁棒性评估 噪声与扰动
       - [ ] 评估数据污染检查
