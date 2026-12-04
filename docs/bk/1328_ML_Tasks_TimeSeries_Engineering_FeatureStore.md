@@ -3,13 +3,19 @@
 | Title     | ML Tasks TimeSeries Engineering FeatureStore           |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T04:26:08Z`                                 |
-| Updated @ | `2026-12-03T04:26:08Z`                                 |
+| Updated @ | `2026-12-04T03:50:56Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1328) |
 
 -----
 
 # 特征管道与特征存储
+
+> **生产运行系列**：[批量预测与在线更新](1326_ML_Tasks_TimeSeries_Engineering_BatchOnline.md)（管线与更新）→
+> [特征管道与特征存储](1328_ML_Tasks_TimeSeries_Engineering_FeatureStore.md)（特征一致性）→
+> [概念漂移与再训练策略](1329_ML_Tasks_TimeSeries_Engineering_Drift.md)（漂移与重训）→
+> [预测监控与回溯评估](1330_ML_Tasks_TimeSeries_Engineering_Monitoring.md)（线上监控）→
+> [预测结果与业务决策的衔接](1331_ML_Tasks_TimeSeries_Engineering_Decision.md)（决策）。
 
 时序预测系统里，**特征管道**出问题的代价往往超过模型选择：线上线下特征计算不一致（**training-serving
 skew**）、用到了预测时点之后才有的数据（**前视泄漏**）、特征重复开发。**特征存储（feature
