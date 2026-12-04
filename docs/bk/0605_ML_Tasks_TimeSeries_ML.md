@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries ML                                |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-10T09:17:22Z`                                |
-| Updated @ | `2026-12-04T02:55:37Z`                                |
+| Updated @ | `2026-12-04T03:52:35Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/605) |
 
@@ -37,6 +37,11 @@ RoadMap](1194_ML_Tasks_TimeSeries_RoadMap.md)，主要有：
   - [符号化 SAX 与 BOSS](1265_ML_Tasks_TimeSeries_ML_SAX.md)
   - [时间序列聚类与原型](1266_ML_Tasks_TimeSeries_ML_Clustering.md)
   - [DTW 算法与约束](1337_ML_Tasks_TimeSeries_ML_DTWAlgorithm.md)
+  - [区间方法 CIF 与
+    DrCIF](1344_ML_Tasks_TimeSeries_ML_IntervalClassifiers.md)
+  - [字典方法 TDE 与
+    WEASEL](1345_ML_Tasks_TimeSeries_ML_DictionaryClassifiers.md)
+  - [MultiRocket 多池化算子](1346_ML_Tasks_TimeSeries_ML_MultiRocket.md)
 
 ## 0\. 先看全景
 

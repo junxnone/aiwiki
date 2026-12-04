@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries ML
 -- | --
 Created @ | `2026-11-10T09:17:22Z`
-Updated @| `2026-12-04T02:55:37Z`
+Updated @| `2026-12-04T03:52:35Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/605)
 
@@ -34,6 +34,10 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/605)
 - [符号化 SAX 与 BOSS](1265_ML_Tasks_TimeSeries_ML_SAX.md)
 - [时间序列聚类与原型](1266_ML_Tasks_TimeSeries_ML_Clustering.md)
 - [DTW 算法与约束](1337_ML_Tasks_TimeSeries_ML_DTWAlgorithm.md)
+- [区间方法 CIF 与 DrCIF](1344_ML_Tasks_TimeSeries_ML_IntervalClassifiers.md)
+- [字典方法 TDE 与 WEASEL](1345_ML_Tasks_TimeSeries_ML_DictionaryClassifiers.md)
+- [MultiRocket 多池化算子](1346_ML_Tasks_TimeSeries_ML_MultiRocket.md)
+
 
 ## 0. 先看全景
 
@@ -488,6 +492,7 @@ Audibert et al.（*Do Deep Neural Networks Contribute to Multivariate Time Serie
 **待核实**：LightGBM 原论文（NIPS 2017）及其 GOSS/EFB 的具体表述（Crossref 命中为 CRAN 包条目）；ROCKET 的默认核数；kNN-DTW 在 Bake off 中的具体设置；Makridakis et al. 2018 的结论细节；M5 中各方法的具体名次；早期（1990–2000 年代）机器学习预测文献；各工具库的当前版本与接口；mlforecast、aeon、stumpy 等库的功能细节。
 
 **构造的例子**：§3.1 的外推失败算例（水平范围 80–120 与 130–170）是为说明概念构造的，不是实测结果。
+
 
 
 
