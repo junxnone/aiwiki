@@ -2,12 +2,14 @@
 Title | ML Tasks TimeSeries ML QuantileRegression
 -- | --
 Created @ | `2026-12-03T03:40:22Z`
-Updated @| `2026-12-03T03:40:22Z`
+Updated @| `2026-12-04T03:51:54Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1258)
 
 ---
 # 分位数回归与 NGBoost
+
+> **概率预测系列**：[点预测与概率预测的区别](1196_ML_Tasks_TimeSeries_Intro_ProbForecast.md)（概念）→ [分位数回归与 NGBoost](1258_ML_Tasks_TimeSeries_ML_QuantileRegression.md)（GBDT）→ [分位数损失与概率输出头](1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead.md)（深度模型）→ [上下文长度与概率输出](1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput.md)（基础模型）→ [分位数损失 覆盖率 与 CRPS](1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage.md)（实用指标）→ [概率预测评估 CRPS](1293_ML_Tasks_TimeSeries_Generative_CRPS.md)（评分规则）→ [共形预测与预测区间校准](1251_ML_Tasks_TimeSeries_Classical_Conformal.md)（校准）。
 
 点预测只给一个数，决策却常常需要**不确定性**：库存要备到"95% 概率不缺货"的水平，电网要知道负荷的上限。**分位数回归**直接预测目标的条件分位数；**NGBoost** 则用梯度提升预测**整个条件分布的参数**。它们是把 GBDT 从点预测扩展到**概率预测**的两条主要路线。概念见 [点预测与概率预测的区别](1196_ML_Tasks_TimeSeries_Intro_ProbForecast.md)，评估见 [分位数损失 覆盖率 与 CRPS](1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage.md)。
 
