@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Math Stationarity                  |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T02:59:57Z`                                 |
-| Updated @ | `2026-12-03T02:59:57Z`                                 |
+| Updated @ | `2026-12-04T02:54:26Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1212) |
 
@@ -95,6 +95,9 @@ $$ \\frac1T\\sum\_{t=1}^{T}y\_t\\ \\xrightarrow{\\ T\\to\\infty\\ }\\
 
 **反例**：每个个体有各自**固定的个体水平**（如每个用户的基础用电量不同），整体的系综平均与单个用户的时间平均不同；用单个用户的历史估计"总体均值"就会有偏。这也是**全局模型**在多序列场景下要引入静态协变量的原因之一，见
 [全局模型与局部模型](1255_ML_Tasks_TimeSeries_ML_GlobalLocal.md)。
+
+> **延伸阅读**：样本均值的方差、有效样本量、长期方差（HAC）与块自助法，见
+> [遍历性与单条序列估计](1332_ML_Tasks_TimeSeries_Math_Ergodicity.md)。
 
 ## 检验与诊断
 
