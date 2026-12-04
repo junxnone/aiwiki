@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Data MCompetitions                 |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T03:09:56Z`                                 |
-| Updated @ | `2026-12-03T03:09:56Z`                                 |
+| Updated @ | `2026-12-04T03:50:35Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1220) |
 
@@ -124,7 +124,7 @@ NeuralForecast](1320_ML_Tasks_TimeSeries_Tools_Nixtla.md)。其他来源：Kaggl
 
   - [Makridakis & Hibon, The M3-Competition: results, conclusions and
     implications
-    (IJF, 2000)](https://doi.org/10.1016/S0169-2070\(00\)00057-1)
+    (IJF, 2000)](https://doi.org/10.1016/S0169-2070%2800%2900057-1)
   - [Makridakis et al., The M4 Competition: 100,000 time series and 61
     forecasting methods
     (IJF, 2020)](https://doi.org/10.1016/j.ijforecast.2019.04.014)
