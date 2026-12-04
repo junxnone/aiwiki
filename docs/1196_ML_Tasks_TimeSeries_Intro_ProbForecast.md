@@ -2,12 +2,14 @@
 Title | ML Tasks TimeSeries Intro ProbForecast
 -- | --
 Created @ | `2026-12-03T02:50:57Z`
-Updated @| `2026-12-04T02:58:36Z`
+Updated @| `2026-12-04T03:51:32Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1196)
 
 ---
 # 点预测与概率预测
+
+> **概率预测系列**：[点预测与概率预测的区别](1196_ML_Tasks_TimeSeries_Intro_ProbForecast.md)（概念）→ [分位数回归与 NGBoost](1258_ML_Tasks_TimeSeries_ML_QuantileRegression.md)（GBDT）→ [分位数损失与概率输出头](1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead.md)（深度模型）→ [上下文长度与概率输出](1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput.md)（基础模型）→ [分位数损失 覆盖率 与 CRPS](1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage.md)（实用指标）→ [概率预测评估 CRPS](1293_ML_Tasks_TimeSeries_Generative_CRPS.md)（评分规则）→ [共形预测与预测区间校准](1251_ML_Tasks_TimeSeries_Classical_Conformal.md)（校准）。
 
 **点预测**（point forecast）只给出未来每个时刻的**一个数**，通常是条件均值或中位数；**概率预测**（probabilistic forecast）给出未来值的**整个分布**，或其若干分位数、预测区间。点预测回答"最可能是多少"，概率预测回答"可能的范围有多大、超过某个阈值的概率是多少"。业务决策（备货、调度、风控）往往取决于后者。任务全景见 [时间序列任务对照](1195_ML_Tasks_TimeSeries_Intro_TaskMap.md)。
 
