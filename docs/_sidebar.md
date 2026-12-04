@@ -546,10 +546,17 @@
   - 1 入门与全局
     - 总览
       - [经典统计时间序列模型](/0604_ML_Tasks_TimeSeries_Classical)
+        - [时序共形 ACI 与 EnbPI](/1339_ML_Tasks_TimeSeries_Classical_ConformalTimeSeries)
+        - [DCC 与 BEKK 多元 GARCH](/1338_ML_Tasks_TimeSeries_Classical_MultivariateGARCH)
+        - [VAR 脉冲响应与方差分解](/1340_ML_Tasks_TimeSeries_Classical_VARImpulseResponse)
       - [机器学习时间序列模型](/0605_ML_Tasks_TimeSeries_ML)
+        - [字典方法 TDE 与 WEASEL](/1345_ML_Tasks_TimeSeries_ML_DictionaryClassifiers)
+        - [区间方法 CIF 与 DrCIF](/1344_ML_Tasks_TimeSeries_ML_IntervalClassifiers)
+        - [MultiRocket 多池化算子](/1346_ML_Tasks_TimeSeries_ML_MultiRocket)
       - [深度学习时间序列模型](/0606_ML_Tasks_TimeSeries_Deep)
       - [生成式时间序列模型](/0607_ML_Tasks_TimeSeries_Generative)
       - [时间序列-Foundation Model](/0608_ML_Tasks_TimeSeries_Foundation)
+        - [GIFT-Eval 基准详解](/1347_ML_Tasks_TimeSeries_Foundation_GIFTEval)
       - [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)
       - [时间序列模型发展时间线](/0611_ML_Tasks_TimeSeries_Timeline)
     - 任务与场景
@@ -804,6 +811,10 @@
       - [预测结果与业务决策的衔接](/1331_ML_Tasks_TimeSeries_Engineering_Decision)
   - 22 竞赛与案例
   - 23 相关 RoadMap
+  - Tools
+    - [mlforecast 详解](/1342_ML_Tasks_TimeSeries_Tools_mlforecast)
+    - [neuralforecast 详解](/1343_ML_Tasks_TimeSeries_Tools_neuralforecast)
+    - [statsforecast 详解](/1341_ML_Tasks_TimeSeries_Tools_statsforecast)
 - [大模型](/0408_LM)
   - [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)
   - [Lifecycle](/0817_LM_Lifecycle)
@@ -1393,4 +1404,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1102381204</sub></kbd>
+<kbd><sub>@1145541204</sub></kbd>

@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-04 11:45&nbsp;&nbsp; [GIFT-Eval 基准详解](/1347_ML_Tasks_TimeSeries_Foundation_GIFTEval)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:GIFTEval
+- 2026-12-04 11:45&nbsp;&nbsp; [MultiRocket 多池化算子](/1346_ML_Tasks_TimeSeries_ML_MultiRocket)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:MultiRocket
+- 2026-12-04 11:45&nbsp;&nbsp; [字典方法 TDE 与 WEASEL](/1345_ML_Tasks_TimeSeries_ML_DictionaryClassifiers)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:DictionaryClassifiers
+- 2026-12-04 11:45&nbsp;&nbsp; [区间方法 CIF 与 DrCIF](/1344_ML_Tasks_TimeSeries_ML_IntervalClassifiers)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:IntervalClassifiers
+- 2026-12-04 11:44&nbsp;&nbsp; [neuralforecast 详解](/1343_ML_Tasks_TimeSeries_Tools_neuralforecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:neuralforecast
+- 2026-12-04 11:44&nbsp;&nbsp; [mlforecast 详解](/1342_ML_Tasks_TimeSeries_Tools_mlforecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:mlforecast
+- 2026-12-04 11:44&nbsp;&nbsp; [statsforecast 详解](/1341_ML_Tasks_TimeSeries_Tools_statsforecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:statsforecast
+- 2026-12-04 11:44&nbsp;&nbsp; [VAR 脉冲响应与方差分解](/1340_ML_Tasks_TimeSeries_Classical_VARImpulseResponse)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:VARImpulseResponse
+- 2026-12-04 11:44&nbsp;&nbsp; [时序共形 ACI 与 EnbPI](/1339_ML_Tasks_TimeSeries_Classical_ConformalTimeSeries)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ConformalTimeSeries
+- 2026-12-04 11:44&nbsp;&nbsp; [DCC 与 BEKK 多元 GARCH](/1338_ML_Tasks_TimeSeries_Classical_MultivariateGARCH)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:MultivariateGARCH
 - 2026-12-04 10:52&nbsp;&nbsp; [DTW 算法与约束](/1337_ML_Tasks_TimeSeries_ML_DTWAlgorithm)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:DTWAlgorithm
 - 2026-12-04 10:52&nbsp;&nbsp; [结构时间序列](/1336_ML_Tasks_TimeSeries_Classical_StructuralTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:StructuralTS
 - 2026-12-04 10:52&nbsp;&nbsp; [ETS 状态空间框架](/1335_ML_Tasks_TimeSeries_Classical_ETSStateSpace)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ETSStateSpace
@@ -1307,6 +1317,17 @@
 
 #### **Updated**
 
+- 2026-12-04 11:45&nbsp;&nbsp; [GIFT-Eval 基准详解](/1347_ML_Tasks_TimeSeries_Foundation_GIFTEval)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:GIFTEval
+- 2026-12-04 11:45&nbsp;&nbsp; [MultiRocket 多池化算子](/1346_ML_Tasks_TimeSeries_ML_MultiRocket)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:MultiRocket
+- 2026-12-04 11:45&nbsp;&nbsp; [字典方法 TDE 与 WEASEL](/1345_ML_Tasks_TimeSeries_ML_DictionaryClassifiers)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:DictionaryClassifiers
+- 2026-12-04 11:45&nbsp;&nbsp; [区间方法 CIF 与 DrCIF](/1344_ML_Tasks_TimeSeries_ML_IntervalClassifiers)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:IntervalClassifiers
+- 2026-12-04 11:44&nbsp;&nbsp; [neuralforecast 详解](/1343_ML_Tasks_TimeSeries_Tools_neuralforecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:neuralforecast
+- 2026-12-04 11:44&nbsp;&nbsp; [mlforecast 详解](/1342_ML_Tasks_TimeSeries_Tools_mlforecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:mlforecast
+- 2026-12-04 11:44&nbsp;&nbsp; [statsforecast 详解](/1341_ML_Tasks_TimeSeries_Tools_statsforecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:statsforecast
+- 2026-12-04 11:44&nbsp;&nbsp; [VAR 脉冲响应与方差分解](/1340_ML_Tasks_TimeSeries_Classical_VARImpulseResponse)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:VARImpulseResponse
+- 2026-12-04 11:44&nbsp;&nbsp; [时序共形 ACI 与 EnbPI](/1339_ML_Tasks_TimeSeries_Classical_ConformalTimeSeries)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ConformalTimeSeries
+- 2026-12-04 11:44&nbsp;&nbsp; [DCC 与 BEKK 多元 GARCH](/1338_ML_Tasks_TimeSeries_Classical_MultivariateGARCH)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:MultivariateGARCH
+- 2026-12-04 11:44&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-04 11:01&nbsp;&nbsp; [MambaSingleLayer](/0687_ML_Tasks_TimeSeries_Deep_MambaSingleLayer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MambaSingleLayer
 - 2026-12-04 11:01&nbsp;&nbsp; [MultiPatchFormer](/0686_ML_Tasks_TimeSeries_Deep_MultiPatchFormer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MultiPatchFormer
 - 2026-12-04 11:01&nbsp;&nbsp; [Crossformer](/0685_ML_Tasks_TimeSeries_Deep_Crossformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Crossformer
@@ -1343,7 +1364,6 @@
 - 2026-12-04 10:54&nbsp;&nbsp; [季节 趋势分解 STL](/1230_ML_Tasks_TimeSeries_Data_STL)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:STL
 - 2026-12-04 10:54&nbsp;&nbsp; [Ljung-Box 白噪声检验与序列相关检验](/1215_ML_Tasks_TimeSeries_Math_ResidualTests)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ResidualTests
 - 2026-12-04 10:54&nbsp;&nbsp; [平稳性 弱平稳与严平稳](/1212_ML_Tasks_TimeSeries_Math_Stationarity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Stationarity
-- 2026-12-04 10:53&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-04 10:52&nbsp;&nbsp; [DTW 算法与约束](/1337_ML_Tasks_TimeSeries_ML_DTWAlgorithm)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:DTWAlgorithm
 - 2026-12-04 10:52&nbsp;&nbsp; [结构时间序列](/1336_ML_Tasks_TimeSeries_Classical_StructuralTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:StructuralTS
 - 2026-12-04 10:52&nbsp;&nbsp; [ETS 状态空间框架](/1335_ML_Tasks_TimeSeries_Classical_ETSStateSpace)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ETSStateSpace
