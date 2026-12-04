@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-04 18:01&nbsp;&nbsp; [隐半马尔可夫模型](/1409_ML_Tasks_TimeSeries_Classical_HiddenSemiMarkov)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:HiddenSemiMarkov
+- 2026-12-04 18:01&nbsp;&nbsp; [阈值自回归 TAR 与 STAR](/1408_ML_Tasks_TimeSeries_Classical_ThresholdAR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ThresholdAR
+- 2026-12-04 18:01&nbsp;&nbsp; [Markov switching 区制转换](/1407_ML_Tasks_TimeSeries_Classical_MarkovSwitching)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:MarkovSwitching
+- 2026-12-04 18:01&nbsp;&nbsp; [结构突变检验 Chow 与 Bai-Perron](/1406_ML_Tasks_TimeSeries_Classical_StructuralBreakTests)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:StructuralBreakTests
+- 2026-12-04 18:01&nbsp;&nbsp; [变点检测 PELT 与 BOCPD](/1405_ML_Tasks_TimeSeries_Classical_ChangePoint)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ChangePoint
+- 2026-12-04 18:01&nbsp;&nbsp; [可解释性评估](/1404_ML_Tasks_TimeSeries_Eval_ExplainabilityEval)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:ExplainabilityEval
+- 2026-12-04 18:01&nbsp;&nbsp; [因果评估 A/B 与 Uplift](/1403_ML_Tasks_TimeSeries_Eval_ABTestUplift)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:ABTestUplift
+- 2026-12-04 18:00&nbsp;&nbsp; [评估数据污染检查](/1402_ML_Tasks_TimeSeries_Eval_Contamination)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:Contamination
+- 2026-12-04 18:00&nbsp;&nbsp; [鲁棒性评估 噪声与扰动](/1401_ML_Tasks_TimeSeries_Eval_Robustness)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:Robustness
+- 2026-12-04 18:00&nbsp;&nbsp; [Friedman Nemenyi 与 CD 图](/1400_ML_Tasks_TimeSeries_Eval_FriedmanNemenyi)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:FriedmanNemenyi
 - 2026-12-04 17:54&nbsp;&nbsp; [模型置信集 MCS](/1399_ML_Tasks_TimeSeries_Eval_ModelConfidenceSet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:ModelConfidenceSet
 - 2026-12-04 17:54&nbsp;&nbsp; [预测价值 FVA](/1398_ML_Tasks_TimeSeries_Eval_ForecastValueAdded)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:ForecastValueAdded
 - 2026-12-04 17:53&nbsp;&nbsp; [区间评分 Winkler 与 MSIS](/1397_ML_Tasks_TimeSeries_Metrics_WinklerMSIS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:WinklerMSIS
@@ -1369,6 +1379,16 @@
 
 #### **Updated**
 
+- 2026-12-04 18:01&nbsp;&nbsp; [隐半马尔可夫模型](/1409_ML_Tasks_TimeSeries_Classical_HiddenSemiMarkov)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:HiddenSemiMarkov
+- 2026-12-04 18:01&nbsp;&nbsp; [阈值自回归 TAR 与 STAR](/1408_ML_Tasks_TimeSeries_Classical_ThresholdAR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ThresholdAR
+- 2026-12-04 18:01&nbsp;&nbsp; [Markov switching 区制转换](/1407_ML_Tasks_TimeSeries_Classical_MarkovSwitching)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:MarkovSwitching
+- 2026-12-04 18:01&nbsp;&nbsp; [结构突变检验 Chow 与 Bai-Perron](/1406_ML_Tasks_TimeSeries_Classical_StructuralBreakTests)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:StructuralBreakTests
+- 2026-12-04 18:01&nbsp;&nbsp; [变点检测 PELT 与 BOCPD](/1405_ML_Tasks_TimeSeries_Classical_ChangePoint)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ChangePoint
+- 2026-12-04 18:01&nbsp;&nbsp; [可解释性评估](/1404_ML_Tasks_TimeSeries_Eval_ExplainabilityEval)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:ExplainabilityEval
+- 2026-12-04 18:01&nbsp;&nbsp; [因果评估 A/B 与 Uplift](/1403_ML_Tasks_TimeSeries_Eval_ABTestUplift)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:ABTestUplift
+- 2026-12-04 18:00&nbsp;&nbsp; [评估数据污染检查](/1402_ML_Tasks_TimeSeries_Eval_Contamination)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:Contamination
+- 2026-12-04 18:00&nbsp;&nbsp; [鲁棒性评估 噪声与扰动](/1401_ML_Tasks_TimeSeries_Eval_Robustness)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:Robustness
+- 2026-12-04 18:00&nbsp;&nbsp; [Friedman Nemenyi 与 CD 图](/1400_ML_Tasks_TimeSeries_Eval_FriedmanNemenyi)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:FriedmanNemenyi
 - 2026-12-04 17:54&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-04 17:54&nbsp;&nbsp; [模型置信集 MCS](/1399_ML_Tasks_TimeSeries_Eval_ModelConfidenceSet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:ModelConfidenceSet
 - 2026-12-04 17:54&nbsp;&nbsp; [预测价值 FVA](/1398_ML_Tasks_TimeSeries_Eval_ForecastValueAdded)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:ForecastValueAdded

@@ -12124,6 +12124,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Eval FriedmanNemenyi",
+      "group": 5,
+      "title": "Friedman Nemenyi 与 CD 图",
+      "url": "https://junxnone.github.io/aiwiki/#/1400_ML_Tasks_TimeSeries_Eval_FriedmanNemenyi",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Eval Robustness",
+      "group": 5,
+      "title": "鲁棒性评估 噪声与扰动",
+      "url": "https://junxnone.github.io/aiwiki/#/1401_ML_Tasks_TimeSeries_Eval_Robustness",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Eval Contamination",
+      "group": 5,
+      "title": "评估数据污染检查",
+      "url": "https://junxnone.github.io/aiwiki/#/1402_ML_Tasks_TimeSeries_Eval_Contamination",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Eval ABTestUplift",
+      "group": 5,
+      "title": "因果评估 A/B 与 Uplift",
+      "url": "https://junxnone.github.io/aiwiki/#/B 与 Uplift](",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Eval ExplainabilityEval",
+      "group": 5,
+      "title": "可解释性评估",
+      "url": "https://junxnone.github.io/aiwiki/#/1404_ML_Tasks_TimeSeries_Eval_ExplainabilityEval",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical ChangePoint",
+      "group": 5,
+      "title": "变点检测 PELT 与 BOCPD",
+      "url": "https://junxnone.github.io/aiwiki/#/1405_ML_Tasks_TimeSeries_Classical_ChangePoint",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical StructuralBreakTests",
+      "group": 5,
+      "title": "结构突变检验 Chow 与 Bai-Perron",
+      "url": "https://junxnone.github.io/aiwiki/#/1406_ML_Tasks_TimeSeries_Classical_StructuralBreakTests",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical MarkovSwitching",
+      "group": 5,
+      "title": "Markov switching 区制转换",
+      "url": "https://junxnone.github.io/aiwiki/#/1407_ML_Tasks_TimeSeries_Classical_MarkovSwitching",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical ThresholdAR",
+      "group": 5,
+      "title": "阈值自回归 TAR 与 STAR",
+      "url": "https://junxnone.github.io/aiwiki/#/1408_ML_Tasks_TimeSeries_Classical_ThresholdAR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical HiddenSemiMarkov",
+      "group": 5,
+      "title": "隐半马尔可夫模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1409_ML_Tasks_TimeSeries_Classical_HiddenSemiMarkov",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -18579,6 +18669,41 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Classical",
       "target": "aiwiki ML Tasks TimeSeries Classical VARImpulseResponse",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical ChangePoint",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical StructuralBreakTests",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical MarkovSwitching",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical ThresholdAR",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical HiddenSemiMarkov",
       "value": 5,
       "visible": true,
       "expand": true

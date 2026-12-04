@@ -547,6 +547,11 @@
     - 总览
       - [时间序列模型](/0603_ML_Tasks_TimeSeries)
       - [经典统计时间序列模型](/0604_ML_Tasks_TimeSeries_Classical)
+        - [变点检测 PELT 与 BOCPD](/1405_ML_Tasks_TimeSeries_Classical_ChangePoint)
+        - [隐半马尔可夫模型](/1409_ML_Tasks_TimeSeries_Classical_HiddenSemiMarkov)
+        - [Markov switching 区制转换](/1407_ML_Tasks_TimeSeries_Classical_MarkovSwitching)
+        - [结构突变检验 Chow 与 Bai-Perron](/1406_ML_Tasks_TimeSeries_Classical_StructuralBreakTests)
+        - [阈值自回归 TAR 与 STAR](/1408_ML_Tasks_TimeSeries_Classical_ThresholdAR)
       - [机器学习时间序列模型](/0605_ML_Tasks_TimeSeries_ML)
       - [深度学习时间序列模型](/0606_ML_Tasks_TimeSeries_Deep)
       - [生成式时间序列模型](/0607_ML_Tasks_TimeSeries_Generative)
@@ -846,8 +851,13 @@
     - [传感器漂移与校准](/1386_ML_Tasks_TimeSeries_Data_SensorDrift)
     - [时序数据库 InfluxDB 与 TimescaleDB](/1382_ML_Tasks_TimeSeries_Data_TimeSeriesDatabase)
   - Eval
+    - [因果评估 A/B 与 Uplift](/1403_ML_Tasks_TimeSeries_Eval_ABTestUplift)
+    - [评估数据污染检查](/1402_ML_Tasks_TimeSeries_Eval_Contamination)
+    - [可解释性评估](/1404_ML_Tasks_TimeSeries_Eval_ExplainabilityEval)
     - [预测价值 FVA](/1398_ML_Tasks_TimeSeries_Eval_ForecastValueAdded)
+    - [Friedman Nemenyi 与 CD 图](/1400_ML_Tasks_TimeSeries_Eval_FriedmanNemenyi)
     - [模型置信集 MCS](/1399_ML_Tasks_TimeSeries_Eval_ModelConfidenceSet)
+    - [鲁棒性评估 噪声与扰动](/1401_ML_Tasks_TimeSeries_Eval_Robustness)
   - Intro
     - [时序术语表与符号约定](/1355_ML_Tasks_TimeSeries_Intro_Glossary)
     - [综述与经典论文阅读清单](/1356_ML_Tasks_TimeSeries_Intro_ReadingList)
@@ -1467,4 +1477,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1754511204</sub></kbd>
+<kbd><sub>@1802081204</sub></kbd>
