@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Classical ETSStateSpace
 -- | --
 Created @ | `2026-12-04T02:52:46Z`
-Updated @| `2026-12-04T02:52:46Z`
+Updated @| `2026-12-04T03:50:13Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1335)
 
@@ -145,7 +145,7 @@ fc = sf.forecast(df=Y_df, h=12, level=[80])
 
 ## Reference
 
-- [Hyndman, Koehler, Snyder, Grose, A state space framework for automatic forecasting using exponential smoothing methods (IJF, 2002)](https://doi.org/10.1016/S0169-2070(01)00110-8)
+- [Hyndman, Koehler, Snyder, Grose, A state space framework for automatic forecasting using exponential smoothing methods (IJF, 2002)](https://doi.org/10.1016/S0169-2070%2801%2900110-8)
 - [Hyndman, Koehler, Ord, Snyder, Forecasting with Exponential Smoothing: The State Space Approach (Springer, 2008)](https://doi.org/10.1007/978-3-540-71918-2)
 - [Hyndman & Athanasopoulos, FPP3 - Exponential smoothing](https://otexts.com/fpp3/expsmooth.html)
 - [Hyndman & Khandakar, Automatic Time Series Forecasting: The forecast Package for R (JSS, 2008)](https://doi.org/10.18637/jss.v027.i03)
