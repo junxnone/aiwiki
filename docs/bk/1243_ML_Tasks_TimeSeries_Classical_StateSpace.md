@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Classical StateSpace               |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T03:26:06Z`                                 |
-| Updated @ | `2026-12-03T03:26:06Z`                                 |
+| Updated @ | `2026-12-04T02:54:35Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1243) |
 
@@ -120,6 +120,9 @@ x\_t+\\varepsilon\_t $$
 
 各成分的**噪声方差**（$\\sigma\_\\eta^2,\\sigma\_\\xi^2,\\sigma\_\\omega^2$）由最大似然估计，决定成分"变化多快"：方差为
 0 即该成分固定。
+
+> **延伸阅读**：各成分状态方程、扩散初始化、滤波与平滑，以及 BSTS 与 CausalImpact，见
+> [结构时间序列](1336_ML_Tasks_TimeSeries_Classical_StructuralTS.md)。
 
 ``` python
 import statsmodels.api as sm
