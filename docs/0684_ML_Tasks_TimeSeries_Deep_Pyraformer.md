@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Deep Pyraformer
 -- | --
 Created @ | `2026-11-20T09:22:57Z`
-Updated @| `2026-11-20T09:22:57Z`
+Updated @| `2026-12-04T03:01:38Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/684)
 
@@ -92,9 +92,25 @@ README 说明论文使用四个数据集：Electricity、Wind、ETT 与 App Flow
 - Pyraformer 把"多分辨率"直接编码进注意力的图结构里：粗尺度承担长程、细尺度承担局部，复杂度与路径长度同时得到控制；
 - 局限：金字塔的层数、下采样窗口 $C$ 与邻居窗口 $A$ 需要手工设置；原论文提供了 TVM 自定义 CUDA 核（PAM-TVM）以加速，而 Time-Series-Library 采用掩码实现的"朴素版"（PAM-Naive），因此其实现并不体现线性复杂度的速度优势。
 
+## 6. 对比与选用建议 [解读]
+
+| 方法 | 稀疏方式 | 复杂度 | 多尺度 |
+| --- | --- | --- | --- |
+| 全注意力 | 无 | $O(L^2)$ | 否 |
+| [Informer](/0635_ML_Tasks_TimeSeries_Deep_Informer) | ProbSparse 选 top query | $O(L\log L)$ | 否 |
+| [Reformer](/0670_ML_Tasks_TimeSeries_Deep_Reformer) | LSH 分桶 | $O(L\log L)$ | 否 |
+| [LogTrans](/1282_ML_Tasks_TimeSeries_Deep_LogTrans) | LogSparse 指数间隔 | $O(L\log L)$ | 否 |
+| **Pyraformer** | **金字塔图**：同尺度邻居 + 父子节点 | $O(L)$ | **是** |
+
+表中：Pyraformer 同时解决"复杂度"与"多尺度"两个问题，节点之间最长信号传播路径只有 $O(1)$ 或 $O(\log L)$ 量级（取决于图的超参数，以论文为准）。
+
+- **适合**：很长的输入序列、希望显式多尺度表示的预测；
+- **注意**：在 LTSF 基准上，patch 化方法往往以更简单的方式取得同等或更好结果，见 [Token 化 点 token patch token 变量 token](/1269_ML_Tasks_TimeSeries_Deep_Tokenization)。
+
 ## Reference
 
 - Liu S, Yu H, Liao C, Li J, Lin W, Liu A X, Dustdar S. Pyraformer: Low-Complexity Pyramidal Attention for Long-Range Time Series Modeling and Forecasting. ICLR 2022. https://openreview.net/pdf?id=0EXmFzUn5I
 - 官方代码：https://github.com/ant-research/Pyraformer
 - Time-Series-Library 的 Pyraformer 实现：https://github.com/thuml/Time-Series-Library/blob/main/models/Pyraformer.py
+
 
