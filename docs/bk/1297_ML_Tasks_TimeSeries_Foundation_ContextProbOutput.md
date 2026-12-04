@@ -3,13 +3,24 @@
 | Title     | ML Tasks TimeSeries Foundation ContextProbOutput       |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T04:07:04Z`                                 |
-| Updated @ | `2026-12-03T04:07:04Z`                                 |
+| Updated @ | `2026-12-04T03:51:19Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1297) |
 
 -----
 
 # 上下文长度与概率输出
+
+> **概率预测系列**：[点预测与概率预测的区别](1196_ML_Tasks_TimeSeries_Intro_ProbForecast.md)（概念）→
+> [分位数回归与
+> NGBoost](1258_ML_Tasks_TimeSeries_ML_QuantileRegression.md)（GBDT）→
+> [分位数损失与概率输出头](1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead.md)（深度模型）→
+> [上下文长度与概率输出](1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput.md)（基础模型）→
+> [分位数损失 覆盖率 与
+> CRPS](1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage.md)（实用指标）→
+> [概率预测评估
+> CRPS](1293_ML_Tasks_TimeSeries_Generative_CRPS.md)（评分规则）→
+> [共形预测与预测区间校准](1251_ML_Tasks_TimeSeries_Classical_Conformal.md)（校准）。
 
 使用时序基础模型时有两个直接影响效果与成本的问题：**给模型多长的历史（上下文长度）**，以及**模型如何输出不确定性（概率输出）**。上下文长度关系到精度、延迟与显存；概率输出决定你得到的是点预测、分位数还是样本路径，进而影响决策（库存、容量）。两者在不同模型之间设计各异。回看窗口的通用讨论见
 [回看窗口长度的选择](1271_ML_Tasks_TimeSeries_Deep_LookbackWindow.md)，输出头设计见
