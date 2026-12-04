@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Deep MultiPatchFormer
 -- | --
 Created @ | `2026-11-20T09:25:45Z`
-Updated @| `2026-11-20T09:25:45Z`
+Updated @| `2026-12-04T03:01:43Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/686)
 
@@ -145,10 +145,24 @@ $$
 - MultiPatchFormer 可以看作"PatchTST 的多块长版本 + 通道注意力 + 分段解码头"的组合，思路简单、模块清晰；
 - 局限：多尺度块长与步长是写死在代码里的超参数；通道编码器的注意力对变量数 $C$ 是平方复杂度，变量很多时开销变大；解码器头数固定为 8，预测长度不能被 8 整除时由最后一个头补足。
 
+## 6. 对比与选用建议 [解读]
+
+| 方法 | 多尺度来源 | 时间/变量建模 | 输出方式 |
+| --- | --- | --- | --- |
+| [PatchTST](/0638_ML_Tasks_TimeSeries_Deep_PatchTST) | 单一 patch 大小 | 仅时间（通道独立） | 一次输出 |
+| [Crossformer](/0685_ML_Tasks_TimeSeries_Deep_Crossformer) | 逐层合并片段 | 时间 + 维度两阶段 | 分层解码相加 |
+| **MultiPatchFormer** | **四种块长**的卷积嵌入并拼接 | 时间编码器 + 通道编码器 | 8 个线性头半自回归 |
+
+表中：MultiPatchFormer 用多种 patch 大小获取多尺度，并在时间和通道两个编码器之间串联。
+
+- **适合**：需要多尺度局部信息且变量间有依赖的预测；
+- **复现提示** `[经验]`：与 PatchTST、Crossformer 在相同回看窗口与数据划分下比较，并报告多个种子，见 [消融实验与超参数公平比较](/1318_ML_Tasks_TimeSeries_Eval_Ablation)。
+
 ## Reference
 
 - A multiscale model for multivariate time series forecasting. Scientific Reports 15, 1565 (2025). doi:10.1038/s41598-024-82417-4. https://www.nature.com/articles/s41598-024-82417-4
 - 官方代码：https://github.com/bioinfoUQAM/MultiPatchFormer
 - Nie Y 等. A Time Series is Worth 64 Words: Long-term Forecasting with Transformers (PatchTST). ICLR 2023.
 - Kim T 等. Reversible Instance Normalization for Accurate Time-Series Forecasting against Distribution Shift. ICLR 2022.
+
 
