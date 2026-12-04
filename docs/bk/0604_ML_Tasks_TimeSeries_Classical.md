@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Classical                         |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2026-11-10T09:17:20Z`                                |
-| Updated @ | `2026-12-04T02:55:32Z`                                |
+| Updated @ | `2026-12-04T03:52:31Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/604) |
 
@@ -51,6 +51,12 @@ RoadMap](1194_ML_Tasks_TimeSeries_RoadMap.md)，主要有：
   - [X-13 与 MSTL 分解](1334_ML_Tasks_TimeSeries_Data_X13MSTL.md)
   - [ETS 状态空间框架](1335_ML_Tasks_TimeSeries_Classical_ETSStateSpace.md)
   - [结构时间序列](1336_ML_Tasks_TimeSeries_Classical_StructuralTS.md)
+  - [DCC 与 BEKK 多元
+    GARCH](1338_ML_Tasks_TimeSeries_Classical_MultivariateGARCH.md)
+  - [时序共形 ACI 与
+    EnbPI](1339_ML_Tasks_TimeSeries_Classical_ConformalTimeSeries.md)
+  - [VAR
+    脉冲响应与方差分解](1340_ML_Tasks_TimeSeries_Classical_VARImpulseResponse.md)
 
 ## 0\. 先看全景
 

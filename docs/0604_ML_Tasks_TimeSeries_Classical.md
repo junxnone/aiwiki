@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Classical
 -- | --
 Created @ | `2026-11-10T09:17:20Z`
-Updated @| `2026-12-04T02:55:32Z`
+Updated @| `2026-12-04T03:52:31Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/604)
 
@@ -45,6 +45,10 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/604)
 - [X-13 与 MSTL 分解](1334_ML_Tasks_TimeSeries_Data_X13MSTL.md)
 - [ETS 状态空间框架](1335_ML_Tasks_TimeSeries_Classical_ETSStateSpace.md)
 - [结构时间序列](1336_ML_Tasks_TimeSeries_Classical_StructuralTS.md)
+- [DCC 与 BEKK 多元 GARCH](1338_ML_Tasks_TimeSeries_Classical_MultivariateGARCH.md)
+- [时序共形 ACI 与 EnbPI](1339_ML_Tasks_TimeSeries_Classical_ConformalTimeSeries.md)
+- [VAR 脉冲响应与方差分解](1340_ML_Tasks_TimeSeries_Classical_VARImpulseResponse.md)
+
 
 ## 0. 先看全景
 
@@ -932,6 +936,7 @@ Box–Jenkins 的识别、估计、诊断需要专家反复试错；Hyndman & Kh
 **待核实（未核对或无法确认）**：Stone 1977、Granger & Newbold 1974（伪回归）、Minnesota 先验的具体参数化形式、ACI 更新公式细节、"部分 GP 核可转为状态空间"的说法、"参数估计使区间偏窄"的量级、Rangapuram et al. 2018、可微层级协调与概率层级预测的相关工作、statsforecast 的性能数字、Box & Jenkins 1970 专著、Yule 1927、Slutsky、Wold 1938、Brown 的指数平滑原始出处、STL（Cleveland et al. 1990；本次检索未命中原文）、Theta 等价结果的具体形式、SBA 偏差修正、FFORMA、GJR/EGARCH 细节、"组合谜题"的说法、M3/M4/M5 中各方法的具体名次与结论、Prophet 的精度比较、各工具库的当前版本与接口、阻尼趋势在比较中表现稳健的具体研究。
 
 **例子**：SES 的 $\ell_1=11$、AR(1) 的 $\phi=0.8$ 预测序列、组合预测算例（$\sigma=1,\rho=0.5$，方差 0.75）是为说明概念构造的或为教科书结论的数值化演示。
+
 
 
 
