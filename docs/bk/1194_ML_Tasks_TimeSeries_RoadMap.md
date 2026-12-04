@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries RoadMap                            |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T02:31:23Z`                                 |
-| Updated @ | `2026-12-04T09:28:28Z`                                 |
+| Updated @ | `2026-12-04T09:34:44Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1194) |
 
@@ -134,18 +134,21 @@
       - [x] [泊松过程与点过程](/1358_ML_Tasks_TimeSeries_Math_PoissonProcess)
       - [x] [极值理论 GEV 与
         GPD](/1359_ML_Tasks_TimeSeries_Math_ExtremeValue)
-      - [ ] 鞅与随机游走检验
-      - [ ] 信息论 熵与互信息
+      - [x] [鞅与随机游走检验](/1360_ML_Tasks_TimeSeries_Math_Martingale)
+      - [x] [信息论
+        熵与互信息](/1361_ML_Tasks_TimeSeries_Math_InformationTheory)
   - 统计推断补充
-      - [ ] 块自助法与时序自助法
-      - [ ] 贝叶斯层次模型
-      - [ ] 格兰杰因果检验
-      - [ ] 因果推断基础 潜在结果
-      - [ ] 非参数核回归与 LOESS
+      - [x] [块自助法与时序自助法](/1362_ML_Tasks_TimeSeries_Math_BlockBootstrap)
+      - [x] [贝叶斯层次模型](/1363_ML_Tasks_TimeSeries_Math_BayesHierarchical)
+      - [x] [格兰杰因果检验](/1364_ML_Tasks_TimeSeries_Math_GrangerTest)
+      - [x] [因果推断基础
+        潜在结果](/1365_ML_Tasks_TimeSeries_Math_PotentialOutcomes)
+      - [x] [非参数核回归与
+        LOESS](/1366_ML_Tasks_TimeSeries_Math_KernelRegressionLOESS)
   - 时频分析补充
-      - [ ] 经验模态分解 EMD 与 VMD
-      - [ ] 小波变换与多分辨率分析
-      - [ ] 奇异谱分析 SSA
+      - [x] [经验模态分解 EMD 与 VMD](/1367_ML_Tasks_TimeSeries_Math_EMDVMD)
+      - [x] [小波变换与多分辨率分析](/1368_ML_Tasks_TimeSeries_Math_Wavelet)
+      - [x] [奇异谱分析 SSA](/1369_ML_Tasks_TimeSeries_Math_SSA)
       - [ ] 希尔伯特变换与包络
       - [ ] 数字滤波器设计 FIR IIR
       - [ ] 谱图与时频图
