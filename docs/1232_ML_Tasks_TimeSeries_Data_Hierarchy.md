@@ -2,12 +2,14 @@
 Title | ML Tasks TimeSeries Data Hierarchy
 -- | --
 Created @ | `2026-12-03T03:19:26Z`
-Updated @| `2026-12-03T03:19:26Z`
+Updated @| `2026-12-04T03:50:30Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1232)
 
 ---
 # 分层 分组序列的组织方式
+
+> **层级预测系列**：[分层 分组序列的组织方式](1232_ML_Tasks_TimeSeries_Data_Hierarchy.md)（数据与汇总矩阵）→ [层级预测与协调](1249_ML_Tasks_TimeSeries_Classical_Hierarchical.md)（协调方法）→ [分层预测的一致性指标](1313_ML_Tasks_TimeSeries_Metrics_Hierarchical.md)（评估）。
 
 现实中的时间序列常常**天然带有结构**：商品 → 品类 → 总量；门店 → 区域 → 全国；国家 → 省 → 市。这些序列之间存在**汇总关系**（子序列相加等于父序列），同时还能按多个维度交叉分组。如何**组织数据**（层次、分组、长表的 ID 设计）决定了后面能不能做**层级协调**、全局模型和一致性评估。预测协调方法见 [层级预测与协调](1249_ML_Tasks_TimeSeries_Classical_Hierarchical.md)，评估见 [分层预测的一致性指标](1313_ML_Tasks_TimeSeries_Metrics_Hierarchical.md)。
 
