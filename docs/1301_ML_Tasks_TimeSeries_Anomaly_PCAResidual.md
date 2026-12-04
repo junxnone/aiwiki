@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Anomaly PCAResidual
 -- | --
 Created @ | `2026-12-03T04:07:35Z`
-Updated @| `2026-12-03T04:07:35Z`
+Updated @| `2026-12-04T03:49:54Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1301)
 
@@ -137,6 +137,6 @@ contrib = (e ** 2).ravel()
 
 - [Jackson & Mudholkar, Control procedures for residuals associated with principal component analysis (Technometrics, 1979)](https://doi.org/10.1080/00401706.1979.10489779)
 - [Qin, Statistical process monitoring: basics and beyond (Journal of Chemometrics, 2003)](https://doi.org/10.1002/cem.800)
-- [Ku, Storer, Georgakis, Disturbance detection and isolation by dynamic principal component analysis (Chemometrics and Intelligent Laboratory Systems, 1995)](https://doi.org/10.1016/0169-7439(95)80060-M)
+- [Ku, Storer, Georgakis, Disturbance detection and isolation by dynamic principal component analysis (Chemometrics and Intelligent Laboratory Systems, 1995)](https://doi.org/10.1016/0169-7439%2895%2980060-M)
 - [Candès et al., Robust Principal Component Analysis? (JACM, 2011, arXiv 0912.3599)](https://arxiv.org/abs/0912.3599)
 
