@@ -3,13 +3,21 @@
 | Title     | ML Tasks TimeSeries Eval LTSFProtocol                  |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T04:20:40Z`                                 |
-| Updated @ | `2026-12-03T04:20:40Z`                                 |
+| Updated @ | `2026-12-04T03:51:11Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1316) |
 
 -----
 
 # 长期预测基准协议 与 Drop-last 陷阱
+
+> **时间切分与评估系列**：[数据泄漏与前视偏差](1227_ML_Tasks_TimeSeries_Data_Leakage.md)（泄漏类型）→
+> [时序交叉验证与泄漏](1254_ML_Tasks_TimeSeries_ML_TimeSeriesCV.md)（切分方法）→
+> [滚动起点回测 expanding
+> rolling](1314_ML_Tasks_TimeSeries_Eval_Backtesting.md)（评估协议）→
+> [滚动起点训练与验证集划分](1274_ML_Tasks_TimeSeries_Deep_TrainingSplit.md)（深度模型）→
+> [长期预测基准协议 与 Drop-last
+> 陷阱](1316_ML_Tasks_TimeSeries_Eval_LTSFProtocol.md)（基准协议）。
 
 **长期时间序列预测（LTSF）**的主流评测沿用 Informer（2021）确立、Autoformer 与 PatchTST
 等延续的**固定协议**：ETTh1/h2、ETTm1/m2、Weather、Electricity、Traffic、Exchange、ILI

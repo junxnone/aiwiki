@@ -2,12 +2,14 @@
 Title | ML Tasks TimeSeries Eval LTSFProtocol
 -- | --
 Created @ | `2026-12-03T04:20:40Z`
-Updated @| `2026-12-03T04:20:40Z`
+Updated @| `2026-12-04T03:51:11Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1316)
 
 ---
 # 长期预测基准协议 与 Drop-last 陷阱
+
+> **时间切分与评估系列**：[数据泄漏与前视偏差](1227_ML_Tasks_TimeSeries_Data_Leakage.md)（泄漏类型）→ [时序交叉验证与泄漏](1254_ML_Tasks_TimeSeries_ML_TimeSeriesCV.md)（切分方法）→ [滚动起点回测 expanding rolling](1314_ML_Tasks_TimeSeries_Eval_Backtesting.md)（评估协议）→ [滚动起点训练与验证集划分](1274_ML_Tasks_TimeSeries_Deep_TrainingSplit.md)（深度模型）→ [长期预测基准协议 与 Drop-last 陷阱](1316_ML_Tasks_TimeSeries_Eval_LTSFProtocol.md)（基准协议）。
 
 **长期时间序列预测（LTSF）**的主流评测沿用 Informer（2021）确立、Autoformer 与 PatchTST 等延续的**固定协议**：ETTh1/h2、ETTm1/m2、Weather、Electricity、Traffic、Exchange、ILI 等数据集，预测长度 $H\in\{96,192,336,720\}$（ILI 为 $\{24,36,48,60\}$），指标为**标准化空间的 MSE/MAE**。2023 年以来，多项工作发现这套协议及其常见实现存在**不一致与陷阱**，其中最著名的是 **drop-last**：测试集 DataLoader 默认 `drop_last=True`，导致**不同 batch size 评估的是不同的测试集**，使对比失真。本文总结协议、陷阱与规范做法。相关数据见 [LTSF 长期预测基准数据集](1221_ML_Tasks_TimeSeries_Data_LTSFBenchmarks.md)。
 
