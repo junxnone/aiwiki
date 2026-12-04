@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries RoadMap
 -- | --
 Created @ | `2026-12-03T02:31:23Z`
-Updated @| `2026-12-04T02:53:04Z`
+Updated @| `2026-12-04T03:44:22Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
 
@@ -228,6 +228,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [状态空间与 Kalman 滤波预测](/1243_ML_Tasks_TimeSeries_Classical_StateSpace)
   - [x] [结构时间序列](/1336_ML_Tasks_TimeSeries_Classical_StructuralTS)
   - [x] [VAR 向量自回归](/1244_ML_Tasks_TimeSeries_Classical_VAR)
+  - [ ] VAR 脉冲响应与方差分解
   - [x] [协整与 VECM](/1245_ML_Tasks_TimeSeries_Classical_Cointegration)
   - [x] [动态因子模型](/1246_ML_Tasks_TimeSeries_Classical_DynamicFactor)
 - 特殊数据与不确定性
@@ -236,6 +237,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [层级预测与协调](/1249_ML_Tasks_TimeSeries_Classical_Hierarchical)
   - [x] [预测组合](/1250_ML_Tasks_TimeSeries_Classical_Combination)
   - [x] [共形预测与预测区间校准](/1251_ML_Tasks_TimeSeries_Classical_Conformal)
+  - [ ] 时序共形 ACI 与 EnbPI
 - 变点与区制
   - [ ] 变点检测 PELT 与 BOCPD
   - [ ] 结构突变检验 Chow 与 Bai-Perron
@@ -283,6 +285,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [ROCKET](/0627_ML_Tasks_TimeSeries_ML_ROCKET)
   - [x] [kNN 与 DTW](/1260_ML_Tasks_TimeSeries_ML_DTW)
   - [x] [MiniRocket 与 MultiRocket](/1261_ML_Tasks_TimeSeries_ML_MiniRocket)
+  - [ ] MultiRocket 多池化算子
   - [x] [HIVE-COTE 与区间 字典方法](/1262_ML_Tasks_TimeSeries_ML_HIVECOTE)
   - [x] [tsfresh 与 catch22 特征](/1263_ML_Tasks_TimeSeries_ML_TsfreshCatch22)
 - 相似度与模式
@@ -450,6 +453,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [单层 Mamba](/0687_ML_Tasks_TimeSeries_Deep_MambaSingleLayer)
   - [x] [LM 前沿 Mamba](/1169_LM_Frontier_Mamba)
   - [x] [S5 与 LRU](/1284_ML_Tasks_TimeSeries_Deep_S5LRU)
+  - [ ] LRU 线性循环单元
   - [x] [SSM 与 Transformer 的取舍](/1285_ML_Tasks_TimeSeries_Deep_SSMvsTransformer)
 - SSM 与线性 RNN 补充
   - [ ] Mamba-2 与 SSD
@@ -466,6 +470,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [生成式总览](/0607_ML_Tasks_TimeSeries_Generative)
   - [x] [TS2Vec](/0646_ML_Tasks_TimeSeries_Generative_TS2Vec)
   - [x] [CoST 与 TNC](/1286_ML_Tasks_TimeSeries_Generative_CoSTTNC)
+  - [ ] TNC 时间邻域编码
   - [x] [TF-C 时频一致性对比](/1287_ML_Tasks_TimeSeries_Generative_TFC)
   - [x] [SimMTM 掩码重构预训练](/1288_ML_Tasks_TimeSeries_Generative_SimMTM)
 - 生成式预测与填补
@@ -516,6 +521,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [Tokenizer](/0822_LM_Train_Tokenizer)
   - [x] [LoRA](/0406_LM_FT_LoRA)
   - [x] [零样本评估与基准 GIFT-Eval](/1294_ML_Tasks_TimeSeries_Foundation_ZeroShotBenchmark)
+  - [ ] GIFT-Eval 基准详解
   - [x] [微调 全参数 LoRA 线性探测](/1295_ML_Tasks_TimeSeries_Foundation_FineTuning)
   - [x] [协变量与多变量支持](/1296_ML_Tasks_TimeSeries_Foundation_Covariates)
   - [x] [上下文长度与概率输出](/1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput)
@@ -721,6 +727,9 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
 - 库与框架
   - [x] [statsmodels 与 pmdarima](/1319_ML_Tasks_TimeSeries_Tools_statsmodels)
   - [x] [statsforecast 与 NeuralForecast](/1320_ML_Tasks_TimeSeries_Tools_Nixtla)
+  - [ ] statsforecast 详解
+  - [ ] mlforecast 详解
+  - [ ] neuralforecast 详解
   - [x] [sktime 与 Darts](/1321_ML_Tasks_TimeSeries_Tools_sktimeDarts)
   - [x] [GluonTS 与 PyTorch Forecasting](/1322_ML_Tasks_TimeSeries_Tools_GluonTSPTF)
   - [x] [Time-Series-Library 复现](/1323_ML_Tasks_TimeSeries_Tools_TimeSeriesLibrary)
@@ -779,5 +788,6 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1194)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
   - [x] [Pandas RoadMap](https://junxnone.github.io/xwiki/#/0338_Pandas_RoadMap)
   - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
+
 
 
