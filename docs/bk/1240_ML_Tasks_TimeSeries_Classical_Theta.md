@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Classical Theta                    |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T03:25:50Z`                                 |
-| Updated @ | `2026-12-03T03:25:50Z`                                 |
+| Updated @ | `2026-12-04T03:50:22Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1240) |
 
@@ -132,10 +132,10 @@ m = DartsTheta(season_mode="multiplicative"); m.fit(series); pred = m.predict(12
 
   - [Assimakopoulos & Nikolopoulos, The theta model: a decomposition
     approach to forecasting (International Journal of
-    Forecasting, 2000)](https://doi.org/10.1016/S0169-2070\(00\)00066-2)
+    Forecasting, 2000)](https://doi.org/10.1016/S0169-2070%2800%2900066-2)
   - [Hyndman & Billah, Unmasking the Theta method (International Journal
     of
-    Forecasting, 2003)](https://doi.org/10.1016/S0169-2070\(01\)00143-1)
+    Forecasting, 2003)](https://doi.org/10.1016/S0169-2070%2801%2900143-1)
   - [Fiorucci et al., Models for optimising the theta method and their
     relationship to state space models
     (IJF, 2016)](https://doi.org/10.1016/j.ijforecast.2016.02.005)
