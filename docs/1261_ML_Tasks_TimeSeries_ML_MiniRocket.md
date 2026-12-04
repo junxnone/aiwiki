@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries ML MiniRocket
 -- | --
 Created @ | `2026-12-03T03:40:38Z`
-Updated @| `2026-12-03T03:40:38Z`
+Updated @| `2026-12-04T03:51:52Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1261)
 
@@ -10,6 +10,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1261)
 # MiniRocket 与 MultiRocket
 
 **ROCKET**（Dempster et al., 2020）用大量**随机卷积核**提取序列特征，再接线性分类器，以接近线性的复杂度达到了与 HIVE-COTE 相当的精度。其后继者 **MiniRocket** 与 **MultiRocket** 通过**确定性**核与更多特征，把速度再提升 **数十倍至百倍**，同时精度不降反升，成为时间序列分类的"默认首选"。ROCKET 原理见 [ROCKET](0627_ML_Tasks_TimeSeries_ML_ROCKET.md)。
+
+> **延伸阅读**：MultiRocket 的四种池化算子与差分表示，见 [MultiRocket 多池化算子](1346_ML_Tasks_TimeSeries_ML_MultiRocket.md)。
 
 ## 回顾：ROCKET
 
