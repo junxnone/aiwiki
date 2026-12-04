@@ -546,10 +546,7 @@
   - 1 入门与全局
     - 总览
       - [经典统计时间序列模型](/0604_ML_Tasks_TimeSeries_Classical)
-        - [ETS 状态空间框架](/1335_ML_Tasks_TimeSeries_Classical_ETSStateSpace)
-        - [结构时间序列](/1336_ML_Tasks_TimeSeries_Classical_StructuralTS)
       - [机器学习时间序列模型](/0605_ML_Tasks_TimeSeries_ML)
-        - [DTW 算法与约束](/1337_ML_Tasks_TimeSeries_ML_DTWAlgorithm)
       - [深度学习时间序列模型](/0606_ML_Tasks_TimeSeries_Deep)
       - [生成式时间序列模型](/0607_ML_Tasks_TimeSeries_Generative)
       - [时间序列-Foundation Model](/0608_ML_Tasks_TimeSeries_Foundation)
@@ -577,10 +574,12 @@
       - [白噪声与随机游走](/1210_ML_Tasks_TimeSeries_Math_WhiteNoiseRandomWalk)
       - [自协方差与自相关函数](/1211_ML_Tasks_TimeSeries_Math_ACF)
       - [平稳性 弱平稳与严平稳](/1212_ML_Tasks_TimeSeries_Math_Stationarity)
+      - [遍历性与单条序列估计](/1332_ML_Tasks_TimeSeries_Math_Ergodicity)
       - [长记忆与分数差分](/1213_ML_Tasks_TimeSeries_Math_LongMemory)
     - 数理统计
       - [单位根检验 ADF 与 KPSS](/1214_ML_Tasks_TimeSeries_Math_UnitRoot)
       - [Ljung-Box 白噪声检验与序列相关检验](/1215_ML_Tasks_TimeSeries_Math_ResidualTests)
+      - [序列相关与异方差检验](/1333_ML_Tasks_TimeSeries_Math_SerialCorrelationTests)
     - 信号处理
       - [功率谱与周期图](/1216_ML_Tasks_TimeSeries_Math_Spectrum)
       - [自适应滤波与平滑](/1217_ML_Tasks_TimeSeries_Math_AdaptiveFilter)
@@ -602,6 +601,7 @@
       - [差分与对数变换 Box-Cox](/1228_ML_Tasks_TimeSeries_Data_Transform)
       - [RevIN 可逆实例归一化](/1229_ML_Tasks_TimeSeries_Data_RevIN)
       - [季节 趋势分解 STL](/1230_ML_Tasks_TimeSeries_Data_STL)
+      - [X-13 与 MSTL 分解](/1334_ML_Tasks_TimeSeries_Data_X13MSTL)
       - [滑窗与样本构造](/1231_ML_Tasks_TimeSeries_Data_Windowing)
       - [分层 分组序列的组织方式](/1232_ML_Tasks_TimeSeries_Data_Hierarchy)
   - 4 评估与实验方法
@@ -628,11 +628,13 @@
       - [残差诊断](/1238_ML_Tasks_TimeSeries_Classical_Diagnostics)
     - 指数平滑与成分模型
       - [简单 Holt Holt-Winters 指数平滑与 ETS](/1239_ML_Tasks_TimeSeries_Classical_ExpSmoothing)
+      - [ETS 状态空间框架](/1335_ML_Tasks_TimeSeries_Classical_ETSStateSpace)
       - [Theta 方法](/1240_ML_Tasks_TimeSeries_Classical_Theta)
       - [TBATS 与多季节](/1241_ML_Tasks_TimeSeries_Classical_TBATS)
       - [Prophet 与可加模型](/1242_ML_Tasks_TimeSeries_Classical_Prophet)
     - 状态空间与多变量
       - [状态空间与 Kalman 滤波预测](/1243_ML_Tasks_TimeSeries_Classical_StateSpace)
+      - [结构时间序列](/1336_ML_Tasks_TimeSeries_Classical_StructuralTS)
       - [VAR 向量自回归](/1244_ML_Tasks_TimeSeries_Classical_VAR)
       - [协整与 VECM](/1245_ML_Tasks_TimeSeries_Classical_Cointegration)
       - [动态因子模型](/1246_ML_Tasks_TimeSeries_Classical_DynamicFactor)
@@ -657,6 +659,7 @@
     - 分类与表示
       - [ROCKET](/0627_ML_Tasks_TimeSeries_ML_ROCKET)
       - [kNN 与 动态时间规整 DTW](/1260_ML_Tasks_TimeSeries_ML_DTW)
+      - [DTW 算法与约束](/1337_ML_Tasks_TimeSeries_ML_DTWAlgorithm)
       - [MiniRocket 与 MultiRocket](/1261_ML_Tasks_TimeSeries_ML_MiniRocket)
       - [HIVE-COTE 与区间 字典方法](/1262_ML_Tasks_TimeSeries_ML_HIVECOTE)
       - [tsfresh 与 catch22 特征](/1263_ML_Tasks_TimeSeries_ML_TsfreshCatch22)
@@ -801,11 +804,6 @@
       - [预测结果与业务决策的衔接](/1331_ML_Tasks_TimeSeries_Engineering_Decision)
   - 22 竞赛与案例
   - 23 相关 RoadMap
-  - Data
-    - [X-13 与 MSTL 分解](/1334_ML_Tasks_TimeSeries_Data_X13MSTL)
-  - Math
-    - [遍历性与单条序列估计](/1332_ML_Tasks_TimeSeries_Math_Ergodicity)
-    - [序列相关与异方差检验](/1333_ML_Tasks_TimeSeries_Math_SerialCorrelationTests)
 - [大模型](/0408_LM)
   - [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)
   - [Lifecycle](/0817_LM_Lifecycle)
@@ -1395,4 +1393,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1055361204</sub></kbd>
+<kbd><sub>@1056441204</sub></kbd>
