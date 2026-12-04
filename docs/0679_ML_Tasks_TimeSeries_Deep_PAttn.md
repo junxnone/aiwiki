@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Deep PAttn
 -- | --
 Created @ | `2026-11-20T09:16:47Z`
-Updated @| `2026-11-20T09:18:36Z`
+Updated @| `2026-12-04T03:01:26Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/679)
 
@@ -107,10 +107,26 @@ $$
 - 实用上，PAttn 可以作为轻量基线：参数少、速度快，评估新的 LLM 预测方法时应与之对比；
 - 注意：PAttn 的结论建立在论文使用的基准与设置上，不同数据规模下最佳编码器会变化（如大数据集用 LTrsf）。
 
+## 6. 对比与实用建议 [解读]
+
+| 角色 | 结构 | 参数量与速度 | 适用 |
+| --- | --- | --- | --- |
+| 线性基线 [DLinear](/0630_ML_Tasks_TimeSeries_Deep_DLinear) | 分解 + 线性 | 极小、极快 | 先做的第一基线 |
+| **PAttn** | 分块 + 单层注意力 + 线性 | 很小、很快 | 评估"复杂结构是否必要"的对照 |
+| [PatchTST](/0638_ML_Tasks_TimeSeries_Deep_PatchTST) | 分块 + 多层 Transformer | 中等 | 通用强基线 |
+| LLM 类（GPT4TS、Time-LLM、CALF） | 分块 + 预训练 LLM | 极大、极慢 | 论文结论：未见稳定收益 |
+
+表中：按结构复杂度由低到高排列，PAttn 位于线性基线与 PatchTST 之间，用来检验"增加的复杂度是否真正带来了收益"。
+
+- **用法** `[经验]`：评审或自研模型时，把 PAttn 作为"最低复杂度的注意力对照"，如果新方法不能显著超过它，复杂度就没有被证明是合理的；
+- **注意**：论文结论针对**传统预测基准**；在需要文本、推理的多模态任务上结论可能不同，见 [LLM 对时序预测有用吗](/0661_ML_Tasks_TimeSeries_Foundation_LLMUseful)；
+- 公平比较要求见 [消融实验与超参数公平比较](/1318_ML_Tasks_TimeSeries_Eval_Ablation)。
+
 ## Reference
 
 - Merrill M A, Gupta V, Althoff T, Hartvigsen T. Are Language Models Actually Useful for Time Series Forecasting? NeurIPS 2024. arXiv:2406.16964
 - Zhou T 等. One Fits All: Power General Time Series Analysis by Pretrained LM (OneFitsAll/GPT4TS). NeurIPS 2023.
 - Jin M 等. Time-LLM: Time Series Forecasting by Reprogramming Large Language Models. ICLR 2024.
 - Liu P 等. Taming Pre-trained LLMs for Generalised Time Series Forecasting via Cross-modal Knowledge Distillation (CALF). 2024.
+
 
