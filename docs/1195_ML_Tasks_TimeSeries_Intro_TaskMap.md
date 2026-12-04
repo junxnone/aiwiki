@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Intro TaskMap
 -- | --
 Created @ | `2026-12-03T02:50:51Z`
-Updated @| `2026-12-03T02:50:51Z`
+Updated @| `2026-12-04T02:58:34Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1195)
 
@@ -68,6 +68,41 @@ flowchart LR
 | 基准 | ETT、M4、M5 | SMD、MSL、UCR-Anomaly | UCR/UEA 档案 |
 
 数据集详见 [时间序列数据集](0623_Datasets_TS.md)，指标详见 [评估指标与协议](0610_ML_Tasks_TimeSeries_Metrics.md)。
+
+## 一个端到端示例：同一份电表数据的五种任务
+
+以一户居民的小时级用电量序列 $x_1,\dots,x_T$ 为例，同一份数据可以定义出完全不同的任务：
+
+| 任务 | 输入 | 输出 | 典型损失 | 典型指标 |
+| -- | -- | -- | -- | -- |
+| 预测 | 过去 7 天 | 未来 24 小时用电 | MSE / pinball | MASE、WQL |
+| 异常检测 | 当前窗口 | 每个点的异常分数 | 重构误差 / 预测误差 | VUS-PR、事件 F1 |
+| 分类 | 一天的曲线 | 工作日 / 假日 / 空置 | 交叉熵 | 准确率、宏 F1 |
+| 插补 | 含缺口的序列 | 缺失读数 | 被遮蔽点上的 MSE | MAE、RMSE |
+| 聚类 | 多户的日曲线 | 用电模式类别 | 无（聚类目标） | 轮廓系数 |
+
+表后说明：输入输出的形状与损失不同，但使用的数据是同一份；这决定了**同一个表示模型**（如基础模型）可以被多任务复用。
+
+### 统一视角：掩码建模
+
+所有任务都可以写成"用被遮住一部分的序列，恢复被遮住的部分"：
+
+$$
+\hat{\mathbf x}=f_\theta\bigl(\mathbf x\odot\mathbf m,\ \mathbf m\bigr),\qquad \mathcal L=\bigl\lVert(1-\mathbf m)\odot(\hat{\mathbf x}-\mathbf x)\bigr\rVert^{2}
+$$
+
+其中：
+
+- $\mathbf m\in\{0,1\}^{T}$：掩码，1 表示可见、0 表示被遮；$\odot$ 为逐元素乘；
+- **预测**：遮住序列**末尾**一段（$\mathbf m$ 为前缀）；**插补**：遮住**中间随机段**；**异常检测**：遮住后看恢复误差（**重构类**，见 [重构类 USAD 与 LSTM-AE](1303_ML_Tasks_TimeSeries_Anomaly_Reconstruction.md)）；
+- **分类/聚类**：从中间表示取 token 做下游头；
+- 这种统一就是 [MOMENT](0659_ML_Tasks_TimeSeries_Foundation_MOMENT.md) 与 [SimMTM 掩码重构预训练](1288_ML_Tasks_TimeSeries_Generative_SimMTM.md) 等多任务预训练的出发点。
+
+## 常见误区
+
+1. **把异常检测当二分类**：标签稀少且边界模糊，评估要用事件级指标，见 [点调整 PA 的陷阱与 VUS 指标](1306_ML_Tasks_TimeSeries_Anomaly_PointAdjust.md)；
+2. **用分类的随机划分评估预测**：会造成时间泄漏，见 [数据泄漏与前视偏差](1227_ML_Tasks_TimeSeries_Data_Leakage.md)；
+3. **忽略任务之间的转换**：异常检测可用预测误差，分类可用预测模型的表示，见上文"任务之间的转换"。
 
 ## Reference
 
