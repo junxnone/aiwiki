@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-12-04 11:46&nbsp;&nbsp; [TNC 时间邻域编码](/1349_ML_Tasks_TimeSeries_Generative_TNC)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TNC
+- 2026-12-04 11:46&nbsp;&nbsp; [LRU 线性循环单元](/1348_ML_Tasks_TimeSeries_Deep_LRU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LRU
 - 2026-12-04 11:45&nbsp;&nbsp; [GIFT-Eval 基准详解](/1347_ML_Tasks_TimeSeries_Foundation_GIFTEval)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:GIFTEval
 - 2026-12-04 11:45&nbsp;&nbsp; [MultiRocket 多池化算子](/1346_ML_Tasks_TimeSeries_ML_MultiRocket)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:MultiRocket
 - 2026-12-04 11:45&nbsp;&nbsp; [字典方法 TDE 与 WEASEL](/1345_ML_Tasks_TimeSeries_ML_DictionaryClassifiers)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:DictionaryClassifiers
@@ -1317,7 +1319,9 @@
 
 #### **Updated**
 
-- 2026-12-04 11:45&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-04 11:46&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-04 11:46&nbsp;&nbsp; [TNC 时间邻域编码](/1349_ML_Tasks_TimeSeries_Generative_TNC)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TNC
+- 2026-12-04 11:46&nbsp;&nbsp; [LRU 线性循环单元](/1348_ML_Tasks_TimeSeries_Deep_LRU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LRU
 - 2026-12-04 11:45&nbsp;&nbsp; [GIFT-Eval 基准详解](/1347_ML_Tasks_TimeSeries_Foundation_GIFTEval)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:GIFTEval
 - 2026-12-04 11:45&nbsp;&nbsp; [MultiRocket 多池化算子](/1346_ML_Tasks_TimeSeries_ML_MultiRocket)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:MultiRocket
 - 2026-12-04 11:45&nbsp;&nbsp; [字典方法 TDE 与 WEASEL](/1345_ML_Tasks_TimeSeries_ML_DictionaryClassifiers)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:DictionaryClassifiers

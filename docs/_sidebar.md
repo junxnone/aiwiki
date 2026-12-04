@@ -554,7 +554,9 @@
         - [区间方法 CIF 与 DrCIF](/1344_ML_Tasks_TimeSeries_ML_IntervalClassifiers)
         - [MultiRocket 多池化算子](/1346_ML_Tasks_TimeSeries_ML_MultiRocket)
       - [深度学习时间序列模型](/0606_ML_Tasks_TimeSeries_Deep)
+        - [LRU 线性循环单元](/1348_ML_Tasks_TimeSeries_Deep_LRU)
       - [生成式时间序列模型](/0607_ML_Tasks_TimeSeries_Generative)
+        - [TNC 时间邻域编码](/1349_ML_Tasks_TimeSeries_Generative_TNC)
       - [时间序列-Foundation Model](/0608_ML_Tasks_TimeSeries_Foundation)
         - [GIFT-Eval 基准详解](/1347_ML_Tasks_TimeSeries_Foundation_GIFTEval)
       - [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)
@@ -1404,4 +1406,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1146131204</sub></kbd>
+<kbd><sub>@1147551204</sub></kbd>

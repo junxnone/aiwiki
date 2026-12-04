@@ -11656,6 +11656,24 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Deep LRU",
+      "group": 5,
+      "title": "LRU 线性循环单元",
+      "url": "https://junxnone.github.io/aiwiki/#/1348_ML_Tasks_TimeSeries_Deep_LRU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative TNC",
+      "group": 5,
+      "title": "TNC 时间邻域编码",
+      "url": "https://junxnone.github.io/aiwiki/#/1349_ML_Tasks_TimeSeries_Generative_TNC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -18662,6 +18680,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep LRU",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML Tasks TimeSeries Generative",
       "target": "aiwiki ML Tasks TimeSeries Generative TimeGrad",
       "value": 5,
@@ -18734,6 +18759,13 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Generative",
       "target": "aiwiki ML Tasks TimeSeries Generative CRPS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative TNC",
       "value": 5,
       "visible": true,
       "expand": true
