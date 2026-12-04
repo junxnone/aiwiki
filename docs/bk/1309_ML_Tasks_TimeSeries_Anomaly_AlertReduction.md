@@ -3,13 +3,22 @@
 | Title     | ML Tasks TimeSeries Anomaly AlertReduction             |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T04:14:18Z`                                 |
-| Updated @ | `2026-12-03T04:14:18Z`                                 |
+| Updated @ | `2026-12-04T03:49:47Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1309) |
 
 -----
 
 # 告警降噪与根因分析
+
+> **异常检测评估与落地系列**：[异常检测基准 SMD MSL SWaT
+> UCR-Anomaly](1222_ML_Tasks_TimeSeries_Data_AnomalyBenchmarks.md)（数据集清单）→
+> [基准 TSB-AD 与数据质量问题](1308_ML_Tasks_TimeSeries_Anomaly_TSBAD.md)（基准缺陷）→
+> [点调整 PA 的陷阱与 VUS
+> 指标](1306_ML_Tasks_TimeSeries_Anomaly_PointAdjust.md)（指标）→
+> [阈值选择 POT
+> 与动态阈值](1307_ML_Tasks_TimeSeries_Anomaly_Threshold.md)（阈值）→
+> [告警降噪与根因分析](1309_ML_Tasks_TimeSeries_Anomaly_AlertReduction.md)（告警）。
 
 异常检测模型产出的是**异常分数/异常点**，而运维、产线需要的是**可行动的告警**：数量少、不重复、不抖动，并能指出\*\*"哪里出了问题、为什么"**。把检测结果直接变成告警，往往导致**告警风暴\*\*（一个故障触发数百条告警）、**告警疲劳**（人们开始忽略告警），以及**无法定位根因**。本文介绍从"分数"到"可行动告警"的后处理：**降噪（去抖、聚合、抑制）**与**根因分析（RCA）**。阈值见
 [阈值选择 POT 与动态阈值](1307_ML_Tasks_TimeSeries_Anomaly_Threshold.md)，场景见
