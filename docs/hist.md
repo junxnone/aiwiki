@@ -1307,6 +1307,18 @@
 
 #### **Updated**
 
+- 2026-12-04 11:01&nbsp;&nbsp; [MambaSingleLayer](/0687_ML_Tasks_TimeSeries_Deep_MambaSingleLayer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MambaSingleLayer
+- 2026-12-04 11:01&nbsp;&nbsp; [MultiPatchFormer](/0686_ML_Tasks_TimeSeries_Deep_MultiPatchFormer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MultiPatchFormer
+- 2026-12-04 11:01&nbsp;&nbsp; [Crossformer](/0685_ML_Tasks_TimeSeries_Deep_Crossformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Crossformer
+- 2026-12-04 11:01&nbsp;&nbsp; [Pyraformer](/0684_ML_Tasks_TimeSeries_Deep_Pyraformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Pyraformer
+- 2026-12-04 11:01&nbsp;&nbsp; [MICN](/0683_ML_Tasks_TimeSeries_Deep_MICN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MICN
+- 2026-12-04 11:01&nbsp;&nbsp; [Chronos2](/0682_ML_Tasks_TimeSeries_Foundation_Chronos2)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:Chronos2
+- 2026-12-04 11:01&nbsp;&nbsp; [TiRex](/0681_ML_Tasks_TimeSeries_Foundation_TiRex)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:TiRex
+- 2026-12-04 11:01&nbsp;&nbsp; [KANAD](/0680_ML_Tasks_TimeSeries_Anomaly_KANAD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:KANAD
+- 2026-12-04 11:01&nbsp;&nbsp; [PAttn](/0679_ML_Tasks_TimeSeries_Deep_PAttn)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:PAttn
+- 2026-12-04 11:01&nbsp;&nbsp; [TimeFilter](/0678_ML_Tasks_TimeSeries_Deep_TimeFilter)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TimeFilter
+- 2026-12-04 11:01&nbsp;&nbsp; [WPMixer](/0677_ML_Tasks_TimeSeries_Deep_WPMixer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:WPMixer
+- 2026-12-04 11:01&nbsp;&nbsp; [FiLM](/0676_ML_Tasks_TimeSeries_Deep_FiLM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:FiLM
 - 2026-12-04 10:58&nbsp;&nbsp; [医疗信号 ECG EEG 分类](/1204_ML_Tasks_TimeSeries_Scenario_Medical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Medical
 - 2026-12-04 10:58&nbsp;&nbsp; [云运维与容量规划](/1203_ML_Tasks_TimeSeries_Scenario_AIOps)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:AIOps
 - 2026-12-04 10:58&nbsp;&nbsp; [工业设备预测性维护](/1202_ML_Tasks_TimeSeries_Scenario_Maintenance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Maintenance
@@ -2269,20 +2281,8 @@
 - 2026-11-23 10:43&nbsp;&nbsp; [量化数据类型（FP8/MX/NF4）](/0700_MO_Quantization_DataType)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:DataType
 - 2026-11-23 10:43&nbsp;&nbsp; [量化基础原理](/0699_MO_Quantization_Basics)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:Basics
 - 2026-11-23 10:01&nbsp;&nbsp; [Distilling the Knowledge in a Neural Network](/0208_MO_KD_s)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:s
-- 2026-11-20 17:27&nbsp;&nbsp; [MambaSingleLayer](/0687_ML_Tasks_TimeSeries_Deep_MambaSingleLayer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MambaSingleLayer
-- 2026-11-20 17:25&nbsp;&nbsp; [MultiPatchFormer](/0686_ML_Tasks_TimeSeries_Deep_MultiPatchFormer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MultiPatchFormer
-- 2026-11-20 17:23&nbsp;&nbsp; [Crossformer](/0685_ML_Tasks_TimeSeries_Deep_Crossformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Crossformer
-- 2026-11-20 17:22&nbsp;&nbsp; [Pyraformer](/0684_ML_Tasks_TimeSeries_Deep_Pyraformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Pyraformer
-- 2026-11-20 17:22&nbsp;&nbsp; [MICN](/0683_ML_Tasks_TimeSeries_Deep_MICN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MICN
-- 2026-11-20 17:20&nbsp;&nbsp; [Chronos2](/0682_ML_Tasks_TimeSeries_Foundation_Chronos2)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:Chronos2
-- 2026-11-20 17:18&nbsp;&nbsp; [TiRex](/0681_ML_Tasks_TimeSeries_Foundation_TiRex)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:TiRex
-- 2026-11-20 17:18&nbsp;&nbsp; [PAttn](/0679_ML_Tasks_TimeSeries_Deep_PAttn)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:PAttn
-- 2026-11-20 17:17&nbsp;&nbsp; [KANAD](/0680_ML_Tasks_TimeSeries_Anomaly_KANAD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:KANAD
-- 2026-11-20 17:16&nbsp;&nbsp; [TimeFilter](/0678_ML_Tasks_TimeSeries_Deep_TimeFilter)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TimeFilter
 - 2026-11-20 17:16&nbsp;&nbsp; [MSGNet](/0675_ML_Tasks_TimeSeries_Deep_MSGNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MSGNet
-- 2026-11-20 17:15&nbsp;&nbsp; [WPMixer](/0677_ML_Tasks_TimeSeries_Deep_WPMixer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:WPMixer
 - 2026-11-20 17:14&nbsp;&nbsp; [Koopa](/0672_ML_Tasks_TimeSeries_Deep_Koopa)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Koopa
-- 2026-11-20 17:14&nbsp;&nbsp; [FiLM](/0676_ML_Tasks_TimeSeries_Deep_FiLM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:FiLM
 - 2026-11-20 17:06&nbsp;&nbsp; [SCINet](/0674_ML_Tasks_TimeSeries_Deep_SCINet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SCINet
 - 2026-11-20 17:05&nbsp;&nbsp; [FreTS](/0673_ML_Tasks_TimeSeries_Deep_FreTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:FreTS
 - 2026-11-20 17:03&nbsp;&nbsp; [TiDE](/0671_ML_Tasks_TimeSeries_Deep_TiDE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TiDE
