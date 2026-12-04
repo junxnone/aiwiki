@@ -1301,7 +1301,7 @@
 
 #### **Updated**
 
-- 2026-12-03 13:00&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-04 10:47&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-03 12:26&nbsp;&nbsp; [预测结果与业务决策的衔接](/1331_ML_Tasks_TimeSeries_Engineering_Decision)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Decision
 - 2026-12-03 12:26&nbsp;&nbsp; [预测监控与回溯评估](/1330_ML_Tasks_TimeSeries_Engineering_Monitoring)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Monitoring
 - 2026-12-03 12:26&nbsp;&nbsp; [概念漂移与再训练策略](/1329_ML_Tasks_TimeSeries_Engineering_Drift)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Drift
