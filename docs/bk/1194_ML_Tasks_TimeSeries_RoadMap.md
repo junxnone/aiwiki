@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries RoadMap                            |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T02:31:23Z`                                 |
-| Updated @ | `2026-12-04T09:34:44Z`                                 |
+| Updated @ | `2026-12-04T09:41:34Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1194) |
 
@@ -150,13 +150,15 @@
       - [x] [小波变换与多分辨率分析](/1368_ML_Tasks_TimeSeries_Math_Wavelet)
       - [x] [奇异谱分析 SSA](/1369_ML_Tasks_TimeSeries_Math_SSA)
       - [ ] 希尔伯特变换与包络
-      - [ ] 数字滤波器设计 FIR IIR
-      - [ ] 谱图与时频图
+      - [x] [数字滤波器设计 FIR
+        IIR](/1371_ML_Tasks_TimeSeries_Math_DigitalFilter)
+      - [x] [谱图与时频图](/1372_ML_Tasks_TimeSeries_Math_Spectrogram)
   - 优化与矩阵补充
-      - [ ] 低秩近似与张量分解
-      - [ ] 稀疏表示与 Lasso 路径
-      - [ ] 最优传输与 Wasserstein 距离
-      - [ ] ADMM 与凸优化
+      - [x] [低秩近似与张量分解](/1373_ML_Tasks_TimeSeries_Math_LowRankTensor)
+      - [x] [稀疏表示与 Lasso 路径](/1374_ML_Tasks_TimeSeries_Math_SparseLasso)
+      - [x] [最优传输与 Wasserstein
+        距离](/1375_ML_Tasks_TimeSeries_Math_OptimalTransport)
+      - [x] [ADMM 与凸优化](/1376_ML_Tasks_TimeSeries_Math_ADMM)
 
 ## 3 数据与预处理
 
@@ -192,9 +194,11 @@
       - [x] [滑窗与样本构造](/1231_ML_Tasks_TimeSeries_Data_Windowing)
       - [x] [分层 分组序列的组织方式](/1232_ML_Tasks_TimeSeries_Data_Hierarchy)
   - 更多数据集
-      - [ ] 能源 气象 交通公开数据集
-      - [ ] 医疗生理信号数据集 PhysioNet
-      - [ ] 金融行情数据源
+      - [x] [能源 气象
+        交通公开数据集](/1377_ML_Tasks_TimeSeries_Data_PublicDatasets)
+      - [x] [医疗生理信号数据集
+        PhysioNet](/1378_ML_Tasks_TimeSeries_Data_PhysioNet)
+      - [x] [金融行情数据源](/1379_ML_Tasks_TimeSeries_Data_MarketData)
       - [ ] 工业退化数据集 C-MAPSS
       - [ ] 时空数据集 METR-LA 与 PEMS
       - [ ] 时序数据库 InfluxDB 与 TimescaleDB
