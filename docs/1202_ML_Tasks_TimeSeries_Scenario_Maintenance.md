@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Scenario Maintenance
 -- | --
 Created @ | `2026-12-03T02:51:32Z`
-Updated @| `2026-12-04T02:58:50Z`
+Updated @| `2026-12-04T03:52:06Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1202)
 
@@ -126,6 +126,6 @@ $$
 ## Reference
 
 - [Saxena et al., Damage propagation modeling for aircraft engine run-to-failure simulation (PHM 2008, C-MAPSS)](https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data)
-- [Lei et al., Machinery health prognostics: A systematic review (Mechanical Systems and Signal Processing, 2018)](https://doi.org/10.1016/j.ymssp.2017.11.024)
+- [Lei et al., Machinery health prognostics: A systematic review (Mechanical Systems and Signal Processing, 2018)](https://doi.org/10.1016/j.ymssp.2017.11.016)
 - [Case Western Reserve University Bearing Data Center（轴承故障数据）](https://engineering.case.edu/bearingdatacenter)
 
