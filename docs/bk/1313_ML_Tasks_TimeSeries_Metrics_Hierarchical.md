@@ -3,13 +3,18 @@
 | Title     | ML Tasks TimeSeries Metrics Hierarchical               |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T04:14:40Z`                                 |
-| Updated @ | `2026-12-03T04:14:40Z`                                 |
+| Updated @ | `2026-12-04T03:51:09Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1313) |
 
 -----
 
 # 分层预测的一致性指标
+
+> **层级预测系列**：[分层
+> 分组序列的组织方式](1232_ML_Tasks_TimeSeries_Data_Hierarchy.md)（数据与汇总矩阵）→
+> [层级预测与协调](1249_ML_Tasks_TimeSeries_Classical_Hierarchical.md)（协调方法）→
+> [分层预测的一致性指标](1313_ML_Tasks_TimeSeries_Metrics_Hierarchical.md)（评估）。
 
 分层（层级）时间序列（总量 → 品类 → SKU；全国 → 区域 →
 门店）有两个评估层面：①**精度**——各层预测有多准；②**一致性（coherence）**——各层预测是否满足汇总约束（下层之和等于上层）。独立预测通常**不一致**，协调之后保证一致，并往往提高精度。评估时要**同时报告各层精度、整体精度、一致性及协调的改进**，避免只看底层或只看总量。方法见
@@ -130,11 +135,13 @@ def skill(err_rec, err_base):
     reconciliation for hierarchical and grouped time series through
     trace minimization
     (JASA, 2019)](https://doi.org/10.1080/01621459.2018.1448825)
-  - [Athanasopoulos et al., Forecast reconciliation: A geometric view
-    with new insights on bias correction
-    (IJF, 2024)](https://doi.org/10.1016/j.ijforecast.2023.06.001)
-  - [Panagiotelis et al., Probabilistic forecast reconciliation:
-    Properties, evaluation and score optimisation (EJOR, 2023,
-    arXiv 2103.11128)](https://arxiv.org/abs/2103.11128)
+  - [Panagiotelis, Athanasopoulos, Gamakumara, Hyndman, Forecast
+    reconciliation: A geometric view with new insights on bias
+    correction
+    (IJF, 2021)](https://doi.org/10.1016/j.ijforecast.2020.06.004)
+  - [Panagiotelis, Gamakumara, Athanasopoulos, Hyndman, Probabilistic
+    forecast reconciliation: Properties, evaluation and score
+    optimisation
+    (EJOR, 2023)](https://doi.org/10.1016/j.ejor.2022.07.040)
   - [Forecasting: Principles and Practice - Forecasting hierarchical and
     grouped time series](https://otexts.com/fpp3/hierarchical.html)
