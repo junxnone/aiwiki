@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-04 17:28&nbsp;&nbsp; [极值理论 GEV 与 GPD](/1359_ML_Tasks_TimeSeries_Math_ExtremeValue)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ExtremeValue
+- 2026-12-04 17:28&nbsp;&nbsp; [泊松过程与点过程](/1358_ML_Tasks_TimeSeries_Math_PoissonProcess)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:PoissonProcess
+- 2026-12-04 17:28&nbsp;&nbsp; [马尔可夫链与平稳分布](/1357_ML_Tasks_TimeSeries_Math_MarkovChain)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:MarkovChain
+- 2026-12-04 17:28&nbsp;&nbsp; [综述与经典论文阅读清单](/1356_ML_Tasks_TimeSeries_Intro_ReadingList)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:ReadingList
 - 2026-12-04 17:27&nbsp;&nbsp; [时序术语表与符号约定](/1355_ML_Tasks_TimeSeries_Intro_Glossary)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Glossary
 - 2026-12-04 17:27&nbsp;&nbsp; [项目 时序分类 UCR 基准](/1354_ML_Tasks_TimeSeries_Project_UCRClassification)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:UCRClassification
 - 2026-12-04 17:27&nbsp;&nbsp; [项目 基础模型零样本对比实验](/1353_ML_Tasks_TimeSeries_Project_FoundationModelCompare)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:FoundationModelCompare
@@ -1325,13 +1329,17 @@
 
 #### **Updated**
 
+- 2026-12-04 17:28&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-04 17:28&nbsp;&nbsp; [极值理论 GEV 与 GPD](/1359_ML_Tasks_TimeSeries_Math_ExtremeValue)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ExtremeValue
+- 2026-12-04 17:28&nbsp;&nbsp; [泊松过程与点过程](/1358_ML_Tasks_TimeSeries_Math_PoissonProcess)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:PoissonProcess
+- 2026-12-04 17:28&nbsp;&nbsp; [马尔可夫链与平稳分布](/1357_ML_Tasks_TimeSeries_Math_MarkovChain)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:MarkovChain
+- 2026-12-04 17:28&nbsp;&nbsp; [综述与经典论文阅读清单](/1356_ML_Tasks_TimeSeries_Intro_ReadingList)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:ReadingList
 - 2026-12-04 17:27&nbsp;&nbsp; [时序术语表与符号约定](/1355_ML_Tasks_TimeSeries_Intro_Glossary)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Glossary
 - 2026-12-04 17:27&nbsp;&nbsp; [项目 时序分类 UCR 基准](/1354_ML_Tasks_TimeSeries_Project_UCRClassification)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:UCRClassification
 - 2026-12-04 17:27&nbsp;&nbsp; [项目 基础模型零样本对比实验](/1353_ML_Tasks_TimeSeries_Project_FoundationModelCompare)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:FoundationModelCompare
 - 2026-12-04 17:27&nbsp;&nbsp; [项目 金融波动率预测与回测](/1352_ML_Tasks_TimeSeries_Project_VolatilityBacktest)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:VolatilityBacktest
 - 2026-12-04 17:27&nbsp;&nbsp; [项目 交通流量时空预测](/1351_ML_Tasks_TimeSeries_Project_TrafficForecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:TrafficForecast
 - 2026-12-04 17:27&nbsp;&nbsp; [项目 零售需求预测与补货仿真](/1350_ML_Tasks_TimeSeries_Project_RetailForecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:RetailForecast
-- 2026-12-04 11:53&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-04 11:52&nbsp;&nbsp; [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics
 - 2026-12-04 11:52&nbsp;&nbsp; [时间序列-异常检测](/0609_ML_Tasks_TimeSeries_Anomaly)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly
 - 2026-12-04 11:52&nbsp;&nbsp; [时间序列-Foundation Model](/0608_ML_Tasks_TimeSeries_Foundation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation

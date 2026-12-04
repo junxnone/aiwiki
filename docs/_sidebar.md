@@ -825,6 +825,11 @@
   - 24 相关 RoadMap
   - Intro
     - [时序术语表与符号约定](/1355_ML_Tasks_TimeSeries_Intro_Glossary)
+    - [综述与经典论文阅读清单](/1356_ML_Tasks_TimeSeries_Intro_ReadingList)
+  - Math
+    - [极值理论 GEV 与 GPD](/1359_ML_Tasks_TimeSeries_Math_ExtremeValue)
+    - [马尔可夫链与平稳分布](/1357_ML_Tasks_TimeSeries_Math_MarkovChain)
+    - [泊松过程与点过程](/1358_ML_Tasks_TimeSeries_Math_PoissonProcess)
   - Project
     - [项目 基础模型零样本对比实验](/1353_ML_Tasks_TimeSeries_Project_FoundationModelCompare)
     - [项目 零售需求预测与补货仿真](/1350_ML_Tasks_TimeSeries_Project_RetailForecast)
@@ -1420,4 +1425,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1728361204</sub></kbd>
+<kbd><sub>@1729091204</sub></kbd>

@@ -11728,6 +11728,42 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Intro ReadingList",
+      "group": 5,
+      "title": "综述与经典论文阅读清单",
+      "url": "https://junxnone.github.io/aiwiki/#/1356_ML_Tasks_TimeSeries_Intro_ReadingList",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math MarkovChain",
+      "group": 5,
+      "title": "马尔可夫链与平稳分布",
+      "url": "https://junxnone.github.io/aiwiki/#/1357_ML_Tasks_TimeSeries_Math_MarkovChain",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math PoissonProcess",
+      "group": 5,
+      "title": "泊松过程与点过程",
+      "url": "https://junxnone.github.io/aiwiki/#/1358_ML_Tasks_TimeSeries_Math_PoissonProcess",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math ExtremeValue",
+      "group": 5,
+      "title": "极值理论 GEV 与 GPD",
+      "url": "https://junxnone.github.io/aiwiki/#/1359_ML_Tasks_TimeSeries_Math_ExtremeValue",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
