@@ -3,13 +3,19 @@
 | Title     | ML Tasks TimeSeries Engineering Drift                  |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T04:26:13Z`                                 |
-| Updated @ | `2026-12-03T04:26:13Z`                                 |
+| Updated @ | `2026-12-04T03:50:53Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1329) |
 
 -----
 
 # 概念漂移与再训练策略
+
+> **生产运行系列**：[批量预测与在线更新](1326_ML_Tasks_TimeSeries_Engineering_BatchOnline.md)（管线与更新）→
+> [特征管道与特征存储](1328_ML_Tasks_TimeSeries_Engineering_FeatureStore.md)（特征一致性）→
+> [概念漂移与再训练策略](1329_ML_Tasks_TimeSeries_Engineering_Drift.md)（漂移与重训）→
+> [预测监控与回溯评估](1330_ML_Tasks_TimeSeries_Engineering_Monitoring.md)（线上监控）→
+> [预测结果与业务决策的衔接](1331_ML_Tasks_TimeSeries_Engineering_Decision.md)（决策）。
 
 预测模型上线后**精度会随时间下降**：消费者行为变了、设备老化、政策调整、疫情冲击、传感器更换。这叫**概念漂移（concept
 drift）**——输入与目标之间的关系，或输入分布本身，随时间改变。时序数据**天然非平稳**，漂移是常态，因此必须有**检测机制**与**再训练策略**。回测里验证过的精度，不等于下个月的精度。监控见
