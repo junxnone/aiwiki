@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Foundation Covariates
 -- | --
 Created @ | `2026-12-03T04:06:59Z`
-Updated @| `2026-12-03T04:06:59Z`
+Updated @| `2026-12-04T03:51:22Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1296)
 
@@ -110,5 +110,5 @@ y_fc = reg.predict(Xc_fut) + resid_fc
 - [Woo et al., Unified Training of Universal Time Series Forecasting Transformers (Moirai, ICML 2024, arXiv 2402.02592)](https://arxiv.org/abs/2402.02592)
 - [Ansari et al., Chronos-2: From Univariate to Universal Forecasting (2025, arXiv 2510.15821)](https://arxiv.org/abs/2510.15821)
 - [Lim et al., Temporal Fusion Transformers (IJF, 2021, arXiv 1912.09363)](https://arxiv.org/abs/1912.09363)
-- [Hoo et al., The Tabular Foundation Model TabPFN Outperforms Specialized Time Series Forecasting Models Based on Simple Features (2025, arXiv 2501.02945)](https://arxiv.org/abs/2501.02945)
+- [Hoo et al., From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting (2025, arXiv 2501.02945)](https://arxiv.org/abs/2501.02945)
 
