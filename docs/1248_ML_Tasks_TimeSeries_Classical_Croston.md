@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Classical Croston
 -- | --
 Created @ | `2026-12-03T03:33:56Z`
-Updated @| `2026-12-03T03:33:56Z`
+Updated @| `2026-12-04T03:50:10Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1248)
 
@@ -137,7 +137,7 @@ cv2 = (nz.std() / nz.mean()) ** 2 if len(nz) > 1 else np.nan
 ## Reference
 
 - [Croston, Forecasting and stock control for intermittent demands (Operational Research Quarterly, 1972)](https://doi.org/10.1057/jors.1972.50)
-- [Syntetos & Boylan, The accuracy of intermittent demand estimates (IJF, 2005)](https://doi.org/10.1016/j.ijforecast.2004.10.003)
+- [Syntetos & Boylan, The accuracy of intermittent demand estimates (IJF, 2005)](https://doi.org/10.1016/j.ijforecast.2004.10.001)
 - [Teunter, Syntetos, Babai, Intermittent demand: Linking forecasting to inventory obsolescence (EJOR, 2011)](https://doi.org/10.1016/j.ejor.2011.05.018)
 - [Nixtla statsforecast - Intermittent demand](https://nixtlaverse.nixtla.io/statsforecast/)
 
