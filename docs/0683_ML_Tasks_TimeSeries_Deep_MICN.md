@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Deep MICN
 -- | --
 Created @ | `2026-11-20T09:22:19Z`
-Updated @| `2026-11-20T09:22:19Z`
+Updated @| `2026-12-04T03:01:35Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/683)
 
@@ -132,10 +132,25 @@ Time-Series-Library 中同一骨架还被用于填补、异常检测与分类：
 - 优点：全卷积、结构清晰；用"下采样 + 等距卷积"以较低开销取得全局视野；趋势用线性回归，简单稳定；
 - 局限：等距卷积核长随输入长度 $I+O$ 变化，参数量依赖序列长度；多尺度核大小与分解核需要手工设定；论文的具体实验结果请以原文为准 `[待核实]`。
 
+## 5. 对比与选用建议 [解读]
+
+| 方法 | 多尺度来源 | 趋势处理 | 长依赖建模 |
+| --- | --- | --- | --- |
+| [Autoformer](/0636_ML_Tasks_TimeSeries_Deep_Autoformer) | 序列分解 + 自相关 | 移动平均 | 自相关聚合 |
+| [SCINet](/0674_ML_Tasks_TimeSeries_Deep_SCINet) | 下采样递归卷积树 | 隐式 | 卷积树 |
+| [TimesNet](/0631_ML_Tasks_TimeSeries_Deep_TimesNet) | 周期折叠成 2D | 隐式 | 2D 卷积 |
+| **MICN** | **多个平均池化核** + 下采样-等距-上采样卷积 | 线性回归 | 局部特征 + 全局相关（等距卷积） |
+
+表中：MICN 是纯卷积路线，用多分支处理不同尺度的季节成分，并把趋势交给线性回归，整体计算量随序列长度近似线性。
+
+- **适合**：长序列、季节成分复杂、希望避免注意力 $O(L^2)$ 成本的场景；
+- **注意**：卷积核/池化核大小需与数据周期对应，可先用自相关函数估计周期，见 [自协方差与自相关函数](/1211_ML_Tasks_TimeSeries_Math_ACF)。
+
 ## Reference
 
 - Wang H, Peng J, Huang F, Wang J, Chen J, Xiao Y. MICN: Multi-scale Local and Global Context Modeling for Long-term Series Forecasting. ICLR 2023. https://openreview.net/pdf?id=zt53IDUR1U
 - 官方代码：https://github.com/wanghq21/MICN
 - Time-Series-Library 的 MICN 实现：https://github.com/thuml/Time-Series-Library/blob/main/models/MICN.py
 - Wu H 等. Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting. NeurIPS 2021.
+
 
