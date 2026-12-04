@@ -3,13 +3,21 @@
 | Title     | ML Tasks TimeSeries Eval Backtesting                   |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-03T04:14:45Z`                                 |
-| Updated @ | `2026-12-03T04:14:45Z`                                 |
+| Updated @ | `2026-12-04T03:51:04Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1314) |
 
 -----
 
 # 滚动起点回测 expanding rolling
+
+> **时间切分与评估系列**：[数据泄漏与前视偏差](1227_ML_Tasks_TimeSeries_Data_Leakage.md)（泄漏类型）→
+> [时序交叉验证与泄漏](1254_ML_Tasks_TimeSeries_ML_TimeSeriesCV.md)（切分方法）→
+> [滚动起点回测 expanding
+> rolling](1314_ML_Tasks_TimeSeries_Eval_Backtesting.md)（评估协议）→
+> [滚动起点训练与验证集划分](1274_ML_Tasks_TimeSeries_Deep_TrainingSplit.md)（深度模型）→
+> [长期预测基准协议 与 Drop-last
+> 陷阱](1316_ML_Tasks_TimeSeries_Eval_LTSFProtocol.md)（基准协议）。
 
 \*\*回测（backtesting）\*\*是用历史数据模拟"在过去的某个时点做预测，再对照之后实际发生的结果"。对时间序列，**一次**留出测试可能碰巧落在特别容易或特别困难的时段，结论不稳；**滚动起点（rolling-origin）**在多个预测起点重复这一过程，得到对误差分布更可靠的估计。两种主要形式：**扩展窗口（expanding）**与**滑动窗口（rolling
 / sliding）**。通用的划分与泄漏讨论见
@@ -123,11 +131,39 @@ mae = mae_by_h.mean()
 5.  记录协议（起点、步长、窗口、重训频率、数据版本）以保证可复现，见
     [可复现实验与随机种子](1209_ML_Tasks_TimeSeries_Intro_Reproduction.md)。
 
+## 回测设计示例：零售日度需求
+
+以"为 3000 个 SKU 预测未来 28 天日销量"为例，说明协议各项应如何确定（按顺序）：
+
+| 设计项        | 取值与理由                                                                                                      |
+| ---------- | ---------------------------------------------------------------------------------------------------------- |
+| 预测步长 $H$   | 28（与补货周期一致）                                                                                                |
+| 预测起点步进 $s$ | 28（预测窗口不重叠，每个起点独立）                                                                                         |
+| 起点个数 $K$   | 12（覆盖约 1 年，含节假日和促销季）                                                                                       |
+| 窗口类型       | 扩展窗口（零售数据平稳且样本越多越好）；若有明显结构变化再试滑动窗口                                                                         |
+| 重训频率       | 与生产一致：每周重训则每 4 个起点重训一次，其余起点只滚动预测                                                                           |
+| 信息集        | 价格和促销为**未来已知**（计划数据）；天气用当时预报；特征管道与线上共用，见 [特征管道与特征存储](1328_ML_Tasks_TimeSeries_Engineering_FeatureStore.md) |
+| 误差汇总       | 先按步长汇总 $\\text{MASE}\_h$，再对序列按销量加权，另报告各品类                                                                  |
+| 基线         | 季节朴素、全局 LightGBM、统计组合；比较要用同一起点                                                                             |
+| 显著性        | 对各起点误差做 DM 检验，见 [基线对比与显著性检验 Diebold-Mariano](1315_ML_Tasks_TimeSeries_Eval_SignificanceTest.md)            |
+| 报告         | 步长曲线、各起点箱线图、按类别分组、覆盖率（概率预测）                                                                                |
+
+表后说明：每一项都是后续争议的潜在来源，所以应**事先写进评估文档**，并在不同模型间保持一致。
+
+## 常见错误案例
+
+1.  **只用最后一个起点**：恰好落在促销季，误差被夸大或低估；改为多起点；
+2.  **起点之间窗口重叠但被当成独立样本做检验**：高估显著性，应对重叠修正（HAC）；
+3.  **重训频率与生产不一致**：回测每个起点都重训，生产却一个月才重训，离线分数过于乐观；
+4.  **对每个起点用了全历史归一化**：混入未来数据，见
+    [数据泄漏与前视偏差](1227_ML_Tasks_TimeSeries_Data_Leakage.md)；
+5.  **只报告平均**：隐藏了个别起点的灾难性误差。
+
 ## Reference
 
   - [Tashman, Out-of-sample tests of forecasting accuracy: an analysis
     and review
-    (IJF, 2000)](https://doi.org/10.1016/S0169-2070\(00\)00065-0)
+    (IJF, 2000)](https://doi.org/10.1016/S0169-2070%2800%2900065-0)
   - [Bergmeir & Benítez, On the use of cross-validation for time series
     predictor evaluation (Information
     Sciences, 2012)](https://doi.org/10.1016/j.ins.2011.12.028)
