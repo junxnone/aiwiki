@@ -13690,6 +13690,69 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal Basics",
+      "group": 5,
+      "title": "时空数据基础",
+      "url": "https://junxnone.github.io/aiwiki/#/1574_ML_Tasks_TimeSeries_Spatiotemporal_Basics",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal ConvLSTMPredRNN",
+      "group": 5,
+      "title": "ConvLSTM 与 PredRNN",
+      "url": "https://junxnone.github.io/aiwiki/#/1575_ML_Tasks_TimeSeries_Spatiotemporal_ConvLSTMPredRNN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal Earthformer",
+      "group": 5,
+      "title": "Earthformer",
+      "url": "https://junxnone.github.io/aiwiki/#/1576_ML_Tasks_TimeSeries_Spatiotemporal_Earthformer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal TrafficGNN",
+      "group": 5,
+      "title": "交通预测 DCRNN MTGNN AGCRN",
+      "url": "https://junxnone.github.io/aiwiki/#/1577_ML_Tasks_TimeSeries_Spatiotemporal_TrafficGNN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal Kriging",
+      "group": 5,
+      "title": "空间插值与克里金",
+      "url": "https://junxnone.github.io/aiwiki/#/1578_ML_Tasks_TimeSeries_Spatiotemporal_Kriging",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal NeuralWeather",
+      "group": 5,
+      "title": "神经气象模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1579_ML_Tasks_TimeSeries_Spatiotemporal_NeuralWeather",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal Hawkes",
+      "group": 5,
+      "title": "Hawkes 过程",
+      "url": "https://junxnone.github.io/aiwiki/#/1580_ML_Tasks_TimeSeries_Spatiotemporal_Hawkes",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",

@@ -4,6 +4,13 @@
 
 #### **Created**
 
+- 2026-12-05 13:19&nbsp;&nbsp; [Hawkes 过程](/1580_ML_Tasks_TimeSeries_Spatiotemporal_Hawkes)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:Hawkes
+- 2026-12-05 13:19&nbsp;&nbsp; [神经气象模型](/1579_ML_Tasks_TimeSeries_Spatiotemporal_NeuralWeather)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:NeuralWeather
+- 2026-12-05 13:19&nbsp;&nbsp; [空间插值与克里金](/1578_ML_Tasks_TimeSeries_Spatiotemporal_Kriging)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:Kriging
+- 2026-12-05 13:19&nbsp;&nbsp; [交通预测 DCRNN MTGNN AGCRN](/1577_ML_Tasks_TimeSeries_Spatiotemporal_TrafficGNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:TrafficGNN
+- 2026-12-05 13:19&nbsp;&nbsp; [Earthformer](/1576_ML_Tasks_TimeSeries_Spatiotemporal_Earthformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:Earthformer
+- 2026-12-05 13:19&nbsp;&nbsp; [ConvLSTM 与 PredRNN](/1575_ML_Tasks_TimeSeries_Spatiotemporal_ConvLSTMPredRNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:ConvLSTMPredRNN
+- 2026-12-05 13:18&nbsp;&nbsp; [时空数据基础](/1574_ML_Tasks_TimeSeries_Spatiotemporal_Basics)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:Basics
 - 2026-12-05 13:17&nbsp;&nbsp; [概念与规则提取](/1573_ML_Tasks_TimeSeries_Causal_ConceptRule)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:ConceptRule
 - 2026-12-05 13:17&nbsp;&nbsp; [分解式可解释预测](/1572_ML_Tasks_TimeSeries_Causal_DecompositionInterpretable)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:DecompositionInterpretable
 - 2026-12-05 13:17&nbsp;&nbsp; [注意力解释的局限](/1571_ML_Tasks_TimeSeries_Causal_AttentionExplanation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:AttentionExplanation
@@ -1543,6 +1550,13 @@
 
 #### **Updated**
 
+- 2026-12-05 13:19&nbsp;&nbsp; [Hawkes 过程](/1580_ML_Tasks_TimeSeries_Spatiotemporal_Hawkes)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:Hawkes
+- 2026-12-05 13:19&nbsp;&nbsp; [神经气象模型](/1579_ML_Tasks_TimeSeries_Spatiotemporal_NeuralWeather)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:NeuralWeather
+- 2026-12-05 13:19&nbsp;&nbsp; [空间插值与克里金](/1578_ML_Tasks_TimeSeries_Spatiotemporal_Kriging)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:Kriging
+- 2026-12-05 13:19&nbsp;&nbsp; [交通预测 DCRNN MTGNN AGCRN](/1577_ML_Tasks_TimeSeries_Spatiotemporal_TrafficGNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:TrafficGNN
+- 2026-12-05 13:19&nbsp;&nbsp; [Earthformer](/1576_ML_Tasks_TimeSeries_Spatiotemporal_Earthformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:Earthformer
+- 2026-12-05 13:19&nbsp;&nbsp; [ConvLSTM 与 PredRNN](/1575_ML_Tasks_TimeSeries_Spatiotemporal_ConvLSTMPredRNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:ConvLSTMPredRNN
+- 2026-12-05 13:18&nbsp;&nbsp; [时空数据基础](/1574_ML_Tasks_TimeSeries_Spatiotemporal_Basics)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:Basics
 - 2026-12-05 13:17&nbsp;&nbsp; [概念与规则提取](/1573_ML_Tasks_TimeSeries_Causal_ConceptRule)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:ConceptRule
 - 2026-12-05 13:17&nbsp;&nbsp; [分解式可解释预测](/1572_ML_Tasks_TimeSeries_Causal_DecompositionInterpretable)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:DecompositionInterpretable
 - 2026-12-05 13:17&nbsp;&nbsp; [注意力解释的局限](/1571_ML_Tasks_TimeSeries_Causal_AttentionExplanation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:AttentionExplanation

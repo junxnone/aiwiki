@@ -1055,6 +1055,14 @@
     - [项目 交通流量时空预测](/1351_ML_Tasks_TimeSeries_Project_TrafficForecast)
     - [项目 时序分类 UCR 基准](/1354_ML_Tasks_TimeSeries_Project_UCRClassification)
     - [项目 金融波动率预测与回测](/1352_ML_Tasks_TimeSeries_Project_VolatilityBacktest)
+  - Spatiotemporal
+    - [时空数据基础](/1574_ML_Tasks_TimeSeries_Spatiotemporal_Basics)
+    - [ConvLSTM 与 PredRNN](/1575_ML_Tasks_TimeSeries_Spatiotemporal_ConvLSTMPredRNN)
+    - [Earthformer](/1576_ML_Tasks_TimeSeries_Spatiotemporal_Earthformer)
+    - [Hawkes 过程](/1580_ML_Tasks_TimeSeries_Spatiotemporal_Hawkes)
+    - [空间插值与克里金](/1578_ML_Tasks_TimeSeries_Spatiotemporal_Kriging)
+    - [神经气象模型](/1579_ML_Tasks_TimeSeries_Spatiotemporal_NeuralWeather)
+    - [交通预测 DCRNN MTGNN AGCRN](/1577_ML_Tasks_TimeSeries_Spatiotemporal_TrafficGNN)
 - [大模型](/0408_LM)
   - [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)
   - [Lifecycle](/0817_LM_Lifecycle)
@@ -1644,4 +1652,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1317591205</sub></kbd>
+<kbd><sub>@1320151205</sub></kbd>
