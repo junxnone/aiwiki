@@ -13141,6 +13141,87 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly VariableLocalization",
+      "group": 5,
+      "title": "多变量异常的变量定位",
+      "url": "https://junxnone.github.io/aiwiki/#/1513_ML_Tasks_TimeSeries_Anomaly_VariableLocalization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly GDN",
+      "group": 5,
+      "title": "图异常检测 GDN",
+      "url": "https://junxnone.github.io/aiwiki/#/1514_ML_Tasks_TimeSeries_Anomaly_GDN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly CausalPropagation",
+      "group": 5,
+      "title": "因果异常传播",
+      "url": "https://junxnone.github.io/aiwiki/#/1515_ML_Tasks_TimeSeries_Anomaly_CausalPropagation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly Attribution",
+      "group": 5,
+      "title": "变量级归因",
+      "url": "https://junxnone.github.io/aiwiki/#/1516_ML_Tasks_TimeSeries_Anomaly_Attribution",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly BOCPD",
+      "group": 5,
+      "title": "在线变点检测 BOCPD",
+      "url": "https://junxnone.github.io/aiwiki/#/1517_ML_Tasks_TimeSeries_Anomaly_BOCPD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly DriftDetection",
+      "group": 5,
+      "title": "漂移检测 ADWIN DDM",
+      "url": "https://junxnone.github.io/aiwiki/#/1518_ML_Tasks_TimeSeries_Anomaly_DriftDetection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly ChangePointMetrics",
+      "group": 5,
+      "title": "变点评估指标",
+      "url": "https://junxnone.github.io/aiwiki/#/1519_ML_Tasks_TimeSeries_Anomaly_ChangePointMetrics",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly SemiSupervised",
+      "group": 5,
+      "title": "半监督异常检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1520_ML_Tasks_TimeSeries_Anomaly_SemiSupervised",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly ActiveLearning",
+      "group": 5,
+      "title": "主动学习与标注",
+      "url": "https://junxnone.github.io/aiwiki/#/1521_ML_Tasks_TimeSeries_Anomaly_ActiveLearning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -21234,6 +21315,69 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Anomaly",
       "target": "aiwiki ML Tasks TimeSeries Anomaly AlertReduction",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly VariableLocalization",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly GDN",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly CausalPropagation",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly Attribution",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly BOCPD",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly DriftDetection",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly ChangePointMetrics",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly SemiSupervised",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly ActiveLearning",
       "value": 5,
       "visible": true,
       "expand": true

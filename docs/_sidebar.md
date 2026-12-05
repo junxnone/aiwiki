@@ -487,6 +487,15 @@
     - [阈值选择 POT 与动态阈值](/1307_ML_Tasks_TimeSeries_Anomaly_Threshold)
     - [基准 TSB-AD 与数据质量问题](/1308_ML_Tasks_TimeSeries_Anomaly_TSBAD)
     - [告警降噪与根因分析](/1309_ML_Tasks_TimeSeries_Anomaly_AlertReduction)
+    - [主动学习与标注](/1521_ML_Tasks_TimeSeries_Anomaly_ActiveLearning)
+    - [变量级归因](/1516_ML_Tasks_TimeSeries_Anomaly_Attribution)
+    - [在线变点检测 BOCPD](/1517_ML_Tasks_TimeSeries_Anomaly_BOCPD)
+    - [因果异常传播](/1515_ML_Tasks_TimeSeries_Anomaly_CausalPropagation)
+    - [变点评估指标](/1519_ML_Tasks_TimeSeries_Anomaly_ChangePointMetrics)
+    - [漂移检测 ADWIN DDM](/1518_ML_Tasks_TimeSeries_Anomaly_DriftDetection)
+    - [图异常检测 GDN](/1514_ML_Tasks_TimeSeries_Anomaly_GDN)
+    - [半监督异常检测](/1520_ML_Tasks_TimeSeries_Anomaly_SemiSupervised)
+    - [多变量异常的变量定位](/1513_ML_Tasks_TimeSeries_Anomaly_VariableLocalization)
   - 论文：特征建模（嵌入 / 记忆库 / 归一化流）
     - [PaDiM 补丁分布建模](/0322_paper_PaDiM)
     - [PatchCore 记忆库补丁检索](/0535_paper_PatchCore)
@@ -1580,4 +1589,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1259201205</sub></kbd>
+<kbd><sub>@1301581205</sub></kbd>

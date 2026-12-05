@@ -4,6 +4,15 @@
 
 #### **Created**
 
+- 2026-12-05 13:01&nbsp;&nbsp; [主动学习与标注](/1521_ML_Tasks_TimeSeries_Anomaly_ActiveLearning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:ActiveLearning
+- 2026-12-05 13:01&nbsp;&nbsp; [半监督异常检测](/1520_ML_Tasks_TimeSeries_Anomaly_SemiSupervised)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:SemiSupervised
+- 2026-12-05 13:01&nbsp;&nbsp; [变点评估指标](/1519_ML_Tasks_TimeSeries_Anomaly_ChangePointMetrics)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:ChangePointMetrics
+- 2026-12-05 13:01&nbsp;&nbsp; [漂移检测 ADWIN DDM](/1518_ML_Tasks_TimeSeries_Anomaly_DriftDetection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DriftDetection
+- 2026-12-05 13:00&nbsp;&nbsp; [在线变点检测 BOCPD](/1517_ML_Tasks_TimeSeries_Anomaly_BOCPD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:BOCPD
+- 2026-12-05 13:00&nbsp;&nbsp; [变量级归因](/1516_ML_Tasks_TimeSeries_Anomaly_Attribution)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:Attribution
+- 2026-12-05 13:00&nbsp;&nbsp; [因果异常传播](/1515_ML_Tasks_TimeSeries_Anomaly_CausalPropagation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:CausalPropagation
+- 2026-12-05 13:00&nbsp;&nbsp; [图异常检测 GDN](/1514_ML_Tasks_TimeSeries_Anomaly_GDN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:GDN
+- 2026-12-05 13:00&nbsp;&nbsp; [多变量异常的变量定位](/1513_ML_Tasks_TimeSeries_Anomaly_VariableLocalization)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:VariableLocalization
 - 2026-12-05 12:58&nbsp;&nbsp; [预测报告自动生成](/1512_ML_Tasks_TimeSeries_Foundation_ReportGeneration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ReportGeneration
 - 2026-12-05 12:58&nbsp;&nbsp; [LLM Agent 预测](/1511_ML_Tasks_TimeSeries_Foundation_LLMAgent)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:LLMAgent
 - 2026-12-05 12:58&nbsp;&nbsp; [上下文学习与时序](/1510_ML_Tasks_TimeSeries_Foundation_InContextLearning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:InContextLearning
@@ -1482,8 +1491,17 @@
 
 #### **Updated**
 
+- 2026-12-05 13:01&nbsp;&nbsp; [主动学习与标注](/1521_ML_Tasks_TimeSeries_Anomaly_ActiveLearning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:ActiveLearning
+- 2026-12-05 13:01&nbsp;&nbsp; [半监督异常检测](/1520_ML_Tasks_TimeSeries_Anomaly_SemiSupervised)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:SemiSupervised
+- 2026-12-05 13:01&nbsp;&nbsp; [变点评估指标](/1519_ML_Tasks_TimeSeries_Anomaly_ChangePointMetrics)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:ChangePointMetrics
+- 2026-12-05 13:01&nbsp;&nbsp; [漂移检测 ADWIN DDM](/1518_ML_Tasks_TimeSeries_Anomaly_DriftDetection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DriftDetection
+- 2026-12-05 13:00&nbsp;&nbsp; [在线变点检测 BOCPD](/1517_ML_Tasks_TimeSeries_Anomaly_BOCPD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:BOCPD
+- 2026-12-05 13:00&nbsp;&nbsp; [变量级归因](/1516_ML_Tasks_TimeSeries_Anomaly_Attribution)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:Attribution
+- 2026-12-05 13:00&nbsp;&nbsp; [因果异常传播](/1515_ML_Tasks_TimeSeries_Anomaly_CausalPropagation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:CausalPropagation
+- 2026-12-05 13:00&nbsp;&nbsp; [图异常检测 GDN](/1514_ML_Tasks_TimeSeries_Anomaly_GDN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:GDN
+- 2026-12-05 13:00&nbsp;&nbsp; [多变量异常的变量定位](/1513_ML_Tasks_TimeSeries_Anomaly_VariableLocalization)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:VariableLocalization
+- 2026-12-05 13:00&nbsp;&nbsp; [LLM Agent 预测](/1511_ML_Tasks_TimeSeries_Foundation_LLMAgent)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:LLMAgent
 - 2026-12-05 12:58&nbsp;&nbsp; [预测报告自动生成](/1512_ML_Tasks_TimeSeries_Foundation_ReportGeneration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ReportGeneration
-- 2026-12-05 12:58&nbsp;&nbsp; [LLM Agent 预测](/1511_ML_Tasks_TimeSeries_Foundation_LLMAgent)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:LLMAgent
 - 2026-12-05 12:58&nbsp;&nbsp; [上下文学习与时序](/1510_ML_Tasks_TimeSeries_Foundation_InContextLearning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:InContextLearning
 - 2026-12-05 12:58&nbsp;&nbsp; [提示设计与数值文本化](/1509_ML_Tasks_TimeSeries_Foundation_PromptDesign)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:PromptDesign
 - 2026-12-05 12:58&nbsp;&nbsp; [时序问答与推理](/1508_ML_Tasks_TimeSeries_Foundation_TimeSeriesQA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:TimeSeriesQA
