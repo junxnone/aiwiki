@@ -4,6 +4,15 @@
 
 #### **Created**
 
+- 2026-12-05 12:55&nbsp;&nbsp; [KernelSynth 合成预训练](/1497_ML_Tasks_TimeSeries_Foundation_KernelSynth)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:KernelSynth
+- 2026-12-05 12:55&nbsp;&nbsp; [LOTSA 与大规模预训练语料](/1496_ML_Tasks_TimeSeries_Foundation_LOTSA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:LOTSA
+- 2026-12-05 12:55&nbsp;&nbsp; [Chronos-Bolt](/1495_ML_Tasks_TimeSeries_Foundation_ChronosBolt)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ChronosBolt
+- 2026-12-05 12:54&nbsp;&nbsp; [ForecastPFN 与先验预训练](/1494_ML_Tasks_TimeSeries_Foundation_ForecastPFN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ForecastPFN
+- 2026-12-05 12:54&nbsp;&nbsp; [TabPFN-TS](/1493_ML_Tasks_TimeSeries_Foundation_TabPFNTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:TabPFNTS
+- 2026-12-05 12:54&nbsp;&nbsp; [Kairos](/1492_ML_Tasks_TimeSeries_Foundation_Kairos)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:Kairos
+- 2026-12-05 12:54&nbsp;&nbsp; [Toto](/1491_ML_Tasks_TimeSeries_Foundation_Toto)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:Toto
+- 2026-12-05 12:54&nbsp;&nbsp; [Moirai-MoE 与 Moirai 2](/1490_ML_Tasks_TimeSeries_Foundation_MoiraiMoE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:MoiraiMoE
+- 2026-12-05 12:54&nbsp;&nbsp; [TimesFM 2.5](/1489_ML_Tasks_TimeSeries_Foundation_TimesFM25)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:TimesFM25
 - 2026-12-05 12:52&nbsp;&nbsp; [合成数据评估 TSTR](/1488_ML_Tasks_TimeSeries_Generative_TSTR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TSTR
 - 2026-12-05 12:52&nbsp;&nbsp; [差分隐私合成](/1487_ML_Tasks_TimeSeries_Generative_DPSynthetic)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:DPSynthetic
 - 2026-12-05 12:52&nbsp;&nbsp; [条件生成与情景模拟](/1486_ML_Tasks_TimeSeries_Generative_ConditionalGeneration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:ConditionalGeneration
@@ -1458,6 +1467,15 @@
 
 #### **Updated**
 
+- 2026-12-05 12:55&nbsp;&nbsp; [KernelSynth 合成预训练](/1497_ML_Tasks_TimeSeries_Foundation_KernelSynth)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:KernelSynth
+- 2026-12-05 12:55&nbsp;&nbsp; [LOTSA 与大规模预训练语料](/1496_ML_Tasks_TimeSeries_Foundation_LOTSA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:LOTSA
+- 2026-12-05 12:55&nbsp;&nbsp; [Chronos-Bolt](/1495_ML_Tasks_TimeSeries_Foundation_ChronosBolt)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ChronosBolt
+- 2026-12-05 12:54&nbsp;&nbsp; [ForecastPFN 与先验预训练](/1494_ML_Tasks_TimeSeries_Foundation_ForecastPFN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ForecastPFN
+- 2026-12-05 12:54&nbsp;&nbsp; [TabPFN-TS](/1493_ML_Tasks_TimeSeries_Foundation_TabPFNTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:TabPFNTS
+- 2026-12-05 12:54&nbsp;&nbsp; [Kairos](/1492_ML_Tasks_TimeSeries_Foundation_Kairos)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:Kairos
+- 2026-12-05 12:54&nbsp;&nbsp; [Toto](/1491_ML_Tasks_TimeSeries_Foundation_Toto)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:Toto
+- 2026-12-05 12:54&nbsp;&nbsp; [Moirai-MoE 与 Moirai 2](/1490_ML_Tasks_TimeSeries_Foundation_MoiraiMoE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:MoiraiMoE
+- 2026-12-05 12:54&nbsp;&nbsp; [TimesFM 2.5](/1489_ML_Tasks_TimeSeries_Foundation_TimesFM25)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:TimesFM25
 - 2026-12-05 12:52&nbsp;&nbsp; [合成数据评估 TSTR](/1488_ML_Tasks_TimeSeries_Generative_TSTR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TSTR
 - 2026-12-05 12:52&nbsp;&nbsp; [差分隐私合成](/1487_ML_Tasks_TimeSeries_Generative_DPSynthetic)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:DPSynthetic
 - 2026-12-05 12:52&nbsp;&nbsp; [条件生成与情景模拟](/1486_ML_Tasks_TimeSeries_Generative_ConditionalGeneration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:ConditionalGeneration

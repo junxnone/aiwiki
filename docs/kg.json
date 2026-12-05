@@ -12925,6 +12925,87 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Foundation TimesFM25",
+      "group": 5,
+      "title": "TimesFM 2.5",
+      "url": "https://junxnone.github.io/aiwiki/#/1489_ML_Tasks_TimeSeries_Foundation_TimesFM25",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation MoiraiMoE",
+      "group": 5,
+      "title": "Moirai-MoE 与 Moirai 2",
+      "url": "https://junxnone.github.io/aiwiki/#/1490_ML_Tasks_TimeSeries_Foundation_MoiraiMoE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation Toto",
+      "group": 5,
+      "title": "Toto",
+      "url": "https://junxnone.github.io/aiwiki/#/1491_ML_Tasks_TimeSeries_Foundation_Toto",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation Kairos",
+      "group": 5,
+      "title": "Kairos",
+      "url": "https://junxnone.github.io/aiwiki/#/1492_ML_Tasks_TimeSeries_Foundation_Kairos",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation TabPFNTS",
+      "group": 5,
+      "title": "TabPFN-TS",
+      "url": "https://junxnone.github.io/aiwiki/#/1493_ML_Tasks_TimeSeries_Foundation_TabPFNTS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation ForecastPFN",
+      "group": 5,
+      "title": "ForecastPFN 与先验预训练",
+      "url": "https://junxnone.github.io/aiwiki/#/1494_ML_Tasks_TimeSeries_Foundation_ForecastPFN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation ChronosBolt",
+      "group": 5,
+      "title": "Chronos-Bolt",
+      "url": "https://junxnone.github.io/aiwiki/#/1495_ML_Tasks_TimeSeries_Foundation_ChronosBolt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation LOTSA",
+      "group": 5,
+      "title": "LOTSA 与大规模预训练语料",
+      "url": "https://junxnone.github.io/aiwiki/#/1496_ML_Tasks_TimeSeries_Foundation_LOTSA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation KernelSynth",
+      "group": 5,
+      "title": "KernelSynth 合成预训练",
+      "url": "https://junxnone.github.io/aiwiki/#/1497_ML_Tasks_TimeSeries_Foundation_KernelSynth",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -20752,6 +20833,69 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Foundation",
       "target": "aiwiki ML Tasks TimeSeries Foundation GIFTEval",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation TimesFM25",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation MoiraiMoE",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation Toto",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation Kairos",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation TabPFNTS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation ForecastPFN",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation ChronosBolt",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation LOTSA",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation KernelSynth",
       "value": 5,
       "visible": true,
       "expand": true

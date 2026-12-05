@@ -635,6 +635,15 @@
         - [TimeDiff 非自回归扩散](/1484_ML_Tasks_TimeSeries_Generative_TimeDiff)
         - [TimesURL 通用表示](/1479_ML_Tasks_TimeSeries_Generative_TimesURL)
       - [时间序列-Foundation Model](/0608_ML_Tasks_TimeSeries_Foundation)
+        - [Chronos-Bolt](/1495_ML_Tasks_TimeSeries_Foundation_ChronosBolt)
+        - [ForecastPFN 与先验预训练](/1494_ML_Tasks_TimeSeries_Foundation_ForecastPFN)
+        - [Kairos](/1492_ML_Tasks_TimeSeries_Foundation_Kairos)
+        - [KernelSynth 合成预训练](/1497_ML_Tasks_TimeSeries_Foundation_KernelSynth)
+        - [LOTSA 与大规模预训练语料](/1496_ML_Tasks_TimeSeries_Foundation_LOTSA)
+        - [Moirai-MoE 与 Moirai 2](/1490_ML_Tasks_TimeSeries_Foundation_MoiraiMoE)
+        - [TabPFN-TS](/1493_ML_Tasks_TimeSeries_Foundation_TabPFNTS)
+        - [TimesFM 2.5](/1489_ML_Tasks_TimeSeries_Foundation_TimesFM25)
+        - [Toto](/1491_ML_Tasks_TimeSeries_Foundation_Toto)
       - [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)
         - [多变量能量得分与 Variogram](/1396_ML_Tasks_TimeSeries_Metrics_EnergyScore)
         - [PIT 直方图与可靠性图](/1394_ML_Tasks_TimeSeries_Metrics_PITReliability)
@@ -1556,4 +1565,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1253041205</sub></kbd>
+<kbd><sub>@1255491205</sub></kbd>
