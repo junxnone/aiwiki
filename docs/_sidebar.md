@@ -985,6 +985,7 @@
     - [UCR UEA 评估协议与 CD 图](/1531_ML_Tasks_TimeSeries_Classification_UCRUEAProtocol)
   - Competition
     - [AIOps 竞赛案例](/1626_ML_Tasks_TimeSeries_Competition_AIOpsCases)
+    - [案例复盘模板](/1627_ML_Tasks_TimeSeries_Competition_CaseTemplate)
     - [电价预测 EPF](/1624_ML_Tasks_TimeSeries_Competition_EPF)
     - [GEFCom 能源预测](/1623_ML_Tasks_TimeSeries_Competition_GEFCom)
     - [M5 冠军方案 LightGBM 复盘](/1620_ML_Tasks_TimeSeries_Competition_M5LightGBM)
@@ -1702,4 +1703,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1336391205</sub></kbd>
+<kbd><sub>@1336501205</sub></kbd>

@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-05 13:36&nbsp;&nbsp; [案例复盘模板](/1627_ML_Tasks_TimeSeries_Competition_CaseTemplate)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:CaseTemplate
 - 2026-12-05 13:36&nbsp;&nbsp; [AIOps 竞赛案例](/1626_ML_Tasks_TimeSeries_Competition_AIOpsCases)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:AIOpsCases
 - 2026-12-05 13:35&nbsp;&nbsp; [PhysioNet 挑战案例](/1625_ML_Tasks_TimeSeries_Competition_PhysioNetCases)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:PhysioNetCases
 - 2026-12-05 13:35&nbsp;&nbsp; [电价预测 EPF](/1624_ML_Tasks_TimeSeries_Competition_EPF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:EPF
@@ -1596,6 +1597,7 @@
 
 #### **Updated**
 
+- 2026-12-05 13:36&nbsp;&nbsp; [案例复盘模板](/1627_ML_Tasks_TimeSeries_Competition_CaseTemplate)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:CaseTemplate
 - 2026-12-05 13:36&nbsp;&nbsp; [AIOps 竞赛案例](/1626_ML_Tasks_TimeSeries_Competition_AIOpsCases)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:AIOpsCases
 - 2026-12-05 13:35&nbsp;&nbsp; [PhysioNet 挑战案例](/1625_ML_Tasks_TimeSeries_Competition_PhysioNetCases)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:PhysioNetCases
 - 2026-12-05 13:35&nbsp;&nbsp; [电价预测 EPF](/1624_ML_Tasks_TimeSeries_Competition_EPF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:EPF

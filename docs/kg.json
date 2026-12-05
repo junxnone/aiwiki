@@ -14167,6 +14167,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Competition CaseTemplate",
+      "group": 5,
+      "title": "案例复盘模板",
+      "url": "https://junxnone.github.io/aiwiki/#/1627_ML_Tasks_TimeSeries_Competition_CaseTemplate",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
