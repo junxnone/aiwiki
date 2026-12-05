@@ -1597,6 +1597,7 @@
 
 #### **Updated**
 
+- 2026-12-05 13:44&nbsp;&nbsp; [DCdetector 对比检测](/1527_ML_Tasks_TimeSeries_Anomaly_DCdetector)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DCdetector
 - 2026-12-05 13:36&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-05 13:36&nbsp;&nbsp; [案例复盘模板](/1627_ML_Tasks_TimeSeries_Competition_CaseTemplate)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:CaseTemplate
 - 2026-12-05 13:36&nbsp;&nbsp; [AIOps 竞赛案例](/1626_ML_Tasks_TimeSeries_Competition_AIOpsCases)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:AIOpsCases
@@ -1698,7 +1699,6 @@
 - 2026-12-05 13:06&nbsp;&nbsp; [分类 回归 聚类的任务定义](/1530_ML_Tasks_TimeSeries_Classification_TaskDefinition)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:TaskDefinition
 - 2026-12-05 13:04&nbsp;&nbsp; [扩散与流模型异常检测](/1529_ML_Tasks_TimeSeries_Anomaly_DiffusionFlowAnomaly)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DiffusionFlowAnomaly
 - 2026-12-05 13:04&nbsp;&nbsp; [基础模型异常检测 MOMENT](/1528_ML_Tasks_TimeSeries_Anomaly_MOMENTAnomaly)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:MOMENTAnomaly
-- 2026-12-05 13:04&nbsp;&nbsp; [DCdetector 对比检测](/1527_ML_Tasks_TimeSeries_Anomaly_DCdetector)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DCdetector
 - 2026-12-05 13:04&nbsp;&nbsp; [异常解释 SHAP 与规则](/1526_ML_Tasks_TimeSeries_Anomaly_Explanation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:Explanation
 - 2026-12-05 13:04&nbsp;&nbsp; [流式异常检测 RRCF 与 HTM](/1525_ML_Tasks_TimeSeries_Anomaly_StreamingRRCFHTM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:StreamingRRCFHTM
 - 2026-12-05 13:03&nbsp;&nbsp; [弱监督与 PU 学习](/1524_ML_Tasks_TimeSeries_Anomaly_WeakSupervisionPU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:WeakSupervisionPU
