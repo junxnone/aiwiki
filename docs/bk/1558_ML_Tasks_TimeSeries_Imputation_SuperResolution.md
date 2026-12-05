@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Imputation SuperResolution         |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-05T05:13:05Z`                                 |
-| Updated @ | `2026-12-05T05:13:05Z`                                 |
+| Updated @ | `2026-12-05T05:13:31Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1558) |
 
@@ -63,7 +63,5 @@ x\_H+U\\bigl(x\_L-D(\\hat x\_H)\\bigr) $$
 
   - Dong et al., *Image Super-Resolution Using Deep Convolutional
     Networks*, IEEE TPAMI, 2016（SRCNN）
-  - Li et al., *Time series super-resolution / generative
-    approaches*（请以具体论文检索，方法随应用差异大）
   - Oppenheim & Schafer, *Discrete-Time Signal Processing*, Pearson,
     2010
