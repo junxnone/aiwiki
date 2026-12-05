@@ -12457,6 +12457,123 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Deep NeuralODECDE",
+      "group": 5,
+      "title": "Neural ODE 与 Neural CDE",
+      "url": "https://junxnone.github.io/aiwiki/#/1437_ML_Tasks_TimeSeries_Deep_NeuralODECDE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep NeuralProcess",
+      "group": 5,
+      "title": "神经过程 Neural Process",
+      "url": "https://junxnone.github.io/aiwiki/#/1438_ML_Tasks_TimeSeries_Deep_NeuralProcess",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep DeepGPKernel",
+      "group": 5,
+      "title": "深度高斯过程与深度核",
+      "url": "https://junxnone.github.io/aiwiki/#/1439_ML_Tasks_TimeSeries_Deep_DeepGPKernel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep MCDropoutBNN",
+      "group": 5,
+      "title": "MC Dropout 与贝叶斯神经网络",
+      "url": "https://junxnone.github.io/aiwiki/#/1440_ML_Tasks_TimeSeries_Deep_MCDropoutBNN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep DeepEnsemble",
+      "group": 5,
+      "title": "深度集成与不确定性",
+      "url": "https://junxnone.github.io/aiwiki/#/1441_ML_Tasks_TimeSeries_Deep_DeepEnsemble",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep Evidential",
+      "group": 5,
+      "title": "证据学习 Evidential",
+      "url": "https://junxnone.github.io/aiwiki/#/1442_ML_Tasks_TimeSeries_Deep_Evidential",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep RetrievalAugmented",
+      "group": 5,
+      "title": "检索增强时序预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1443_ML_Tasks_TimeSeries_Deep_RetrievalAugmented",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep MemoryNetwork",
+      "group": 5,
+      "title": "记忆网络与外部知识",
+      "url": "https://junxnone.github.io/aiwiki/#/1444_ML_Tasks_TimeSeries_Deep_MemoryNetwork",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep TimeEmbedding",
+      "group": 5,
+      "title": "时间嵌入与日历嵌入",
+      "url": "https://junxnone.github.io/aiwiki/#/1445_ML_Tasks_TimeSeries_Deep_TimeEmbedding",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep LossSelection",
+      "group": 5,
+      "title": "损失函数选择 MSE MAE Huber",
+      "url": "https://junxnone.github.io/aiwiki/#/1446_ML_Tasks_TimeSeries_Deep_LossSelection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep CurriculumMultiTask",
+      "group": 5,
+      "title": "课程学习与多任务训练",
+      "url": "https://junxnone.github.io/aiwiki/#/1447_ML_Tasks_TimeSeries_Deep_CurriculumMultiTask",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep MultiStepObjective",
+      "group": 5,
+      "title": "多步预测的训练目标",
+      "url": "https://junxnone.github.io/aiwiki/#/1448_ML_Tasks_TimeSeries_Deep_MultiStepObjective",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep SeedVariance",
+      "group": 5,
+      "title": "随机种子与方差评估",
+      "url": "https://junxnone.github.io/aiwiki/#/1449_ML_Tasks_TimeSeries_Deep_SeedVariance",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -19689,6 +19806,97 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Deep",
       "target": "aiwiki ML Tasks TimeSeries Deep LRU",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep NeuralODECDE",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep NeuralProcess",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep DeepGPKernel",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep MCDropoutBNN",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep DeepEnsemble",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep Evidential",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep RetrievalAugmented",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep MemoryNetwork",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep TimeEmbedding",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep LossSelection",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep CurriculumMultiTask",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep MultiStepObjective",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep SeedVariance",
       "value": 5,
       "visible": true,
       "expand": true

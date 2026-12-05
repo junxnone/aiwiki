@@ -4,6 +4,19 @@
 
 #### **Created**
 
+- 2026-12-05 12:43&nbsp;&nbsp; [随机种子与方差评估](/1449_ML_Tasks_TimeSeries_Deep_SeedVariance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SeedVariance
+- 2026-12-05 12:43&nbsp;&nbsp; [多步预测的训练目标](/1448_ML_Tasks_TimeSeries_Deep_MultiStepObjective)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MultiStepObjective
+- 2026-12-05 12:43&nbsp;&nbsp; [课程学习与多任务训练](/1447_ML_Tasks_TimeSeries_Deep_CurriculumMultiTask)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:CurriculumMultiTask
+- 2026-12-05 12:42&nbsp;&nbsp; [损失函数选择 MSE MAE Huber](/1446_ML_Tasks_TimeSeries_Deep_LossSelection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LossSelection
+- 2026-12-05 12:42&nbsp;&nbsp; [时间嵌入与日历嵌入](/1445_ML_Tasks_TimeSeries_Deep_TimeEmbedding)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TimeEmbedding
+- 2026-12-05 12:42&nbsp;&nbsp; [记忆网络与外部知识](/1444_ML_Tasks_TimeSeries_Deep_MemoryNetwork)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MemoryNetwork
+- 2026-12-05 12:42&nbsp;&nbsp; [检索增强时序预测](/1443_ML_Tasks_TimeSeries_Deep_RetrievalAugmented)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:RetrievalAugmented
+- 2026-12-05 12:42&nbsp;&nbsp; [证据学习 Evidential](/1442_ML_Tasks_TimeSeries_Deep_Evidential)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Evidential
+- 2026-12-05 12:42&nbsp;&nbsp; [深度集成与不确定性](/1441_ML_Tasks_TimeSeries_Deep_DeepEnsemble)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:DeepEnsemble
+- 2026-12-05 12:42&nbsp;&nbsp; [MC Dropout 与贝叶斯神经网络](/1440_ML_Tasks_TimeSeries_Deep_MCDropoutBNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MCDropoutBNN
+- 2026-12-05 12:42&nbsp;&nbsp; [深度高斯过程与深度核](/1439_ML_Tasks_TimeSeries_Deep_DeepGPKernel)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:DeepGPKernel
+- 2026-12-05 12:42&nbsp;&nbsp; [神经过程 Neural Process](/1438_ML_Tasks_TimeSeries_Deep_NeuralProcess)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:NeuralProcess
+- 2026-12-05 12:42&nbsp;&nbsp; [Neural ODE 与 Neural CDE](/1437_ML_Tasks_TimeSeries_Deep_NeuralODECDE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:NeuralODECDE
 - 2026-12-05 12:39&nbsp;&nbsp; [神经架构搜索 时序](/1436_ML_Tasks_TimeSeries_ML_NAS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:NAS
 - 2026-12-05 12:39&nbsp;&nbsp; [元学习与模型选择](/1435_ML_Tasks_TimeSeries_ML_MetaLearning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:MetaLearning
 - 2026-12-05 12:39&nbsp;&nbsp; [FFORMA 模型自动加权](/1434_ML_Tasks_TimeSeries_ML_FFORMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:FFORMA
@@ -1406,6 +1419,19 @@
 
 #### **Updated**
 
+- 2026-12-05 12:43&nbsp;&nbsp; [随机种子与方差评估](/1449_ML_Tasks_TimeSeries_Deep_SeedVariance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SeedVariance
+- 2026-12-05 12:43&nbsp;&nbsp; [多步预测的训练目标](/1448_ML_Tasks_TimeSeries_Deep_MultiStepObjective)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MultiStepObjective
+- 2026-12-05 12:43&nbsp;&nbsp; [课程学习与多任务训练](/1447_ML_Tasks_TimeSeries_Deep_CurriculumMultiTask)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:CurriculumMultiTask
+- 2026-12-05 12:42&nbsp;&nbsp; [损失函数选择 MSE MAE Huber](/1446_ML_Tasks_TimeSeries_Deep_LossSelection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LossSelection
+- 2026-12-05 12:42&nbsp;&nbsp; [时间嵌入与日历嵌入](/1445_ML_Tasks_TimeSeries_Deep_TimeEmbedding)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TimeEmbedding
+- 2026-12-05 12:42&nbsp;&nbsp; [记忆网络与外部知识](/1444_ML_Tasks_TimeSeries_Deep_MemoryNetwork)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MemoryNetwork
+- 2026-12-05 12:42&nbsp;&nbsp; [检索增强时序预测](/1443_ML_Tasks_TimeSeries_Deep_RetrievalAugmented)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:RetrievalAugmented
+- 2026-12-05 12:42&nbsp;&nbsp; [证据学习 Evidential](/1442_ML_Tasks_TimeSeries_Deep_Evidential)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Evidential
+- 2026-12-05 12:42&nbsp;&nbsp; [深度集成与不确定性](/1441_ML_Tasks_TimeSeries_Deep_DeepEnsemble)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:DeepEnsemble
+- 2026-12-05 12:42&nbsp;&nbsp; [MC Dropout 与贝叶斯神经网络](/1440_ML_Tasks_TimeSeries_Deep_MCDropoutBNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MCDropoutBNN
+- 2026-12-05 12:42&nbsp;&nbsp; [深度高斯过程与深度核](/1439_ML_Tasks_TimeSeries_Deep_DeepGPKernel)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:DeepGPKernel
+- 2026-12-05 12:42&nbsp;&nbsp; [神经过程 Neural Process](/1438_ML_Tasks_TimeSeries_Deep_NeuralProcess)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:NeuralProcess
+- 2026-12-05 12:42&nbsp;&nbsp; [Neural ODE 与 Neural CDE](/1437_ML_Tasks_TimeSeries_Deep_NeuralODECDE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:NeuralODECDE
 - 2026-12-05 12:39&nbsp;&nbsp; [元学习与模型选择](/1435_ML_Tasks_TimeSeries_ML_MetaLearning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:MetaLearning
 - 2026-12-05 12:39&nbsp;&nbsp; [神经架构搜索 时序](/1436_ML_Tasks_TimeSeries_ML_NAS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:NAS
 - 2026-12-05 12:39&nbsp;&nbsp; [FFORMA 模型自动加权](/1434_ML_Tasks_TimeSeries_ML_FFORMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:FFORMA

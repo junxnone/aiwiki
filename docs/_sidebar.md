@@ -581,6 +581,19 @@
         - [目标编码与类别特征](/1425_ML_Tasks_TimeSeries_ML_TargetEncoding)
         - [XGBoost 时序实战](/1427_ML_Tasks_TimeSeries_ML_XGBoost)
       - [深度学习时间序列模型](/0606_ML_Tasks_TimeSeries_Deep)
+        - [课程学习与多任务训练](/1447_ML_Tasks_TimeSeries_Deep_CurriculumMultiTask)
+        - [深度集成与不确定性](/1441_ML_Tasks_TimeSeries_Deep_DeepEnsemble)
+        - [深度高斯过程与深度核](/1439_ML_Tasks_TimeSeries_Deep_DeepGPKernel)
+        - [证据学习 Evidential](/1442_ML_Tasks_TimeSeries_Deep_Evidential)
+        - [损失函数选择 MSE MAE Huber](/1446_ML_Tasks_TimeSeries_Deep_LossSelection)
+        - [MC Dropout 与贝叶斯神经网络](/1440_ML_Tasks_TimeSeries_Deep_MCDropoutBNN)
+        - [记忆网络与外部知识](/1444_ML_Tasks_TimeSeries_Deep_MemoryNetwork)
+        - [多步预测的训练目标](/1448_ML_Tasks_TimeSeries_Deep_MultiStepObjective)
+        - [Neural ODE 与 Neural CDE](/1437_ML_Tasks_TimeSeries_Deep_NeuralODECDE)
+        - [神经过程 Neural Process](/1438_ML_Tasks_TimeSeries_Deep_NeuralProcess)
+        - [检索增强时序预测](/1443_ML_Tasks_TimeSeries_Deep_RetrievalAugmented)
+        - [随机种子与方差评估](/1449_ML_Tasks_TimeSeries_Deep_SeedVariance)
+        - [时间嵌入与日历嵌入](/1445_ML_Tasks_TimeSeries_Deep_TimeEmbedding)
       - [生成式时间序列模型](/0607_ML_Tasks_TimeSeries_Generative)
       - [时间序列-Foundation Model](/0608_ML_Tasks_TimeSeries_Foundation)
       - [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)
@@ -1504,4 +1517,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1240221205</sub></kbd>
+<kbd><sub>@1243481205</sub></kbd>
