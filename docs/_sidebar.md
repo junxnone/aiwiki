@@ -953,11 +953,17 @@
   - 23 竞赛与案例
   - 24 相关 RoadMap
   - Causal
+    - [注意力解释的局限](/1571_ML_Tasks_TimeSeries_Causal_AttentionExplanation)
+    - [因果表示与不变性](/1569_ML_Tasks_TimeSeries_Causal_CausalRepresentation)
+    - [概念与规则提取](/1573_ML_Tasks_TimeSeries_Causal_ConceptRule)
+    - [分解式可解释预测](/1572_ML_Tasks_TimeSeries_Causal_DecompositionInterpretable)
+    - [特征归因 IG 与 SHAP 时序](/1570_ML_Tasks_TimeSeries_Causal_FeatureAttribution)
     - [格兰杰因果进阶](/1561_ML_Tasks_TimeSeries_Causal_GrangerAdvanced)
     - [干预效应与反事实预测](/1566_ML_Tasks_TimeSeries_Causal_InterventionCounterfactual)
     - [神经格兰杰](/1565_ML_Tasks_TimeSeries_Causal_NeuralGranger)
     - [PCMCI 与 tigramite](/1562_ML_Tasks_TimeSeries_Causal_PCMCI)
     - [合成控制进阶](/1567_ML_Tasks_TimeSeries_Causal_SyntheticControl)
+    - [时变处理效应](/1568_ML_Tasks_TimeSeries_Causal_TimeVaryingTreatment)
     - [传递熵](/1563_ML_Tasks_TimeSeries_Causal_TransferEntropy)
     - [VAR-LiNGAM](/1564_ML_Tasks_TimeSeries_Causal_VARLiNGAM)
   - Classification
@@ -1638,4 +1644,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1316071205</sub></kbd>
+<kbd><sub>@1317591205</sub></kbd>

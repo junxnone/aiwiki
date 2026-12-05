@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-05 13:17&nbsp;&nbsp; [概念与规则提取](/1573_ML_Tasks_TimeSeries_Causal_ConceptRule)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:ConceptRule
+- 2026-12-05 13:17&nbsp;&nbsp; [分解式可解释预测](/1572_ML_Tasks_TimeSeries_Causal_DecompositionInterpretable)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:DecompositionInterpretable
+- 2026-12-05 13:17&nbsp;&nbsp; [注意力解释的局限](/1571_ML_Tasks_TimeSeries_Causal_AttentionExplanation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:AttentionExplanation
+- 2026-12-05 13:16&nbsp;&nbsp; [特征归因 IG 与 SHAP 时序](/1570_ML_Tasks_TimeSeries_Causal_FeatureAttribution)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:FeatureAttribution
+- 2026-12-05 13:16&nbsp;&nbsp; [因果表示与不变性](/1569_ML_Tasks_TimeSeries_Causal_CausalRepresentation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:CausalRepresentation
+- 2026-12-05 13:16&nbsp;&nbsp; [时变处理效应](/1568_ML_Tasks_TimeSeries_Causal_TimeVaryingTreatment)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:TimeVaryingTreatment
 - 2026-12-05 13:15&nbsp;&nbsp; [合成控制进阶](/1567_ML_Tasks_TimeSeries_Causal_SyntheticControl)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:SyntheticControl
 - 2026-12-05 13:15&nbsp;&nbsp; [干预效应与反事实预测](/1566_ML_Tasks_TimeSeries_Causal_InterventionCounterfactual)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:InterventionCounterfactual
 - 2026-12-05 13:15&nbsp;&nbsp; [神经格兰杰](/1565_ML_Tasks_TimeSeries_Causal_NeuralGranger)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:NeuralGranger
@@ -1537,6 +1543,12 @@
 
 #### **Updated**
 
+- 2026-12-05 13:17&nbsp;&nbsp; [概念与规则提取](/1573_ML_Tasks_TimeSeries_Causal_ConceptRule)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:ConceptRule
+- 2026-12-05 13:17&nbsp;&nbsp; [分解式可解释预测](/1572_ML_Tasks_TimeSeries_Causal_DecompositionInterpretable)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:DecompositionInterpretable
+- 2026-12-05 13:17&nbsp;&nbsp; [注意力解释的局限](/1571_ML_Tasks_TimeSeries_Causal_AttentionExplanation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:AttentionExplanation
+- 2026-12-05 13:16&nbsp;&nbsp; [特征归因 IG 与 SHAP 时序](/1570_ML_Tasks_TimeSeries_Causal_FeatureAttribution)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:FeatureAttribution
+- 2026-12-05 13:16&nbsp;&nbsp; [因果表示与不变性](/1569_ML_Tasks_TimeSeries_Causal_CausalRepresentation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:CausalRepresentation
+- 2026-12-05 13:16&nbsp;&nbsp; [时变处理效应](/1568_ML_Tasks_TimeSeries_Causal_TimeVaryingTreatment)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:TimeVaryingTreatment
 - 2026-12-05 13:15&nbsp;&nbsp; [合成控制进阶](/1567_ML_Tasks_TimeSeries_Causal_SyntheticControl)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:SyntheticControl
 - 2026-12-05 13:15&nbsp;&nbsp; [干预效应与反事实预测](/1566_ML_Tasks_TimeSeries_Causal_InterventionCounterfactual)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:InterventionCounterfactual
 - 2026-12-05 13:15&nbsp;&nbsp; [神经格兰杰](/1565_ML_Tasks_TimeSeries_Causal_NeuralGranger)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:NeuralGranger

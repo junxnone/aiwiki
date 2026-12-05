@@ -13636,6 +13636,60 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Causal TimeVaryingTreatment",
+      "group": 5,
+      "title": "时变处理效应",
+      "url": "https://junxnone.github.io/aiwiki/#/1568_ML_Tasks_TimeSeries_Causal_TimeVaryingTreatment",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal CausalRepresentation",
+      "group": 5,
+      "title": "因果表示与不变性",
+      "url": "https://junxnone.github.io/aiwiki/#/1569_ML_Tasks_TimeSeries_Causal_CausalRepresentation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal FeatureAttribution",
+      "group": 5,
+      "title": "特征归因 IG 与 SHAP 时序",
+      "url": "https://junxnone.github.io/aiwiki/#/1570_ML_Tasks_TimeSeries_Causal_FeatureAttribution",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal AttentionExplanation",
+      "group": 5,
+      "title": "注意力解释的局限",
+      "url": "https://junxnone.github.io/aiwiki/#/1571_ML_Tasks_TimeSeries_Causal_AttentionExplanation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal DecompositionInterpretable",
+      "group": 5,
+      "title": "分解式可解释预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1572_ML_Tasks_TimeSeries_Causal_DecompositionInterpretable",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal ConceptRule",
+      "group": 5,
+      "title": "概念与规则提取",
+      "url": "https://junxnone.github.io/aiwiki/#/1573_ML_Tasks_TimeSeries_Causal_ConceptRule",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
