@@ -1028,6 +1028,17 @@
   - Intro
     - [时序术语表与符号约定](/1355_ML_Tasks_TimeSeries_Intro_Glossary)
     - [综述与经典论文阅读清单](/1356_ML_Tasks_TimeSeries_Intro_ReadingList)
+  - Maintenance
+    - [C-MAPSS 基准复现](/1594_ML_Tasks_TimeSeries_Maintenance_CMAPSSRepro)
+    - [退化轨迹与 Wiener 过程](/1587_ML_Tasks_TimeSeries_Maintenance_DegradationWiener)
+    - [故障诊断与分类](/1590_ML_Tasks_TimeSeries_Maintenance_FaultDiagnosis)
+    - [健康指标构造](/1588_ML_Tasks_TimeSeries_Maintenance_HealthIndicator)
+    - [维护策略与成本优化](/1595_ML_Tasks_TimeSeries_Maintenance_MaintenancePolicy)
+    - [RUL 经典模型](/1591_ML_Tasks_TimeSeries_Maintenance_RULClassical)
+    - [深度 RUL 预测](/1592_ML_Tasks_TimeSeries_Maintenance_RULDeep)
+    - [RUL 不确定性](/1593_ML_Tasks_TimeSeries_Maintenance_RULUncertainty)
+    - [备件需求与库存联动](/1596_ML_Tasks_TimeSeries_Maintenance_SparePartsInventory)
+    - [振动分析 包络谱](/1589_ML_Tasks_TimeSeries_Maintenance_VibrationEnvelope)
   - Math
     - [ADMM 与凸优化](/1376_ML_Tasks_TimeSeries_Math_ADMM)
     - [贝叶斯层次模型](/1363_ML_Tasks_TimeSeries_Math_BayesHierarchical)
@@ -1658,4 +1669,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1322121205</sub></kbd>
+<kbd><sub>@1325191205</sub></kbd>

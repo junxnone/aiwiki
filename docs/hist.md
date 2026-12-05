@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-05 13:24&nbsp;&nbsp; [备件需求与库存联动](/1596_ML_Tasks_TimeSeries_Maintenance_SparePartsInventory)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:SparePartsInventory
+- 2026-12-05 13:24&nbsp;&nbsp; [维护策略与成本优化](/1595_ML_Tasks_TimeSeries_Maintenance_MaintenancePolicy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:MaintenancePolicy
+- 2026-12-05 13:24&nbsp;&nbsp; [C-MAPSS 基准复现](/1594_ML_Tasks_TimeSeries_Maintenance_CMAPSSRepro)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:CMAPSSRepro
+- 2026-12-05 13:24&nbsp;&nbsp; [RUL 不确定性](/1593_ML_Tasks_TimeSeries_Maintenance_RULUncertainty)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:RULUncertainty
+- 2026-12-05 13:24&nbsp;&nbsp; [深度 RUL 预测](/1592_ML_Tasks_TimeSeries_Maintenance_RULDeep)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:RULDeep
+- 2026-12-05 13:24&nbsp;&nbsp; [RUL 经典模型](/1591_ML_Tasks_TimeSeries_Maintenance_RULClassical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:RULClassical
+- 2026-12-05 13:24&nbsp;&nbsp; [故障诊断与分类](/1590_ML_Tasks_TimeSeries_Maintenance_FaultDiagnosis)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:FaultDiagnosis
+- 2026-12-05 13:23&nbsp;&nbsp; [振动分析 包络谱](/1589_ML_Tasks_TimeSeries_Maintenance_VibrationEnvelope)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:VibrationEnvelope
+- 2026-12-05 13:23&nbsp;&nbsp; [健康指标构造](/1588_ML_Tasks_TimeSeries_Maintenance_HealthIndicator)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:HealthIndicator
+- 2026-12-05 13:23&nbsp;&nbsp; [退化轨迹与 Wiener 过程](/1587_ML_Tasks_TimeSeries_Maintenance_DegradationWiener)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:DegradationWiener
 - 2026-12-05 13:21&nbsp;&nbsp; [时序问答基准](/1586_ML_Tasks_TimeSeries_Spatiotemporal_TSQABenchmark)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:TSQABenchmark
 - 2026-12-05 13:21&nbsp;&nbsp; [日志 指标 追踪联合](/1585_ML_Tasks_TimeSeries_Spatiotemporal_LogMetricTrace)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:LogMetricTrace
 - 2026-12-05 13:21&nbsp;&nbsp; [图像与时序 卫星](/1584_ML_Tasks_TimeSeries_Spatiotemporal_ImageTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:ImageTS
@@ -1556,6 +1566,16 @@
 
 #### **Updated**
 
+- 2026-12-05 13:24&nbsp;&nbsp; [备件需求与库存联动](/1596_ML_Tasks_TimeSeries_Maintenance_SparePartsInventory)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:SparePartsInventory
+- 2026-12-05 13:24&nbsp;&nbsp; [维护策略与成本优化](/1595_ML_Tasks_TimeSeries_Maintenance_MaintenancePolicy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:MaintenancePolicy
+- 2026-12-05 13:24&nbsp;&nbsp; [C-MAPSS 基准复现](/1594_ML_Tasks_TimeSeries_Maintenance_CMAPSSRepro)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:CMAPSSRepro
+- 2026-12-05 13:24&nbsp;&nbsp; [RUL 不确定性](/1593_ML_Tasks_TimeSeries_Maintenance_RULUncertainty)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:RULUncertainty
+- 2026-12-05 13:24&nbsp;&nbsp; [深度 RUL 预测](/1592_ML_Tasks_TimeSeries_Maintenance_RULDeep)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:RULDeep
+- 2026-12-05 13:24&nbsp;&nbsp; [RUL 经典模型](/1591_ML_Tasks_TimeSeries_Maintenance_RULClassical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:RULClassical
+- 2026-12-05 13:24&nbsp;&nbsp; [故障诊断与分类](/1590_ML_Tasks_TimeSeries_Maintenance_FaultDiagnosis)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:FaultDiagnosis
+- 2026-12-05 13:23&nbsp;&nbsp; [振动分析 包络谱](/1589_ML_Tasks_TimeSeries_Maintenance_VibrationEnvelope)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:VibrationEnvelope
+- 2026-12-05 13:23&nbsp;&nbsp; [健康指标构造](/1588_ML_Tasks_TimeSeries_Maintenance_HealthIndicator)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:HealthIndicator
+- 2026-12-05 13:23&nbsp;&nbsp; [退化轨迹与 Wiener 过程](/1587_ML_Tasks_TimeSeries_Maintenance_DegradationWiener)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:DegradationWiener
 - 2026-12-05 13:21&nbsp;&nbsp; [日志 指标 追踪联合](/1585_ML_Tasks_TimeSeries_Spatiotemporal_LogMetricTrace)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:LogMetricTrace
 - 2026-12-05 13:21&nbsp;&nbsp; [时序问答基准](/1586_ML_Tasks_TimeSeries_Spatiotemporal_TSQABenchmark)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:TSQABenchmark
 - 2026-12-05 13:21&nbsp;&nbsp; [图像与时序 卫星](/1584_ML_Tasks_TimeSeries_Spatiotemporal_ImageTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:ImageTS

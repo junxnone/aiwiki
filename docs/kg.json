@@ -13807,6 +13807,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Maintenance DegradationWiener",
+      "group": 5,
+      "title": "退化轨迹与 Wiener 过程",
+      "url": "https://junxnone.github.io/aiwiki/#/1587_ML_Tasks_TimeSeries_Maintenance_DegradationWiener",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Maintenance HealthIndicator",
+      "group": 5,
+      "title": "健康指标构造",
+      "url": "https://junxnone.github.io/aiwiki/#/1588_ML_Tasks_TimeSeries_Maintenance_HealthIndicator",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Maintenance VibrationEnvelope",
+      "group": 5,
+      "title": "振动分析 包络谱",
+      "url": "https://junxnone.github.io/aiwiki/#/1589_ML_Tasks_TimeSeries_Maintenance_VibrationEnvelope",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Maintenance FaultDiagnosis",
+      "group": 5,
+      "title": "故障诊断与分类",
+      "url": "https://junxnone.github.io/aiwiki/#/1590_ML_Tasks_TimeSeries_Maintenance_FaultDiagnosis",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Maintenance RULClassical",
+      "group": 5,
+      "title": "RUL 经典模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1591_ML_Tasks_TimeSeries_Maintenance_RULClassical",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Maintenance RULDeep",
+      "group": 5,
+      "title": "深度 RUL 预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1592_ML_Tasks_TimeSeries_Maintenance_RULDeep",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Maintenance RULUncertainty",
+      "group": 5,
+      "title": "RUL 不确定性",
+      "url": "https://junxnone.github.io/aiwiki/#/1593_ML_Tasks_TimeSeries_Maintenance_RULUncertainty",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Maintenance CMAPSSRepro",
+      "group": 5,
+      "title": "C-MAPSS 基准复现",
+      "url": "https://junxnone.github.io/aiwiki/#/1594_ML_Tasks_TimeSeries_Maintenance_CMAPSSRepro",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Maintenance MaintenancePolicy",
+      "group": 5,
+      "title": "维护策略与成本优化",
+      "url": "https://junxnone.github.io/aiwiki/#/1595_ML_Tasks_TimeSeries_Maintenance_MaintenancePolicy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Maintenance SparePartsInventory",
+      "group": 5,
+      "title": "备件需求与库存联动",
+      "url": "https://junxnone.github.io/aiwiki/#/1596_ML_Tasks_TimeSeries_Maintenance_SparePartsInventory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
