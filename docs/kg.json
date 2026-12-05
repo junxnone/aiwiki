@@ -14104,6 +14104,69 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Competition M5LightGBM",
+      "group": 5,
+      "title": "M5 冠军方案 LightGBM 复盘",
+      "url": "https://junxnone.github.io/aiwiki/#/1620_ML_Tasks_TimeSeries_Competition_M5LightGBM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Competition WebTraffic",
+      "group": 5,
+      "title": "Web Traffic 预测 WaveNet 方案",
+      "url": "https://junxnone.github.io/aiwiki/#/1621_ML_Tasks_TimeSeries_Competition_WebTraffic",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Competition RossmannFavorita",
+      "group": 5,
+      "title": "Rossmann 与 Favorita 零售",
+      "url": "https://junxnone.github.io/aiwiki/#/1622_ML_Tasks_TimeSeries_Competition_RossmannFavorita",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Competition GEFCom",
+      "group": 5,
+      "title": "GEFCom 能源预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1623_ML_Tasks_TimeSeries_Competition_GEFCom",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Competition EPF",
+      "group": 5,
+      "title": "电价预测 EPF",
+      "url": "https://junxnone.github.io/aiwiki/#/1624_ML_Tasks_TimeSeries_Competition_EPF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Competition PhysioNetCases",
+      "group": 5,
+      "title": "PhysioNet 挑战案例",
+      "url": "https://junxnone.github.io/aiwiki/#/1625_ML_Tasks_TimeSeries_Competition_PhysioNetCases",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Competition AIOpsCases",
+      "group": 5,
+      "title": "AIOps 竞赛案例",
+      "url": "https://junxnone.github.io/aiwiki/#/1626_ML_Tasks_TimeSeries_Competition_AIOpsCases",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",

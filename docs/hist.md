@@ -4,6 +4,13 @@
 
 #### **Created**
 
+- 2026-12-05 13:36&nbsp;&nbsp; [AIOps 竞赛案例](/1626_ML_Tasks_TimeSeries_Competition_AIOpsCases)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:AIOpsCases
+- 2026-12-05 13:35&nbsp;&nbsp; [PhysioNet 挑战案例](/1625_ML_Tasks_TimeSeries_Competition_PhysioNetCases)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:PhysioNetCases
+- 2026-12-05 13:35&nbsp;&nbsp; [电价预测 EPF](/1624_ML_Tasks_TimeSeries_Competition_EPF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:EPF
+- 2026-12-05 13:35&nbsp;&nbsp; [GEFCom 能源预测](/1623_ML_Tasks_TimeSeries_Competition_GEFCom)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:GEFCom
+- 2026-12-05 13:35&nbsp;&nbsp; [Rossmann 与 Favorita 零售](/1622_ML_Tasks_TimeSeries_Competition_RossmannFavorita)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:RossmannFavorita
+- 2026-12-05 13:35&nbsp;&nbsp; [Web Traffic 预测 WaveNet 方案](/1621_ML_Tasks_TimeSeries_Competition_WebTraffic)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:WebTraffic
+- 2026-12-05 13:35&nbsp;&nbsp; [M5 冠军方案 LightGBM 复盘](/1620_ML_Tasks_TimeSeries_Competition_M5LightGBM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:M5LightGBM
 - 2026-12-05 13:33&nbsp;&nbsp; [数据合规与审计](/1619_ML_Tasks_TimeSeries_Engineering_Compliance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Compliance
 - 2026-12-05 13:32&nbsp;&nbsp; [对抗攻击与鲁棒预测](/1618_ML_Tasks_TimeSeries_Engineering_Adversarial)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Adversarial
 - 2026-12-05 13:32&nbsp;&nbsp; [差分隐私与时序](/1617_ML_Tasks_TimeSeries_Engineering_DPTimeSeries)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:DPTimeSeries
@@ -1589,13 +1596,20 @@
 
 #### **Updated**
 
+- 2026-12-05 13:36&nbsp;&nbsp; [AIOps 竞赛案例](/1626_ML_Tasks_TimeSeries_Competition_AIOpsCases)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:AIOpsCases
+- 2026-12-05 13:35&nbsp;&nbsp; [PhysioNet 挑战案例](/1625_ML_Tasks_TimeSeries_Competition_PhysioNetCases)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:PhysioNetCases
+- 2026-12-05 13:35&nbsp;&nbsp; [电价预测 EPF](/1624_ML_Tasks_TimeSeries_Competition_EPF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:EPF
+- 2026-12-05 13:35&nbsp;&nbsp; [GEFCom 能源预测](/1623_ML_Tasks_TimeSeries_Competition_GEFCom)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:GEFCom
+- 2026-12-05 13:35&nbsp;&nbsp; [Rossmann 与 Favorita 零售](/1622_ML_Tasks_TimeSeries_Competition_RossmannFavorita)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:RossmannFavorita
+- 2026-12-05 13:35&nbsp;&nbsp; [Web Traffic 预测 WaveNet 方案](/1621_ML_Tasks_TimeSeries_Competition_WebTraffic)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:WebTraffic
+- 2026-12-05 13:35&nbsp;&nbsp; [M5 冠军方案 LightGBM 复盘](/1620_ML_Tasks_TimeSeries_Competition_M5LightGBM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:M5LightGBM
+- 2026-12-05 13:35&nbsp;&nbsp; [Spark 与 Ray 分布式预测](/1613_ML_Tasks_TimeSeries_Engineering_SparkRay)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:SparkRay
 - 2026-12-05 13:33&nbsp;&nbsp; [数据合规与审计](/1619_ML_Tasks_TimeSeries_Engineering_Compliance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Compliance
 - 2026-12-05 13:32&nbsp;&nbsp; [对抗攻击与鲁棒预测](/1618_ML_Tasks_TimeSeries_Engineering_Adversarial)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Adversarial
 - 2026-12-05 13:32&nbsp;&nbsp; [差分隐私与时序](/1617_ML_Tasks_TimeSeries_Engineering_DPTimeSeries)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:DPTimeSeries
 - 2026-12-05 13:32&nbsp;&nbsp; [联邦学习与时序](/1616_ML_Tasks_TimeSeries_Engineering_Federated)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Federated
 - 2026-12-05 13:32&nbsp;&nbsp; [成本与能耗核算](/1615_ML_Tasks_TimeSeries_Engineering_CostEnergy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:CostEnergy
 - 2026-12-05 13:32&nbsp;&nbsp; [流处理 Flink 与 Kafka](/1614_ML_Tasks_TimeSeries_Engineering_FlinkKafka)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:FlinkKafka
-- 2026-12-05 13:32&nbsp;&nbsp; [Spark 与 Ray 分布式预测](/1613_ML_Tasks_TimeSeries_Engineering_SparkRay)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:SparkRay
 - 2026-12-05 13:32&nbsp;&nbsp; [预测服务 API 设计](/1610_ML_Tasks_TimeSeries_Engineering_ServingAPI)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:ServingAPI
 - 2026-12-05 13:30&nbsp;&nbsp; [TinyML 与 MCU 部署](/1612_ML_Tasks_TimeSeries_Engineering_TinyML)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:TinyML
 - 2026-12-05 13:30&nbsp;&nbsp; [ONNX Runtime 与 TensorRT](/1611_ML_Tasks_TimeSeries_Engineering_ONNXTensorRT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:ONNXTensorRT

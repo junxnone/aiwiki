@@ -983,6 +983,14 @@
     - [Transformer 分类 TST](/1536_ML_Tasks_TimeSeries_Classification_TSTClassification)
     - [分类 回归 聚类的任务定义](/1530_ML_Tasks_TimeSeries_Classification_TaskDefinition)
     - [UCR UEA 评估协议与 CD 图](/1531_ML_Tasks_TimeSeries_Classification_UCRUEAProtocol)
+  - Competition
+    - [AIOps 竞赛案例](/1626_ML_Tasks_TimeSeries_Competition_AIOpsCases)
+    - [电价预测 EPF](/1624_ML_Tasks_TimeSeries_Competition_EPF)
+    - [GEFCom 能源预测](/1623_ML_Tasks_TimeSeries_Competition_GEFCom)
+    - [M5 冠军方案 LightGBM 复盘](/1620_ML_Tasks_TimeSeries_Competition_M5LightGBM)
+    - [PhysioNet 挑战案例](/1625_ML_Tasks_TimeSeries_Competition_PhysioNetCases)
+    - [Rossmann 与 Favorita 零售](/1622_ML_Tasks_TimeSeries_Competition_RossmannFavorita)
+    - [Web Traffic 预测 WaveNet 方案](/1621_ML_Tasks_TimeSeries_Competition_WebTraffic)
   - Data
     - [增强管线设计](/1393_ML_Tasks_TimeSeries_Data_AugmentationPipeline)
     - [工业退化数据集 C-MAPSS](/1380_ML_Tasks_TimeSeries_Data_CMAPSS)
@@ -1694,4 +1702,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1333401205</sub></kbd>
+<kbd><sub>@1336391205</sub></kbd>
