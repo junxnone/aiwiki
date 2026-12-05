@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Spatiotemporal LogMetricTrace
 -- | --
 Created @ | `2026-12-05T05:21:14Z`
-Updated @| `2026-12-05T05:21:14Z`
+Updated @| `2026-12-05T05:21:33Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1585)
 
@@ -53,5 +53,6 @@ $$
 
 - He et al., *Drain: An Online Log Parsing Approach with Fixed Depth Tree*, ICWS 2017
 - Du et al., *DeepLog: Anomaly Detection and Diagnosis from System Logs through Deep Learning*, CCS 2017
-- Zhang et al., *Multi-modal anomaly detection / AIOps on logs, metrics and traces* 相关综述请参考 Notaro et al., *A Survey of AIOps Methods for Failure Management*, ACM TIST, 2021
+
+- Notaro, Cardoso & Gerndt, *A Survey of AIOps Methods for Failure Management*, ACM TIST, 2021
 
