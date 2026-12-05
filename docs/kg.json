@@ -13753,6 +13753,60 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal NeuralPointProcess",
+      "group": 5,
+      "title": "神经点过程",
+      "url": "https://junxnone.github.io/aiwiki/#/1581_ML_Tasks_TimeSeries_Spatiotemporal_NeuralPointProcess",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal EventSequence",
+      "group": 5,
+      "title": "事件序列预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1582_ML_Tasks_TimeSeries_Spatiotemporal_EventSequence",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal TextTSFusion",
+      "group": 5,
+      "title": "文本与时序融合",
+      "url": "https://junxnone.github.io/aiwiki/#/1583_ML_Tasks_TimeSeries_Spatiotemporal_TextTSFusion",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal ImageTS",
+      "group": 5,
+      "title": "图像与时序 卫星",
+      "url": "https://junxnone.github.io/aiwiki/#/1584_ML_Tasks_TimeSeries_Spatiotemporal_ImageTS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal LogMetricTrace",
+      "group": 5,
+      "title": "日志 指标 追踪联合",
+      "url": "https://junxnone.github.io/aiwiki/#/1585_ML_Tasks_TimeSeries_Spatiotemporal_LogMetricTrace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal TSQABenchmark",
+      "group": 5,
+      "title": "时序问答基准",
+      "url": "https://junxnone.github.io/aiwiki/#/1586_ML_Tasks_TimeSeries_Spatiotemporal_TSQABenchmark",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",

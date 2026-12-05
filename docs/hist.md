@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-05 13:21&nbsp;&nbsp; [时序问答基准](/1586_ML_Tasks_TimeSeries_Spatiotemporal_TSQABenchmark)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:TSQABenchmark
+- 2026-12-05 13:21&nbsp;&nbsp; [日志 指标 追踪联合](/1585_ML_Tasks_TimeSeries_Spatiotemporal_LogMetricTrace)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:LogMetricTrace
+- 2026-12-05 13:21&nbsp;&nbsp; [图像与时序 卫星](/1584_ML_Tasks_TimeSeries_Spatiotemporal_ImageTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:ImageTS
+- 2026-12-05 13:21&nbsp;&nbsp; [文本与时序融合](/1583_ML_Tasks_TimeSeries_Spatiotemporal_TextTSFusion)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:TextTSFusion
+- 2026-12-05 13:20&nbsp;&nbsp; [事件序列预测](/1582_ML_Tasks_TimeSeries_Spatiotemporal_EventSequence)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:EventSequence
+- 2026-12-05 13:20&nbsp;&nbsp; [神经点过程](/1581_ML_Tasks_TimeSeries_Spatiotemporal_NeuralPointProcess)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:NeuralPointProcess
 - 2026-12-05 13:19&nbsp;&nbsp; [Hawkes 过程](/1580_ML_Tasks_TimeSeries_Spatiotemporal_Hawkes)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:Hawkes
 - 2026-12-05 13:19&nbsp;&nbsp; [神经气象模型](/1579_ML_Tasks_TimeSeries_Spatiotemporal_NeuralWeather)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:NeuralWeather
 - 2026-12-05 13:19&nbsp;&nbsp; [空间插值与克里金](/1578_ML_Tasks_TimeSeries_Spatiotemporal_Kriging)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:Kriging
@@ -1550,6 +1556,12 @@
 
 #### **Updated**
 
+- 2026-12-05 13:21&nbsp;&nbsp; [日志 指标 追踪联合](/1585_ML_Tasks_TimeSeries_Spatiotemporal_LogMetricTrace)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:LogMetricTrace
+- 2026-12-05 13:21&nbsp;&nbsp; [时序问答基准](/1586_ML_Tasks_TimeSeries_Spatiotemporal_TSQABenchmark)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:TSQABenchmark
+- 2026-12-05 13:21&nbsp;&nbsp; [图像与时序 卫星](/1584_ML_Tasks_TimeSeries_Spatiotemporal_ImageTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:ImageTS
+- 2026-12-05 13:21&nbsp;&nbsp; [文本与时序融合](/1583_ML_Tasks_TimeSeries_Spatiotemporal_TextTSFusion)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:TextTSFusion
+- 2026-12-05 13:20&nbsp;&nbsp; [事件序列预测](/1582_ML_Tasks_TimeSeries_Spatiotemporal_EventSequence)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:EventSequence
+- 2026-12-05 13:20&nbsp;&nbsp; [神经点过程](/1581_ML_Tasks_TimeSeries_Spatiotemporal_NeuralPointProcess)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:NeuralPointProcess
 - 2026-12-05 13:19&nbsp;&nbsp; [Hawkes 过程](/1580_ML_Tasks_TimeSeries_Spatiotemporal_Hawkes)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:Hawkes
 - 2026-12-05 13:19&nbsp;&nbsp; [神经气象模型](/1579_ML_Tasks_TimeSeries_Spatiotemporal_NeuralWeather)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:NeuralWeather
 - 2026-12-05 13:19&nbsp;&nbsp; [空间插值与克里金](/1578_ML_Tasks_TimeSeries_Spatiotemporal_Kriging)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Spatiotemporal :bookmark:Kriging

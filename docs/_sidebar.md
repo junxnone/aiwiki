@@ -1059,9 +1059,15 @@
     - [时空数据基础](/1574_ML_Tasks_TimeSeries_Spatiotemporal_Basics)
     - [ConvLSTM 与 PredRNN](/1575_ML_Tasks_TimeSeries_Spatiotemporal_ConvLSTMPredRNN)
     - [Earthformer](/1576_ML_Tasks_TimeSeries_Spatiotemporal_Earthformer)
+    - [事件序列预测](/1582_ML_Tasks_TimeSeries_Spatiotemporal_EventSequence)
     - [Hawkes 过程](/1580_ML_Tasks_TimeSeries_Spatiotemporal_Hawkes)
+    - [图像与时序 卫星](/1584_ML_Tasks_TimeSeries_Spatiotemporal_ImageTS)
     - [空间插值与克里金](/1578_ML_Tasks_TimeSeries_Spatiotemporal_Kriging)
+    - [日志 指标 追踪联合](/1585_ML_Tasks_TimeSeries_Spatiotemporal_LogMetricTrace)
+    - [神经点过程](/1581_ML_Tasks_TimeSeries_Spatiotemporal_NeuralPointProcess)
     - [神经气象模型](/1579_ML_Tasks_TimeSeries_Spatiotemporal_NeuralWeather)
+    - [时序问答基准](/1586_ML_Tasks_TimeSeries_Spatiotemporal_TSQABenchmark)
+    - [文本与时序融合](/1583_ML_Tasks_TimeSeries_Spatiotemporal_TextTSFusion)
     - [交通预测 DCRNN MTGNN AGCRN](/1577_ML_Tasks_TimeSeries_Spatiotemporal_TrafficGNN)
 - [大模型](/0408_LM)
   - [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0858_LM_RoadMap)
@@ -1652,4 +1658,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1320151205</sub></kbd>
+<kbd><sub>@1322121205</sub></kbd>
