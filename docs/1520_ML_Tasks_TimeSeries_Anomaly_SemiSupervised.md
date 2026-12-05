@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Anomaly SemiSupervised
 -- | --
 Created @ | `2026-12-05T05:01:14Z`
-Updated @| `2026-12-05T05:01:38Z`
+Updated @| `2026-12-05T05:01:53Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1520)
 
@@ -57,5 +57,6 @@ $$
 - Ruff et al., *Deep One-Class Classification (Deep SVDD)*, ICML 2018
 - Ruff et al., *Deep Semi-Supervised Anomaly Detection (Deep SAD)*, ICLR 2020
 - Hendrycks, Mazeika & Dietterich, *Deep Anomaly Detection with Outlier Exposure*, ICLR 2019
+
 
 

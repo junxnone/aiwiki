@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Anomaly SemiSupervised             |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-05T05:01:14Z`                                 |
-| Updated @ | `2026-12-05T05:01:38Z`                                 |
+| Updated @ | `2026-12-05T05:01:53Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1520) |
 
