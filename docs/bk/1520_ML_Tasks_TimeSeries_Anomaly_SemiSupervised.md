@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Anomaly SemiSupervised             |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-05T05:01:14Z`                                 |
-| Updated @ | `2026-12-05T05:01:53Z`                                 |
+| Updated @ | `2026-12-05T05:02:08Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1520) |
 
@@ -38,9 +38,8 @@ $$ \\min\_{\\theta}\\
 **Deep SAD** 加入少量标注异常，使其**远离**球心：
 
 $$ \\min\_\\theta\\
-\\frac{1}{n+m}\\sum\_{i=1}^{n}|\\phi\_\\theta(x\_i)-c|^2+\\frac{\\eta}{n+m}\\sum\_{j=1}^{m}\\Bbigl(|phi\_
-heta( ilde x\_j)-c|^2bigr)^{y\_j}|\\phi\_\\theta(\\tilde
-x\_j)-c\\Bigr|^2\\Bigr)^{,y\_j} $$
+\\frac{1}{n+m}\\sum\_{i=1}^{n}|\\phi\_\\theta(x\_i)-c|^2+\\frac{\\eta}{n+m}\\sum\_{j=1}^{m}\\bigl(|\\phi\_\\theta(\\tilde
+x\_j)-c|^2\\bigr)^{y\_j} $$
 
 其中：
 
