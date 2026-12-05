@@ -636,11 +636,14 @@
         - [TimesURL 通用表示](/1479_ML_Tasks_TimeSeries_Generative_TimesURL)
       - [时间序列-Foundation Model](/0608_ML_Tasks_TimeSeries_Foundation)
         - [Chronos-Bolt](/1495_ML_Tasks_TimeSeries_Foundation_ChronosBolt)
+        - [持续预训练与遗忘](/1499_ML_Tasks_TimeSeries_Foundation_ContinualPretrain)
+        - [蒸馏与小型化](/1500_ML_Tasks_TimeSeries_Foundation_Distillation)
         - [ForecastPFN 与先验预训练](/1494_ML_Tasks_TimeSeries_Foundation_ForecastPFN)
         - [Kairos](/1492_ML_Tasks_TimeSeries_Foundation_Kairos)
         - [KernelSynth 合成预训练](/1497_ML_Tasks_TimeSeries_Foundation_KernelSynth)
         - [LOTSA 与大规模预训练语料](/1496_ML_Tasks_TimeSeries_Foundation_LOTSA)
         - [Moirai-MoE 与 Moirai 2](/1490_ML_Tasks_TimeSeries_Foundation_MoiraiMoE)
+        - [时序基础模型扩展律](/1498_ML_Tasks_TimeSeries_Foundation_ScalingLaw)
         - [TabPFN-TS](/1493_ML_Tasks_TimeSeries_Foundation_TabPFNTS)
         - [TimesFM 2.5](/1489_ML_Tasks_TimeSeries_Foundation_TimesFM25)
         - [Toto](/1491_ML_Tasks_TimeSeries_Foundation_Toto)
@@ -1565,4 +1568,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1255491205</sub></kbd>
+<kbd><sub>@1256101205</sub></kbd>

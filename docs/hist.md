@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-05 12:55&nbsp;&nbsp; [蒸馏与小型化](/1500_ML_Tasks_TimeSeries_Foundation_Distillation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:Distillation
+- 2026-12-05 12:55&nbsp;&nbsp; [持续预训练与遗忘](/1499_ML_Tasks_TimeSeries_Foundation_ContinualPretrain)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ContinualPretrain
+- 2026-12-05 12:55&nbsp;&nbsp; [时序基础模型扩展律](/1498_ML_Tasks_TimeSeries_Foundation_ScalingLaw)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ScalingLaw
 - 2026-12-05 12:55&nbsp;&nbsp; [KernelSynth 合成预训练](/1497_ML_Tasks_TimeSeries_Foundation_KernelSynth)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:KernelSynth
 - 2026-12-05 12:55&nbsp;&nbsp; [LOTSA 与大规模预训练语料](/1496_ML_Tasks_TimeSeries_Foundation_LOTSA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:LOTSA
 - 2026-12-05 12:55&nbsp;&nbsp; [Chronos-Bolt](/1495_ML_Tasks_TimeSeries_Foundation_ChronosBolt)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ChronosBolt
@@ -1467,6 +1470,9 @@
 
 #### **Updated**
 
+- 2026-12-05 12:55&nbsp;&nbsp; [蒸馏与小型化](/1500_ML_Tasks_TimeSeries_Foundation_Distillation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:Distillation
+- 2026-12-05 12:55&nbsp;&nbsp; [持续预训练与遗忘](/1499_ML_Tasks_TimeSeries_Foundation_ContinualPretrain)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ContinualPretrain
+- 2026-12-05 12:55&nbsp;&nbsp; [时序基础模型扩展律](/1498_ML_Tasks_TimeSeries_Foundation_ScalingLaw)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ScalingLaw
 - 2026-12-05 12:55&nbsp;&nbsp; [KernelSynth 合成预训练](/1497_ML_Tasks_TimeSeries_Foundation_KernelSynth)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:KernelSynth
 - 2026-12-05 12:55&nbsp;&nbsp; [LOTSA 与大规模预训练语料](/1496_ML_Tasks_TimeSeries_Foundation_LOTSA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:LOTSA
 - 2026-12-05 12:55&nbsp;&nbsp; [Chronos-Bolt](/1495_ML_Tasks_TimeSeries_Foundation_ChronosBolt)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ChronosBolt
