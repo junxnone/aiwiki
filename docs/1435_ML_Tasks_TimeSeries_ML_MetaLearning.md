@@ -2,14 +2,14 @@
 Title | ML Tasks TimeSeries ML MetaLearning
 -- | --
 Created @ | `2026-12-05T04:39:29Z`
-Updated @| `2026-12-05T04:39:29Z`
+Updated @| `2026-12-05T04:39:47Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1435)
 
 ---
 # 元学习与模型选择
 
-时序预测没有"处处最优"的模型，因此需要回答：**面对一条新序列，该用哪个模型、什么超参数？**常见答案有三类：**交叉验证选择**（最可靠但最贵）、**基于特征的元学习**（便宜但依赖训练分布）、**少样本元学习**（用相似任务快速适应）。本文梳理它们的适用边界。具体实例见 [FFORMA](1250_ML_Tasks_TimeSeries_Classical_Combination.md) 的姊妹篇与 [任务选型决策树](1205_ML_Tasks_TimeSeries_Intro_ModelSelection.md)。
+时序预测没有"处处最优"的模型，因此需要回答：**面对一条新序列，该用哪个模型、什么超参数？**常见答案有三类：**交叉验证选择**（最可靠但最贵）、**基于特征的元学习**（便宜但依赖训练分布）、**少样本元学习**（用相似任务快速适应）。本文梳理它们的适用边界。具体实例见 [FFORMA](1434_ML_Tasks_TimeSeries_ML_FFORMA.md) 与 [任务选型决策树](1205_ML_Tasks_TimeSeries_Intro_ModelSelection.md)。
 
 ## 三种思路对比
 
