@@ -4,6 +4,22 @@
 
 #### **Created**
 
+- 2026-12-05 12:49&nbsp;&nbsp; [SSM 的不规则采样](/1477_ML_Tasks_TimeSeries_Deep_SSMIrregular)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SSMIrregular
+- 2026-12-05 12:49&nbsp;&nbsp; [RWKV 与线性 RNN 预测](/1476_ML_Tasks_TimeSeries_Deep_RWKVLinearRNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:RWKVLinearRNN
+- 2026-12-05 12:49&nbsp;&nbsp; [混合 SSM 与注意力](/1475_ML_Tasks_TimeSeries_Deep_HybridSSMAttention)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:HybridSSMAttention
+- 2026-12-05 12:49&nbsp;&nbsp; [双向 Mamba 与变量扫描](/1474_ML_Tasks_TimeSeries_Deep_BiMambaVariableScan)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:BiMambaVariableScan
+- 2026-12-05 12:49&nbsp;&nbsp; [TimeMachine](/1473_ML_Tasks_TimeSeries_Deep_TimeMachine)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TimeMachine
+- 2026-12-05 12:49&nbsp;&nbsp; [Mamba-2 与 SSD](/1472_ML_Tasks_TimeSeries_Deep_Mamba2SSD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Mamba2SSD
+- 2026-12-05 12:49&nbsp;&nbsp; [Transformer 预测的失败案例](/1471_ML_Tasks_TimeSeries_Deep_TransformerFailure)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TransformerFailure
+- 2026-12-05 12:49&nbsp;&nbsp; [变量位置编码](/1470_ML_Tasks_TimeSeries_Deep_VariablePE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:VariablePE
+- 2026-12-05 12:48&nbsp;&nbsp; [RoPE 与相对位置编码](/1469_ML_Tasks_TimeSeries_Deep_RoPE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:RoPE
+- 2026-12-05 12:48&nbsp;&nbsp; [FlashAttention 与长序列训练](/1468_ML_Tasks_TimeSeries_Deep_FlashAttention)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:FlashAttention
+- 2026-12-05 12:48&nbsp;&nbsp; [稀疏与线性注意力 时序](/1467_ML_Tasks_TimeSeries_Deep_SparseLinearAttention)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SparseLinearAttention
+- 2026-12-05 12:48&nbsp;&nbsp; [Basisformer](/1466_ML_Tasks_TimeSeries_Deep_Basisformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Basisformer
+- 2026-12-05 12:48&nbsp;&nbsp; [CATS 与交叉注意力](/1465_ML_Tasks_TimeSeries_Deep_CATS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:CATS
+- 2026-12-05 12:48&nbsp;&nbsp; [PDF 周期解耦](/1464_ML_Tasks_TimeSeries_Deep_PDF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:PDF
+- 2026-12-05 12:48&nbsp;&nbsp; [TimeBridge](/1463_ML_Tasks_TimeSeries_Deep_TimeBridge)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TimeBridge
+- 2026-12-05 12:48&nbsp;&nbsp; [Pathformer 多尺度](/1462_ML_Tasks_TimeSeries_Deep_Pathformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Pathformer
 - 2026-12-05 12:45&nbsp;&nbsp; [TimeKAN 与 KAN 时序](/1461_ML_Tasks_TimeSeries_Deep_TimeKAN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TimeKAN
 - 2026-12-05 12:45&nbsp;&nbsp; [TimeBase 极简基线](/1460_ML_Tasks_TimeSeries_Deep_TimeBase)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TimeBase
 - 2026-12-05 12:45&nbsp;&nbsp; [RLinear 与 NLinear](/1459_ML_Tasks_TimeSeries_Deep_RLinearNLinear)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:RLinearNLinear
@@ -1431,6 +1447,22 @@
 
 #### **Updated**
 
+- 2026-12-05 12:49&nbsp;&nbsp; [SSM 的不规则采样](/1477_ML_Tasks_TimeSeries_Deep_SSMIrregular)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SSMIrregular
+- 2026-12-05 12:49&nbsp;&nbsp; [RWKV 与线性 RNN 预测](/1476_ML_Tasks_TimeSeries_Deep_RWKVLinearRNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:RWKVLinearRNN
+- 2026-12-05 12:49&nbsp;&nbsp; [混合 SSM 与注意力](/1475_ML_Tasks_TimeSeries_Deep_HybridSSMAttention)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:HybridSSMAttention
+- 2026-12-05 12:49&nbsp;&nbsp; [双向 Mamba 与变量扫描](/1474_ML_Tasks_TimeSeries_Deep_BiMambaVariableScan)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:BiMambaVariableScan
+- 2026-12-05 12:49&nbsp;&nbsp; [TimeMachine](/1473_ML_Tasks_TimeSeries_Deep_TimeMachine)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TimeMachine
+- 2026-12-05 12:49&nbsp;&nbsp; [Mamba-2 与 SSD](/1472_ML_Tasks_TimeSeries_Deep_Mamba2SSD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Mamba2SSD
+- 2026-12-05 12:49&nbsp;&nbsp; [Transformer 预测的失败案例](/1471_ML_Tasks_TimeSeries_Deep_TransformerFailure)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TransformerFailure
+- 2026-12-05 12:49&nbsp;&nbsp; [变量位置编码](/1470_ML_Tasks_TimeSeries_Deep_VariablePE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:VariablePE
+- 2026-12-05 12:48&nbsp;&nbsp; [RoPE 与相对位置编码](/1469_ML_Tasks_TimeSeries_Deep_RoPE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:RoPE
+- 2026-12-05 12:48&nbsp;&nbsp; [FlashAttention 与长序列训练](/1468_ML_Tasks_TimeSeries_Deep_FlashAttention)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:FlashAttention
+- 2026-12-05 12:48&nbsp;&nbsp; [稀疏与线性注意力 时序](/1467_ML_Tasks_TimeSeries_Deep_SparseLinearAttention)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SparseLinearAttention
+- 2026-12-05 12:48&nbsp;&nbsp; [Basisformer](/1466_ML_Tasks_TimeSeries_Deep_Basisformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Basisformer
+- 2026-12-05 12:48&nbsp;&nbsp; [CATS 与交叉注意力](/1465_ML_Tasks_TimeSeries_Deep_CATS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:CATS
+- 2026-12-05 12:48&nbsp;&nbsp; [PDF 周期解耦](/1464_ML_Tasks_TimeSeries_Deep_PDF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:PDF
+- 2026-12-05 12:48&nbsp;&nbsp; [TimeBridge](/1463_ML_Tasks_TimeSeries_Deep_TimeBridge)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TimeBridge
+- 2026-12-05 12:48&nbsp;&nbsp; [Pathformer 多尺度](/1462_ML_Tasks_TimeSeries_Deep_Pathformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Pathformer
 - 2026-12-05 12:45&nbsp;&nbsp; [TimeKAN 与 KAN 时序](/1461_ML_Tasks_TimeSeries_Deep_TimeKAN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TimeKAN
 - 2026-12-05 12:45&nbsp;&nbsp; [TimeBase 极简基线](/1460_ML_Tasks_TimeSeries_Deep_TimeBase)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TimeBase
 - 2026-12-05 12:45&nbsp;&nbsp; [RLinear 与 NLinear](/1459_ML_Tasks_TimeSeries_Deep_RLinearNLinear)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:RLinearNLinear

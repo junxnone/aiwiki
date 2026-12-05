@@ -12682,6 +12682,150 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Deep Pathformer",
+      "group": 5,
+      "title": "Pathformer 多尺度",
+      "url": "https://junxnone.github.io/aiwiki/#/1462_ML_Tasks_TimeSeries_Deep_Pathformer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep TimeBridge",
+      "group": 5,
+      "title": "TimeBridge",
+      "url": "https://junxnone.github.io/aiwiki/#/1463_ML_Tasks_TimeSeries_Deep_TimeBridge",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep PDF",
+      "group": 5,
+      "title": "PDF 周期解耦",
+      "url": "https://junxnone.github.io/aiwiki/#/1464_ML_Tasks_TimeSeries_Deep_PDF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep CATS",
+      "group": 5,
+      "title": "CATS 与交叉注意力",
+      "url": "https://junxnone.github.io/aiwiki/#/1465_ML_Tasks_TimeSeries_Deep_CATS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep Basisformer",
+      "group": 5,
+      "title": "Basisformer",
+      "url": "https://junxnone.github.io/aiwiki/#/1466_ML_Tasks_TimeSeries_Deep_Basisformer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep SparseLinearAttention",
+      "group": 5,
+      "title": "稀疏与线性注意力 时序",
+      "url": "https://junxnone.github.io/aiwiki/#/1467_ML_Tasks_TimeSeries_Deep_SparseLinearAttention",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep FlashAttention",
+      "group": 5,
+      "title": "FlashAttention 与长序列训练",
+      "url": "https://junxnone.github.io/aiwiki/#/1468_ML_Tasks_TimeSeries_Deep_FlashAttention",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep RoPE",
+      "group": 5,
+      "title": "RoPE 与相对位置编码",
+      "url": "https://junxnone.github.io/aiwiki/#/1469_ML_Tasks_TimeSeries_Deep_RoPE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep VariablePE",
+      "group": 5,
+      "title": "变量位置编码",
+      "url": "https://junxnone.github.io/aiwiki/#/1470_ML_Tasks_TimeSeries_Deep_VariablePE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep TransformerFailure",
+      "group": 5,
+      "title": "Transformer 预测的失败案例",
+      "url": "https://junxnone.github.io/aiwiki/#/1471_ML_Tasks_TimeSeries_Deep_TransformerFailure",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep Mamba2SSD",
+      "group": 5,
+      "title": "Mamba-2 与 SSD",
+      "url": "https://junxnone.github.io/aiwiki/#/1472_ML_Tasks_TimeSeries_Deep_Mamba2SSD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep TimeMachine",
+      "group": 5,
+      "title": "TimeMachine",
+      "url": "https://junxnone.github.io/aiwiki/#/1473_ML_Tasks_TimeSeries_Deep_TimeMachine",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep BiMambaVariableScan",
+      "group": 5,
+      "title": "双向 Mamba 与变量扫描",
+      "url": "https://junxnone.github.io/aiwiki/#/1474_ML_Tasks_TimeSeries_Deep_BiMambaVariableScan",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep HybridSSMAttention",
+      "group": 5,
+      "title": "混合 SSM 与注意力",
+      "url": "https://junxnone.github.io/aiwiki/#/1475_ML_Tasks_TimeSeries_Deep_HybridSSMAttention",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep RWKVLinearRNN",
+      "group": 5,
+      "title": "RWKV 与线性 RNN 预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1476_ML_Tasks_TimeSeries_Deep_RWKVLinearRNN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep SSMIrregular",
+      "group": 5,
+      "title": "SSM 的不规则采样",
+      "url": "https://junxnone.github.io/aiwiki/#/1477_ML_Tasks_TimeSeries_Deep_SSMIrregular",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -20089,6 +20233,118 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Deep",
       "target": "aiwiki ML Tasks TimeSeries Deep TimeKAN",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep Pathformer",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep TimeBridge",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep PDF",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep CATS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep Basisformer",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep SparseLinearAttention",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep FlashAttention",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep RoPE",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep VariablePE",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep TransformerFailure",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep Mamba2SSD",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep TimeMachine",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep BiMambaVariableScan",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep HybridSSMAttention",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep RWKVLinearRNN",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep SSMIrregular",
       "value": 5,
       "visible": true,
       "expand": true
