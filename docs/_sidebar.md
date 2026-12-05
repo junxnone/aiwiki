@@ -492,10 +492,18 @@
     - [在线变点检测 BOCPD](/1517_ML_Tasks_TimeSeries_Anomaly_BOCPD)
     - [因果异常传播](/1515_ML_Tasks_TimeSeries_Anomaly_CausalPropagation)
     - [变点评估指标](/1519_ML_Tasks_TimeSeries_Anomaly_ChangePointMetrics)
+    - [DCdetector 对比检测](/1527_ML_Tasks_TimeSeries_Anomaly_DCdetector)
+    - [扩散与流模型异常检测](/1529_ML_Tasks_TimeSeries_Anomaly_DiffusionFlowAnomaly)
     - [漂移检测 ADWIN DDM](/1518_ML_Tasks_TimeSeries_Anomaly_DriftDetection)
+    - [异常解释 SHAP 与规则](/1526_ML_Tasks_TimeSeries_Anomaly_Explanation)
+    - [少样本异常检测](/1523_ML_Tasks_TimeSeries_Anomaly_FewShot)
     - [图异常检测 GDN](/1514_ML_Tasks_TimeSeries_Anomaly_GDN)
+    - [基础模型异常检测 MOMENT](/1528_ML_Tasks_TimeSeries_Anomaly_MOMENTAnomaly)
     - [半监督异常检测](/1520_ML_Tasks_TimeSeries_Anomaly_SemiSupervised)
+    - [流式异常检测 RRCF 与 HTM](/1525_ML_Tasks_TimeSeries_Anomaly_StreamingRRCFHTM)
+    - [合成异常注入方法](/1522_ML_Tasks_TimeSeries_Anomaly_SyntheticInjection)
     - [多变量异常的变量定位](/1513_ML_Tasks_TimeSeries_Anomaly_VariableLocalization)
+    - [弱监督与 PU 学习](/1524_ML_Tasks_TimeSeries_Anomaly_WeakSupervisionPU)
   - 论文：特征建模（嵌入 / 记忆库 / 归一化流）
     - [PaDiM 补丁分布建模](/0322_paper_PaDiM)
     - [PatchCore 记忆库补丁检索](/0535_paper_PatchCore)
@@ -1589,4 +1597,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1302491205</sub></kbd>
+<kbd><sub>@1305031205</sub></kbd>

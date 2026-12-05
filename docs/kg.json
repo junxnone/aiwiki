@@ -13222,6 +13222,78 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly SyntheticInjection",
+      "group": 5,
+      "title": "合成异常注入方法",
+      "url": "https://junxnone.github.io/aiwiki/#/1522_ML_Tasks_TimeSeries_Anomaly_SyntheticInjection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly FewShot",
+      "group": 5,
+      "title": "少样本异常检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1523_ML_Tasks_TimeSeries_Anomaly_FewShot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly WeakSupervisionPU",
+      "group": 5,
+      "title": "弱监督与 PU 学习",
+      "url": "https://junxnone.github.io/aiwiki/#/1524_ML_Tasks_TimeSeries_Anomaly_WeakSupervisionPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly StreamingRRCFHTM",
+      "group": 5,
+      "title": "流式异常检测 RRCF 与 HTM",
+      "url": "https://junxnone.github.io/aiwiki/#/1525_ML_Tasks_TimeSeries_Anomaly_StreamingRRCFHTM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly Explanation",
+      "group": 5,
+      "title": "异常解释 SHAP 与规则",
+      "url": "https://junxnone.github.io/aiwiki/#/1526_ML_Tasks_TimeSeries_Anomaly_Explanation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly DCdetector",
+      "group": 5,
+      "title": "DCdetector 对比检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1527_ML_Tasks_TimeSeries_Anomaly_DCdetector",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly MOMENTAnomaly",
+      "group": 5,
+      "title": "基础模型异常检测 MOMENT",
+      "url": "https://junxnone.github.io/aiwiki/#/1528_ML_Tasks_TimeSeries_Anomaly_MOMENTAnomaly",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly DiffusionFlowAnomaly",
+      "group": 5,
+      "title": "扩散与流模型异常检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1529_ML_Tasks_TimeSeries_Anomaly_DiffusionFlowAnomaly",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -21378,6 +21450,62 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Anomaly",
       "target": "aiwiki ML Tasks TimeSeries Anomaly ActiveLearning",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly SyntheticInjection",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly FewShot",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly WeakSupervisionPU",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly StreamingRRCFHTM",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly Explanation",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly DCdetector",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly MOMENTAnomaly",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly DiffusionFlowAnomaly",
       "value": 5,
       "visible": true,
       "expand": true

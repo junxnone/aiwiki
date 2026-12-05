@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-12-05 13:04&nbsp;&nbsp; [扩散与流模型异常检测](/1529_ML_Tasks_TimeSeries_Anomaly_DiffusionFlowAnomaly)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DiffusionFlowAnomaly
+- 2026-12-05 13:04&nbsp;&nbsp; [基础模型异常检测 MOMENT](/1528_ML_Tasks_TimeSeries_Anomaly_MOMENTAnomaly)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:MOMENTAnomaly
+- 2026-12-05 13:04&nbsp;&nbsp; [DCdetector 对比检测](/1527_ML_Tasks_TimeSeries_Anomaly_DCdetector)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DCdetector
+- 2026-12-05 13:04&nbsp;&nbsp; [异常解释 SHAP 与规则](/1526_ML_Tasks_TimeSeries_Anomaly_Explanation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:Explanation
+- 2026-12-05 13:04&nbsp;&nbsp; [流式异常检测 RRCF 与 HTM](/1525_ML_Tasks_TimeSeries_Anomaly_StreamingRRCFHTM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:StreamingRRCFHTM
+- 2026-12-05 13:03&nbsp;&nbsp; [弱监督与 PU 学习](/1524_ML_Tasks_TimeSeries_Anomaly_WeakSupervisionPU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:WeakSupervisionPU
+- 2026-12-05 13:03&nbsp;&nbsp; [少样本异常检测](/1523_ML_Tasks_TimeSeries_Anomaly_FewShot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:FewShot
+- 2026-12-05 13:03&nbsp;&nbsp; [合成异常注入方法](/1522_ML_Tasks_TimeSeries_Anomaly_SyntheticInjection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:SyntheticInjection
 - 2026-12-05 13:01&nbsp;&nbsp; [主动学习与标注](/1521_ML_Tasks_TimeSeries_Anomaly_ActiveLearning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:ActiveLearning
 - 2026-12-05 13:01&nbsp;&nbsp; [半监督异常检测](/1520_ML_Tasks_TimeSeries_Anomaly_SemiSupervised)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:SemiSupervised
 - 2026-12-05 13:01&nbsp;&nbsp; [变点评估指标](/1519_ML_Tasks_TimeSeries_Anomaly_ChangePointMetrics)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:ChangePointMetrics
@@ -1491,6 +1499,14 @@
 
 #### **Updated**
 
+- 2026-12-05 13:04&nbsp;&nbsp; [扩散与流模型异常检测](/1529_ML_Tasks_TimeSeries_Anomaly_DiffusionFlowAnomaly)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DiffusionFlowAnomaly
+- 2026-12-05 13:04&nbsp;&nbsp; [基础模型异常检测 MOMENT](/1528_ML_Tasks_TimeSeries_Anomaly_MOMENTAnomaly)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:MOMENTAnomaly
+- 2026-12-05 13:04&nbsp;&nbsp; [DCdetector 对比检测](/1527_ML_Tasks_TimeSeries_Anomaly_DCdetector)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DCdetector
+- 2026-12-05 13:04&nbsp;&nbsp; [异常解释 SHAP 与规则](/1526_ML_Tasks_TimeSeries_Anomaly_Explanation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:Explanation
+- 2026-12-05 13:04&nbsp;&nbsp; [流式异常检测 RRCF 与 HTM](/1525_ML_Tasks_TimeSeries_Anomaly_StreamingRRCFHTM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:StreamingRRCFHTM
+- 2026-12-05 13:03&nbsp;&nbsp; [弱监督与 PU 学习](/1524_ML_Tasks_TimeSeries_Anomaly_WeakSupervisionPU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:WeakSupervisionPU
+- 2026-12-05 13:03&nbsp;&nbsp; [少样本异常检测](/1523_ML_Tasks_TimeSeries_Anomaly_FewShot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:FewShot
+- 2026-12-05 13:03&nbsp;&nbsp; [合成异常注入方法](/1522_ML_Tasks_TimeSeries_Anomaly_SyntheticInjection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:SyntheticInjection
 - 2026-12-05 13:02&nbsp;&nbsp; [半监督异常检测](/1520_ML_Tasks_TimeSeries_Anomaly_SemiSupervised)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:SemiSupervised
 - 2026-12-05 13:01&nbsp;&nbsp; [主动学习与标注](/1521_ML_Tasks_TimeSeries_Anomaly_ActiveLearning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:ActiveLearning
 - 2026-12-05 13:01&nbsp;&nbsp; [变点评估指标](/1519_ML_Tasks_TimeSeries_Anomaly_ChangePointMetrics)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:ChangePointMetrics
