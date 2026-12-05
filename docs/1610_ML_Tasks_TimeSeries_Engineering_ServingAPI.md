@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Engineering ServingAPI
 -- | --
 Created @ | `2026-12-05T05:30:28Z`
-Updated @| `2026-12-05T05:30:28Z`
+Updated @| `2026-12-05T05:32:27Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1610)
 
@@ -88,6 +88,6 @@ $$
 ## Reference
 
 - Fielding, *Architectural Styles and the Design of Network-based Software Architectures*（REST）, PhD thesis, 2000
-- Nixtla / sktime 等库的预测服务示例文档
 - Sculley et al., *Hidden Technical Debt in Machine Learning Systems*, NeurIPS 2015
+
 
