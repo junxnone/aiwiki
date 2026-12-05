@@ -13366,6 +13366,78 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Classification ShapeletLearning",
+      "group": 5,
+      "title": "Shapelet 学习",
+      "url": "https://junxnone.github.io/aiwiki/#/1538_ML_Tasks_TimeSeries_Classification_ShapeletLearning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification TSER",
+      "group": 5,
+      "title": "时序外生回归 TSER",
+      "url": "https://junxnone.github.io/aiwiki/#/1539_ML_Tasks_TimeSeries_Classification_TSER",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification PretrainTransfer",
+      "group": 5,
+      "title": "预训练迁移分类",
+      "url": "https://junxnone.github.io/aiwiki/#/1540_ML_Tasks_TimeSeries_Classification_PretrainTransfer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification ClsSemiSupervised",
+      "group": 5,
+      "title": "半监督分类",
+      "url": "https://junxnone.github.io/aiwiki/#/1541_ML_Tasks_TimeSeries_Classification_ClsSemiSupervised",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification Augmentation",
+      "group": 5,
+      "title": "分类数据增强",
+      "url": "https://junxnone.github.io/aiwiki/#/1542_ML_Tasks_TimeSeries_Classification_Augmentation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification CAM",
+      "group": 5,
+      "title": "CAM 与关键子序列",
+      "url": "https://junxnone.github.io/aiwiki/#/1543_ML_Tasks_TimeSeries_Classification_CAM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification SHAPClassification",
+      "group": 5,
+      "title": "SHAP 分类解释",
+      "url": "https://junxnone.github.io/aiwiki/#/1544_ML_Tasks_TimeSeries_Classification_SHAPClassification",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification Counterfactual",
+      "group": 5,
+      "title": "反事实解释",
+      "url": "https://junxnone.github.io/aiwiki/#/1545_ML_Tasks_TimeSeries_Classification_Counterfactual",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",

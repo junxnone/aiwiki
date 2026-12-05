@@ -953,11 +953,19 @@
   - 23 竞赛与案例
   - 24 相关 RoadMap
   - Classification
+    - [分类数据增强](/1542_ML_Tasks_TimeSeries_Classification_Augmentation)
+    - [CAM 与关键子序列](/1543_ML_Tasks_TimeSeries_Classification_CAM)
+    - [半监督分类](/1541_ML_Tasks_TimeSeries_Classification_ClsSemiSupervised)
+    - [反事实解释](/1545_ML_Tasks_TimeSeries_Classification_Counterfactual)
     - [早期分类](/1533_ML_Tasks_TimeSeries_Classification_EarlyClassification)
     - [Hydra 与 ROCKET 变体](/1537_ML_Tasks_TimeSeries_Classification_HydraRocketVariants)
     - [类别不平衡与代价敏感](/1534_ML_Tasks_TimeSeries_Classification_ImbalanceCostSensitive)
     - [InceptionTime 与 ResNet 分类](/1535_ML_Tasks_TimeSeries_Classification_InceptionResNet)
     - [多变量分类数据与基准](/1532_ML_Tasks_TimeSeries_Classification_MultivariateBenchmarks)
+    - [预训练迁移分类](/1540_ML_Tasks_TimeSeries_Classification_PretrainTransfer)
+    - [SHAP 分类解释](/1544_ML_Tasks_TimeSeries_Classification_SHAPClassification)
+    - [Shapelet 学习](/1538_ML_Tasks_TimeSeries_Classification_ShapeletLearning)
+    - [时序外生回归 TSER](/1539_ML_Tasks_TimeSeries_Classification_TSER)
     - [Transformer 分类 TST](/1536_ML_Tasks_TimeSeries_Classification_TSTClassification)
     - [分类 回归 聚类的任务定义](/1530_ML_Tasks_TimeSeries_Classification_TaskDefinition)
     - [UCR UEA 评估协议与 CD 图](/1531_ML_Tasks_TimeSeries_Classification_UCRUEAProtocol)
@@ -1606,4 +1614,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1307281205</sub></kbd>
+<kbd><sub>@1309331205</sub></kbd>

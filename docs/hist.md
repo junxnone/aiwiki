@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-12-05 13:08&nbsp;&nbsp; [反事实解释](/1545_ML_Tasks_TimeSeries_Classification_Counterfactual)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:Counterfactual
+- 2026-12-05 13:08&nbsp;&nbsp; [SHAP 分类解释](/1544_ML_Tasks_TimeSeries_Classification_SHAPClassification)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:SHAPClassification
+- 2026-12-05 13:08&nbsp;&nbsp; [CAM 与关键子序列](/1543_ML_Tasks_TimeSeries_Classification_CAM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:CAM
+- 2026-12-05 13:08&nbsp;&nbsp; [分类数据增强](/1542_ML_Tasks_TimeSeries_Classification_Augmentation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:Augmentation
+- 2026-12-05 13:08&nbsp;&nbsp; [半监督分类](/1541_ML_Tasks_TimeSeries_Classification_ClsSemiSupervised)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:ClsSemiSupervised
+- 2026-12-05 13:08&nbsp;&nbsp; [预训练迁移分类](/1540_ML_Tasks_TimeSeries_Classification_PretrainTransfer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:PretrainTransfer
+- 2026-12-05 13:08&nbsp;&nbsp; [时序外生回归 TSER](/1539_ML_Tasks_TimeSeries_Classification_TSER)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:TSER
+- 2026-12-05 13:08&nbsp;&nbsp; [Shapelet 学习](/1538_ML_Tasks_TimeSeries_Classification_ShapeletLearning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:ShapeletLearning
 - 2026-12-05 13:06&nbsp;&nbsp; [Hydra 与 ROCKET 变体](/1537_ML_Tasks_TimeSeries_Classification_HydraRocketVariants)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:HydraRocketVariants
 - 2026-12-05 13:06&nbsp;&nbsp; [Transformer 分类 TST](/1536_ML_Tasks_TimeSeries_Classification_TSTClassification)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:TSTClassification
 - 2026-12-05 13:06&nbsp;&nbsp; [InceptionTime 与 ResNet 分类](/1535_ML_Tasks_TimeSeries_Classification_InceptionResNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:InceptionResNet
@@ -1507,6 +1515,14 @@
 
 #### **Updated**
 
+- 2026-12-05 13:08&nbsp;&nbsp; [反事实解释](/1545_ML_Tasks_TimeSeries_Classification_Counterfactual)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:Counterfactual
+- 2026-12-05 13:08&nbsp;&nbsp; [SHAP 分类解释](/1544_ML_Tasks_TimeSeries_Classification_SHAPClassification)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:SHAPClassification
+- 2026-12-05 13:08&nbsp;&nbsp; [CAM 与关键子序列](/1543_ML_Tasks_TimeSeries_Classification_CAM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:CAM
+- 2026-12-05 13:08&nbsp;&nbsp; [分类数据增强](/1542_ML_Tasks_TimeSeries_Classification_Augmentation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:Augmentation
+- 2026-12-05 13:08&nbsp;&nbsp; [半监督分类](/1541_ML_Tasks_TimeSeries_Classification_ClsSemiSupervised)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:ClsSemiSupervised
+- 2026-12-05 13:08&nbsp;&nbsp; [预训练迁移分类](/1540_ML_Tasks_TimeSeries_Classification_PretrainTransfer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:PretrainTransfer
+- 2026-12-05 13:08&nbsp;&nbsp; [时序外生回归 TSER](/1539_ML_Tasks_TimeSeries_Classification_TSER)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:TSER
+- 2026-12-05 13:08&nbsp;&nbsp; [Shapelet 学习](/1538_ML_Tasks_TimeSeries_Classification_ShapeletLearning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:ShapeletLearning
 - 2026-12-05 13:06&nbsp;&nbsp; [Hydra 与 ROCKET 变体](/1537_ML_Tasks_TimeSeries_Classification_HydraRocketVariants)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:HydraRocketVariants
 - 2026-12-05 13:06&nbsp;&nbsp; [Transformer 分类 TST](/1536_ML_Tasks_TimeSeries_Classification_TSTClassification)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:TSTClassification
 - 2026-12-05 13:06&nbsp;&nbsp; [InceptionTime 与 ResNet 分类](/1535_ML_Tasks_TimeSeries_Classification_InceptionResNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:InceptionResNet
