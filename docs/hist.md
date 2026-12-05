@@ -4,6 +4,18 @@
 
 #### **Created**
 
+- 2026-12-05 12:45&nbsp;&nbsp; [TimeKAN 与 KAN 时序](/1461_ML_Tasks_TimeSeries_Deep_TimeKAN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TimeKAN
+- 2026-12-05 12:45&nbsp;&nbsp; [TimeBase 极简基线](/1460_ML_Tasks_TimeSeries_Deep_TimeBase)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TimeBase
+- 2026-12-05 12:45&nbsp;&nbsp; [RLinear 与 NLinear](/1459_ML_Tasks_TimeSeries_Deep_RLinearNLinear)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:RLinearNLinear
+- 2026-12-05 12:45&nbsp;&nbsp; [CycleNet 周期建模](/1458_ML_Tasks_TimeSeries_Deep_CycleNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:CycleNet
+- 2026-12-05 12:45&nbsp;&nbsp; [SparseTSF](/1457_ML_Tasks_TimeSeries_Deep_SparseTSF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SparseTSF
+- 2026-12-05 12:45&nbsp;&nbsp; [FITS 频域低参数模型](/1456_ML_Tasks_TimeSeries_Deep_FITS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:FITS
+- 2026-12-05 12:45&nbsp;&nbsp; [xLSTM 与时序](/1455_ML_Tasks_TimeSeries_Deep_xLSTM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:xLSTM
+- 2026-12-05 12:45&nbsp;&nbsp; [双向模型与填补](/1454_ML_Tasks_TimeSeries_Deep_Bidirectional)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Bidirectional
+- 2026-12-05 12:45&nbsp;&nbsp; [编码器解码器与 Seq2Seq](/1453_ML_Tasks_TimeSeries_Deep_Seq2Seq)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Seq2Seq
+- 2026-12-05 12:45&nbsp;&nbsp; [层次 RNN 与 Clockwork RNN](/1452_ML_Tasks_TimeSeries_Deep_HierarchicalRNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:HierarchicalRNN
+- 2026-12-05 12:44&nbsp;&nbsp; [ModernTCN](/1451_ML_Tasks_TimeSeries_Deep_ModernTCN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:ModernTCN
+- 2026-12-05 12:44&nbsp;&nbsp; [InceptionTime](/1450_ML_Tasks_TimeSeries_Deep_InceptionTime)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:InceptionTime
 - 2026-12-05 12:43&nbsp;&nbsp; [随机种子与方差评估](/1449_ML_Tasks_TimeSeries_Deep_SeedVariance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SeedVariance
 - 2026-12-05 12:43&nbsp;&nbsp; [多步预测的训练目标](/1448_ML_Tasks_TimeSeries_Deep_MultiStepObjective)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MultiStepObjective
 - 2026-12-05 12:43&nbsp;&nbsp; [课程学习与多任务训练](/1447_ML_Tasks_TimeSeries_Deep_CurriculumMultiTask)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:CurriculumMultiTask
@@ -1419,6 +1431,18 @@
 
 #### **Updated**
 
+- 2026-12-05 12:45&nbsp;&nbsp; [TimeKAN 与 KAN 时序](/1461_ML_Tasks_TimeSeries_Deep_TimeKAN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TimeKAN
+- 2026-12-05 12:45&nbsp;&nbsp; [TimeBase 极简基线](/1460_ML_Tasks_TimeSeries_Deep_TimeBase)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TimeBase
+- 2026-12-05 12:45&nbsp;&nbsp; [RLinear 与 NLinear](/1459_ML_Tasks_TimeSeries_Deep_RLinearNLinear)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:RLinearNLinear
+- 2026-12-05 12:45&nbsp;&nbsp; [CycleNet 周期建模](/1458_ML_Tasks_TimeSeries_Deep_CycleNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:CycleNet
+- 2026-12-05 12:45&nbsp;&nbsp; [SparseTSF](/1457_ML_Tasks_TimeSeries_Deep_SparseTSF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SparseTSF
+- 2026-12-05 12:45&nbsp;&nbsp; [FITS 频域低参数模型](/1456_ML_Tasks_TimeSeries_Deep_FITS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:FITS
+- 2026-12-05 12:45&nbsp;&nbsp; [xLSTM 与时序](/1455_ML_Tasks_TimeSeries_Deep_xLSTM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:xLSTM
+- 2026-12-05 12:45&nbsp;&nbsp; [双向模型与填补](/1454_ML_Tasks_TimeSeries_Deep_Bidirectional)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Bidirectional
+- 2026-12-05 12:45&nbsp;&nbsp; [编码器解码器与 Seq2Seq](/1453_ML_Tasks_TimeSeries_Deep_Seq2Seq)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Seq2Seq
+- 2026-12-05 12:45&nbsp;&nbsp; [层次 RNN 与 Clockwork RNN](/1452_ML_Tasks_TimeSeries_Deep_HierarchicalRNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:HierarchicalRNN
+- 2026-12-05 12:44&nbsp;&nbsp; [ModernTCN](/1451_ML_Tasks_TimeSeries_Deep_ModernTCN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:ModernTCN
+- 2026-12-05 12:44&nbsp;&nbsp; [InceptionTime](/1450_ML_Tasks_TimeSeries_Deep_InceptionTime)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:InceptionTime
 - 2026-12-05 12:43&nbsp;&nbsp; [随机种子与方差评估](/1449_ML_Tasks_TimeSeries_Deep_SeedVariance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SeedVariance
 - 2026-12-05 12:43&nbsp;&nbsp; [多步预测的训练目标](/1448_ML_Tasks_TimeSeries_Deep_MultiStepObjective)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MultiStepObjective
 - 2026-12-05 12:43&nbsp;&nbsp; [课程学习与多任务训练](/1447_ML_Tasks_TimeSeries_Deep_CurriculumMultiTask)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:CurriculumMultiTask

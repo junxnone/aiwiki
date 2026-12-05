@@ -12574,6 +12574,114 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Deep InceptionTime",
+      "group": 5,
+      "title": "InceptionTime",
+      "url": "https://junxnone.github.io/aiwiki/#/1450_ML_Tasks_TimeSeries_Deep_InceptionTime",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep ModernTCN",
+      "group": 5,
+      "title": "ModernTCN",
+      "url": "https://junxnone.github.io/aiwiki/#/1451_ML_Tasks_TimeSeries_Deep_ModernTCN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep HierarchicalRNN",
+      "group": 5,
+      "title": "层次 RNN 与 Clockwork RNN",
+      "url": "https://junxnone.github.io/aiwiki/#/1452_ML_Tasks_TimeSeries_Deep_HierarchicalRNN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep Seq2Seq",
+      "group": 5,
+      "title": "编码器解码器与 Seq2Seq",
+      "url": "https://junxnone.github.io/aiwiki/#/1453_ML_Tasks_TimeSeries_Deep_Seq2Seq",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep Bidirectional",
+      "group": 5,
+      "title": "双向模型与填补",
+      "url": "https://junxnone.github.io/aiwiki/#/1454_ML_Tasks_TimeSeries_Deep_Bidirectional",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep xLSTM",
+      "group": 5,
+      "title": "xLSTM 与时序",
+      "url": "https://junxnone.github.io/aiwiki/#/1455_ML_Tasks_TimeSeries_Deep_xLSTM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep FITS",
+      "group": 5,
+      "title": "FITS 频域低参数模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1456_ML_Tasks_TimeSeries_Deep_FITS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep SparseTSF",
+      "group": 5,
+      "title": "SparseTSF",
+      "url": "https://junxnone.github.io/aiwiki/#/1457_ML_Tasks_TimeSeries_Deep_SparseTSF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep CycleNet",
+      "group": 5,
+      "title": "CycleNet 周期建模",
+      "url": "https://junxnone.github.io/aiwiki/#/1458_ML_Tasks_TimeSeries_Deep_CycleNet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep RLinearNLinear",
+      "group": 5,
+      "title": "RLinear 与 NLinear",
+      "url": "https://junxnone.github.io/aiwiki/#/1459_ML_Tasks_TimeSeries_Deep_RLinearNLinear",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep TimeBase",
+      "group": 5,
+      "title": "TimeBase 极简基线",
+      "url": "https://junxnone.github.io/aiwiki/#/1460_ML_Tasks_TimeSeries_Deep_TimeBase",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep TimeKAN",
+      "group": 5,
+      "title": "TimeKAN 与 KAN 时序",
+      "url": "https://junxnone.github.io/aiwiki/#/1461_ML_Tasks_TimeSeries_Deep_TimeKAN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -19897,6 +20005,90 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Deep",
       "target": "aiwiki ML Tasks TimeSeries Deep SeedVariance",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep InceptionTime",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep ModernTCN",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep HierarchicalRNN",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep Seq2Seq",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep Bidirectional",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep xLSTM",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep FITS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep SparseTSF",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep CycleNet",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep RLinearNLinear",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep TimeBase",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep TimeKAN",
       "value": 5,
       "visible": true,
       "expand": true
