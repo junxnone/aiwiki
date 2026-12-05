@@ -13033,6 +13033,114 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Foundation PretrainContamination",
+      "group": 5,
+      "title": "污染与评估泄漏",
+      "url": "https://junxnone.github.io/aiwiki/#/1501_ML_Tasks_TimeSeries_Foundation_PretrainContamination",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation EnergyFM",
+      "group": 5,
+      "title": "电力与能源基础模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1502_ML_Tasks_TimeSeries_Foundation_EnergyFM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation WeatherFM",
+      "group": 5,
+      "title": "气象 GraphCast 与 Pangu",
+      "url": "https://junxnone.github.io/aiwiki/#/1503_ML_Tasks_TimeSeries_Foundation_WeatherFM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation MedicalFM",
+      "group": 5,
+      "title": "医疗 ECG EEG 基础模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1504_ML_Tasks_TimeSeries_Foundation_MedicalFM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation FinanceFM",
+      "group": 5,
+      "title": "金融基础模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1505_ML_Tasks_TimeSeries_Foundation_FinanceFM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation AIOpsFM",
+      "group": 5,
+      "title": "云运维基础模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1506_ML_Tasks_TimeSeries_Foundation_AIOpsFM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation TimeCMA",
+      "group": 5,
+      "title": "文本与时序对齐 TimeCMA",
+      "url": "https://junxnone.github.io/aiwiki/#/1507_ML_Tasks_TimeSeries_Foundation_TimeCMA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation TimeSeriesQA",
+      "group": 5,
+      "title": "时序问答与推理",
+      "url": "https://junxnone.github.io/aiwiki/#/1508_ML_Tasks_TimeSeries_Foundation_TimeSeriesQA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation PromptDesign",
+      "group": 5,
+      "title": "提示设计与数值文本化",
+      "url": "https://junxnone.github.io/aiwiki/#/1509_ML_Tasks_TimeSeries_Foundation_PromptDesign",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation InContextLearning",
+      "group": 5,
+      "title": "上下文学习与时序",
+      "url": "https://junxnone.github.io/aiwiki/#/1510_ML_Tasks_TimeSeries_Foundation_InContextLearning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation LLMAgent",
+      "group": 5,
+      "title": "LLM Agent 预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1511_ML_Tasks_TimeSeries_Foundation_LLMAgent",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation ReportGeneration",
+      "group": 5,
+      "title": "预测报告自动生成",
+      "url": "https://junxnone.github.io/aiwiki/#/1512_ML_Tasks_TimeSeries_Foundation_ReportGeneration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -20944,6 +21052,90 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Foundation",
       "target": "aiwiki ML Tasks TimeSeries Foundation Distillation",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation PretrainContamination",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation EnergyFM",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation WeatherFM",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation MedicalFM",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation FinanceFM",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation AIOpsFM",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation TimeCMA",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation TimeSeriesQA",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation PromptDesign",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation InContextLearning",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation LLMAgent",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation ReportGeneration",
       "value": 5,
       "visible": true,
       "expand": true

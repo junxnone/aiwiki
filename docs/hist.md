@@ -4,6 +4,18 @@
 
 #### **Created**
 
+- 2026-12-05 12:58&nbsp;&nbsp; [预测报告自动生成](/1512_ML_Tasks_TimeSeries_Foundation_ReportGeneration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ReportGeneration
+- 2026-12-05 12:58&nbsp;&nbsp; [LLM Agent 预测](/1511_ML_Tasks_TimeSeries_Foundation_LLMAgent)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:LLMAgent
+- 2026-12-05 12:58&nbsp;&nbsp; [上下文学习与时序](/1510_ML_Tasks_TimeSeries_Foundation_InContextLearning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:InContextLearning
+- 2026-12-05 12:58&nbsp;&nbsp; [提示设计与数值文本化](/1509_ML_Tasks_TimeSeries_Foundation_PromptDesign)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:PromptDesign
+- 2026-12-05 12:58&nbsp;&nbsp; [时序问答与推理](/1508_ML_Tasks_TimeSeries_Foundation_TimeSeriesQA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:TimeSeriesQA
+- 2026-12-05 12:58&nbsp;&nbsp; [文本与时序对齐 TimeCMA](/1507_ML_Tasks_TimeSeries_Foundation_TimeCMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:TimeCMA
+- 2026-12-05 12:58&nbsp;&nbsp; [云运维基础模型](/1506_ML_Tasks_TimeSeries_Foundation_AIOpsFM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:AIOpsFM
+- 2026-12-05 12:57&nbsp;&nbsp; [金融基础模型](/1505_ML_Tasks_TimeSeries_Foundation_FinanceFM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:FinanceFM
+- 2026-12-05 12:57&nbsp;&nbsp; [医疗 ECG EEG 基础模型](/1504_ML_Tasks_TimeSeries_Foundation_MedicalFM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:MedicalFM
+- 2026-12-05 12:57&nbsp;&nbsp; [气象 GraphCast 与 Pangu](/1503_ML_Tasks_TimeSeries_Foundation_WeatherFM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:WeatherFM
+- 2026-12-05 12:57&nbsp;&nbsp; [电力与能源基础模型](/1502_ML_Tasks_TimeSeries_Foundation_EnergyFM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:EnergyFM
+- 2026-12-05 12:57&nbsp;&nbsp; [污染与评估泄漏](/1501_ML_Tasks_TimeSeries_Foundation_PretrainContamination)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:PretrainContamination
 - 2026-12-05 12:55&nbsp;&nbsp; [蒸馏与小型化](/1500_ML_Tasks_TimeSeries_Foundation_Distillation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:Distillation
 - 2026-12-05 12:55&nbsp;&nbsp; [持续预训练与遗忘](/1499_ML_Tasks_TimeSeries_Foundation_ContinualPretrain)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ContinualPretrain
 - 2026-12-05 12:55&nbsp;&nbsp; [时序基础模型扩展律](/1498_ML_Tasks_TimeSeries_Foundation_ScalingLaw)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ScalingLaw
@@ -1470,6 +1482,18 @@
 
 #### **Updated**
 
+- 2026-12-05 12:58&nbsp;&nbsp; [预测报告自动生成](/1512_ML_Tasks_TimeSeries_Foundation_ReportGeneration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ReportGeneration
+- 2026-12-05 12:58&nbsp;&nbsp; [LLM Agent 预测](/1511_ML_Tasks_TimeSeries_Foundation_LLMAgent)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:LLMAgent
+- 2026-12-05 12:58&nbsp;&nbsp; [上下文学习与时序](/1510_ML_Tasks_TimeSeries_Foundation_InContextLearning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:InContextLearning
+- 2026-12-05 12:58&nbsp;&nbsp; [提示设计与数值文本化](/1509_ML_Tasks_TimeSeries_Foundation_PromptDesign)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:PromptDesign
+- 2026-12-05 12:58&nbsp;&nbsp; [时序问答与推理](/1508_ML_Tasks_TimeSeries_Foundation_TimeSeriesQA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:TimeSeriesQA
+- 2026-12-05 12:58&nbsp;&nbsp; [文本与时序对齐 TimeCMA](/1507_ML_Tasks_TimeSeries_Foundation_TimeCMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:TimeCMA
+- 2026-12-05 12:58&nbsp;&nbsp; [云运维基础模型](/1506_ML_Tasks_TimeSeries_Foundation_AIOpsFM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:AIOpsFM
+- 2026-12-05 12:57&nbsp;&nbsp; [金融基础模型](/1505_ML_Tasks_TimeSeries_Foundation_FinanceFM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:FinanceFM
+- 2026-12-05 12:57&nbsp;&nbsp; [医疗 ECG EEG 基础模型](/1504_ML_Tasks_TimeSeries_Foundation_MedicalFM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:MedicalFM
+- 2026-12-05 12:57&nbsp;&nbsp; [气象 GraphCast 与 Pangu](/1503_ML_Tasks_TimeSeries_Foundation_WeatherFM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:WeatherFM
+- 2026-12-05 12:57&nbsp;&nbsp; [电力与能源基础模型](/1502_ML_Tasks_TimeSeries_Foundation_EnergyFM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:EnergyFM
+- 2026-12-05 12:57&nbsp;&nbsp; [污染与评估泄漏](/1501_ML_Tasks_TimeSeries_Foundation_PretrainContamination)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:PretrainContamination
 - 2026-12-05 12:55&nbsp;&nbsp; [蒸馏与小型化](/1500_ML_Tasks_TimeSeries_Foundation_Distillation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:Distillation
 - 2026-12-05 12:55&nbsp;&nbsp; [持续预训练与遗忘](/1499_ML_Tasks_TimeSeries_Foundation_ContinualPretrain)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ContinualPretrain
 - 2026-12-05 12:55&nbsp;&nbsp; [时序基础模型扩展律](/1498_ML_Tasks_TimeSeries_Foundation_ScalingLaw)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ScalingLaw
