@@ -996,13 +996,21 @@
     - [模型置信集 MCS](/1399_ML_Tasks_TimeSeries_Eval_ModelConfidenceSet)
     - [鲁棒性评估 噪声与扰动](/1401_ML_Tasks_TimeSeries_Eval_Robustness)
   - Imputation
+    - [扩散插补 CSDI 进阶](/1556_ML_Tasks_TimeSeries_Imputation_CSDIAdvanced)
+    - [去噪自编码器](/1560_ML_Tasks_TimeSeries_Imputation_DenoisingAE)
     - [插补对下游任务的影响](/1548_ML_Tasks_TimeSeries_Imputation_DownstreamImpact)
     - [EM 与多重插补](/1552_ML_Tasks_TimeSeries_Imputation_EMMultipleImputation)
     - [插补评估与掩码协议](/1547_ML_Tasks_TimeSeries_Imputation_EvalMasking)
+    - [基础模型插补](/1557_ML_Tasks_TimeSeries_Imputation_FoundationImputation)
+    - [GP-VAE](/1555_ML_Tasks_TimeSeries_Imputation_GPVAE)
+    - [GRU-D 与 BRITS](/1553_ML_Tasks_TimeSeries_Imputation_GRUDBRITS)
     - [线性与样条插值](/1549_ML_Tasks_TimeSeries_Imputation_Interpolation)
     - [卡尔曼平滑插补](/1550_ML_Tasks_TimeSeries_Imputation_KalmanSmoothing)
     - [低秩与矩阵补全](/1551_ML_Tasks_TimeSeries_Imputation_LowRankCompletion)
     - [MCAR MAR MNAR 缺失机制](/1546_ML_Tasks_TimeSeries_Imputation_MissingMechanism)
+    - [SAITS](/1554_ML_Tasks_TimeSeries_Imputation_SAITS)
+    - [时间序列超分辨率](/1558_ML_Tasks_TimeSeries_Imputation_SuperResolution)
+    - [虚拟传感器与重构](/1559_ML_Tasks_TimeSeries_Imputation_VirtualSensor)
   - Intro
     - [时序术语表与符号约定](/1355_ML_Tasks_TimeSeries_Intro_Glossary)
     - [综述与经典论文阅读清单](/1356_ML_Tasks_TimeSeries_Intro_ReadingList)
@@ -1622,4 +1630,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1311411205</sub></kbd>
+<kbd><sub>@1313531205</sub></kbd>

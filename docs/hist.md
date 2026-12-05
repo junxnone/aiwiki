@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-12-05 13:13&nbsp;&nbsp; [去噪自编码器](/1560_ML_Tasks_TimeSeries_Imputation_DenoisingAE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:DenoisingAE
+- 2026-12-05 13:13&nbsp;&nbsp; [虚拟传感器与重构](/1559_ML_Tasks_TimeSeries_Imputation_VirtualSensor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:VirtualSensor
+- 2026-12-05 13:13&nbsp;&nbsp; [时间序列超分辨率](/1558_ML_Tasks_TimeSeries_Imputation_SuperResolution)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:SuperResolution
+- 2026-12-05 13:13&nbsp;&nbsp; [基础模型插补](/1557_ML_Tasks_TimeSeries_Imputation_FoundationImputation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:FoundationImputation
+- 2026-12-05 13:12&nbsp;&nbsp; [扩散插补 CSDI 进阶](/1556_ML_Tasks_TimeSeries_Imputation_CSDIAdvanced)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:CSDIAdvanced
+- 2026-12-05 13:12&nbsp;&nbsp; [GP-VAE](/1555_ML_Tasks_TimeSeries_Imputation_GPVAE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:GPVAE
+- 2026-12-05 13:12&nbsp;&nbsp; [SAITS](/1554_ML_Tasks_TimeSeries_Imputation_SAITS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:SAITS
+- 2026-12-05 13:12&nbsp;&nbsp; [GRU-D 与 BRITS](/1553_ML_Tasks_TimeSeries_Imputation_GRUDBRITS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:GRUDBRITS
 - 2026-12-05 13:10&nbsp;&nbsp; [EM 与多重插补](/1552_ML_Tasks_TimeSeries_Imputation_EMMultipleImputation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:EMMultipleImputation
 - 2026-12-05 13:10&nbsp;&nbsp; [低秩与矩阵补全](/1551_ML_Tasks_TimeSeries_Imputation_LowRankCompletion)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:LowRankCompletion
 - 2026-12-05 13:10&nbsp;&nbsp; [卡尔曼平滑插补](/1550_ML_Tasks_TimeSeries_Imputation_KalmanSmoothing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:KalmanSmoothing
@@ -1522,6 +1530,14 @@
 
 #### **Updated**
 
+- 2026-12-05 13:13&nbsp;&nbsp; [去噪自编码器](/1560_ML_Tasks_TimeSeries_Imputation_DenoisingAE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:DenoisingAE
+- 2026-12-05 13:13&nbsp;&nbsp; [虚拟传感器与重构](/1559_ML_Tasks_TimeSeries_Imputation_VirtualSensor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:VirtualSensor
+- 2026-12-05 13:13&nbsp;&nbsp; [时间序列超分辨率](/1558_ML_Tasks_TimeSeries_Imputation_SuperResolution)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:SuperResolution
+- 2026-12-05 13:13&nbsp;&nbsp; [基础模型插补](/1557_ML_Tasks_TimeSeries_Imputation_FoundationImputation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:FoundationImputation
+- 2026-12-05 13:12&nbsp;&nbsp; [扩散插补 CSDI 进阶](/1556_ML_Tasks_TimeSeries_Imputation_CSDIAdvanced)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:CSDIAdvanced
+- 2026-12-05 13:12&nbsp;&nbsp; [GP-VAE](/1555_ML_Tasks_TimeSeries_Imputation_GPVAE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:GPVAE
+- 2026-12-05 13:12&nbsp;&nbsp; [SAITS](/1554_ML_Tasks_TimeSeries_Imputation_SAITS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:SAITS
+- 2026-12-05 13:12&nbsp;&nbsp; [GRU-D 与 BRITS](/1553_ML_Tasks_TimeSeries_Imputation_GRUDBRITS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:GRUDBRITS
 - 2026-12-05 13:10&nbsp;&nbsp; [EM 与多重插补](/1552_ML_Tasks_TimeSeries_Imputation_EMMultipleImputation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:EMMultipleImputation
 - 2026-12-05 13:10&nbsp;&nbsp; [低秩与矩阵补全](/1551_ML_Tasks_TimeSeries_Imputation_LowRankCompletion)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:LowRankCompletion
 - 2026-12-05 13:10&nbsp;&nbsp; [卡尔曼平滑插补](/1550_ML_Tasks_TimeSeries_Imputation_KalmanSmoothing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:KalmanSmoothing

@@ -13501,6 +13501,78 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Imputation GRUDBRITS",
+      "group": 5,
+      "title": "GRU-D 与 BRITS",
+      "url": "https://junxnone.github.io/aiwiki/#/1553_ML_Tasks_TimeSeries_Imputation_GRUDBRITS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation SAITS",
+      "group": 5,
+      "title": "SAITS",
+      "url": "https://junxnone.github.io/aiwiki/#/1554_ML_Tasks_TimeSeries_Imputation_SAITS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation GPVAE",
+      "group": 5,
+      "title": "GP-VAE",
+      "url": "https://junxnone.github.io/aiwiki/#/1555_ML_Tasks_TimeSeries_Imputation_GPVAE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation CSDIAdvanced",
+      "group": 5,
+      "title": "扩散插补 CSDI 进阶",
+      "url": "https://junxnone.github.io/aiwiki/#/1556_ML_Tasks_TimeSeries_Imputation_CSDIAdvanced",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation FoundationImputation",
+      "group": 5,
+      "title": "基础模型插补",
+      "url": "https://junxnone.github.io/aiwiki/#/1557_ML_Tasks_TimeSeries_Imputation_FoundationImputation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation SuperResolution",
+      "group": 5,
+      "title": "时间序列超分辨率",
+      "url": "https://junxnone.github.io/aiwiki/#/1558_ML_Tasks_TimeSeries_Imputation_SuperResolution",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation VirtualSensor",
+      "group": 5,
+      "title": "虚拟传感器与重构",
+      "url": "https://junxnone.github.io/aiwiki/#/1559_ML_Tasks_TimeSeries_Imputation_VirtualSensor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation DenoisingAE",
+      "group": 5,
+      "title": "去噪自编码器",
+      "url": "https://junxnone.github.io/aiwiki/#/1560_ML_Tasks_TimeSeries_Imputation_DenoisingAE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
