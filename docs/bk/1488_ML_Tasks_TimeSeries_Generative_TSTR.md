@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Generative TSTR                    |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-05T04:52:16Z`                                 |
-| Updated @ | `2026-12-05T04:52:16Z`                                 |
+| Updated @ | `2026-12-05T04:52:30Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1488) |
 
@@ -54,4 +54,3 @@ $$
     Networks (TimeGAN)*, NeurIPS 2019
   - Esteban, Hyland & Rätsch, *Real-valued (Medical) Time Series
     Generation with Recurrent Conditional GANs*, 2017（TSTR 的提出）
-  - Ang et al., *Tab-DDPM / Synthetic data evaluation* 相关综述，2023
