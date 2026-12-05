@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Maintenance FaultDiagnosis         |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-05T05:24:09Z`                                 |
-| Updated @ | `2026-12-05T05:24:09Z`                                 |
+| Updated @ | `2026-12-05T05:25:29Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1590) |
 
@@ -72,5 +72,3 @@ $$ \\min\_{\\theta}\\
   - Lei et al., *Applications of machine learning to machine fault
     diagnosis: A review and roadmap*, Mechanical Systems and Signal
     Processing, 2020
-  - Li et al., *Domain adaptation for rotating machinery fault
-    diagnosis: A survey*, 2021
