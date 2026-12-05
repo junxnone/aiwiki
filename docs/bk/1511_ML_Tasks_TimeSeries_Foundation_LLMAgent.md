@@ -3,7 +3,7 @@
 | Title     | ML Tasks TimeSeries Foundation LLMAgent                |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-05T04:58:34Z`                                 |
-| Updated @ | `2026-12-05T04:58:34Z`                                 |
+| Updated @ | `2026-12-05T05:00:30Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1511) |
 
@@ -73,4 +73,3 @@ $$
     Models*, ICLR 2023
   - Schick et al., *Toolformer: Language Models Can Teach Themselves to
     Use Tools*, NeurIPS 2023
-  - Cheng et al., *TimeSeriesGym / Time series agents* 相关实现请以各项目官方文档为准
