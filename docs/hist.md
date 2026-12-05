@@ -4,6 +4,13 @@
 
 #### **Created**
 
+- 2026-12-05 13:10&nbsp;&nbsp; [EM 与多重插补](/1552_ML_Tasks_TimeSeries_Imputation_EMMultipleImputation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:EMMultipleImputation
+- 2026-12-05 13:10&nbsp;&nbsp; [低秩与矩阵补全](/1551_ML_Tasks_TimeSeries_Imputation_LowRankCompletion)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:LowRankCompletion
+- 2026-12-05 13:10&nbsp;&nbsp; [卡尔曼平滑插补](/1550_ML_Tasks_TimeSeries_Imputation_KalmanSmoothing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:KalmanSmoothing
+- 2026-12-05 13:10&nbsp;&nbsp; [线性与样条插值](/1549_ML_Tasks_TimeSeries_Imputation_Interpolation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:Interpolation
+- 2026-12-05 13:10&nbsp;&nbsp; [插补对下游任务的影响](/1548_ML_Tasks_TimeSeries_Imputation_DownstreamImpact)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:DownstreamImpact
+- 2026-12-05 13:10&nbsp;&nbsp; [插补评估与掩码协议](/1547_ML_Tasks_TimeSeries_Imputation_EvalMasking)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:EvalMasking
+- 2026-12-05 13:10&nbsp;&nbsp; [MCAR MAR MNAR 缺失机制](/1546_ML_Tasks_TimeSeries_Imputation_MissingMechanism)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:MissingMechanism
 - 2026-12-05 13:08&nbsp;&nbsp; [反事实解释](/1545_ML_Tasks_TimeSeries_Classification_Counterfactual)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:Counterfactual
 - 2026-12-05 13:08&nbsp;&nbsp; [SHAP 分类解释](/1544_ML_Tasks_TimeSeries_Classification_SHAPClassification)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:SHAPClassification
 - 2026-12-05 13:08&nbsp;&nbsp; [CAM 与关键子序列](/1543_ML_Tasks_TimeSeries_Classification_CAM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:CAM
@@ -1515,6 +1522,13 @@
 
 #### **Updated**
 
+- 2026-12-05 13:10&nbsp;&nbsp; [EM 与多重插补](/1552_ML_Tasks_TimeSeries_Imputation_EMMultipleImputation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:EMMultipleImputation
+- 2026-12-05 13:10&nbsp;&nbsp; [低秩与矩阵补全](/1551_ML_Tasks_TimeSeries_Imputation_LowRankCompletion)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:LowRankCompletion
+- 2026-12-05 13:10&nbsp;&nbsp; [卡尔曼平滑插补](/1550_ML_Tasks_TimeSeries_Imputation_KalmanSmoothing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:KalmanSmoothing
+- 2026-12-05 13:10&nbsp;&nbsp; [线性与样条插值](/1549_ML_Tasks_TimeSeries_Imputation_Interpolation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:Interpolation
+- 2026-12-05 13:10&nbsp;&nbsp; [插补对下游任务的影响](/1548_ML_Tasks_TimeSeries_Imputation_DownstreamImpact)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:DownstreamImpact
+- 2026-12-05 13:10&nbsp;&nbsp; [插补评估与掩码协议](/1547_ML_Tasks_TimeSeries_Imputation_EvalMasking)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:EvalMasking
+- 2026-12-05 13:10&nbsp;&nbsp; [MCAR MAR MNAR 缺失机制](/1546_ML_Tasks_TimeSeries_Imputation_MissingMechanism)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:MissingMechanism
 - 2026-12-05 13:08&nbsp;&nbsp; [反事实解释](/1545_ML_Tasks_TimeSeries_Classification_Counterfactual)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:Counterfactual
 - 2026-12-05 13:08&nbsp;&nbsp; [SHAP 分类解释](/1544_ML_Tasks_TimeSeries_Classification_SHAPClassification)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:SHAPClassification
 - 2026-12-05 13:08&nbsp;&nbsp; [CAM 与关键子序列](/1543_ML_Tasks_TimeSeries_Classification_CAM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:CAM

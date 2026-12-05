@@ -13438,6 +13438,69 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Imputation MissingMechanism",
+      "group": 5,
+      "title": "MCAR MAR MNAR 缺失机制",
+      "url": "https://junxnone.github.io/aiwiki/#/1546_ML_Tasks_TimeSeries_Imputation_MissingMechanism",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation EvalMasking",
+      "group": 5,
+      "title": "插补评估与掩码协议",
+      "url": "https://junxnone.github.io/aiwiki/#/1547_ML_Tasks_TimeSeries_Imputation_EvalMasking",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation DownstreamImpact",
+      "group": 5,
+      "title": "插补对下游任务的影响",
+      "url": "https://junxnone.github.io/aiwiki/#/1548_ML_Tasks_TimeSeries_Imputation_DownstreamImpact",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation Interpolation",
+      "group": 5,
+      "title": "线性与样条插值",
+      "url": "https://junxnone.github.io/aiwiki/#/1549_ML_Tasks_TimeSeries_Imputation_Interpolation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation KalmanSmoothing",
+      "group": 5,
+      "title": "卡尔曼平滑插补",
+      "url": "https://junxnone.github.io/aiwiki/#/1550_ML_Tasks_TimeSeries_Imputation_KalmanSmoothing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation LowRankCompletion",
+      "group": 5,
+      "title": "低秩与矩阵补全",
+      "url": "https://junxnone.github.io/aiwiki/#/1551_ML_Tasks_TimeSeries_Imputation_LowRankCompletion",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation EMMultipleImputation",
+      "group": 5,
+      "title": "EM 与多重插补",
+      "url": "https://junxnone.github.io/aiwiki/#/1552_ML_Tasks_TimeSeries_Imputation_EMMultipleImputation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",

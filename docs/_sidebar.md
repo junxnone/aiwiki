@@ -995,6 +995,14 @@
     - [Friedman Nemenyi 与 CD 图](/1400_ML_Tasks_TimeSeries_Eval_FriedmanNemenyi)
     - [模型置信集 MCS](/1399_ML_Tasks_TimeSeries_Eval_ModelConfidenceSet)
     - [鲁棒性评估 噪声与扰动](/1401_ML_Tasks_TimeSeries_Eval_Robustness)
+  - Imputation
+    - [插补对下游任务的影响](/1548_ML_Tasks_TimeSeries_Imputation_DownstreamImpact)
+    - [EM 与多重插补](/1552_ML_Tasks_TimeSeries_Imputation_EMMultipleImputation)
+    - [插补评估与掩码协议](/1547_ML_Tasks_TimeSeries_Imputation_EvalMasking)
+    - [线性与样条插值](/1549_ML_Tasks_TimeSeries_Imputation_Interpolation)
+    - [卡尔曼平滑插补](/1550_ML_Tasks_TimeSeries_Imputation_KalmanSmoothing)
+    - [低秩与矩阵补全](/1551_ML_Tasks_TimeSeries_Imputation_LowRankCompletion)
+    - [MCAR MAR MNAR 缺失机制](/1546_ML_Tasks_TimeSeries_Imputation_MissingMechanism)
   - Intro
     - [时序术语表与符号约定](/1355_ML_Tasks_TimeSeries_Intro_Glossary)
     - [综述与经典论文阅读清单](/1356_ML_Tasks_TimeSeries_Intro_ReadingList)
@@ -1614,4 +1622,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1309331205</sub></kbd>
+<kbd><sub>@1311411205</sub></kbd>
