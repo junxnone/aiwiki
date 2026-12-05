@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Anomaly SemiSupervised
 -- | --
 Created @ | `2026-12-05T05:01:14Z`
-Updated @| `2026-12-05T05:01:14Z`
+Updated @| `2026-12-05T05:01:38Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1520)
 
@@ -36,7 +36,7 @@ $$
 **Deep SAD** 加入少量标注异常，使其**远离**球心：
 
 $$
-\min_\theta\ \frac{1}{n+m}\sum_{i=1}^{n}\|\phi_\theta(x_i)-c\|^2+\frac{\eta}{n+m}\sum_{j=1}^{m}\Bigl(\|\phi_\theta(\tilde x_j)-c\Bigr\|^2\Bigr)^{\,y_j}
+\min_\theta\ \frac{1}{n+m}\sum_{i=1}^{n}\|\phi_\theta(x_i)-c\|^2+\frac{\eta}{n+m}\sum_{j=1}^{m}\Bbigl(|phi_	heta(	ilde x_j)-c|^2bigr)^{y_j}\|\phi_\theta(\tilde x_j)-c\Bigr\|^2\Bigr)^{\,y_j}
 $$
 
 其中：
@@ -57,4 +57,5 @@ $$
 - Ruff et al., *Deep One-Class Classification (Deep SVDD)*, ICML 2018
 - Ruff et al., *Deep Semi-Supervised Anomaly Detection (Deep SAD)*, ICLR 2020
 - Hendrycks, Mazeika & Dietterich, *Deep Anomaly Detection with Outlier Exposure*, ICLR 2019
+
 
