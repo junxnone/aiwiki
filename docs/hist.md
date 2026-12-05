@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-12-05 13:06&nbsp;&nbsp; [Hydra 与 ROCKET 变体](/1537_ML_Tasks_TimeSeries_Classification_HydraRocketVariants)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:HydraRocketVariants
+- 2026-12-05 13:06&nbsp;&nbsp; [Transformer 分类 TST](/1536_ML_Tasks_TimeSeries_Classification_TSTClassification)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:TSTClassification
+- 2026-12-05 13:06&nbsp;&nbsp; [InceptionTime 与 ResNet 分类](/1535_ML_Tasks_TimeSeries_Classification_InceptionResNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:InceptionResNet
+- 2026-12-05 13:06&nbsp;&nbsp; [类别不平衡与代价敏感](/1534_ML_Tasks_TimeSeries_Classification_ImbalanceCostSensitive)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:ImbalanceCostSensitive
+- 2026-12-05 13:06&nbsp;&nbsp; [早期分类](/1533_ML_Tasks_TimeSeries_Classification_EarlyClassification)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:EarlyClassification
+- 2026-12-05 13:06&nbsp;&nbsp; [多变量分类数据与基准](/1532_ML_Tasks_TimeSeries_Classification_MultivariateBenchmarks)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:MultivariateBenchmarks
+- 2026-12-05 13:06&nbsp;&nbsp; [UCR UEA 评估协议与 CD 图](/1531_ML_Tasks_TimeSeries_Classification_UCRUEAProtocol)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:UCRUEAProtocol
+- 2026-12-05 13:06&nbsp;&nbsp; [分类 回归 聚类的任务定义](/1530_ML_Tasks_TimeSeries_Classification_TaskDefinition)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:TaskDefinition
 - 2026-12-05 13:04&nbsp;&nbsp; [扩散与流模型异常检测](/1529_ML_Tasks_TimeSeries_Anomaly_DiffusionFlowAnomaly)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DiffusionFlowAnomaly
 - 2026-12-05 13:04&nbsp;&nbsp; [基础模型异常检测 MOMENT](/1528_ML_Tasks_TimeSeries_Anomaly_MOMENTAnomaly)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:MOMENTAnomaly
 - 2026-12-05 13:04&nbsp;&nbsp; [DCdetector 对比检测](/1527_ML_Tasks_TimeSeries_Anomaly_DCdetector)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DCdetector
@@ -1499,6 +1507,14 @@
 
 #### **Updated**
 
+- 2026-12-05 13:06&nbsp;&nbsp; [Hydra 与 ROCKET 变体](/1537_ML_Tasks_TimeSeries_Classification_HydraRocketVariants)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:HydraRocketVariants
+- 2026-12-05 13:06&nbsp;&nbsp; [Transformer 分类 TST](/1536_ML_Tasks_TimeSeries_Classification_TSTClassification)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:TSTClassification
+- 2026-12-05 13:06&nbsp;&nbsp; [InceptionTime 与 ResNet 分类](/1535_ML_Tasks_TimeSeries_Classification_InceptionResNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:InceptionResNet
+- 2026-12-05 13:06&nbsp;&nbsp; [类别不平衡与代价敏感](/1534_ML_Tasks_TimeSeries_Classification_ImbalanceCostSensitive)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:ImbalanceCostSensitive
+- 2026-12-05 13:06&nbsp;&nbsp; [早期分类](/1533_ML_Tasks_TimeSeries_Classification_EarlyClassification)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:EarlyClassification
+- 2026-12-05 13:06&nbsp;&nbsp; [多变量分类数据与基准](/1532_ML_Tasks_TimeSeries_Classification_MultivariateBenchmarks)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:MultivariateBenchmarks
+- 2026-12-05 13:06&nbsp;&nbsp; [UCR UEA 评估协议与 CD 图](/1531_ML_Tasks_TimeSeries_Classification_UCRUEAProtocol)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:UCRUEAProtocol
+- 2026-12-05 13:06&nbsp;&nbsp; [分类 回归 聚类的任务定义](/1530_ML_Tasks_TimeSeries_Classification_TaskDefinition)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classification :bookmark:TaskDefinition
 - 2026-12-05 13:04&nbsp;&nbsp; [扩散与流模型异常检测](/1529_ML_Tasks_TimeSeries_Anomaly_DiffusionFlowAnomaly)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DiffusionFlowAnomaly
 - 2026-12-05 13:04&nbsp;&nbsp; [基础模型异常检测 MOMENT](/1528_ML_Tasks_TimeSeries_Anomaly_MOMENTAnomaly)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:MOMENTAnomaly
 - 2026-12-05 13:04&nbsp;&nbsp; [DCdetector 对比检测](/1527_ML_Tasks_TimeSeries_Anomaly_DCdetector)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DCdetector

@@ -952,6 +952,15 @@
       - [预测结果与业务决策的衔接](/1331_ML_Tasks_TimeSeries_Engineering_Decision)
   - 23 竞赛与案例
   - 24 相关 RoadMap
+  - Classification
+    - [早期分类](/1533_ML_Tasks_TimeSeries_Classification_EarlyClassification)
+    - [Hydra 与 ROCKET 变体](/1537_ML_Tasks_TimeSeries_Classification_HydraRocketVariants)
+    - [类别不平衡与代价敏感](/1534_ML_Tasks_TimeSeries_Classification_ImbalanceCostSensitive)
+    - [InceptionTime 与 ResNet 分类](/1535_ML_Tasks_TimeSeries_Classification_InceptionResNet)
+    - [多变量分类数据与基准](/1532_ML_Tasks_TimeSeries_Classification_MultivariateBenchmarks)
+    - [Transformer 分类 TST](/1536_ML_Tasks_TimeSeries_Classification_TSTClassification)
+    - [分类 回归 聚类的任务定义](/1530_ML_Tasks_TimeSeries_Classification_TaskDefinition)
+    - [UCR UEA 评估协议与 CD 图](/1531_ML_Tasks_TimeSeries_Classification_UCRUEAProtocol)
   - Data
     - [增强管线设计](/1393_ML_Tasks_TimeSeries_Data_AugmentationPipeline)
     - [工业退化数据集 C-MAPSS](/1380_ML_Tasks_TimeSeries_Data_CMAPSS)
@@ -1597,4 +1606,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1305031205</sub></kbd>
+<kbd><sub>@1307281205</sub></kbd>

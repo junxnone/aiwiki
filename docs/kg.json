@@ -13294,6 +13294,78 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Classification TaskDefinition",
+      "group": 5,
+      "title": "分类 回归 聚类的任务定义",
+      "url": "https://junxnone.github.io/aiwiki/#/1530_ML_Tasks_TimeSeries_Classification_TaskDefinition",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification UCRUEAProtocol",
+      "group": 5,
+      "title": "UCR UEA 评估协议与 CD 图",
+      "url": "https://junxnone.github.io/aiwiki/#/1531_ML_Tasks_TimeSeries_Classification_UCRUEAProtocol",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification MultivariateBenchmarks",
+      "group": 5,
+      "title": "多变量分类数据与基准",
+      "url": "https://junxnone.github.io/aiwiki/#/1532_ML_Tasks_TimeSeries_Classification_MultivariateBenchmarks",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification EarlyClassification",
+      "group": 5,
+      "title": "早期分类",
+      "url": "https://junxnone.github.io/aiwiki/#/1533_ML_Tasks_TimeSeries_Classification_EarlyClassification",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification ImbalanceCostSensitive",
+      "group": 5,
+      "title": "类别不平衡与代价敏感",
+      "url": "https://junxnone.github.io/aiwiki/#/1534_ML_Tasks_TimeSeries_Classification_ImbalanceCostSensitive",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification InceptionResNet",
+      "group": 5,
+      "title": "InceptionTime 与 ResNet 分类",
+      "url": "https://junxnone.github.io/aiwiki/#/1535_ML_Tasks_TimeSeries_Classification_InceptionResNet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification TSTClassification",
+      "group": 5,
+      "title": "Transformer 分类 TST",
+      "url": "https://junxnone.github.io/aiwiki/#/1536_ML_Tasks_TimeSeries_Classification_TSTClassification",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification HydraRocketVariants",
+      "group": 5,
+      "title": "Hydra 与 ROCKET 变体",
+      "url": "https://junxnone.github.io/aiwiki/#/1537_ML_Tasks_TimeSeries_Classification_HydraRocketVariants",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
