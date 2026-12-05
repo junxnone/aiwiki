@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Maintenance MaintenancePolicy
 -- | --
 Created @ | `2026-12-05T05:24:39Z`
-Updated @| `2026-12-05T05:24:39Z`
+Updated @| `2026-12-05T05:25:27Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1595)
 
@@ -46,7 +46,7 @@ $$
 
 - $\tau$：从现在起计划的维护时刻（决策变量）；$\bar L$：设备典型寿命，用来把"浪费的剩余寿命"折算成成本
 - 第一项：维护得"过早"，浪费了剩余寿命的代价；第二项：维护得"过晚"，设备已失效的故障代价
-- 在简化假设下，最优解是 RUL 分布的某个**分位数**：$\tau^{*}=F^{-1}_{\mathrm{RUL}}\bigl(\tfrac{c_p'}{c_p'+c_f}\bigr)$，故障代价越高，取越**保守（更低）**的分位数，见 [RUL 不确定性](1593_ML_Tasks_TimeSeries_Maintenance_RULUncertainty.md)
+- 直觉：这是一个**报童式的不对称成本权衡**，最优维护时刻对应 RUL 分布的某个**较低分位数**；故障代价 $c_f$ 相对预防成本 $c_p$ 越高，应取越**保守（越低）**的分位数。具体分位数取决于成本结构，需按实际成本建模求解。参见 [RUL 不确定性](1593_ML_Tasks_TimeSeries_Maintenance_RULUncertainty.md)
 
 ## 实施要点
 
@@ -61,4 +61,5 @@ $$
 - Jardine, Lin & Banjevic, *A review on machinery diagnostics and prognostics implementing condition-based maintenance*, Mechanical Systems and Signal Processing, 2006
 - Barlow & Hunter, *Optimum Preventive Maintenance Policies*, Operations Research, 1960
 - Wang, *A survey of maintenance policies of deteriorating systems*, European Journal of Operational Research, 2002
+
 
