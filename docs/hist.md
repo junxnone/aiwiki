@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-05 12:52&nbsp;&nbsp; [差分隐私合成](/1487_ML_Tasks_TimeSeries_Generative_DPSynthetic)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:DPSynthetic
+- 2026-12-05 12:52&nbsp;&nbsp; [条件生成与情景模拟](/1486_ML_Tasks_TimeSeries_Generative_ConditionalGeneration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:ConditionalGeneration
+- 2026-12-05 12:51&nbsp;&nbsp; [SSSD 结构化状态空间扩散](/1485_ML_Tasks_TimeSeries_Generative_SSSD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:SSSD
+- 2026-12-05 12:51&nbsp;&nbsp; [TimeDiff 非自回归扩散](/1484_ML_Tasks_TimeSeries_Generative_TimeDiff)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TimeDiff
+- 2026-12-05 12:51&nbsp;&nbsp; [归一化流 Real NVP 与 MAF](/1483_ML_Tasks_TimeSeries_Generative_NormalizingFlow)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:NormalizingFlow
+- 2026-12-05 12:51&nbsp;&nbsp; [表示评估 线性探测](/1482_ML_Tasks_TimeSeries_Generative_LinearProbe)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:LinearProbe
+- 2026-12-05 12:51&nbsp;&nbsp; [时序图像化 GAF 与 RP](/1481_ML_Tasks_TimeSeries_Generative_ImagingGAFRP)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:ImagingGAFRP
+- 2026-12-05 12:51&nbsp;&nbsp; [掩码预训练 TST](/1480_ML_Tasks_TimeSeries_Generative_MaskedPretrainTST)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:MaskedPretrainTST
+- 2026-12-05 12:51&nbsp;&nbsp; [TimesURL 通用表示](/1479_ML_Tasks_TimeSeries_Generative_TimesURL)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TimesURL
+- 2026-12-05 12:51&nbsp;&nbsp; [TS-TCC 对比学习](/1478_ML_Tasks_TimeSeries_Generative_TSTCC)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TSTCC
 - 2026-12-05 12:49&nbsp;&nbsp; [SSM 的不规则采样](/1477_ML_Tasks_TimeSeries_Deep_SSMIrregular)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SSMIrregular
 - 2026-12-05 12:49&nbsp;&nbsp; [RWKV 与线性 RNN 预测](/1476_ML_Tasks_TimeSeries_Deep_RWKVLinearRNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:RWKVLinearRNN
 - 2026-12-05 12:49&nbsp;&nbsp; [混合 SSM 与注意力](/1475_ML_Tasks_TimeSeries_Deep_HybridSSMAttention)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:HybridSSMAttention
@@ -1447,6 +1457,16 @@
 
 #### **Updated**
 
+- 2026-12-05 12:52&nbsp;&nbsp; [差分隐私合成](/1487_ML_Tasks_TimeSeries_Generative_DPSynthetic)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:DPSynthetic
+- 2026-12-05 12:52&nbsp;&nbsp; [条件生成与情景模拟](/1486_ML_Tasks_TimeSeries_Generative_ConditionalGeneration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:ConditionalGeneration
+- 2026-12-05 12:51&nbsp;&nbsp; [SSSD 结构化状态空间扩散](/1485_ML_Tasks_TimeSeries_Generative_SSSD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:SSSD
+- 2026-12-05 12:51&nbsp;&nbsp; [TimeDiff 非自回归扩散](/1484_ML_Tasks_TimeSeries_Generative_TimeDiff)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TimeDiff
+- 2026-12-05 12:51&nbsp;&nbsp; [归一化流 Real NVP 与 MAF](/1483_ML_Tasks_TimeSeries_Generative_NormalizingFlow)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:NormalizingFlow
+- 2026-12-05 12:51&nbsp;&nbsp; [表示评估 线性探测](/1482_ML_Tasks_TimeSeries_Generative_LinearProbe)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:LinearProbe
+- 2026-12-05 12:51&nbsp;&nbsp; [时序图像化 GAF 与 RP](/1481_ML_Tasks_TimeSeries_Generative_ImagingGAFRP)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:ImagingGAFRP
+- 2026-12-05 12:51&nbsp;&nbsp; [掩码预训练 TST](/1480_ML_Tasks_TimeSeries_Generative_MaskedPretrainTST)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:MaskedPretrainTST
+- 2026-12-05 12:51&nbsp;&nbsp; [TimesURL 通用表示](/1479_ML_Tasks_TimeSeries_Generative_TimesURL)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TimesURL
+- 2026-12-05 12:51&nbsp;&nbsp; [TS-TCC 对比学习](/1478_ML_Tasks_TimeSeries_Generative_TSTCC)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TSTCC
 - 2026-12-05 12:49&nbsp;&nbsp; [SSM 的不规则采样](/1477_ML_Tasks_TimeSeries_Deep_SSMIrregular)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SSMIrregular
 - 2026-12-05 12:49&nbsp;&nbsp; [RWKV 与线性 RNN 预测](/1476_ML_Tasks_TimeSeries_Deep_RWKVLinearRNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:RWKVLinearRNN
 - 2026-12-05 12:49&nbsp;&nbsp; [混合 SSM 与注意力](/1475_ML_Tasks_TimeSeries_Deep_HybridSSMAttention)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:HybridSSMAttention

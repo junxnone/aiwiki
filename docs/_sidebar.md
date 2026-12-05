@@ -623,6 +623,16 @@
         - [变量位置编码](/1470_ML_Tasks_TimeSeries_Deep_VariablePE)
         - [xLSTM 与时序](/1455_ML_Tasks_TimeSeries_Deep_xLSTM)
       - [生成式时间序列模型](/0607_ML_Tasks_TimeSeries_Generative)
+        - [条件生成与情景模拟](/1486_ML_Tasks_TimeSeries_Generative_ConditionalGeneration)
+        - [差分隐私合成](/1487_ML_Tasks_TimeSeries_Generative_DPSynthetic)
+        - [时序图像化 GAF 与 RP](/1481_ML_Tasks_TimeSeries_Generative_ImagingGAFRP)
+        - [表示评估 线性探测](/1482_ML_Tasks_TimeSeries_Generative_LinearProbe)
+        - [掩码预训练 TST](/1480_ML_Tasks_TimeSeries_Generative_MaskedPretrainTST)
+        - [归一化流 Real NVP 与 MAF](/1483_ML_Tasks_TimeSeries_Generative_NormalizingFlow)
+        - [SSSD 结构化状态空间扩散](/1485_ML_Tasks_TimeSeries_Generative_SSSD)
+        - [TS-TCC 对比学习](/1478_ML_Tasks_TimeSeries_Generative_TSTCC)
+        - [TimeDiff 非自回归扩散](/1484_ML_Tasks_TimeSeries_Generative_TimeDiff)
+        - [TimesURL 通用表示](/1479_ML_Tasks_TimeSeries_Generative_TimesURL)
       - [时间序列-Foundation Model](/0608_ML_Tasks_TimeSeries_Foundation)
       - [时间序列模型评估指标](/0610_ML_Tasks_TimeSeries_Metrics)
         - [多变量能量得分与 Variogram](/1396_ML_Tasks_TimeSeries_Metrics_EnergyScore)
@@ -1545,4 +1555,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1250221205</sub></kbd>
+<kbd><sub>@1252441205</sub></kbd>

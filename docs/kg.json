@@ -12826,6 +12826,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Generative TSTCC",
+      "group": 5,
+      "title": "TS-TCC 对比学习",
+      "url": "https://junxnone.github.io/aiwiki/#/1478_ML_Tasks_TimeSeries_Generative_TSTCC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative TimesURL",
+      "group": 5,
+      "title": "TimesURL 通用表示",
+      "url": "https://junxnone.github.io/aiwiki/#/1479_ML_Tasks_TimeSeries_Generative_TimesURL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative MaskedPretrainTST",
+      "group": 5,
+      "title": "掩码预训练 TST",
+      "url": "https://junxnone.github.io/aiwiki/#/1480_ML_Tasks_TimeSeries_Generative_MaskedPretrainTST",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative ImagingGAFRP",
+      "group": 5,
+      "title": "时序图像化 GAF 与 RP",
+      "url": "https://junxnone.github.io/aiwiki/#/1481_ML_Tasks_TimeSeries_Generative_ImagingGAFRP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative LinearProbe",
+      "group": 5,
+      "title": "表示评估 线性探测",
+      "url": "https://junxnone.github.io/aiwiki/#/1482_ML_Tasks_TimeSeries_Generative_LinearProbe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative NormalizingFlow",
+      "group": 5,
+      "title": "归一化流 Real NVP 与 MAF",
+      "url": "https://junxnone.github.io/aiwiki/#/1483_ML_Tasks_TimeSeries_Generative_NormalizingFlow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative TimeDiff",
+      "group": 5,
+      "title": "TimeDiff 非自回归扩散",
+      "url": "https://junxnone.github.io/aiwiki/#/1484_ML_Tasks_TimeSeries_Generative_TimeDiff",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative SSSD",
+      "group": 5,
+      "title": "SSSD 结构化状态空间扩散",
+      "url": "https://junxnone.github.io/aiwiki/#/1485_ML_Tasks_TimeSeries_Generative_SSSD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative ConditionalGeneration",
+      "group": 5,
+      "title": "条件生成与情景模拟",
+      "url": "https://junxnone.github.io/aiwiki/#/1486_ML_Tasks_TimeSeries_Generative_ConditionalGeneration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative DPSynthetic",
+      "group": 5,
+      "title": "差分隐私合成",
+      "url": "https://junxnone.github.io/aiwiki/#/1487_ML_Tasks_TimeSeries_Generative_DPSynthetic",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -20429,6 +20519,76 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Generative",
       "target": "aiwiki ML Tasks TimeSeries Generative TNC",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative TSTCC",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative TimesURL",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative MaskedPretrainTST",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative ImagingGAFRP",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative LinearProbe",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative NormalizingFlow",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative TimeDiff",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative SSSD",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative ConditionalGeneration",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative DPSynthetic",
       "value": 5,
       "visible": true,
       "expand": true
