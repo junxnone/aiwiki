@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Engineering SparkRay
 -- | --
 Created @ | `2026-12-05T05:32:30Z`
-Updated @| `2026-12-05T05:32:30Z`
+Updated @| `2026-12-05T05:35:26Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1613)
 
@@ -79,5 +79,5 @@ $$
 
 - Moritz et al., *Ray: A Distributed Framework for Emerging AI Applications*, OSDI 2018
 - Zaharia et al., *Apache Spark: A Unified Engine for Big Data Processing*, Communications of the ACM, 2016
-- Garza et al., *StatsForecast: Lightning fast forecasting with statistical and econometric models*（Nixtla）
+
 
