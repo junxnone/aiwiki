@@ -1491,8 +1491,8 @@
 
 #### **Updated**
 
-- 2026-12-05 13:01&nbsp;&nbsp; [主动学习与标注](/1521_ML_Tasks_TimeSeries_Anomaly_ActiveLearning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:ActiveLearning
 - 2026-12-05 13:01&nbsp;&nbsp; [半监督异常检测](/1520_ML_Tasks_TimeSeries_Anomaly_SemiSupervised)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:SemiSupervised
+- 2026-12-05 13:01&nbsp;&nbsp; [主动学习与标注](/1521_ML_Tasks_TimeSeries_Anomaly_ActiveLearning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:ActiveLearning
 - 2026-12-05 13:01&nbsp;&nbsp; [变点评估指标](/1519_ML_Tasks_TimeSeries_Anomaly_ChangePointMetrics)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:ChangePointMetrics
 - 2026-12-05 13:01&nbsp;&nbsp; [漂移检测 ADWIN DDM](/1518_ML_Tasks_TimeSeries_Anomaly_DriftDetection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DriftDetection
 - 2026-12-05 13:00&nbsp;&nbsp; [在线变点检测 BOCPD](/1517_ML_Tasks_TimeSeries_Anomaly_BOCPD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:BOCPD
