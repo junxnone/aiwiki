@@ -1001,6 +1001,14 @@
     - [采样率转换与抗混叠](/1385_ML_Tasks_TimeSeries_Data_SampleRateConversion)
     - [传感器漂移与校准](/1386_ML_Tasks_TimeSeries_Data_SensorDrift)
     - [时序数据库 InfluxDB 与 TimescaleDB](/1382_ML_Tasks_TimeSeries_Data_TimeSeriesDatabase)
+  - Engineering
+    - [数据与模型 CI CD](/1608_ML_Tasks_TimeSeries_Engineering_CICD)
+    - [MLflow 实验追踪](/1606_ML_Tasks_TimeSeries_Engineering_MLflow)
+    - [模型注册与版本](/1607_ML_Tasks_TimeSeries_Engineering_ModelRegistry)
+    - [ONNX Runtime 与 TensorRT](/1611_ML_Tasks_TimeSeries_Engineering_ONNXTensorRT)
+    - [预测服务 API 设计](/1610_ML_Tasks_TimeSeries_Engineering_ServingAPI)
+    - [影子部署与 A/B](/1609_ML_Tasks_TimeSeries_Engineering_ShadowAB)
+    - [TinyML 与 MCU 部署](/1612_ML_Tasks_TimeSeries_Engineering_TinyML)
   - Eval
     - [因果评估 A/B 与 Uplift](/1403_ML_Tasks_TimeSeries_Eval_ABTestUplift)
     - [评估数据污染检查](/1402_ML_Tasks_TimeSeries_Eval_Contamination)
@@ -1679,4 +1687,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1328591205</sub></kbd>
+<kbd><sub>@1331251205</sub></kbd>

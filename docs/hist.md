@@ -4,6 +4,13 @@
 
 #### **Created**
 
+- 2026-12-05 13:30&nbsp;&nbsp; [TinyML 与 MCU 部署](/1612_ML_Tasks_TimeSeries_Engineering_TinyML)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:TinyML
+- 2026-12-05 13:30&nbsp;&nbsp; [ONNX Runtime 与 TensorRT](/1611_ML_Tasks_TimeSeries_Engineering_ONNXTensorRT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:ONNXTensorRT
+- 2026-12-05 13:30&nbsp;&nbsp; [预测服务 API 设计](/1610_ML_Tasks_TimeSeries_Engineering_ServingAPI)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:ServingAPI
+- 2026-12-05 13:30&nbsp;&nbsp; [影子部署与 A/B](/1609_ML_Tasks_TimeSeries_Engineering_ShadowAB)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:ShadowAB
+- 2026-12-05 13:30&nbsp;&nbsp; [数据与模型 CI CD](/1608_ML_Tasks_TimeSeries_Engineering_CICD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:CICD
+- 2026-12-05 13:30&nbsp;&nbsp; [模型注册与版本](/1607_ML_Tasks_TimeSeries_Engineering_ModelRegistry)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:ModelRegistry
+- 2026-12-05 13:30&nbsp;&nbsp; [MLflow 实验追踪](/1606_ML_Tasks_TimeSeries_Engineering_MLflow)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:MLflow
 - 2026-12-05 13:28&nbsp;&nbsp; [深度金融预测的局限](/1605_ML_Tasks_TimeSeries_Finance_DeepFinanceLimits)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:DeepFinanceLimits
 - 2026-12-05 13:28&nbsp;&nbsp; [组合优化 Markowitz](/1604_ML_Tasks_TimeSeries_Finance_Markowitz)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:Markowitz
 - 2026-12-05 13:28&nbsp;&nbsp; [配对交易与协整](/1603_ML_Tasks_TimeSeries_Finance_PairsTrading)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:PairsTrading
@@ -1575,6 +1582,13 @@
 
 #### **Updated**
 
+- 2026-12-05 13:30&nbsp;&nbsp; [TinyML 与 MCU 部署](/1612_ML_Tasks_TimeSeries_Engineering_TinyML)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:TinyML
+- 2026-12-05 13:30&nbsp;&nbsp; [ONNX Runtime 与 TensorRT](/1611_ML_Tasks_TimeSeries_Engineering_ONNXTensorRT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:ONNXTensorRT
+- 2026-12-05 13:30&nbsp;&nbsp; [预测服务 API 设计](/1610_ML_Tasks_TimeSeries_Engineering_ServingAPI)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:ServingAPI
+- 2026-12-05 13:30&nbsp;&nbsp; [影子部署与 A/B](/1609_ML_Tasks_TimeSeries_Engineering_ShadowAB)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:ShadowAB
+- 2026-12-05 13:30&nbsp;&nbsp; [数据与模型 CI CD](/1608_ML_Tasks_TimeSeries_Engineering_CICD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:CICD
+- 2026-12-05 13:30&nbsp;&nbsp; [模型注册与版本](/1607_ML_Tasks_TimeSeries_Engineering_ModelRegistry)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:ModelRegistry
+- 2026-12-05 13:30&nbsp;&nbsp; [MLflow 实验追踪](/1606_ML_Tasks_TimeSeries_Engineering_MLflow)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:MLflow
 - 2026-12-05 13:28&nbsp;&nbsp; [深度金融预测的局限](/1605_ML_Tasks_TimeSeries_Finance_DeepFinanceLimits)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:DeepFinanceLimits
 - 2026-12-05 13:28&nbsp;&nbsp; [组合优化 Markowitz](/1604_ML_Tasks_TimeSeries_Finance_Markowitz)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:Markowitz
 - 2026-12-05 13:28&nbsp;&nbsp; [配对交易与协整](/1603_ML_Tasks_TimeSeries_Finance_PairsTrading)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:PairsTrading

@@ -13978,6 +13978,69 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Engineering MLflow",
+      "group": 5,
+      "title": "MLflow 实验追踪",
+      "url": "https://junxnone.github.io/aiwiki/#/1606_ML_Tasks_TimeSeries_Engineering_MLflow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering ModelRegistry",
+      "group": 5,
+      "title": "模型注册与版本",
+      "url": "https://junxnone.github.io/aiwiki/#/1607_ML_Tasks_TimeSeries_Engineering_ModelRegistry",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering CICD",
+      "group": 5,
+      "title": "数据与模型 CI CD",
+      "url": "https://junxnone.github.io/aiwiki/#/1608_ML_Tasks_TimeSeries_Engineering_CICD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering ShadowAB",
+      "group": 5,
+      "title": "影子部署与 A/B",
+      "url": "https://junxnone.github.io/aiwiki/#/B](",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering ServingAPI",
+      "group": 5,
+      "title": "预测服务 API 设计",
+      "url": "https://junxnone.github.io/aiwiki/#/1610_ML_Tasks_TimeSeries_Engineering_ServingAPI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering ONNXTensorRT",
+      "group": 5,
+      "title": "ONNX Runtime 与 TensorRT",
+      "url": "https://junxnone.github.io/aiwiki/#/1611_ML_Tasks_TimeSeries_Engineering_ONNXTensorRT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering TinyML",
+      "group": 5,
+      "title": "TinyML 与 MCU 部署",
+      "url": "https://junxnone.github.io/aiwiki/#/1612_ML_Tasks_TimeSeries_Engineering_TinyML",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
