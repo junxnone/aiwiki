@@ -4,6 +4,13 @@
 
 #### **Created**
 
+- 2026-12-05 13:15&nbsp;&nbsp; [合成控制进阶](/1567_ML_Tasks_TimeSeries_Causal_SyntheticControl)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:SyntheticControl
+- 2026-12-05 13:15&nbsp;&nbsp; [干预效应与反事实预测](/1566_ML_Tasks_TimeSeries_Causal_InterventionCounterfactual)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:InterventionCounterfactual
+- 2026-12-05 13:15&nbsp;&nbsp; [神经格兰杰](/1565_ML_Tasks_TimeSeries_Causal_NeuralGranger)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:NeuralGranger
+- 2026-12-05 13:15&nbsp;&nbsp; [VAR-LiNGAM](/1564_ML_Tasks_TimeSeries_Causal_VARLiNGAM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:VARLiNGAM
+- 2026-12-05 13:15&nbsp;&nbsp; [传递熵](/1563_ML_Tasks_TimeSeries_Causal_TransferEntropy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:TransferEntropy
+- 2026-12-05 13:14&nbsp;&nbsp; [PCMCI 与 tigramite](/1562_ML_Tasks_TimeSeries_Causal_PCMCI)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:PCMCI
+- 2026-12-05 13:14&nbsp;&nbsp; [格兰杰因果进阶](/1561_ML_Tasks_TimeSeries_Causal_GrangerAdvanced)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:GrangerAdvanced
 - 2026-12-05 13:13&nbsp;&nbsp; [去噪自编码器](/1560_ML_Tasks_TimeSeries_Imputation_DenoisingAE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:DenoisingAE
 - 2026-12-05 13:13&nbsp;&nbsp; [虚拟传感器与重构](/1559_ML_Tasks_TimeSeries_Imputation_VirtualSensor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:VirtualSensor
 - 2026-12-05 13:13&nbsp;&nbsp; [时间序列超分辨率](/1558_ML_Tasks_TimeSeries_Imputation_SuperResolution)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:SuperResolution
@@ -1530,6 +1537,13 @@
 
 #### **Updated**
 
+- 2026-12-05 13:15&nbsp;&nbsp; [合成控制进阶](/1567_ML_Tasks_TimeSeries_Causal_SyntheticControl)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:SyntheticControl
+- 2026-12-05 13:15&nbsp;&nbsp; [干预效应与反事实预测](/1566_ML_Tasks_TimeSeries_Causal_InterventionCounterfactual)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:InterventionCounterfactual
+- 2026-12-05 13:15&nbsp;&nbsp; [神经格兰杰](/1565_ML_Tasks_TimeSeries_Causal_NeuralGranger)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:NeuralGranger
+- 2026-12-05 13:15&nbsp;&nbsp; [VAR-LiNGAM](/1564_ML_Tasks_TimeSeries_Causal_VARLiNGAM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:VARLiNGAM
+- 2026-12-05 13:15&nbsp;&nbsp; [传递熵](/1563_ML_Tasks_TimeSeries_Causal_TransferEntropy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:TransferEntropy
+- 2026-12-05 13:14&nbsp;&nbsp; [PCMCI 与 tigramite](/1562_ML_Tasks_TimeSeries_Causal_PCMCI)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:PCMCI
+- 2026-12-05 13:14&nbsp;&nbsp; [格兰杰因果进阶](/1561_ML_Tasks_TimeSeries_Causal_GrangerAdvanced)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Causal :bookmark:GrangerAdvanced
 - 2026-12-05 13:13&nbsp;&nbsp; [时间序列超分辨率](/1558_ML_Tasks_TimeSeries_Imputation_SuperResolution)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:SuperResolution
 - 2026-12-05 13:13&nbsp;&nbsp; [去噪自编码器](/1560_ML_Tasks_TimeSeries_Imputation_DenoisingAE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:DenoisingAE
 - 2026-12-05 13:13&nbsp;&nbsp; [虚拟传感器与重构](/1559_ML_Tasks_TimeSeries_Imputation_VirtualSensor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Imputation :bookmark:VirtualSensor

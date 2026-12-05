@@ -952,6 +952,14 @@
       - [预测结果与业务决策的衔接](/1331_ML_Tasks_TimeSeries_Engineering_Decision)
   - 23 竞赛与案例
   - 24 相关 RoadMap
+  - Causal
+    - [格兰杰因果进阶](/1561_ML_Tasks_TimeSeries_Causal_GrangerAdvanced)
+    - [干预效应与反事实预测](/1566_ML_Tasks_TimeSeries_Causal_InterventionCounterfactual)
+    - [神经格兰杰](/1565_ML_Tasks_TimeSeries_Causal_NeuralGranger)
+    - [PCMCI 与 tigramite](/1562_ML_Tasks_TimeSeries_Causal_PCMCI)
+    - [合成控制进阶](/1567_ML_Tasks_TimeSeries_Causal_SyntheticControl)
+    - [传递熵](/1563_ML_Tasks_TimeSeries_Causal_TransferEntropy)
+    - [VAR-LiNGAM](/1564_ML_Tasks_TimeSeries_Causal_VARLiNGAM)
   - Classification
     - [分类数据增强](/1542_ML_Tasks_TimeSeries_Classification_Augmentation)
     - [CAM 与关键子序列](/1543_ML_Tasks_TimeSeries_Classification_CAM)
@@ -1630,4 +1638,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1314101205</sub></kbd>
+<kbd><sub>@1316071205</sub></kbd>

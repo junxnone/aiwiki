@@ -13573,6 +13573,69 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Causal GrangerAdvanced",
+      "group": 5,
+      "title": "格兰杰因果进阶",
+      "url": "https://junxnone.github.io/aiwiki/#/1561_ML_Tasks_TimeSeries_Causal_GrangerAdvanced",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal PCMCI",
+      "group": 5,
+      "title": "PCMCI 与 tigramite",
+      "url": "https://junxnone.github.io/aiwiki/#/1562_ML_Tasks_TimeSeries_Causal_PCMCI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal TransferEntropy",
+      "group": 5,
+      "title": "传递熵",
+      "url": "https://junxnone.github.io/aiwiki/#/1563_ML_Tasks_TimeSeries_Causal_TransferEntropy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal VARLiNGAM",
+      "group": 5,
+      "title": "VAR-LiNGAM",
+      "url": "https://junxnone.github.io/aiwiki/#/1564_ML_Tasks_TimeSeries_Causal_VARLiNGAM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal NeuralGranger",
+      "group": 5,
+      "title": "神经格兰杰",
+      "url": "https://junxnone.github.io/aiwiki/#/1565_ML_Tasks_TimeSeries_Causal_NeuralGranger",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal InterventionCounterfactual",
+      "group": 5,
+      "title": "干预效应与反事实预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1566_ML_Tasks_TimeSeries_Causal_InterventionCounterfactual",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal SyntheticControl",
+      "group": 5,
+      "title": "合成控制进阶",
+      "url": "https://junxnone.github.io/aiwiki/#/1567_ML_Tasks_TimeSeries_Causal_SyntheticControl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
