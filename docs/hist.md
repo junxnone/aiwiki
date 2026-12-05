@@ -4,6 +4,15 @@
 
 #### **Created**
 
+- 2026-12-05 13:28&nbsp;&nbsp; [深度金融预测的局限](/1605_ML_Tasks_TimeSeries_Finance_DeepFinanceLimits)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:DeepFinanceLimits
+- 2026-12-05 13:28&nbsp;&nbsp; [组合优化 Markowitz](/1604_ML_Tasks_TimeSeries_Finance_Markowitz)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:Markowitz
+- 2026-12-05 13:28&nbsp;&nbsp; [配对交易与协整](/1603_ML_Tasks_TimeSeries_Finance_PairsTrading)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:PairsTrading
+- 2026-12-05 13:28&nbsp;&nbsp; [因子模型与 Alpha](/1602_ML_Tasks_TimeSeries_Finance_FactorAlpha)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:FactorAlpha
+- 2026-12-05 13:27&nbsp;&nbsp; [回测框架与过拟合陷阱](/1601_ML_Tasks_TimeSeries_Finance_BacktestOverfit)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:BacktestOverfit
+- 2026-12-05 13:27&nbsp;&nbsp; [风险度量 VaR 与 ES](/1600_ML_Tasks_TimeSeries_Finance_VaRES)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:VaRES
+- 2026-12-05 13:27&nbsp;&nbsp; [高频数据与微观结构](/1599_ML_Tasks_TimeSeries_Finance_HighFrequency)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:HighFrequency
+- 2026-12-05 13:27&nbsp;&nbsp; [HAR-RV 已实现波动率](/1598_ML_Tasks_TimeSeries_Finance_HARRV)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:HARRV
+- 2026-12-05 13:27&nbsp;&nbsp; [收益率风格化事实](/1597_ML_Tasks_TimeSeries_Finance_StylizedFacts)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:StylizedFacts
 - 2026-12-05 13:24&nbsp;&nbsp; [备件需求与库存联动](/1596_ML_Tasks_TimeSeries_Maintenance_SparePartsInventory)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:SparePartsInventory
 - 2026-12-05 13:24&nbsp;&nbsp; [维护策略与成本优化](/1595_ML_Tasks_TimeSeries_Maintenance_MaintenancePolicy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:MaintenancePolicy
 - 2026-12-05 13:24&nbsp;&nbsp; [C-MAPSS 基准复现](/1594_ML_Tasks_TimeSeries_Maintenance_CMAPSSRepro)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:CMAPSSRepro
@@ -1566,6 +1575,15 @@
 
 #### **Updated**
 
+- 2026-12-05 13:28&nbsp;&nbsp; [深度金融预测的局限](/1605_ML_Tasks_TimeSeries_Finance_DeepFinanceLimits)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:DeepFinanceLimits
+- 2026-12-05 13:28&nbsp;&nbsp; [组合优化 Markowitz](/1604_ML_Tasks_TimeSeries_Finance_Markowitz)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:Markowitz
+- 2026-12-05 13:28&nbsp;&nbsp; [配对交易与协整](/1603_ML_Tasks_TimeSeries_Finance_PairsTrading)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:PairsTrading
+- 2026-12-05 13:28&nbsp;&nbsp; [因子模型与 Alpha](/1602_ML_Tasks_TimeSeries_Finance_FactorAlpha)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:FactorAlpha
+- 2026-12-05 13:27&nbsp;&nbsp; [回测框架与过拟合陷阱](/1601_ML_Tasks_TimeSeries_Finance_BacktestOverfit)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:BacktestOverfit
+- 2026-12-05 13:27&nbsp;&nbsp; [风险度量 VaR 与 ES](/1600_ML_Tasks_TimeSeries_Finance_VaRES)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:VaRES
+- 2026-12-05 13:27&nbsp;&nbsp; [高频数据与微观结构](/1599_ML_Tasks_TimeSeries_Finance_HighFrequency)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:HighFrequency
+- 2026-12-05 13:27&nbsp;&nbsp; [HAR-RV 已实现波动率](/1598_ML_Tasks_TimeSeries_Finance_HARRV)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:HARRV
+- 2026-12-05 13:27&nbsp;&nbsp; [收益率风格化事实](/1597_ML_Tasks_TimeSeries_Finance_StylizedFacts)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Finance :bookmark:StylizedFacts
 - 2026-12-05 13:25&nbsp;&nbsp; [故障诊断与分类](/1590_ML_Tasks_TimeSeries_Maintenance_FaultDiagnosis)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:FaultDiagnosis
 - 2026-12-05 13:25&nbsp;&nbsp; [维护策略与成本优化](/1595_ML_Tasks_TimeSeries_Maintenance_MaintenancePolicy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:MaintenancePolicy
 - 2026-12-05 13:24&nbsp;&nbsp; [备件需求与库存联动](/1596_ML_Tasks_TimeSeries_Maintenance_SparePartsInventory)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Maintenance :bookmark:SparePartsInventory

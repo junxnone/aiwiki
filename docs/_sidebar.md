@@ -1009,6 +1009,16 @@
     - [Friedman Nemenyi 与 CD 图](/1400_ML_Tasks_TimeSeries_Eval_FriedmanNemenyi)
     - [模型置信集 MCS](/1399_ML_Tasks_TimeSeries_Eval_ModelConfidenceSet)
     - [鲁棒性评估 噪声与扰动](/1401_ML_Tasks_TimeSeries_Eval_Robustness)
+  - Finance
+    - [回测框架与过拟合陷阱](/1601_ML_Tasks_TimeSeries_Finance_BacktestOverfit)
+    - [深度金融预测的局限](/1605_ML_Tasks_TimeSeries_Finance_DeepFinanceLimits)
+    - [因子模型与 Alpha](/1602_ML_Tasks_TimeSeries_Finance_FactorAlpha)
+    - [HAR-RV 已实现波动率](/1598_ML_Tasks_TimeSeries_Finance_HARRV)
+    - [高频数据与微观结构](/1599_ML_Tasks_TimeSeries_Finance_HighFrequency)
+    - [组合优化 Markowitz](/1604_ML_Tasks_TimeSeries_Finance_Markowitz)
+    - [配对交易与协整](/1603_ML_Tasks_TimeSeries_Finance_PairsTrading)
+    - [收益率风格化事实](/1597_ML_Tasks_TimeSeries_Finance_StylizedFacts)
+    - [风险度量 VaR 与 ES](/1600_ML_Tasks_TimeSeries_Finance_VaRES)
   - Imputation
     - [扩散插补 CSDI 进阶](/1556_ML_Tasks_TimeSeries_Imputation_CSDIAdvanced)
     - [去噪自编码器](/1560_ML_Tasks_TimeSeries_Imputation_DenoisingAE)
@@ -1669,4 +1679,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1326321205</sub></kbd>
+<kbd><sub>@1328591205</sub></kbd>
