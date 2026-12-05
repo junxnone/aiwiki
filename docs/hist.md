@@ -4,6 +4,13 @@
 
 #### **Created**
 
+- 2026-12-05 12:39&nbsp;&nbsp; [神经架构搜索 时序](/1436_ML_Tasks_TimeSeries_ML_NAS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:NAS
+- 2026-12-05 12:39&nbsp;&nbsp; [元学习与模型选择](/1435_ML_Tasks_TimeSeries_ML_MetaLearning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:MetaLearning
+- 2026-12-05 12:39&nbsp;&nbsp; [FFORMA 模型自动加权](/1434_ML_Tasks_TimeSeries_ML_FFORMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:FFORMA
+- 2026-12-05 12:39&nbsp;&nbsp; [AutoGluon-TimeSeries](/1433_ML_Tasks_TimeSeries_ML_AutoGluonTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:AutoGluonTS
+- 2026-12-05 12:39&nbsp;&nbsp; [贝叶斯线性与动态回归](/1432_ML_Tasks_TimeSeries_ML_BayesianLinear)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:BayesianLinear
+- 2026-12-05 12:38&nbsp;&nbsp; [核方法与随机傅里叶特征](/1431_ML_Tasks_TimeSeries_ML_KernelRFF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:KernelRFF
+- 2026-12-05 12:38&nbsp;&nbsp; [高斯过程回归预测](/1430_ML_Tasks_TimeSeries_ML_GPR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:GPR
 - 2026-12-04 18:15&nbsp;&nbsp; [分位数随机森林与 ExtraTrees](/1429_ML_Tasks_TimeSeries_ML_QuantileForest)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:QuantileForest
 - 2026-12-04 18:15&nbsp;&nbsp; [CatBoost 预测](/1428_ML_Tasks_TimeSeries_ML_CatBoost)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:CatBoost
 - 2026-12-04 18:15&nbsp;&nbsp; [XGBoost 时序实战](/1427_ML_Tasks_TimeSeries_ML_XGBoost)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:XGBoost
@@ -1399,6 +1406,13 @@
 
 #### **Updated**
 
+- 2026-12-05 12:39&nbsp;&nbsp; [元学习与模型选择](/1435_ML_Tasks_TimeSeries_ML_MetaLearning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:MetaLearning
+- 2026-12-05 12:39&nbsp;&nbsp; [神经架构搜索 时序](/1436_ML_Tasks_TimeSeries_ML_NAS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:NAS
+- 2026-12-05 12:39&nbsp;&nbsp; [FFORMA 模型自动加权](/1434_ML_Tasks_TimeSeries_ML_FFORMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:FFORMA
+- 2026-12-05 12:39&nbsp;&nbsp; [AutoGluon-TimeSeries](/1433_ML_Tasks_TimeSeries_ML_AutoGluonTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:AutoGluonTS
+- 2026-12-05 12:39&nbsp;&nbsp; [贝叶斯线性与动态回归](/1432_ML_Tasks_TimeSeries_ML_BayesianLinear)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:BayesianLinear
+- 2026-12-05 12:38&nbsp;&nbsp; [核方法与随机傅里叶特征](/1431_ML_Tasks_TimeSeries_ML_KernelRFF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:KernelRFF
+- 2026-12-05 12:38&nbsp;&nbsp; [高斯过程回归预测](/1430_ML_Tasks_TimeSeries_ML_GPR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:GPR
 - 2026-12-04 18:15&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-04 18:15&nbsp;&nbsp; [分位数随机森林与 ExtraTrees](/1429_ML_Tasks_TimeSeries_ML_QuantileForest)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:QuantileForest
 - 2026-12-04 18:15&nbsp;&nbsp; [CatBoost 预测](/1428_ML_Tasks_TimeSeries_ML_CatBoost)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:CatBoost

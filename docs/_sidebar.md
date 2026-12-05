@@ -566,9 +566,16 @@
         - [阈值自回归 TAR 与 STAR](/1408_ML_Tasks_TimeSeries_Classical_ThresholdAR)
         - [门限协整](/1417_ML_Tasks_TimeSeries_Classical_ThresholdCointegration)
       - [机器学习时间序列模型](/0605_ML_Tasks_TimeSeries_ML)
+        - [AutoGluon-TimeSeries](/1433_ML_Tasks_TimeSeries_ML_AutoGluonTS)
+        - [贝叶斯线性与动态回归](/1432_ML_Tasks_TimeSeries_ML_BayesianLinear)
         - [CatBoost 预测](/1428_ML_Tasks_TimeSeries_ML_CatBoost)
         - [实体嵌入与序列 ID 嵌入](/1426_ML_Tasks_TimeSeries_ML_EntityEmbedding)
+        - [FFORMA 模型自动加权](/1434_ML_Tasks_TimeSeries_ML_FFORMA)
         - [特征选择与滚动重要性](/1423_ML_Tasks_TimeSeries_ML_FeatureSelection)
+        - [高斯过程回归预测](/1430_ML_Tasks_TimeSeries_ML_GPR)
+        - [核方法与随机傅里叶特征](/1431_ML_Tasks_TimeSeries_ML_KernelRFF)
+        - [元学习与模型选择](/1435_ML_Tasks_TimeSeries_ML_MetaLearning)
+        - [神经架构搜索 时序](/1436_ML_Tasks_TimeSeries_ML_NAS)
         - [分位数随机森林与 ExtraTrees](/1429_ML_Tasks_TimeSeries_ML_QuantileForest)
         - [SHAP 与时序可解释](/1424_ML_Tasks_TimeSeries_ML_SHAP)
         - [目标编码与类别特征](/1425_ML_Tasks_TimeSeries_ML_TargetEncoding)
@@ -1497,4 +1504,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1816141204</sub></kbd>
+<kbd><sub>@1240221205</sub></kbd>

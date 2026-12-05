@@ -12394,6 +12394,69 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries ML GPR",
+      "group": 5,
+      "title": "高斯过程回归预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1430_ML_Tasks_TimeSeries_ML_GPR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML KernelRFF",
+      "group": 5,
+      "title": "核方法与随机傅里叶特征",
+      "url": "https://junxnone.github.io/aiwiki/#/1431_ML_Tasks_TimeSeries_ML_KernelRFF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML BayesianLinear",
+      "group": 5,
+      "title": "贝叶斯线性与动态回归",
+      "url": "https://junxnone.github.io/aiwiki/#/1432_ML_Tasks_TimeSeries_ML_BayesianLinear",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML AutoGluonTS",
+      "group": 5,
+      "title": "AutoGluon-TimeSeries",
+      "url": "https://junxnone.github.io/aiwiki/#/1433_ML_Tasks_TimeSeries_ML_AutoGluonTS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML FFORMA",
+      "group": 5,
+      "title": "FFORMA 模型自动加权",
+      "url": "https://junxnone.github.io/aiwiki/#/1434_ML_Tasks_TimeSeries_ML_FFORMA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML MetaLearning",
+      "group": 5,
+      "title": "元学习与模型选择",
+      "url": "https://junxnone.github.io/aiwiki/#/1435_ML_Tasks_TimeSeries_ML_MetaLearning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML NAS",
+      "group": 5,
+      "title": "神经架构搜索 时序",
+      "url": "https://junxnone.github.io/aiwiki/#/1436_ML_Tasks_TimeSeries_ML_NAS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -19171,6 +19234,55 @@
     {
       "source": "aiwiki ML Tasks TimeSeries ML",
       "target": "aiwiki ML Tasks TimeSeries ML QuantileForest",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML GPR",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML KernelRFF",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML BayesianLinear",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML AutoGluonTS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML FFORMA",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML MetaLearning",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML NAS",
       "value": 5,
       "visible": true,
       "expand": true
