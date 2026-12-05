@@ -631,6 +631,7 @@
         - [归一化流 Real NVP 与 MAF](/1483_ML_Tasks_TimeSeries_Generative_NormalizingFlow)
         - [SSSD 结构化状态空间扩散](/1485_ML_Tasks_TimeSeries_Generative_SSSD)
         - [TS-TCC 对比学习](/1478_ML_Tasks_TimeSeries_Generative_TSTCC)
+        - [合成数据评估 TSTR](/1488_ML_Tasks_TimeSeries_Generative_TSTR)
         - [TimeDiff 非自回归扩散](/1484_ML_Tasks_TimeSeries_Generative_TimeDiff)
         - [TimesURL 通用表示](/1479_ML_Tasks_TimeSeries_Generative_TimesURL)
       - [时间序列-Foundation Model](/0608_ML_Tasks_TimeSeries_Foundation)
@@ -1555,4 +1556,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1252441205</sub></kbd>
+<kbd><sub>@1253041205</sub></kbd>

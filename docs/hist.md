@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-05 12:52&nbsp;&nbsp; [合成数据评估 TSTR](/1488_ML_Tasks_TimeSeries_Generative_TSTR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TSTR
 - 2026-12-05 12:52&nbsp;&nbsp; [差分隐私合成](/1487_ML_Tasks_TimeSeries_Generative_DPSynthetic)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:DPSynthetic
 - 2026-12-05 12:52&nbsp;&nbsp; [条件生成与情景模拟](/1486_ML_Tasks_TimeSeries_Generative_ConditionalGeneration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:ConditionalGeneration
 - 2026-12-05 12:51&nbsp;&nbsp; [SSSD 结构化状态空间扩散](/1485_ML_Tasks_TimeSeries_Generative_SSSD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:SSSD
@@ -1457,6 +1458,7 @@
 
 #### **Updated**
 
+- 2026-12-05 12:52&nbsp;&nbsp; [合成数据评估 TSTR](/1488_ML_Tasks_TimeSeries_Generative_TSTR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TSTR
 - 2026-12-05 12:52&nbsp;&nbsp; [差分隐私合成](/1487_ML_Tasks_TimeSeries_Generative_DPSynthetic)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:DPSynthetic
 - 2026-12-05 12:52&nbsp;&nbsp; [条件生成与情景模拟](/1486_ML_Tasks_TimeSeries_Generative_ConditionalGeneration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:ConditionalGeneration
 - 2026-12-05 12:51&nbsp;&nbsp; [SSSD 结构化状态空间扩散](/1485_ML_Tasks_TimeSeries_Generative_SSSD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:SSSD

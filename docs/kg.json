@@ -12916,6 +12916,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Generative TSTR",
+      "group": 5,
+      "title": "合成数据评估 TSTR",
+      "url": "https://junxnone.github.io/aiwiki/#/1488_ML_Tasks_TimeSeries_Generative_TSTR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -20589,6 +20598,13 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Generative",
       "target": "aiwiki ML Tasks TimeSeries Generative DPSynthetic",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative TSTR",
       "value": 5,
       "visible": true,
       "expand": true
