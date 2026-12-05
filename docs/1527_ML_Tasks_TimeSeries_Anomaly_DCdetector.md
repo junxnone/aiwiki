@@ -2,7 +2,7 @@
 Title | ML Tasks TimeSeries Anomaly DCdetector
 -- | --
 Created @ | `2026-12-05T05:04:14Z`
-Updated @| `2026-12-05T05:04:14Z`
+Updated @| `2026-12-05T05:44:37Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1527)
 
@@ -31,13 +31,14 @@ flowchart LR
 训练最小化两视图分布的对称 KL 散度（只拉近，不推远，通过 stop-gradient 防止塌缩）：
 
 $$
-\mathcal{L}=-\frac12\Bigl[\mathrm{KL}\bigl(P\,\|\,\mathrm{sg}(Q)\bigr)+\mathrm{KL}\bigl(\mathrm{sg}(Q)\,\|\,P\bigr)+\mathrm{KL}\bigl(Q\,\|\,\mathrm{sg}(P)\bigr)+\mathrm{KL}\bigl(\mathrm{sg}(P)\,\|\,Q\bigr)\Bigr]
+\mathcal{L}=\frac12\Bigl[\mathrm{KL}\bigl(P\,\|\,\mathrm{sg}(Q)\bigr)+\mathrm{KL}\bigl(Q\,\|\,\mathrm{sg}(P)\bigr)\Bigr]
 $$
 
 其中：
 
 - $P,Q$：patch 内与 patch 间两个视图的（归一化）表示分布；$\mathrm{sg}(\cdot)$：stop-gradient，截断梯度以避免两分支一同塌缩成常数
 - 正常数据下 $P\approx Q$；推理时用 $\mathrm{KL}(P\|Q)+\mathrm{KL}(Q\|P)$ 作为异常得分
+- 以上为突出思想的简化写法，论文中的损失符号、多尺度 patch 的聚合方式与归一化细节以原文为准
 
 ## 特点与争议
 
@@ -53,4 +54,5 @@ $$
 - Yang et al., *DCdetector: Dual Attention Contrastive Representation Learning for Time Series Anomaly Detection*, KDD 2023
 - Chen & He, *Exploring Simple Siamese Representation Learning (SimSiam)*, CVPR 2021
 - Kim et al., *Towards a Rigorous Evaluation of Time-series Anomaly Detection*, AAAI 2022
+
 
