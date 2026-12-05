@@ -3,13 +3,13 @@
 | Title     | ML Tasks Image OCR Calamari                           |
 | --------- | ----------------------------------------------------- |
 | Created @ | `2020-06-01T09:43:32Z`                                |
-| Updated @ | `2026-11-26T01:27:42Z`                                |
+| Updated @ | `2026-12-05T12:07:51Z`                                |
 | Labels    | \`\`                                                  |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/201) |
 
 -----
 
-## Brief
+# Calamari
 
 ## Calamari-OCR Voting
 
