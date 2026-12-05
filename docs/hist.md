@@ -4,6 +4,13 @@
 
 #### **Created**
 
+- 2026-12-05 13:33&nbsp;&nbsp; [数据合规与审计](/1619_ML_Tasks_TimeSeries_Engineering_Compliance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Compliance
+- 2026-12-05 13:32&nbsp;&nbsp; [对抗攻击与鲁棒预测](/1618_ML_Tasks_TimeSeries_Engineering_Adversarial)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Adversarial
+- 2026-12-05 13:32&nbsp;&nbsp; [差分隐私与时序](/1617_ML_Tasks_TimeSeries_Engineering_DPTimeSeries)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:DPTimeSeries
+- 2026-12-05 13:32&nbsp;&nbsp; [联邦学习与时序](/1616_ML_Tasks_TimeSeries_Engineering_Federated)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Federated
+- 2026-12-05 13:32&nbsp;&nbsp; [成本与能耗核算](/1615_ML_Tasks_TimeSeries_Engineering_CostEnergy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:CostEnergy
+- 2026-12-05 13:32&nbsp;&nbsp; [流处理 Flink 与 Kafka](/1614_ML_Tasks_TimeSeries_Engineering_FlinkKafka)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:FlinkKafka
+- 2026-12-05 13:32&nbsp;&nbsp; [Spark 与 Ray 分布式预测](/1613_ML_Tasks_TimeSeries_Engineering_SparkRay)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:SparkRay
 - 2026-12-05 13:30&nbsp;&nbsp; [TinyML 与 MCU 部署](/1612_ML_Tasks_TimeSeries_Engineering_TinyML)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:TinyML
 - 2026-12-05 13:30&nbsp;&nbsp; [ONNX Runtime 与 TensorRT](/1611_ML_Tasks_TimeSeries_Engineering_ONNXTensorRT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:ONNXTensorRT
 - 2026-12-05 13:30&nbsp;&nbsp; [预测服务 API 设计](/1610_ML_Tasks_TimeSeries_Engineering_ServingAPI)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:ServingAPI
@@ -1582,9 +1589,16 @@
 
 #### **Updated**
 
+- 2026-12-05 13:33&nbsp;&nbsp; [数据合规与审计](/1619_ML_Tasks_TimeSeries_Engineering_Compliance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Compliance
+- 2026-12-05 13:32&nbsp;&nbsp; [对抗攻击与鲁棒预测](/1618_ML_Tasks_TimeSeries_Engineering_Adversarial)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Adversarial
+- 2026-12-05 13:32&nbsp;&nbsp; [差分隐私与时序](/1617_ML_Tasks_TimeSeries_Engineering_DPTimeSeries)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:DPTimeSeries
+- 2026-12-05 13:32&nbsp;&nbsp; [联邦学习与时序](/1616_ML_Tasks_TimeSeries_Engineering_Federated)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Federated
+- 2026-12-05 13:32&nbsp;&nbsp; [成本与能耗核算](/1615_ML_Tasks_TimeSeries_Engineering_CostEnergy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:CostEnergy
+- 2026-12-05 13:32&nbsp;&nbsp; [流处理 Flink 与 Kafka](/1614_ML_Tasks_TimeSeries_Engineering_FlinkKafka)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:FlinkKafka
+- 2026-12-05 13:32&nbsp;&nbsp; [Spark 与 Ray 分布式预测](/1613_ML_Tasks_TimeSeries_Engineering_SparkRay)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:SparkRay
+- 2026-12-05 13:32&nbsp;&nbsp; [预测服务 API 设计](/1610_ML_Tasks_TimeSeries_Engineering_ServingAPI)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:ServingAPI
 - 2026-12-05 13:30&nbsp;&nbsp; [TinyML 与 MCU 部署](/1612_ML_Tasks_TimeSeries_Engineering_TinyML)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:TinyML
 - 2026-12-05 13:30&nbsp;&nbsp; [ONNX Runtime 与 TensorRT](/1611_ML_Tasks_TimeSeries_Engineering_ONNXTensorRT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:ONNXTensorRT
-- 2026-12-05 13:30&nbsp;&nbsp; [预测服务 API 设计](/1610_ML_Tasks_TimeSeries_Engineering_ServingAPI)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:ServingAPI
 - 2026-12-05 13:30&nbsp;&nbsp; [影子部署与 A/B](/1609_ML_Tasks_TimeSeries_Engineering_ShadowAB)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:ShadowAB
 - 2026-12-05 13:30&nbsp;&nbsp; [数据与模型 CI CD](/1608_ML_Tasks_TimeSeries_Engineering_CICD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:CICD
 - 2026-12-05 13:30&nbsp;&nbsp; [模型注册与版本](/1607_ML_Tasks_TimeSeries_Engineering_ModelRegistry)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:ModelRegistry

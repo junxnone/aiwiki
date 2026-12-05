@@ -14041,6 +14041,69 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Engineering SparkRay",
+      "group": 5,
+      "title": "Spark 与 Ray 分布式预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1613_ML_Tasks_TimeSeries_Engineering_SparkRay",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering FlinkKafka",
+      "group": 5,
+      "title": "流处理 Flink 与 Kafka",
+      "url": "https://junxnone.github.io/aiwiki/#/1614_ML_Tasks_TimeSeries_Engineering_FlinkKafka",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering CostEnergy",
+      "group": 5,
+      "title": "成本与能耗核算",
+      "url": "https://junxnone.github.io/aiwiki/#/1615_ML_Tasks_TimeSeries_Engineering_CostEnergy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering Federated",
+      "group": 5,
+      "title": "联邦学习与时序",
+      "url": "https://junxnone.github.io/aiwiki/#/1616_ML_Tasks_TimeSeries_Engineering_Federated",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering DPTimeSeries",
+      "group": 5,
+      "title": "差分隐私与时序",
+      "url": "https://junxnone.github.io/aiwiki/#/1617_ML_Tasks_TimeSeries_Engineering_DPTimeSeries",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering Adversarial",
+      "group": 5,
+      "title": "对抗攻击与鲁棒预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1618_ML_Tasks_TimeSeries_Engineering_Adversarial",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering Compliance",
+      "group": 5,
+      "title": "数据合规与审计",
+      "url": "https://junxnone.github.io/aiwiki/#/1619_ML_Tasks_TimeSeries_Engineering_Compliance",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",

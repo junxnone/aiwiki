@@ -1002,12 +1002,19 @@
     - [传感器漂移与校准](/1386_ML_Tasks_TimeSeries_Data_SensorDrift)
     - [时序数据库 InfluxDB 与 TimescaleDB](/1382_ML_Tasks_TimeSeries_Data_TimeSeriesDatabase)
   - Engineering
+    - [对抗攻击与鲁棒预测](/1618_ML_Tasks_TimeSeries_Engineering_Adversarial)
     - [数据与模型 CI CD](/1608_ML_Tasks_TimeSeries_Engineering_CICD)
+    - [数据合规与审计](/1619_ML_Tasks_TimeSeries_Engineering_Compliance)
+    - [成本与能耗核算](/1615_ML_Tasks_TimeSeries_Engineering_CostEnergy)
+    - [差分隐私与时序](/1617_ML_Tasks_TimeSeries_Engineering_DPTimeSeries)
+    - [联邦学习与时序](/1616_ML_Tasks_TimeSeries_Engineering_Federated)
+    - [流处理 Flink 与 Kafka](/1614_ML_Tasks_TimeSeries_Engineering_FlinkKafka)
     - [MLflow 实验追踪](/1606_ML_Tasks_TimeSeries_Engineering_MLflow)
     - [模型注册与版本](/1607_ML_Tasks_TimeSeries_Engineering_ModelRegistry)
     - [ONNX Runtime 与 TensorRT](/1611_ML_Tasks_TimeSeries_Engineering_ONNXTensorRT)
     - [预测服务 API 设计](/1610_ML_Tasks_TimeSeries_Engineering_ServingAPI)
     - [影子部署与 A/B](/1609_ML_Tasks_TimeSeries_Engineering_ShadowAB)
+    - [Spark 与 Ray 分布式预测](/1613_ML_Tasks_TimeSeries_Engineering_SparkRay)
     - [TinyML 与 MCU 部署](/1612_ML_Tasks_TimeSeries_Engineering_TinyML)
   - Eval
     - [因果评估 A/B 与 Uplift](/1403_ML_Tasks_TimeSeries_Eval_ABTestUplift)
@@ -1687,4 +1694,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1331251205</sub></kbd>
+<kbd><sub>@1333401205</sub></kbd>
