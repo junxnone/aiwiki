@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-07 22:11&nbsp;&nbsp; [位深、动态范围与 HDR](/1639_Media_Image_HDR)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:HDR
+- 2026-12-07 22:10&nbsp;&nbsp; [PNG 无损压缩](/1638_Media_Image_Compression_PNG)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Compression :bookmark:PNG
+- 2026-12-07 22:10&nbsp;&nbsp; [JPEG 压缩](/1637_Media_Image_Compression_JPEG)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Compression :bookmark:JPEG
 - 2026-12-07 22:10&nbsp;&nbsp; [射影几何：齐次坐标与消失点](/1636_CV_Math_Projective)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:Projective
 - 2026-12-07 22:10&nbsp;&nbsp; [二维 DFT 与频域滤波](/1635_CV_Math_DFT2D)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:DFT2D
 - 2026-12-07 22:10&nbsp;&nbsp; [卷积与互相关](/1634_CV_Math_Convolution)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:Convolution
@@ -1606,6 +1609,9 @@
 
 #### **Updated**
 
+- 2026-12-07 22:11&nbsp;&nbsp; [位深、动态范围与 HDR](/1639_Media_Image_HDR)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:HDR
+- 2026-12-07 22:10&nbsp;&nbsp; [PNG 无损压缩](/1638_Media_Image_Compression_PNG)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Compression :bookmark:PNG
+- 2026-12-07 22:10&nbsp;&nbsp; [JPEG 压缩](/1637_Media_Image_Compression_JPEG)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Compression :bookmark:JPEG
 - 2026-12-07 22:10&nbsp;&nbsp; [射影几何：齐次坐标与消失点](/1636_CV_Math_Projective)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:Projective
 - 2026-12-07 22:10&nbsp;&nbsp; [二维 DFT 与频域滤波](/1635_CV_Math_DFT2D)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:DFT2D
 - 2026-12-07 22:10&nbsp;&nbsp; [卷积与互相关](/1634_CV_Math_Convolution)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:Convolution

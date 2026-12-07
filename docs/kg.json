@@ -7309,6 +7309,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Media Image HDR",
+      "group": 3,
+      "title": "位深、动态范围与 HDR",
+      "url": "https://junxnone.github.io/aiwiki/#/1639_Media_Image_HDR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -9041,6 +9050,24 @@
       "group": 4,
       "title": "视觉任务对照与选型",
       "url": "https://junxnone.github.io/aiwiki/#/1628_ML_Tasks_Image_TaskTable",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Media Image Compression JPEG",
+      "group": 4,
+      "title": "JPEG 压缩",
+      "url": "https://junxnone.github.io/aiwiki/#/1637_Media_Image_Compression_JPEG",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Media Image Compression PNG",
+      "group": 4,
+      "title": "PNG 无损压缩",
+      "url": "https://junxnone.github.io/aiwiki/#/1638_Media_Image_Compression_PNG",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -16778,6 +16805,13 @@
     {
       "source": "aiwiki Media Image",
       "target": "aiwiki Media Image Affine",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Media Image",
+      "target": "aiwiki Media Image HDR",
       "value": 3,
       "visible": true,
       "expand": true

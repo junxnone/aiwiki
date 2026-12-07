@@ -250,6 +250,10 @@
     - [Resize](/0347_Media_Image_Resize)
     - [Affine](/0786_Media_Image_Affine)
     - [Perspective Transformation - 透视变换](/0345_Media_Image_PT)
+    - Compression
+      - [JPEG 压缩](/1637_Media_Image_Compression_JPEG)
+      - [PNG 无损压缩](/1638_Media_Image_Compression_PNG)
+    - [位深、动态范围与 HDR](/1639_Media_Image_HDR)
   - [Video 视频](/0036_Media_Video)
     - [Video Container](/0776_Media_Video_Container)
     - [Video Codec](/0770_Media_Video_Codec)
@@ -1714,4 +1718,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2211001207</sub></kbd>
+<kbd><sub>@2211501207</sub></kbd>
