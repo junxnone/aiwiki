@@ -1727,6 +1727,8 @@
 
 #### **Updated**
 
+- 2026-12-07 22:59&nbsp;&nbsp; [工业视觉需求分析：节拍、视野与精度](/1717_x_Industrial_Requirement)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Requirement
+- 2026-12-07 22:59&nbsp;&nbsp; [文档解析流水线](/1716_ML_Tasks_Image_OCR_DocParsing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:DocParsing
 - 2026-12-07 22:59&nbsp;&nbsp; [数学公式识别](/1715_ML_Tasks_Image_OCR_Formula)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Formula
 - 2026-12-07 22:59&nbsp;&nbsp; [表格结构识别](/1714_ML_Tasks_Image_OCR_Table)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Table
 - 2026-12-07 22:59&nbsp;&nbsp; [版面分析与检测](/1713_ML_Tasks_Image_OCR_Layout)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Layout
@@ -1839,8 +1841,6 @@
 - 2026-12-07 22:35&nbsp;&nbsp; [工业视觉验收指标与上线后漂移监控](/1720_x_Industrial_Acceptance)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Acceptance
 - 2026-12-07 22:35&nbsp;&nbsp; [工业视觉数据采集与标注规范](/1719_x_Industrial_Data)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Data
 - 2026-12-07 22:35&nbsp;&nbsp; [相机、镜头、光源选型流程](/1718_x_Industrial_Selection)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Selection
-- 2026-12-07 22:35&nbsp;&nbsp; [工业视觉需求分析：节拍、视野与精度](/1717_x_Industrial_Requirement)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Requirement
-- 2026-12-07 22:33&nbsp;&nbsp; [文档解析流水线](/1716_ML_Tasks_Image_OCR_DocParsing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:DocParsing
 - 2026-12-07 22:19&nbsp;&nbsp; [可变形卷积](/1670_ML_Op_Convolution_Deformable)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Deformable
 - 2026-12-07 22:18&nbsp;&nbsp; [OpenCV Python：Mat 与 ndarray、BGR 与 RGB](/1665_OpenCV_Python_NumPy)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Python :bookmark:NumPy
 - 2026-12-07 22:17&nbsp;&nbsp; [分水岭算法](/1662_CV_Segmentation_Watershed)&nbsp;&nbsp; :bookmark:CV :bookmark:Segmentation :bookmark:Watershed
