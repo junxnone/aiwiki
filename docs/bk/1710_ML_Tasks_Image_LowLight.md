@@ -3,7 +3,7 @@
 | Title     | ML Tasks Image LowLight                                |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:31:45Z`                                 |
-| Updated @ | `2026-12-07T14:31:45Z`                                 |
+| Updated @ | `2026-12-07T14:59:21Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1710) |
 
@@ -75,9 +75,9 @@ $$
 
 ## 与去噪的关系
 
-低光图像噪声（见 [噪声模型](CV_Noise)）强，单纯提亮会把噪声一起放大。实践中：
+低光图像噪声（见 [噪声模型](1648_CV_Noise.md)）强，单纯提亮会把噪声一起放大。实践中：
 
-1.  先降噪再提亮（或联合训练），见 [深度去噪](ML_Tasks_Image_Denoise)。
+1.  先降噪再提亮（或联合训练），见 [深度去噪](1708_ML_Tasks_Image_Denoise.md)。
 2.  最有效的方式是成像端优化：增大曝光时间、提高增益前先看 SNR、补光、使用大像元传感器，参见
     [Sensor](0788_Media_Image_Camera_Sensor.md)。
 3.  极暗场景可使用多帧融合（burst photography）。
