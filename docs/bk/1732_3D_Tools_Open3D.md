@@ -3,7 +3,7 @@
 | Title     | 3D Tools Open3D                                        |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:39:27Z`                                 |
-| Updated @ | `2026-12-07T14:39:27Z`                                 |
+| Updated @ | `2026-12-07T15:00:46Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1732) |
 
@@ -42,7 +42,7 @@ pcd2 = o3d.geometry.PointCloud(o3d.utility.Vector3dVector(pts))
 | 体素降采样 | `pcd.voxel_down_sample(voxel_size)`                           | 见 [降采样](0285_3D_Cloud_Sampling.md) |
 | 离群点移除 | `remove_statistical_outlier(nb_neighbors, std_ratio)`         | 见 [离群点移除](0287_3D_Cloud_SOR.md)    |
 | 半径离群点 | `remove_radius_outlier(nb_points, radius)`                    | 邻居数少于阈值则移除                         |
-| 法向量估计 | `estimate_normals(KDTreeSearchParamHybrid(...))`              | 见 [法向量](3D_Cloud_Normal)           |
+| 法向量估计 | `estimate_normals(KDTreeSearchParamHybrid(...))`              | 见 [法向量](1726_3D_Cloud_Normal.md)   |
 | 裁剪    | `pcd.crop(bounding_box)`                                      | 轴对齐/定向包围盒                          |
 | 平面分割  | `segment_plane(distance_threshold, ransac_n, num_iterations)` | RANSAC 拟合最大平面，如桌面/地面               |
 | 聚类    | `cluster_dbscan(eps, min_points)`                             | DBSCAN，分割物体                        |
