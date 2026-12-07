@@ -3,7 +3,7 @@
 | Title     | ML Tasks Image Face Pipeline                           |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:27:56Z`                                 |
-| Updated @ | `2026-12-07T14:27:56Z`                                 |
+| Updated @ | `2026-12-07T14:58:28Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1698) |
 
@@ -63,7 +63,8 @@ p\_i+t-p\_i^{\\text{tpl}}\\right\\rVert^2 $$
 
   - 网络：IResNet / MobileFaceNet 等，用 ArcFace 等角度间隔损失训练，输出 512 维特征并 L2 归一化。
   - 比对：余弦相似度 $\\cos\\theta=\\hat f\_1\\cdot\\hat f\_2$，值越大越相似。
-  - 1:1 验证：两张脸是否同一人；1:N 识别：在库中检索最相似者，大库用 [FAISS](Tools_FAISS) 加速。
+  - 1:1 验证：两张脸是否同一人；1:N 识别：在库中检索最相似者，大库用 [FAISS](1697_Tools_FAISS.md)
+    加速。
   - 活体检测、质量评估（模糊、遮挡、姿态）通常加在检测之后、识别之前。
 
 ## 阈值选择与 ROC
