@@ -3,7 +3,7 @@
 | Title     | OpenCV DNN                                             |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:48:43Z`                                 |
-| Updated @ | `2026-12-07T14:48:43Z`                                 |
+| Updated @ | `2026-12-07T15:02:32Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1755) |
 
@@ -28,11 +28,11 @@ outs = net.forward()               # 或 net.forward(net.getUnconnectedOutLayers
 ```
 
 `blobFromImage` 的作用：缩放、减均值、乘缩放因子、通道交换、HWC → NCHW，需与训练预处理一致（`swapRB` 与
-[BGR/RGB](OpenCV_Python_NumPy) 的关系）。
+[BGR/RGB](1665_OpenCV_Python_NumPy.md) 的关系）。
 
 C++
 对应：`cv::dnn::readNetFromONNX`、`cv::dnn::blobFromImage`。后处理（解码、置信度过滤、`cv2.dnn.NMSBoxes`）需自行实现，见
-[NMS](ML_Tasks_Image_Detection_NMS)。
+[NMS](1692_ML_Tasks_Image_Detection_NMS.md)。
 
 ### 导出 ONNX 的注意事项
 
@@ -104,11 +104,11 @@ def bench(net, blob, n=100, warm=10):
   - 性能优化空间小于专用运行时：Intel 平台建议直接使用 OpenVINO Runtime（见 [Inference
     Engine](0180_Tools_OV_IE.md)、[OpenVINO
     优化](0509_Tools_OV_Optimizations.md)），NVIDIA 平台使用 TensorRT（见
-    [Jetson 与 TensorRT](Tools_Jetson_TensorRT)）。
+    [Jetson 与 TensorRT](1751_Tools_Jetson_TensorRT.md)）。
 
 适用场景：快速原型、C++ 工程已依赖 OpenCV 并希望少引入依赖、传统视觉 + 少量 DNN
 混合流水线、教学。生产的高吞吐场景推荐专用运行时与异步推理（见
-[同步与异步推理](Tools_OV_AsyncInfer)）。
+[同步与异步推理](1750_Tools_OV_AsyncInfer.md)）。
 
 ## Reference
 
