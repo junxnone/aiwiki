@@ -2,7 +2,7 @@
 Title | CV History
 -- | --
 Created @ | `2026-12-07T14:08:43Z`
-Updated @| `2026-12-07T14:08:43Z`
+Updated @| `2026-12-07T14:54:11Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1629)
 
@@ -25,7 +25,7 @@ timeline
 ## 手工特征时代
 
 - 流程是“特征提取 + 浅层分类器”：先用人工设计的算子提取特征，再用 SVM 等分类。
-- 代表特征：[SIFT](0069_CV_Feature_SIFT.md)（尺度与旋转不变）、[Harris 角点](0067_CV_Feature_Harris.md)、HOG（梯度方向直方图，见 [HOG 特征](CV_Feature_HOG)）。
+- 代表特征：[SIFT](0069_CV_Feature_SIFT.md)（尺度与旋转不变）、[Harris 角点](0067_CV_Feature_Harris.md)、HOG（梯度方向直方图，见 [HOG 特征](1655_CV_Feature_HOG.md)）。
 - 局限：特征依赖专家经验，对光照、视角、类内差异的泛化有限。
 
 ## CNN 时代
@@ -62,4 +62,5 @@ timeline
 - [ImageNet Classification with Deep CNNs (AlexNet)](https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html)
 - [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
 - [An Image is Worth 16x16 Words](https://arxiv.org/abs/2010.11929)
+
 
