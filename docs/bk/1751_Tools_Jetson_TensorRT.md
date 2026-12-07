@@ -3,7 +3,7 @@
 | Title     | Tools Jetson TensorRT                                  |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:47:03Z`                                 |
-| Updated @ | `2026-12-07T14:47:03Z`                                 |
+| Updated @ | `2026-12-07T15:02:03Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1751) |
 
@@ -69,22 +69,22 @@ trtexec --onnx=model.onnx --saveEngine=model.engine --fp16 \
 3.  评测：`trtexec --loadEngine=model.engine`，输出延迟与吞吐（与 OpenVINO 的
     [benchmark\_app](0937_Tools_OV_BenchmarkApp.md) 类似）；
 4.  集成：Python（`tensorrt` + `pycuda`/`cuda-python`）、C++、或 DeepStream（见
-    [DeepStream](Media_Tools_DeepStream)）、Ultralytics 的
+    [DeepStream](1735_Media_Tools_DeepStream.md)）、Ultralytics 的
     `model.export(format="engine")`。
 
 INT8 校准要点：用有代表性的数据集（几百张）；Entropy / MinMax 校准器；检查精度，对敏感层保持 FP16（混合精度）。
 
 ## Jetson 上的实用要点
 
-| 方面     | 要点                                                                                            |
-| ------ | --------------------------------------------------------------------------------------------- |
-| 功耗模式   | `nvpmodel` 切换功耗预设；`jetson_clocks` 锁定最高频率用于基准测试；功耗预算见 [边缘功耗约束](Hardware_Edge_PowerBudget)      |
-| 监控     | `tegrastats`、`jtop` 查看 CPU/GPU/EMC 利用率、温度、功耗                                                  |
-| 引擎不可移植 | 引擎绑定 GPU 架构与 TensorRT 版本，在目标设备上构建，换设备/版本需重建                                                   |
-| 内存     | 统一内存，模型 + 激活 + 图像缓冲都占同一池，避免多个进程各自加载大模型                                                        |
-| 视频     | 硬件编解码（NVDEC/NVENC，GStreamer `nvv4l2decoder`），零拷贝进入 GPU，见 [硬件编解码](0772_Media_Video_HWCodec.md) |
-| 预处理    | 用 VPI / CUDA 做缩放、色彩转换，避免 CPU 成为瓶颈                                                             |
-| 散热     | 无风扇/小外壳下热降频，持续负载需要散热设计                                                                        |
+| 方面     | 要点                                                                                               |
+| ------ | ------------------------------------------------------------------------------------------------ |
+| 功耗模式   | `nvpmodel` 切换功耗预设；`jetson_clocks` 锁定最高频率用于基准测试；功耗预算见 [边缘功耗约束](1752_Hardware_Edge_PowerBudget.md) |
+| 监控     | `tegrastats`、`jtop` 查看 CPU/GPU/EMC 利用率、温度、功耗                                                     |
+| 引擎不可移植 | 引擎绑定 GPU 架构与 TensorRT 版本，在目标设备上构建，换设备/版本需重建                                                      |
+| 内存     | 统一内存，模型 + 激活 + 图像缓冲都占同一池，避免多个进程各自加载大模型                                                           |
+| 视频     | 硬件编解码（NVDEC/NVENC，GStreamer `nvv4l2decoder`），零拷贝进入 GPU，见 [硬件编解码](0772_Media_Video_HWCodec.md)    |
+| 预处理    | 用 VPI / CUDA 做缩放、色彩转换，避免 CPU 成为瓶颈                                                                |
+| 散热     | 无风扇/小外壳下热降频，持续负载需要散热设计                                                                           |
 
 表中为在 Jetson 上最常遇到的问题。
 
