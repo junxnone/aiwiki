@@ -2,14 +2,14 @@
 Title | ML Tasks Image Classification ConvNeXt
 -- | --
 Created @ | `2026-12-07T14:20:29Z`
-Updated @| `2026-12-07T14:20:29Z`
+Updated @| `2026-12-07T14:56:08Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1671)
 
 ---
 # ConvNeXt
 
-ConvNeXt（Liu 等，2022）回答了一个问题：Transformer 的优势究竟来自注意力，还是来自训练方法与宏观设计？作者从 [ResNet](0051_ML_Tasks_Image_Classification_ResNet.md) 出发，逐步吸收 Swin Transformer 的设计，得到纯卷积网络，精度和速度均可与 [Swin](ML_Transformer_Swin) 相比。
+ConvNeXt（Liu 等，2022）回答了一个问题：Transformer 的优势究竟来自注意力，还是来自训练方法与宏观设计？作者从 [ResNet](0051_ML_Tasks_Image_Classification_ResNet.md) 出发，逐步吸收 Swin Transformer 的设计，得到纯卷积网络，精度和速度均可与 [Swin](1674_ML_Transformer_Swin.md) 相比。
 
 ## 演进路线（从 ResNet-50 到 ConvNeXt-T）
 
@@ -39,7 +39,7 @@ flowchart LR
     A --> H
 ```
 
-图中：一个块 = 7×7 深度卷积（空间混合）+ LayerNorm + 两个 1×1 卷积构成的倒瓶颈（通道混合，中间 4 倍宽）+ GELU，外加残差连接。空间混合与通道混合分离，正是 Transformer 中“注意力 + MLP”的卷积版本。深度卷积见 [深度可分离卷积](ML_Op_Convolution_Depthwise)，归一化见 [BatchNorm](0614_ML_Op_Norm_BatchNorm.md)。
+图中：一个块 = 7×7 深度卷积（空间混合）+ LayerNorm + 两个 1×1 卷积构成的倒瓶颈（通道混合，中间 4 倍宽）+ GELU，外加残差连接。空间混合与通道混合分离，正是 Transformer 中“注意力 + MLP”的卷积版本。深度卷积见 [深度可分离卷积](1668_ML_Op_Convolution_Depthwise.md)，归一化见 [BatchNorm](0614_ML_Op_Norm_BatchNorm.md)。
 
 ## 后续与意义
 
@@ -54,10 +54,11 @@ import timm
 model = timm.create_model("convnext_tiny", pretrained=True, num_classes=10)
 ```
 
-模型库见 [timm 与 torchvision](Tools_timm)。
+模型库见 [timm 与 torchvision](1680_Tools_timm.md)。
 
 ## Reference
 
 - [Liu et al., A ConvNet for the 2020s](https://arxiv.org/abs/2201.03545)
 - [Woo et al., ConvNeXt V2](https://arxiv.org/abs/2301.00808)
+
 
