@@ -3,7 +3,7 @@
 | Title     | ML Tasks Image OCR DocParsing                          |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:33:54Z`                                 |
-| Updated @ | `2026-12-07T14:33:54Z`                                 |
+| Updated @ | `2026-12-07T14:59:48Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1716) |
 
@@ -48,11 +48,11 @@ flowchart TD
 
 | 步骤    | 文章                                                                                                  |
 | ----- | --------------------------------------------------------------------------------------------------- |
-| 版面检测  | [版面检测](ML_Tasks_Image_OCR_Layout)                                                                   |
+| 版面检测  | [版面检测](1713_ML_Tasks_Image_OCR_Layout.md)                                                           |
 | 文本检测  | [DBNet](0778_ML_Tasks_Image_OCR_DBNet.md)、[EAST](0193_ML_Tasks_Image_OCR_EAST.md)                   |
 | 文本识别  | [CRNN](0196_ML_Tasks_Image_OCR_CRNN.md)、[SVTR](0779_ML_Tasks_Image_OCR_SVTR.md)                     |
-| 表格    | [表格结构识别](ML_Tasks_Image_OCR_Table)                                                                  |
-| 公式    | [公式识别](ML_Tasks_Image_OCR_Formula)                                                                  |
+| 表格    | [表格结构识别](1714_ML_Tasks_Image_OCR_Table.md)                                                          |
+| 公式    | [公式识别](1715_ML_Tasks_Image_OCR_Formula.md)                                                          |
 | 引擎与工具 | [PaddleOCR](0791_ML_Tasks_Image_OCR_PaddleOCR.md)、[Tesseract](0792_ML_Tasks_Image_OCR_Tesseract.md) |
 
 ## PDF 的特殊处理
