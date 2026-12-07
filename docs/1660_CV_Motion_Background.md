@@ -2,7 +2,7 @@
 Title | CV Motion Background
 -- | --
 Created @ | `2026-12-07T14:16:36Z`
-Updated @| `2026-12-07T14:16:36Z`
+Updated @| `2026-12-07T14:55:31Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1660)
 
@@ -58,7 +58,7 @@ fg = mog.apply(frame)   # 前景 255，阴影 127，背景 0
 
 1. 阈值化，去掉阴影值（127）。
 2. 形态学：开运算去小噪点，闭运算填补空洞，见 [形态学](0344_OpenCV_IP_Filter_morphology.md)。
-3. [连通域分析](CV_ConnectedComponents)，按面积过滤小块，输出外接框。
+3. [连通域分析](1650_CV_ConnectedComponents.md)，按面积过滤小块，输出外接框。
 4. 时间平滑：多帧投票或卡尔曼滤波，减少闪烁。
 
 ```python
@@ -82,4 +82,5 @@ fg = cv2.dilate(fg, np.ones((5, 5), np.uint8), iterations=2)
 
 - [OpenCV Background Subtraction](https://docs.opencv.org/4.x/d1/dc5/tutorial_background_subtraction.html)
 - [Zivkovic, Improved Adaptive Gaussian Mixture Model for Background Subtraction](https://www.zoranz.net/Publications/zivkovic2004ICPR.pdf)
+
 
