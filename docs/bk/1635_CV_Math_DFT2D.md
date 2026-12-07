@@ -3,7 +3,7 @@
 | Title     | CV Math DFT2D                                          |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:10:13Z`                                 |
-| Updated @ | `2026-12-07T14:10:13Z`                                 |
+| Updated @ | `2026-12-07T14:54:20Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1635) |
 
@@ -56,7 +56,7 @@ $$ \\mathcal{F}{f \* h} = \\mathcal{F}{f}\\cdot\\mathcal{F}{h} $$
 表中左列为空域操作，右列为对应的频域操作。核较小（如 3×3）时空域直接算更快；核很大时用 FFT 更划算。
 
 频域滤波的步骤：对图像做 DFT → 乘以滤波器传递函数 → 反变换。设计滤波器时要避免过陡的截止（会引起振铃），常用高斯或巴特沃斯形状，见
-[频域滤波](CV_FrequencyFilter)。
+[频域滤波](1651_CV_FrequencyFilter.md)。
 
 ## 注意
 
