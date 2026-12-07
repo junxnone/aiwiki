@@ -2,7 +2,7 @@
 Title | CV Measurement
 -- | --
 Created @ | `2026-12-07T14:35:51Z`
-Updated @| `2026-12-07T14:35:51Z`
+Updated @| `2026-12-07T15:00:10Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1722)
 
@@ -29,12 +29,12 @@ $$
 |---|---|---|
 | 标定块 / 刻度尺 | 拍摄已知尺寸的块规，计算 $R$ | 单一平面、低畸变（远心镜头） |
 | 棋盘格 / 圆点标定板 | 检测格点（亚像素），拟合格点间距；多点平均 | 通用，精度高 |
-| 全相机标定 | 求内参与畸变，再结合平面外参，见 [畸变](Media_Image_Camera_Distortion) | 普通镜头，需要像素到物理的完整映射 |
-| 单应性标定 | 用标定板求像平面到物平面的单应，见 [单应性](CV_Geometry_Homography) | 相机倾斜于被测平面 |
+| 全相机标定 | 求内参与畸变，再结合平面外参，见 [畸变](1644_Media_Image_Camera_Distortion.md) | 普通镜头，需要像素到物理的完整映射 |
+| 单应性标定 | 用标定板求像平面到物平面的单应，见 [单应性](1657_CV_Geometry_Homography.md) | 相机倾斜于被测平面 |
 
 表中四种方法按复杂度递增。注意：
 
-- 标定板必须与被测面处于同一平面（同一工作距离）；物距变化会改变 $R$（普通镜头），远心镜头则几乎不变，见 [镜头选型](Media_Image_Camera_Lens)。
+- 标定板必须与被测面处于同一平面（同一工作距离）；物距变化会改变 $R$（普通镜头），远心镜头则几乎不变，见 [镜头选型](1642_Media_Image_Camera_Lens.md)。
 - 标定板自身精度要高于目标测量精度的 3–10 倍，并有校准证书（玻璃/陶瓷板）。
 - 各向异性：水平与垂直方向的 $R$ 可能不同，应分别标定。
 - 温度变化会使标定板与机械结构膨胀，高精度场合需恒温或补偿。
@@ -43,7 +43,7 @@ $$
 
 1. 标定像素当量 / 相机参数。
 2. 采图，去畸变。
-3. 提取特征点或边缘（用 [亚像素](CV_Subpixel) 方法）。
+3. 提取特征点或边缘（用 [亚像素](1721_CV_Subpixel.md) 方法）。
 4. 拟合几何元素（直线、圆），计算距离、直径、角度。
 5. 乘以像素当量，得到物理值，并给出不确定度。
 
@@ -79,7 +79,7 @@ $$
 \mathrm{GR\&R\%}=\frac{\sigma_{GRR}}{\sigma_{total}}\times100\%
 $$
 
-其中 $\sigma_{GRR}$ 为测量系统（重复性与再现性）的标准差，$\sigma_{total}$ 为总变动标准差。经验准则：< 10% 优秀，10–30% 可接受，> 30% 不可接受。同时要求测量不确定度占公差带的比例不超过约 1/10，见 [需求分析](x_Industrial_Requirement)。
+其中 $\sigma_{GRR}$ 为测量系统（重复性与再现性）的标准差，$\sigma_{total}$ 为总变动标准差。经验准则：< 10% 优秀，10–30% 可接受，> 30% 不可接受。同时要求测量不确定度占公差带的比例不超过约 1/10，见 [需求分析](1717_x_Industrial_Requirement.md)。
 
 ## 提高精度的措施
 
@@ -92,4 +92,5 @@ $$
 
 - [JCGM 100:2008, Guide to the expression of uncertainty in measurement (GUM)](https://www.bipm.org/en/committees/jc/jcgm/publications)
 - [AIAG, Measurement Systems Analysis (MSA) Reference Manual](https://www.aiag.org/)
+
 
