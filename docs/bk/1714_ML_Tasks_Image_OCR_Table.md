@@ -3,7 +3,7 @@
 | Title     | ML Tasks Image OCR Table                               |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:33:45Z`                                 |
-| Updated @ | `2026-12-07T14:33:45Z`                                 |
+| Updated @ | `2026-12-07T14:59:39Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1714) |
 
@@ -13,7 +13,7 @@
 
 文档中的表格需要还原成结构化数据（行、列、合并单元格、单元格内容）。表格结构识别（Table Structure Recognition,
 TSR）是文档解析的难点：线框可能缺失，单元格会合并，表格可能倾斜或跨页。上游步骤见
-[版面检测](ML_Tasks_Image_OCR_Layout)。
+[版面检测](1713_ML_Tasks_Image_OCR_Layout.md)。
 
 ## 流程
 
