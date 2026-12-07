@@ -2,7 +2,7 @@
 Title | ML Op Convolution Transposed
 -- | --
 Created @ | `2026-12-07T14:19:18Z`
-Updated @| `2026-12-07T14:19:18Z`
+Updated @| `2026-12-07T14:56:03Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1669)
 
@@ -35,7 +35,7 @@ $$
 当核大小不能被步长整除（如 $k=3,s=2$）时，输出不同位置被核覆盖的次数不同，产生棋盘状伪影。解决：
 
 - 选 $k$ 为 $s$ 的整数倍（如 $k=4,s=2$）。
-- 改用“最近邻/双线性插值 + 3×3 卷积”，上采样与特征变换解耦，通常更干净（见 [插值](Media_Image_Interpolation)）。
+- 改用“最近邻/双线性插值 + 3×3 卷积”，上采样与特征变换解耦，通常更干净（见 [插值](1640_Media_Image_Interpolation.md)）。
 
 ## 其他上采样方式
 
@@ -47,7 +47,7 @@ $$
 | 反池化 Unpooling | 无 | 记录最大值位置（SegNet） |
 | CARAFE / DySample | 有 | 内容感知的动态上采样 |
 
-表中对比各方式。分割中的 [FCN](0160_ML_Tasks_Image_Segmentation_FCN.md) 用转置卷积，[UNet](0161_ML_Tasks_Image_Segmentation_UNet.md) 也可以用它或双线性上采样加卷积，超分见 [SRCNN 到 ESRGAN](ML_Tasks_Image_SuperResolution)。
+表中对比各方式。分割中的 [FCN](0160_ML_Tasks_Image_Segmentation_FCN.md) 用转置卷积，[UNet](0161_ML_Tasks_Image_Segmentation_UNet.md) 也可以用它或双线性上采样加卷积，超分见 [SRCNN 到 ESRGAN](1707_ML_Tasks_Image_SuperResolution.md)。
 
 ## 代码
 
@@ -66,4 +66,5 @@ up3 = nn.Sequential(nn.Conv2d(64, 32 * 4, 3, padding=1), nn.PixelShuffle(2))
 - [Dumoulin & Visin, A guide to convolution arithmetic for deep learning](https://arxiv.org/abs/1603.07285)
 - [Odena et al., Deconvolution and Checkerboard Artifacts](https://distill.pub/2016/deconv-checkerboard/)
 - [Shi et al., Real-Time Single Image Super-Resolution (PixelShuffle)](https://arxiv.org/abs/1609.05158)
+
 

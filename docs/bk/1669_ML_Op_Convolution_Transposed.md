@@ -3,7 +3,7 @@
 | Title     | ML Op Convolution Transposed                           |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:19:18Z`                                 |
-| Updated @ | `2026-12-07T14:19:18Z`                                 |
+| Updated @ | `2026-12-07T14:56:03Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1669) |
 
@@ -37,7 +37,7 @@ $$ H\_{out}=(H\_{in}-1),s-2p+d(k-1)+p\_{out}+1 $$
 
   - 选 $k$ 为 $s$ 的整数倍（如 $k=4,s=2$）。
   - 改用“最近邻/双线性插值 + 3×3 卷积”，上采样与特征变换解耦，通常更干净（见
-    [插值](Media_Image_Interpolation)）。
+    [插值](1640_Media_Image_Interpolation.md)）。
 
 ## 其他上采样方式
 
@@ -52,7 +52,7 @@ $$ H\_{out}=(H\_{in}-1),s-2p+d(k-1)+p\_{out}+1 $$
 表中对比各方式。分割中的 [FCN](0160_ML_Tasks_Image_Segmentation_FCN.md)
 用转置卷积，[UNet](0161_ML_Tasks_Image_Segmentation_UNet.md)
 也可以用它或双线性上采样加卷积，超分见 [SRCNN 到
-ESRGAN](ML_Tasks_Image_SuperResolution)。
+ESRGAN](1707_ML_Tasks_Image_SuperResolution.md)。
 
 ## 代码
 
