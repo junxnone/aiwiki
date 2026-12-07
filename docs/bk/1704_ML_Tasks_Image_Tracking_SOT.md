@@ -3,7 +3,7 @@
 | Title     | ML Tasks Image Tracking SOT                            |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:30:21Z`                                 |
-| Updated @ | `2026-12-07T14:30:21Z`                                 |
+| Updated @ | `2026-12-07T14:58:54Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1704) |
 
@@ -12,7 +12,7 @@
 # 单目标跟踪：孪生网络与 Transformer
 
 单目标跟踪（SOT）：第一帧给出任意目标的框，之后在整段视频中持续定位它。目标类别事先未知，所以不能依赖固定类别的检测器，核心是学习“相似度”。传统方法见
-[相关滤波跟踪](CV_Tracking_Correlation)。
+[相关滤波跟踪](1661_CV_Tracking_Correlation.md)。
 
 ## 孪生网络跟踪：SiamFC
 
@@ -34,7 +34,7 @@ $$ f(z,x)=\\varphi(z)\\star\\varphi(x)+b $$
 其中：
 
   - $\\varphi$：共享权重的全卷积特征提取器；$\\star$：互相关（见
-    [卷积与互相关](CV_Math_Convolution)）
+    [卷积与互相关](1634_CV_Math_Convolution.md)）
   - $z$：目标模板；$x$：搜索区域；$b$：偏置，$f$ 为输出响应图
 
 训练用逻辑损失：响应图中离目标中心近的位置为正，其余为负。推理时模板只在第一帧提取一次，之后每帧只需对搜索区域前向，速度快（SiamFC 约
@@ -50,7 +50,7 @@ $$ f(z,x)=\\varphi(z)\\star\\varphi(x)+b $$
 | SiamMask                  | 同时输出分割掩码                                   |
 
 表中展示的是从“只定位”到“定位 + 回归框 + 分割”的发展，其中 Anchor-Free 的设计与
-[FCOS](ML_Tasks_Image_Detection_FCOS) 相同。
+[FCOS](1685_ML_Tasks_Image_Detection_FCOS.md) 相同。
 
 ## Transformer 跟踪
 
@@ -61,7 +61,7 @@ $$ f(z,x)=\\varphi(z)\\star\\varphi(x)+b $$
     编码模板、搜索区域与动态模板的联合特征，解码器直接预测框角点；加入动态模板更新应对外观变化，并通过分类头判断何时更新。
   - **OSTrack / MixFormer**：把模板与搜索区域的 token 拼在一起，用统一的 ViT
     联合提取特征，同时完成特征提取与信息交互（“单流”），在精度与速度之间表现很好。
-  - **SAM 系列**：SAMURAI、[SAM 2](ML_Tasks_Image_Segmentation_SAM2)
+  - **SAM 系列**：SAMURAI、[SAM 2](1694_ML_Tasks_Image_Segmentation_SAM2.md)
     利用记忆机制做视频目标分割与跟踪，也可用于 SOT。
 
 单流结构：
@@ -74,13 +74,13 @@ $$ \\text{Tokens}=\[\\text{模板 patch};\\ \\text{搜索 patch}\]\\
 
 ## 评测
 
-| 基准          | 特点                                       |
-| ----------- | ---------------------------------------- |
-| OTB         | 早期基准，见 [相关滤波跟踪](CV_Tracking_Correlation) |
-| VOT         | 加入失败重初始化机制，指标 EAO                        |
-| LaSOT       | 长时序（平均 2500 多帧），1400 个序列                 |
-| GOT-10k     | 目标类别在训练/测试集不重叠，检验泛化                      |
-| TrackingNet | 大规模（3 万多序列）                              |
+| 基准          | 特点                                               |
+| ----------- | ------------------------------------------------ |
+| OTB         | 早期基准，见 [相关滤波跟踪](1661_CV_Tracking_Correlation.md) |
+| VOT         | 加入失败重初始化机制，指标 EAO                                |
+| LaSOT       | 长时序（平均 2500 多帧），1400 个序列                         |
+| GOT-10k     | 目标类别在训练/测试集不重叠，检验泛化                              |
+| TrackingNet | 大规模（3 万多序列）                                      |
 
 表中几个基准各有侧重。指标：成功率（AUC，基于 [IoU](0383_ML_Metrics_Detection_IoU.md)）与精度。
 
@@ -88,7 +88,7 @@ $$ \\text{Tokens}=\[\\text{模板 patch};\\ \\text{搜索 patch}\]\\
 
   - 嵌入式、实时：SiamFC / SiamRPN 系列或轻量单流 Transformer（如 LightTrack、HiT）。
   - 精度优先：OSTrack、MixFormer 等。
-  - 多目标：转用检测加关联的方式，见 [多目标跟踪](ML_Tasks_Image_Tracking_SORT)。
+  - 多目标：转用检测加关联的方式，见 [多目标跟踪](1703_ML_Tasks_Image_Tracking_SORT.md)。
 
 ## Reference
 
