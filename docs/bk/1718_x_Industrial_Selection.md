@@ -3,7 +3,7 @@
 | Title     | x Industrial Selection                                 |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:35:33Z`                                 |
-| Updated @ | `2026-12-07T14:35:33Z`                                 |
+| Updated @ | `2026-12-07T14:59:57Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1718) |
 
@@ -12,7 +12,7 @@
 # 相机、镜头、光源选型流程
 
 选型的顺序应是：先照明与光学，后相机，最后算法。图像质量在成像端决定，算法只能在已有信息上工作。需求与指标见
-[需求分析](x_Industrial_Requirement)。
+[需求分析](1717_x_Industrial_Requirement.md)。
 
 ## 选型总流程
 
@@ -34,7 +34,7 @@ flowchart TD
 | 选项      | 考虑                                                                                                          |
 | ------- | ----------------------------------------------------------------------------------------------------------- |
 | 面阵 / 线阵 | 静止或定拍用面阵；连续运动的长材料（布匹、板材）用线阵                                                                                 |
-| 分辨率     | 由视野 / 像素当量计算，见 [需求分析](x_Industrial_Requirement)                                                             |
+| 分辨率     | 由视野 / 像素当量计算，见 [需求分析](1717_x_Industrial_Requirement.md)                                                     |
 | 彩色 / 黑白 | 缺陷依赖颜色时才用彩色；黑白灵敏度更高、分辨率更高（无 Bayer 插值，见 [Bayer](0784_Media_Image_Bayer.md)）                                  |
 | 快门      | 运动物体用全局快门；卷帘快门会产生形变                                                                                         |
 | 接口      | GigE（成本低、100 m）、USB3（简单、短距）、CameraLink / CoaXPress（高带宽），遵循 [GenICam](0106_Media_Image_Camera_GenICam.md) 标准 |
@@ -45,13 +45,13 @@ flowchart TD
 ## 第二步：镜头
 
   - 由工作距离 WD 与视野 FOV 计算焦距，并核对镜头像圈、接口（C/CS/F 口）、分辨率与相机像元匹配，细节见
-    [镜头选型](Media_Image_Camera_Lens)。
+    [镜头选型](1642_Media_Image_Camera_Lens.md)。
   - 测量任务优先考虑远心镜头；检测任务一般的 FA 镜头即可。
   - 注意畸变指标：测量应用要求低畸变，或后期标定校正。
 
 ## 第三步：光源
 
-按被测物表面特性选择，见 [光源与照明](Media_Image_Camera_Lighting)：
+按被测物表面特性选择，见 [光源与照明](1643_Media_Image_Camera_Lighting.md)：
 
 | 被测表面  | 首选方案        |
 | ----- | ----------- |
