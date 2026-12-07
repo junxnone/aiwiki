@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-07 22:39&nbsp;&nbsp; [Open3D：基础操作、配准与重建](/1732_3D_Tools_Open3D)&nbsp;&nbsp; :bookmark:3D :bookmark:Tools :bookmark:Open3D
+- 2026-12-07 22:39&nbsp;&nbsp; [3D 目标检测：体素、PointPillars 与 BEV](/1731_3D_DL_PointPillars)&nbsp;&nbsp; :bookmark:3D :bookmark:DL :bookmark:PointPillars
+- 2026-12-07 22:39&nbsp;&nbsp; [3D Gaussian Splatting](/1730_3D_Algos_3DGS)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:3DGS
+- 2026-12-07 22:39&nbsp;&nbsp; [NeRF：体渲染原理与加速](/1729_3D_Algos_NeRF)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:NeRF
+- 2026-12-07 22:39&nbsp;&nbsp; [视觉 SLAM：视觉里程计、回环检测与 ORB-SLAM](/1728_3D_Algos_SLAM)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:SLAM
+- 2026-12-07 22:39&nbsp;&nbsp; [SfM 与 COLMAP](/1727_3D_Algos_SfM)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:SfM
 - 2026-12-07 22:37&nbsp;&nbsp; [点云法向量估计](/1726_3D_Cloud_Normal)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Normal
 - 2026-12-07 22:37&nbsp;&nbsp; [双目视差、深度与 SGM](/1725_3D_Camera_Stereo_Disparity)&nbsp;&nbsp; :bookmark:3D :bookmark:Camera :bookmark:Stereo :bookmark:Disparity
 - 2026-12-07 22:37&nbsp;&nbsp; [ToF 相机原理与多径干扰](/1724_3D_Camera_ToF)&nbsp;&nbsp; :bookmark:3D :bookmark:Camera :bookmark:ToF
@@ -1696,6 +1702,12 @@
 
 #### **Updated**
 
+- 2026-12-07 22:39&nbsp;&nbsp; [Open3D：基础操作、配准与重建](/1732_3D_Tools_Open3D)&nbsp;&nbsp; :bookmark:3D :bookmark:Tools :bookmark:Open3D
+- 2026-12-07 22:39&nbsp;&nbsp; [3D 目标检测：体素、PointPillars 与 BEV](/1731_3D_DL_PointPillars)&nbsp;&nbsp; :bookmark:3D :bookmark:DL :bookmark:PointPillars
+- 2026-12-07 22:39&nbsp;&nbsp; [3D Gaussian Splatting](/1730_3D_Algos_3DGS)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:3DGS
+- 2026-12-07 22:39&nbsp;&nbsp; [NeRF：体渲染原理与加速](/1729_3D_Algos_NeRF)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:NeRF
+- 2026-12-07 22:39&nbsp;&nbsp; [视觉 SLAM：视觉里程计、回环检测与 ORB-SLAM](/1728_3D_Algos_SLAM)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:SLAM
+- 2026-12-07 22:39&nbsp;&nbsp; [SfM 与 COLMAP](/1727_3D_Algos_SfM)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:SfM
 - 2026-12-07 22:37&nbsp;&nbsp; [点云法向量估计](/1726_3D_Cloud_Normal)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Normal
 - 2026-12-07 22:37&nbsp;&nbsp; [双目视差、深度与 SGM](/1725_3D_Camera_Stereo_Disparity)&nbsp;&nbsp; :bookmark:3D :bookmark:Camera :bookmark:Stereo :bookmark:Disparity
 - 2026-12-07 22:37&nbsp;&nbsp; [ToF 相机原理与多径干扰](/1724_3D_Camera_ToF)&nbsp;&nbsp; :bookmark:3D :bookmark:Camera :bookmark:ToF

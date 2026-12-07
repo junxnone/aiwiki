@@ -7660,6 +7660,60 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki 3D Algos SfM",
+      "group": 3,
+      "title": "SfM 与 COLMAP",
+      "url": "https://junxnone.github.io/aiwiki/#/1727_3D_Algos_SfM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki 3D Algos SLAM",
+      "group": 3,
+      "title": "视觉 SLAM：视觉里程计、回环检测与 ORB-SLAM",
+      "url": "https://junxnone.github.io/aiwiki/#/1728_3D_Algos_SLAM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki 3D Algos NeRF",
+      "group": 3,
+      "title": "NeRF：体渲染原理与加速",
+      "url": "https://junxnone.github.io/aiwiki/#/1729_3D_Algos_NeRF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki 3D Algos 3DGS",
+      "group": 3,
+      "title": "3D Gaussian Splatting",
+      "url": "https://junxnone.github.io/aiwiki/#/1730_3D_Algos_3DGS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki 3D DL PointPillars",
+      "group": 3,
+      "title": "3D 目标检测：体素、PointPillars 与 BEV",
+      "url": "https://junxnone.github.io/aiwiki/#/1731_3D_DL_PointPillars",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki 3D Tools Open3D",
+      "group": 3,
+      "title": "Open3D：基础操作、配准与重建",
+      "url": "https://junxnone.github.io/aiwiki/#/1732_3D_Tools_Open3D",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -17537,6 +17591,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki 3D DL",
+      "target": "aiwiki 3D DL PointPillars",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki Tools Darknet",
       "target": "aiwiki Tools Darknet AlexeyAB",
       "value": 3,
@@ -18363,6 +18424,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki 3D Tools",
+      "target": "aiwiki 3D Tools Open3D",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki Media Tools",
       "target": "aiwiki Media Tools GStreamer",
       "value": 3,
@@ -18400,6 +18468,34 @@
     {
       "source": "aiwiki 3D Algos",
       "target": "aiwiki 3D Algos triangulation",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki 3D Algos",
+      "target": "aiwiki 3D Algos SfM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki 3D Algos",
+      "target": "aiwiki 3D Algos SLAM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki 3D Algos",
+      "target": "aiwiki 3D Algos NeRF",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki 3D Algos",
+      "target": "aiwiki 3D Algos 3DGS",
       "value": 3,
       "visible": true,
       "expand": true

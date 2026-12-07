@@ -556,7 +556,12 @@
     - [3D 重建](/0305_3D_Algos_Reconstruction)
       - [KinectFusion](/0306_3D_Algos_Reconstruction_KinectFusion)
     - [GreedyProjectionTriangulation](/0399_3D_Algos_triangulation)
+    - [3D Gaussian Splatting](/1730_3D_Algos_3DGS)
+    - [NeRF：体渲染原理与加速](/1729_3D_Algos_NeRF)
+    - [视觉 SLAM：视觉里程计、回环检测与 ORB-SLAM](/1728_3D_Algos_SLAM)
+    - [SfM 与 COLMAP](/1727_3D_Algos_SfM)
   - [3D 深度学习技术综述](/0233_3D_DL)
+    - [3D 目标检测：体素、PointPillars 与 BEV](/1731_3D_DL_PointPillars)
   - [3D Tools](/0419_3D_Tools)
     - [Point Cloud Library](/0077_3D_Tools_PCL)
       - [Install PCL](/0337_3D_Tools_PCL_Install)
@@ -571,6 +576,7 @@
       - [AABB OBB](/0315_3D_Tools_PCL_Bbox)
       - [SAC](/0314_3D_Tools_PCL_SAC)
       - [PPF](/0083_3D_Tools_PCL_PPF)
+    - [Open3D：基础操作、配准与重建](/1732_3D_Tools_Open3D)
   - [旋转表示：欧拉角、万向锁与四元数](/1723_3D_Rotation)
 - 异常检测 Anomaly Detection
   - [Image Anomaly Detection](/0277_ML_Tasks_Image_Anomaly)
@@ -1819,4 +1825,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2238161207</sub></kbd>
+<kbd><sub>@2240171207</sub></kbd>
