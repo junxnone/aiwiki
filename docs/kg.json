@@ -9532,6 +9532,24 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks Image Depth",
+      "group": 4,
+      "title": "单目深度估计",
+      "url": "https://junxnone.github.io/aiwiki/#/1711_ML_Tasks_Image_Depth",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image OpticalFlow",
+      "group": 4,
+      "title": "深度光流：FlowNet 与 RAFT",
+      "url": "https://junxnone.github.io/aiwiki/#/1712_ML_Tasks_Image_OpticalFlow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification LeNet",
       "group": 5,
       "title": "LeNet",
@@ -14900,6 +14918,15 @@
       "group": 5,
       "title": "单目标跟踪：孪生网络与 Transformer",
       "url": "https://junxnone.github.io/aiwiki/#/1704_ML_Tasks_Image_Tracking_SOT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image OCR Layout",
+      "group": 5,
+      "title": "版面分析与检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1713_ML_Tasks_Image_OCR_Layout",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -20662,6 +20689,20 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image Depth",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image OpticalFlow",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki 3D Cloud Features",
       "target": "aiwiki 3D Cloud Features PFH",
       "value": 4,
@@ -21490,6 +21531,13 @@
     {
       "source": "aiwiki ML Tasks Image OCR",
       "target": "aiwiki ML Tasks Image OCR Attention",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image OCR",
+      "target": "aiwiki ML Tasks Image OCR Layout",
       "value": 5,
       "visible": true,
       "expand": true

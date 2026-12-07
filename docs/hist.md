@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-07 22:32&nbsp;&nbsp; [版面分析与检测](/1713_ML_Tasks_Image_OCR_Layout)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Layout
+- 2026-12-07 22:32&nbsp;&nbsp; [深度光流：FlowNet 与 RAFT](/1712_ML_Tasks_Image_OpticalFlow)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OpticalFlow
+- 2026-12-07 22:32&nbsp;&nbsp; [单目深度估计](/1711_ML_Tasks_Image_Depth)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Depth
 - 2026-12-07 22:31&nbsp;&nbsp; [低光图像增强：Retinex 与深度方法](/1710_ML_Tasks_Image_LowLight)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:LowLight
 - 2026-12-07 22:31&nbsp;&nbsp; [运动模糊与去模糊](/1709_ML_Tasks_Image_Deblur)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Deblur
 - 2026-12-07 22:31&nbsp;&nbsp; [深度图像去噪](/1708_ML_Tasks_Image_Denoise)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Denoise
@@ -1680,6 +1683,9 @@
 
 #### **Updated**
 
+- 2026-12-07 22:32&nbsp;&nbsp; [版面分析与检测](/1713_ML_Tasks_Image_OCR_Layout)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Layout
+- 2026-12-07 22:32&nbsp;&nbsp; [深度光流：FlowNet 与 RAFT](/1712_ML_Tasks_Image_OpticalFlow)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OpticalFlow
+- 2026-12-07 22:32&nbsp;&nbsp; [单目深度估计](/1711_ML_Tasks_Image_Depth)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Depth
 - 2026-12-07 22:31&nbsp;&nbsp; [低光图像增强：Retinex 与深度方法](/1710_ML_Tasks_Image_LowLight)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:LowLight
 - 2026-12-07 22:31&nbsp;&nbsp; [运动模糊与去模糊](/1709_ML_Tasks_Image_Deblur)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Deblur
 - 2026-12-07 22:31&nbsp;&nbsp; [深度图像去噪](/1708_ML_Tasks_Image_Denoise)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Denoise

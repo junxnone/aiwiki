@@ -482,11 +482,13 @@
     - [Metrics](/0190_ML_Tasks_Image_OCR_Metrics)
     - Tools
       - [TextRecognitionDataGenerator](/0187_ML_Tasks_Image_OCR_Tools_TextRecognitionDataGenerator)
+    - [版面分析与检测](/1713_ML_Tasks_Image_OCR_Layout)
   - [Metric Learning](/0157_ML_Tasks_MetricLearning)
   - [Motion Detection 运动侦测](/0243_ML_Tasks_MD)
   - [Specular Highlight Removal](/0540_ML_Tasks_Image_SHR)
   - [运动模糊与去模糊](/1709_ML_Tasks_Image_Deblur)
   - [深度图像去噪](/1708_ML_Tasks_Image_Denoise)
+  - [单目深度估计](/1711_ML_Tasks_Image_Depth)
   - Face
     - [人脸识别流程](/1698_ML_Tasks_Image_Face_Pipeline)
   - [少样本学习：原型网络与 CLIP](/1702_ML_Tasks_Image_FewShot)
@@ -494,6 +496,7 @@
   - [长尾识别](/1701_ML_Tasks_Image_LongTail)
   - [低光图像增强：Retinex 与深度方法](/1710_ML_Tasks_Image_LowLight)
   - [图像抠图](/1695_ML_Tasks_Image_Matting)
+  - [深度光流：FlowNet 与 RAFT](/1712_ML_Tasks_Image_OpticalFlow)
   - [人体姿态与关键点检测](/1706_ML_Tasks_Image_Pose)
   - [行人重识别 ReID](/1699_ML_Tasks_Image_ReID)
   - [图像超分辨率](/1707_ML_Tasks_Image_SuperResolution)
@@ -1801,4 +1804,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2232431207</sub></kbd>
+<kbd><sub>@2233581207</sub></kbd>
