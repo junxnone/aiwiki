@@ -9091,6 +9091,42 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Media Image Camera Lens",
+      "group": 4,
+      "title": "镜头选型：焦距、视场、景深与远心",
+      "url": "https://junxnone.github.io/aiwiki/#/1642_Media_Image_Camera_Lens",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Media Image Camera Lighting",
+      "group": 4,
+      "title": "工业光源与照明方式",
+      "url": "https://junxnone.github.io/aiwiki/#/1643_Media_Image_Camera_Lighting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Media Image Camera Distortion",
+      "group": 4,
+      "title": "镜头畸变与去畸变",
+      "url": "https://junxnone.github.io/aiwiki/#/1644_Media_Image_Camera_Distortion",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Media Image Camera HandEye",
+      "group": 4,
+      "title": "手眼标定",
+      "url": "https://junxnone.github.io/aiwiki/#/1645_Media_Image_Camera_HandEye",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification LeNet",
       "group": 5,
       "title": "LeNet",
@@ -14302,6 +14338,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Media Image Camera Calibration Accuracy",
+      "group": 5,
+      "title": "标定精度评估",
+      "url": "https://junxnone.github.io/aiwiki/#/1646_Media_Image_Camera_Calibration_Accuracy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -19159,6 +19204,34 @@
       "expand": true
     },
     {
+      "source": "aiwiki Media Image Camera",
+      "target": "aiwiki Media Image Camera Lens",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Media Image Camera",
+      "target": "aiwiki Media Image Camera Lighting",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Media Image Camera",
+      "target": "aiwiki Media Image Camera Distortion",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Media Image Camera",
+      "target": "aiwiki Media Image Camera HandEye",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki Media Tools GStreamer",
       "target": "aiwiki Media Tools GStreamer gstlaunch",
       "value": 4,
@@ -22605,6 +22678,13 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Metrics",
       "target": "aiwiki ML Tasks TimeSeries Metrics WinklerMSIS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Media Image Camera Calibration",
+      "target": "aiwiki Media Image Camera Calibration Accuracy",
       "value": 5,
       "visible": true,
       "expand": true
