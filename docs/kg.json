@@ -7885,6 +7885,24 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki x Pipeline LatencyBudget",
+      "group": 3,
+      "title": "延迟预算分解、流水线并行与零拷贝",
+      "url": "https://junxnone.github.io/aiwiki/#/1756_x_Pipeline_LatencyBudget",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki x Pipeline Serving",
+      "group": 3,
+      "title": "服务化推理：框架、动态批处理与 GPU 利用率",
+      "url": "https://junxnone.github.io/aiwiki/#/1757_x_Pipeline_Serving",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",

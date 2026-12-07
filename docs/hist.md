@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-12-07 22:49&nbsp;&nbsp; [服务化推理：框架、动态批处理与 GPU 利用率](/1757_x_Pipeline_Serving)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:Serving
+- 2026-12-07 22:49&nbsp;&nbsp; [延迟预算分解、流水线并行与零拷贝](/1756_x_Pipeline_LatencyBudget)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:LatencyBudget
 - 2026-12-07 22:48&nbsp;&nbsp; [OpenCV DNN 模块](/1755_OpenCV_DNN)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN
 - 2026-12-07 22:48&nbsp;&nbsp; [端侧量化与精度](/1754_MO_Quantization_Edge)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:Edge
 - 2026-12-07 22:48&nbsp;&nbsp; [手机 NPU 与端侧算子支持](/1753_Tools_Mobile_NPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:Mobile :bookmark:NPU
@@ -1725,6 +1727,8 @@
 
 #### **Updated**
 
+- 2026-12-07 22:49&nbsp;&nbsp; [服务化推理：框架、动态批处理与 GPU 利用率](/1757_x_Pipeline_Serving)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:Serving
+- 2026-12-07 22:49&nbsp;&nbsp; [延迟预算分解、流水线并行与零拷贝](/1756_x_Pipeline_LatencyBudget)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:LatencyBudget
 - 2026-12-07 22:48&nbsp;&nbsp; [OpenCV DNN 模块](/1755_OpenCV_DNN)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN
 - 2026-12-07 22:48&nbsp;&nbsp; [端侧量化与精度](/1754_MO_Quantization_Edge)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:Edge
 - 2026-12-07 22:48&nbsp;&nbsp; [手机 NPU 与端侧算子支持](/1753_Tools_Mobile_NPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:Mobile :bookmark:NPU

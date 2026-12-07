@@ -1849,6 +1849,9 @@
       - [工业视觉数据采集与标注规范](/1719_x_Industrial_Data)
       - [工业视觉需求分析：节拍、视野与精度](/1717_x_Industrial_Requirement)
       - [相机、镜头、光源选型流程](/1718_x_Industrial_Selection)
+    - Pipeline
+      - [延迟预算分解、流水线并行与零拷贝](/1756_x_Pipeline_LatencyBudget)
+      - [服务化推理：框架、动态批处理与 GPU 利用率](/1757_x_Pipeline_Serving)
 - [Knowledge Graph](/0329_KnowledgeGraph)
 - [资源参考](/0380_Reference)
 - 未归类
@@ -1858,4 +1861,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2249351207</sub></kbd>
+<kbd><sub>@2250461207</sub></kbd>
