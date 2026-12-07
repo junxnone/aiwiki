@@ -2,7 +2,7 @@
 Title | ML Tasks Image LongTail
 -- | --
 Created @ | `2026-12-07T14:29:04Z`
-Updated @| `2026-12-07T14:29:04Z`
+Updated @| `2026-12-07T14:58:41Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1701)
 
@@ -80,7 +80,7 @@ Kang 等发现：表示学习用原始分布（实例平衡）训练效果最好
 1. 阶段一：用实例平衡采样训练骨干网络学习表示。
 2. 阶段二：冻结骨干，用类别平衡采样重新训练分类器（cRT）或对分类器权重范数归一化（τ-normalization、LWS）。
 
-此外还有：迁移头部类知识给尾部（OLTR）、多专家模型（RIDE、SADE）、自监督预训练缓解不平衡（见 [对比学习](ML_SSL_Contrastive)）、基于 CLIP 的方法（见 [少样本](ML_Tasks_Image_FewShot)）。
+此外还有：迁移头部类知识给尾部（OLTR）、多专家模型（RIDE、SADE）、自监督预训练缓解不平衡（见 [对比学习](1677_ML_SSL_Contrastive.md)）、基于 CLIP 的方法（见 [少样本](1702_ML_Tasks_Image_FewShot.md)）。
 
 ## 目标检测与工业场景
 
@@ -92,4 +92,5 @@ Kang 等发现：表示学习用原始分布（实例平衡）训练效果最好
 - [Cao et al., Learning Imbalanced Datasets with Label-Distribution-Aware Margin Loss](https://arxiv.org/abs/1906.07413)
 - [Kang et al., Decoupling Representation and Classifier for Long-Tailed Recognition](https://arxiv.org/abs/1910.09217)
 - [Menon et al., Long-tail Learning via Logit Adjustment](https://arxiv.org/abs/2007.07314)
+
 
