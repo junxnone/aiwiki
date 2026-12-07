@@ -2,7 +2,7 @@
 Title | ML Tasks Image Detection SAHI
 -- | --
 Created @ | `2026-12-07T14:25:23Z`
-Updated @| `2026-12-07T14:25:23Z`
+Updated @| `2026-12-07T14:57:48Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1689)
 
@@ -56,7 +56,7 @@ res = get_sliced_prediction("big.jpg", model, slice_height=640, slice_width=640,
 要点：
 
 - 重叠比例：10–25%，保证被切片边界切断的目标至少在一个切片中完整出现。
-- 合并：用 NMS（IOS 或 IOU 度量）或 GREEDYNMM 合并重复框，见 [NMS](ML_Tasks_Image_Detection_NMS)。
+- 合并：用 NMS（IOS 或 IOU 度量）或 GREEDYNMM 合并重复框，见 [NMS](1692_ML_Tasks_Image_Detection_NMS.md)。
 - 训练也应使用切片（在切片上训练，分布一致），而不仅推理切片。
 - 代价：推理时间与切片数成正比；大图的切片数量可达几十，需要权衡。
 
@@ -64,7 +64,7 @@ res = get_sliced_prediction("big.jpg", model, slice_height=640, slice_width=640,
 
 - 增加高分辨率检测层：在 [FPN](0803_ML_Tasks_Image_Detection_FPN.md) 加入 P2（步长 4）层，甚至去掉最深的 P5/P6。YOLO 小目标版常增加 P2 头。
 - 更强的特征融合：PANet（自底向上补充）、BiFPN（加权双向融合）、AFPN；让浅层高分辨率特征获得深层语义。
-- 注意力与上下文：在浅层引入注意力，或扩大感受野（见 [感受野](ML_Op_Convolution_ReceptiveField)）。
+- 注意力与上下文：在浅层引入注意力，或扩大感受野（见 [感受野](1666_ML_Op_Convolution_ReceptiveField.md)）。
 - 标签分配：对小目标放宽 IoU 阈值，或使用归一化高斯 Wasserstein 距离（NWD）代替 IoU，因为 IoU 对小目标过于敏感。
 - 损失：使用 [IoU 变体](0383_ML_Metrics_Detection_IoU.md)（GIoU、CIoU、NWD）。
 - 数据增强：Copy-Paste 小目标、Mosaic、随机缩放。
@@ -82,4 +82,5 @@ res = get_sliced_prediction("big.jpg", model, slice_height=640, slice_width=640,
 - [Akyon et al., Slicing Aided Hyper Inference and Fine-tuning for Small Object Detection](https://arxiv.org/abs/2202.06934)
 - [obss/sahi](https://github.com/obss/sahi)
 - [Wang et al., A Normalized Gaussian Wasserstein Distance for Tiny Object Detection](https://arxiv.org/abs/2110.13389)
+
 
