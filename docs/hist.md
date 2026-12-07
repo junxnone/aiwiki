@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-07 22:33&nbsp;&nbsp; [文档解析流水线](/1716_ML_Tasks_Image_OCR_DocParsing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:DocParsing
+- 2026-12-07 22:33&nbsp;&nbsp; [数学公式识别](/1715_ML_Tasks_Image_OCR_Formula)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Formula
+- 2026-12-07 22:33&nbsp;&nbsp; [表格结构识别](/1714_ML_Tasks_Image_OCR_Table)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Table
 - 2026-12-07 22:32&nbsp;&nbsp; [版面分析与检测](/1713_ML_Tasks_Image_OCR_Layout)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Layout
 - 2026-12-07 22:32&nbsp;&nbsp; [深度光流：FlowNet 与 RAFT](/1712_ML_Tasks_Image_OpticalFlow)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OpticalFlow
 - 2026-12-07 22:32&nbsp;&nbsp; [单目深度估计](/1711_ML_Tasks_Image_Depth)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Depth
@@ -1683,6 +1686,9 @@
 
 #### **Updated**
 
+- 2026-12-07 22:33&nbsp;&nbsp; [文档解析流水线](/1716_ML_Tasks_Image_OCR_DocParsing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:DocParsing
+- 2026-12-07 22:33&nbsp;&nbsp; [数学公式识别](/1715_ML_Tasks_Image_OCR_Formula)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Formula
+- 2026-12-07 22:33&nbsp;&nbsp; [表格结构识别](/1714_ML_Tasks_Image_OCR_Table)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Table
 - 2026-12-07 22:32&nbsp;&nbsp; [版面分析与检测](/1713_ML_Tasks_Image_OCR_Layout)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Layout
 - 2026-12-07 22:32&nbsp;&nbsp; [深度光流：FlowNet 与 RAFT](/1712_ML_Tasks_Image_OpticalFlow)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OpticalFlow
 - 2026-12-07 22:32&nbsp;&nbsp; [单目深度估计](/1711_ML_Tasks_Image_Depth)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Depth

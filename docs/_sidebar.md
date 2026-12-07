@@ -482,7 +482,10 @@
     - [Metrics](/0190_ML_Tasks_Image_OCR_Metrics)
     - Tools
       - [TextRecognitionDataGenerator](/0187_ML_Tasks_Image_OCR_Tools_TextRecognitionDataGenerator)
+    - [文档解析流水线](/1716_ML_Tasks_Image_OCR_DocParsing)
+    - [数学公式识别](/1715_ML_Tasks_Image_OCR_Formula)
     - [版面分析与检测](/1713_ML_Tasks_Image_OCR_Layout)
+    - [表格结构识别](/1714_ML_Tasks_Image_OCR_Table)
   - [Metric Learning](/0157_ML_Tasks_MetricLearning)
   - [Motion Detection 运动侦测](/0243_ML_Tasks_MD)
   - [Specular Highlight Removal](/0540_ML_Tasks_Image_SHR)
@@ -1804,4 +1807,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2233581207</sub></kbd>
+<kbd><sub>@2234561207</sub></kbd>

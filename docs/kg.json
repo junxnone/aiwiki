@@ -14932,6 +14932,33 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks Image OCR Table",
+      "group": 5,
+      "title": "表格结构识别",
+      "url": "https://junxnone.github.io/aiwiki/#/1714_ML_Tasks_Image_OCR_Table",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image OCR Formula",
+      "group": 5,
+      "title": "数学公式识别",
+      "url": "https://junxnone.github.io/aiwiki/#/1715_ML_Tasks_Image_OCR_Formula",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image OCR DocParsing",
+      "group": 5,
+      "title": "文档解析流水线",
+      "url": "https://junxnone.github.io/aiwiki/#/1716_ML_Tasks_Image_OCR_DocParsing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -21538,6 +21565,27 @@
     {
       "source": "aiwiki ML Tasks Image OCR",
       "target": "aiwiki ML Tasks Image OCR Layout",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image OCR",
+      "target": "aiwiki ML Tasks Image OCR Table",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image OCR",
+      "target": "aiwiki ML Tasks Image OCR Formula",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image OCR",
+      "target": "aiwiki ML Tasks Image OCR DocParsing",
       "value": 5,
       "visible": true,
       "expand": true
