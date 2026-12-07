@@ -2,7 +2,7 @@
 Title | CV RoadMap
 -- | --
 Created @ | `2026-11-30T06:37:44Z`
-Updated @| `2026-12-02T11:13:37Z`
+Updated @| `2026-12-07T14:07:14Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
 
@@ -20,10 +20,12 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [ ] 各任务的典型指标
   - [ ] 任务与数据集对应关系
   - [ ] 任务选型决策树
+- 技术演进史
   - [ ] 手工特征时代 SIFT 与 HOG
   - [ ] CNN 时代 AlexNet 到 ResNet
   - [ ] 检测与分割时代 R-CNN 到 YOLO
   - [ ] Transformer 与基础模型
+- 实践项目
   - [ ] 入门项目 手写数字与猫狗分类
   - [ ] 进阶项目 目标检测落地
   - [ ] 工业项目 缺陷检测
@@ -47,10 +49,12 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [2D 图像](/0035_Media_Image_2DImage)
   - [x] [Image Format](/0782_Media_Image_Format)
   - [x] [直方图](/0342_Media_Image_Histogram)
+- 图像压缩
   - [ ] JPEG 的 DCT 与量化
   - [ ] 块效应与压缩伪影
   - [ ] PNG 无损压缩与滤波
   - [ ] 压缩伪影对模型精度的影响
+- 动态范围
   - [ ] 位深与动态范围
   - [ ] HDR 合成与色调映射
 - 色彩
@@ -112,7 +116,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [二值化](/0099_CV_BIN)
   - [x] [直方图均衡](/0100_CV_HE)
   - [x] [CLAHE](/0341_OpenCV_CLAHE)
-  - [ ] 线性变换与 gamma 校正
+  - [x] [Gamma 校正](/0783_Media_Image_Color_Gamma)
+  - [ ] 线性变换与对比度拉伸
   - [ ] 自动曝光与白平衡
 - 空间滤波
   - [x] [Image Filtering](/0363_OpenCV_IP_Filter)
@@ -157,7 +162,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [BRISK 特征匹配](/0348_OpenCV_Brisk)
   - [x] [模板匹配](/0433_OpenCV_IP_MatchTemplate)
   - [x] [霍夫变换](/0071_CV_HoughTransform)
-  - [ ] 暴力匹配与 FLANN
+  - [ ] 暴力匹配
+  - [x] [FLANN](/0122_ML_NNS_KDTree_FLANN)
   - [ ] Lowe ratio test
   - [ ] RANSAC 估计单应性
   - [ ] 单应性分解
@@ -198,9 +204,6 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
 - 模块
   - [x] [Image Processing 总览](/0316_OpenCV_IP)
   - [x] [UseCase 总览](/0362_OpenCV_UC)
-  - [ ] DNN 模块加载 ONNX
-  - [ ] DNN 后端 CPU OpenVINO CUDA
-  - [ ] DNN 推理速度与精度对比
   - [ ] Mat 与 ndarray 内存共享
   - [ ] 通道顺序 BGR 与 RGB 陷阱
 - 性能优化
@@ -288,9 +291,6 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [ ] YOLOv9 与 YOLOv10 差异
   - [ ] YOLO11 与 NMS-free
 - Anchor-Free 与 DETR
-  - [ ] Anchor 设计与聚类
-  - [ ] NMS 与 Soft-NMS
-  - [ ] WBF 加权框融合
   - [ ] FCOS
   - [ ] CenterNet
   - [x] [DETR](/0165_paper_DETR)
@@ -312,6 +312,9 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [ ] 小目标的特征金字塔改进
   - [ ] 旋转框表示
   - [ ] 旋转 IoU 与损失
+  - [ ] Anchor 设计与聚类
+  - [ ] NMS 与 Soft-NMS
+  - [ ] WBF 加权框融合
 
 ## 9 图像分割
 
@@ -328,7 +331,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [Mask Scoring RCNN](/0164_ML_Tasks_Image_Segmentation_MSRCNN)
   - [x] [IS-Net](/0734_paper_ISNet)
   - [ ] Mask2Former 统一分割架构
-  - [ ] 全景分割与 PQ 指标
+  - [x] [全景分割 PQ 指标](/0713_ML_Metrics_Segmentation_PQ)
+  - [ ] 全景分割任务与方法
 - 基础模型
   - [x] [SAM](/0414_LM_VLM_SAM)
   - [ ] SAM 2 视频分割
@@ -347,7 +351,9 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [Triplet Network](/0156_ML_Tasks_Image_Retrieval_CBIR_TripletNetwork)
   - [x] [VLAD](/0154_ML_Tasks_Image_Retrieval_CBIR_VLAD)
   - [x] [ArcFace](/0807_ML_Tasks_Image_Retrieval_ArcFace)
-  - [ ] ANN 原理 HNSW 与 IVF
+  - [x] [ANN 近似最近邻](/0103_ML_NNS_ANN)
+  - [x] [HNSW](/0334_ML_NNS_ANN_HNSW)
+  - [ ] IVF 倒排索引
   - [ ] 乘积量化 PQ
   - [ ] FAISS 使用
 - 人脸与行人
@@ -367,12 +373,13 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
 
 ## 11 跟踪 姿态与其他任务
 
-- 视频理解
+- 深度学习多目标与单目标跟踪
   - [ ] SORT 与卡尔曼滤波
   - [ ] DeepSORT 外观特征
   - [ ] ByteTrack 低分框关联
   - [ ] 孪生网络跟踪 SiamFC
   - [ ] Transformer 跟踪
+- 视频理解
   - [ ] 双流网络与 3D 卷积
   - [ ] 视频 Transformer
   - [ ] 动作提议与定位
@@ -380,7 +387,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [关键点数据集](/0248_Datasets_Image2D_KeyPoint)
   - [ ] 自顶向下与自底向上
   - [ ] 热图回归 HRNet
-  - [ ] 关键点指标 OKS
+  - [x] [关键点指标 OKS](/0717_ML_Metrics_Keypoint)
   - [ ] 手部关键点检测
 - 低层视觉
   - [x] [高光去除](/0540_ML_Tasks_Image_SHR)
@@ -391,11 +398,10 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [ ] 深度去噪
   - [ ] 运动模糊与去模糊
   - [ ] Retinex 与深度低光增强
-- 几何与深度
+- 深度与光流估计
   - [ ] 相对深度与绝对深度
   - [ ] Depth Anything
   - [ ] FlowNet 与 RAFT
-  - [ ] 特征配准与深度配准
 
 ## 12 OCR 与文档
 
@@ -418,6 +424,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [PaddleOCR](/0791_ML_Tasks_Image_OCR_PaddleOCR)
   - [x] [Tesseract](/0792_ML_Tasks_Image_OCR_Tesseract)
   - [x] [OCR 数据增强](/0203_ML_Tasks_Image_OCR_Augmentation)
+- 文档解析
   - [ ] 版面检测
   - [ ] 表格结构识别
   - [ ] 公式识别
@@ -440,7 +447,6 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [DRAEM](/0744_paper_DRAEM)
   - [x] [WinCLIP](/0468_paper_WinCLIP)
   - [x] [异常缺陷生成](/0517_ML_Tasks_Image_Anomaly_Synthesis)
-  - [x] [更多方法见 AI RoadMap](/0855_RoadMap)
 - 工业视觉系统
   - [x] [缺陷数据集](/0245_Datasets_Image2D_Defect)
   - [x] [缺陷图片生成](/0403_x_DefectGen)
@@ -453,6 +459,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [ ] 亚像素边缘
   - [ ] 标定板与像素当量
   - [ ] 测量不确定度
+- 更多方法
+  - [x] [更多方法见 AI RoadMap](/0855_RoadMap)
 
 ## 14 3D 视觉
 
@@ -522,7 +530,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [VLM 总览](/0506_LM_VLM)
   - [x] [CLIP](/0448_paper_CLIP)
   - [x] [CLIP Finetune](/0487_paper_CLIP_Finetune)
-  - [ ] LLaVA 架构
+  - [x] [LLaVA](/1117_LM_VLM_LLaVA)
   - [ ] 视觉编码器与投影层
   - [ ] 文档 VQA
   - [ ] 图表理解
@@ -531,9 +539,9 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [Stable Diffusion](/0402_LM_VLM_StableDiffusion)
   - [x] [Latent Space](/0455_LM_VLM_LatentSpace)
   - [ ] GAN 基础
-  - [ ] VAE 基础
-  - [ ] ControlNet 条件控制
-  - [ ] LoRA 风格微调
+  - [x] [VAE](/1136_LM_Diffusion_VAE)
+  - [x] [ControlNet](/0407_paper_ControlNet)
+  - [x] [LoRA](/0406_LM_FT_LoRA)
   - [ ] 视频扩散模型
 
 ## 16 数据 标注与评估
@@ -593,7 +601,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [NNCF](/0451_Tools_OV_NNCF)
   - [x] [OpenVINO 优化](/0509_Tools_OV_Optimizations)
   - [x] [GPU Impl](/0531_Tools_OV_OPs_GPUImpl)
-  - [ ] benchmark_app 延迟与吞吐测试
+  - [x] [benchmark_app](/0937_Tools_OV_BenchmarkApp)
   - [ ] 同步与异步推理
 - 硬件基础
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
@@ -605,8 +613,14 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
 - 边缘与端侧
   - [ ] Jetson 平台与 TensorRT
   - [ ] 边缘功耗约束
-  - [ ] 手机 NPU 与算子支持
+  - [x] [NPU Impl](/0575_Tools_OV_OPs_NPUImpl)
+  - [ ] 手机 NPU 与端侧算子支持
   - [ ] 端侧量化与精度
+- OpenCV DNN 部署
+  - [ ] DNN 模块加载 ONNX
+  - [ ] DNN 后端 CPU OpenVINO CUDA
+  - [ ] DNN 推理速度与精度对比
+- 端到端流水线与服务化
   - [ ] 延迟预算分解 采集 预处理 推理 后处理
   - [ ] 流水线并行与零拷贝
   - [ ] 服务化框架与动态批处理
@@ -620,6 +634,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
   - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
+
 
 
 
