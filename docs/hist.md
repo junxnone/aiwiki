@@ -1727,6 +1727,20 @@
 
 #### **Updated**
 
+- 2026-12-07 23:02&nbsp;&nbsp; [OpenCV DNN 模块](/1755_OpenCV_DNN)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN
+- 2026-12-07 23:02&nbsp;&nbsp; [端侧量化与精度](/1754_MO_Quantization_Edge)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:Edge
+- 2026-12-07 23:02&nbsp;&nbsp; [手机 NPU 与端侧算子支持](/1753_Tools_Mobile_NPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:Mobile :bookmark:NPU
+- 2026-12-07 23:02&nbsp;&nbsp; [边缘设备功耗约束](/1752_Hardware_Edge_PowerBudget)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Edge :bookmark:PowerBudget
+- 2026-12-07 23:02&nbsp;&nbsp; [Jetson 平台与 TensorRT](/1751_Tools_Jetson_TensorRT)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jetson :bookmark:TensorRT
+- 2026-12-07 23:01&nbsp;&nbsp; [OpenVINO 同步与异步推理](/1750_Tools_OV_AsyncInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AsyncInfer
+- 2026-12-07 23:01&nbsp;&nbsp; [NMS 的 CPU 与 GPU 实现，及后处理融合进模型](/1749_MO_Postprocess_NMS)&nbsp;&nbsp; :bookmark:MO :bookmark:Postprocess :bookmark:NMS
+- 2026-12-07 23:01&nbsp;&nbsp; [合成数据、域随机化与域适应](/1747_ML_PreP_DataAug_Synthetic)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:Synthetic
+- 2026-12-07 23:01&nbsp;&nbsp; [Mixup、CutMix 与 Mosaic](/1746_ML_PreP_DataAug_MixMosaic)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:MixMosaic
+- 2026-12-07 23:01&nbsp;&nbsp; [基础数据增强：几何、色彩与标注同步变换](/1745_ML_PreP_DataAug_Geometric)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:Geometric
+- 2026-12-07 23:01&nbsp;&nbsp; [图像质量指标：PSNR、SSIM、LPIPS 与 FID](/1744_ML_Metrics_Image_Quality)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Image :bookmark:Quality
+- 2026-12-07 23:01&nbsp;&nbsp; [多目标跟踪指标：MOTA、MOTP、IDF1 与 HOTA](/1743_ML_Metrics_Tracking)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Tracking
+- 2026-12-07 23:01&nbsp;&nbsp; [标注规范、审核与一致性度量](/1741_Datasets_Label_Guideline)&nbsp;&nbsp; :bookmark:Datasets :bookmark:Label :bookmark:Guideline
+- 2026-12-07 23:01&nbsp;&nbsp; [SAM 辅助标注与模型预标注](/1740_Tools_Label_SAMAssist)&nbsp;&nbsp; :bookmark:Tools :bookmark:Label :bookmark:SAMAssist
 - 2026-12-07 23:01&nbsp;&nbsp; [视频扩散模型](/1739_LM_Diffusion_Video)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:Video
 - 2026-12-07 23:01&nbsp;&nbsp; [GAN 基础](/1738_ML_Generative_GAN)&nbsp;&nbsp; :bookmark:ML :bookmark:Generative :bookmark:GAN
 - 2026-12-07 23:01&nbsp;&nbsp; [文档 VQA 与图表理解](/1737_LM_VLM_DocVQA)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:DocVQA
@@ -1822,22 +1836,8 @@
 - 2026-12-07 22:54&nbsp;&nbsp; [CV 技术演进史](/1629_CV_History)&nbsp;&nbsp; :bookmark:CV :bookmark:History
 - 2026-12-07 22:49&nbsp;&nbsp; [服务化推理：框架、动态批处理与 GPU 利用率](/1757_x_Pipeline_Serving)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:Serving
 - 2026-12-07 22:49&nbsp;&nbsp; [延迟预算分解、流水线并行与零拷贝](/1756_x_Pipeline_LatencyBudget)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:LatencyBudget
-- 2026-12-07 22:48&nbsp;&nbsp; [OpenCV DNN 模块](/1755_OpenCV_DNN)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN
-- 2026-12-07 22:48&nbsp;&nbsp; [端侧量化与精度](/1754_MO_Quantization_Edge)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:Edge
-- 2026-12-07 22:48&nbsp;&nbsp; [手机 NPU 与端侧算子支持](/1753_Tools_Mobile_NPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:Mobile :bookmark:NPU
-- 2026-12-07 22:48&nbsp;&nbsp; [边缘设备功耗约束](/1752_Hardware_Edge_PowerBudget)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Edge :bookmark:PowerBudget
-- 2026-12-07 22:47&nbsp;&nbsp; [Jetson 平台与 TensorRT](/1751_Tools_Jetson_TensorRT)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jetson :bookmark:TensorRT
-- 2026-12-07 22:46&nbsp;&nbsp; [OpenVINO 同步与异步推理](/1750_Tools_OV_AsyncInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AsyncInfer
-- 2026-12-07 22:46&nbsp;&nbsp; [NMS 的 CPU 与 GPU 实现，及后处理融合进模型](/1749_MO_Postprocess_NMS)&nbsp;&nbsp; :bookmark:MO :bookmark:Postprocess :bookmark:NMS
 - 2026-12-07 22:46&nbsp;&nbsp; [CNN 结构化剪枝](/1748_MO_Pruning_CNN)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:CNN
-- 2026-12-07 22:45&nbsp;&nbsp; [合成数据、域随机化与域适应](/1747_ML_PreP_DataAug_Synthetic)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:Synthetic
-- 2026-12-07 22:45&nbsp;&nbsp; [Mixup、CutMix 与 Mosaic](/1746_ML_PreP_DataAug_MixMosaic)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:MixMosaic
-- 2026-12-07 22:45&nbsp;&nbsp; [基础数据增强：几何、色彩与标注同步变换](/1745_ML_PreP_DataAug_Geometric)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:Geometric
-- 2026-12-07 22:45&nbsp;&nbsp; [图像质量指标：PSNR、SSIM、LPIPS 与 FID](/1744_ML_Metrics_Image_Quality)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Image :bookmark:Quality
-- 2026-12-07 22:43&nbsp;&nbsp; [多目标跟踪指标：MOTA、MOTP、IDF1 与 HOTA](/1743_ML_Metrics_Tracking)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Tracking
 - 2026-12-07 22:43&nbsp;&nbsp; [检测数据集格式：COCO、VOC、YOLO 对比与转换](/1742_Datasets_Image2D_Format)&nbsp;&nbsp; :bookmark:Datasets :bookmark:Image2D :bookmark:Format
-- 2026-12-07 22:43&nbsp;&nbsp; [标注规范、审核与一致性度量](/1741_Datasets_Label_Guideline)&nbsp;&nbsp; :bookmark:Datasets :bookmark:Label :bookmark:Guideline
-- 2026-12-07 22:43&nbsp;&nbsp; [SAM 辅助标注与模型预标注](/1740_Tools_Label_SAMAssist)&nbsp;&nbsp; :bookmark:Tools :bookmark:Label :bookmark:SAMAssist
 - 2026-12-07 22:37&nbsp;&nbsp; [点云法向量估计](/1726_3D_Cloud_Normal)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Normal
 - 2026-12-07 22:37&nbsp;&nbsp; [旋转表示：欧拉角、万向锁与四元数](/1723_3D_Rotation)&nbsp;&nbsp; :bookmark:3D :bookmark:Rotation
 - 2026-12-07 22:35&nbsp;&nbsp; [工业视觉验收指标与上线后漂移监控](/1720_x_Industrial_Acceptance)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Acceptance
