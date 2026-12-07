@@ -2,7 +2,7 @@
 Title | Media Image Compression PNG
 -- | --
 Created @ | `2026-12-07T14:10:58Z`
-Updated @| `2026-12-07T14:10:58Z`
+Updated @| `2026-12-07T14:54:24Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1638)
 
@@ -57,10 +57,11 @@ $$
 - 压缩级别（0–9）只影响编码耗时与体积，不影响画质。
 - 深度学习训练数据中，标注掩码务必用 PNG，不要用 JPEG，否则类别边界会被污染。
 
-与 [JPEG 压缩](Media_Image_Compression_JPEG) 相比：JPEG 体积小但有损，PNG 无损但体积大；工业检测推荐无损保存原图。
+与 [JPEG 压缩](1637_Media_Image_Compression_JPEG.md) 相比：JPEG 体积小但有损，PNG 无损但体积大；工业检测推荐无损保存原图。
 
 ## Reference
 
 - [PNG Specification](https://www.w3.org/TR/png/)
 - [libpng](http://www.libpng.org/pub/png/libpng.html)
+
 
