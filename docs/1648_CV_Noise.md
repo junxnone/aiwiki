@@ -2,7 +2,7 @@
 Title | CV Noise
 -- | --
 Created @ | `2026-12-07T14:14:20Z`
-Updated @| `2026-12-07T14:14:20Z`
+Updated @| `2026-12-07T14:54:42Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1648)
 
@@ -23,7 +23,7 @@ $$
 - $n$：零均值高斯噪声，方差 $\sigma^2$ 决定噪声强度
 - 与信号无关，各像素独立同分布
 
-来源：传感器热噪声、读出电路噪声。适合用 [高斯滤波](0320_OpenCV_IP_Filter_GaussianBlur.md)、NLM、BM3D 去除（见 [NLM 与 BM3D](CV_Denoise_NLMBM3D)）。
+来源：传感器热噪声、读出电路噪声。适合用 [高斯滤波](0320_OpenCV_IP_Filter_GaussianBlur.md)、NLM、BM3D 去除（见 [NLM 与 BM3D](1649_CV_Denoise_NLMBM3D.md)）。
 
 ## 椒盐噪声
 
@@ -62,7 +62,7 @@ $$
 | 椒盐 | 脉冲 | 坏点、传输错误 | 中值滤波 |
 | 泊松 | 相关（方差 = 均值） | 光子散粒噪声 | Anscombe + 高斯去噪 |
 
-表中右列给出对应噪声的首选滤波方法。真实相机噪声是三者以及固定模式噪声的混合，因此训练深度去噪网络时常用泊松–高斯混合模型合成数据，见 [深度去噪](ML_Tasks_Image_Denoise)。
+表中右列给出对应噪声的首选滤波方法。真实相机噪声是三者以及固定模式噪声的混合，因此训练深度去噪网络时常用泊松–高斯混合模型合成数据，见 [深度去噪](1708_ML_Tasks_Image_Denoise.md)。
 
 ## 生成含噪图像
 
@@ -78,4 +78,5 @@ def add_poisson(img, scale=0.2):
 
 - [Image noise - Wikipedia](https://en.wikipedia.org/wiki/Image_noise)
 - [OpenCV Image Denoising](https://docs.opencv.org/4.x/d5/d69/tutorial_py_non_local_means.html)
+
 
