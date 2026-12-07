@@ -2,14 +2,14 @@
 Title | ML PreP DataAug Synthetic
 -- | --
 Created @ | `2026-12-07T14:45:20Z`
-Updated @| `2026-12-07T14:45:20Z`
+Updated @| `2026-12-07T15:01:48Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1747)
 
 ---
 # 合成数据、域随机化与域适应
 
-真实数据昂贵、稀缺或存在隐私问题（缺陷、自动驾驶极端场景、医学、机器人抓取）。用渲染引擎或生成模型合成数据，并配合域随机化和域适应缩小“合成与真实”的差距（sim-to-real gap），已成为重要的数据来源。基础增强见 [基础数据增强](ML_PreP_DataAug_Geometric)。
+真实数据昂贵、稀缺或存在隐私问题（缺陷、自动驾驶极端场景、医学、机器人抓取）。用渲染引擎或生成模型合成数据，并配合域随机化和域适应缩小“合成与真实”的差距（sim-to-real gap），已成为重要的数据来源。基础增强见 [基础数据增强](1745_ML_PreP_DataAug_Geometric.md)。
 
 ## 合成数据的优势与代价
 
@@ -27,7 +27,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1747)
 | 途径 | 说明 | 代表 |
 |---|---|---|
 | 渲染引擎 | 用 3D 模型 + 光照 + 材质渲染，输出完美标注 | BlenderProc、NVIDIA Omniverse Replicator、Unity Perception、Unreal、Isaac Sim |
-| 贴图合成（Copy-Paste） | 把抠出的目标粘贴到不同背景上 | Cut-Paste-Learn，见 [Mosaic/Copy-Paste](ML_PreP_DataAug_MixMosaic) |
+| 贴图合成（Copy-Paste） | 把抠出的目标粘贴到不同背景上 | Cut-Paste-Learn，见 [Mosaic/Copy-Paste](1746_ML_PreP_DataAug_MixMosaic.md) |
 | 生成模型 | 用 GAN / 扩散模型生成图像，再用条件或预标注得到标签 | [缺陷图片生成](0403_x_DefectGen.md)、[异常缺陷生成](0517_ML_Tasks_Image_Anomaly_Synthesis.md)、[ControlNet](0407_paper_ControlNet.md) |
 | 物理仿真 | 传感器级仿真（LiDAR、相机噪声） | CARLA、AirSim |
 
@@ -95,7 +95,7 @@ $$
 6. 生成模型合成缺陷时，检查标注（缺陷位置/掩码）是否与生成内容一致，避免“标签噪声”；
 7. 记录合成数据的版本与参数，保证可复现。
 
-适用场景：工业缺陷检测（见 [缺陷检测项目](CV_Practice_Defect)）、机器人抓取与位姿估计（如 [FoundationPose](0549_paper_FoundationPose.md) 使用大规模合成数据训练）、自动驾驶。
+适用场景：工业缺陷检测（见 [缺陷检测项目](1632_CV_Practice_Defect.md)）、机器人抓取与位姿估计（如 [FoundationPose](0549_paper_FoundationPose.md) 使用大规模合成数据训练）、自动驾驶。
 
 ## Reference
 
@@ -103,4 +103,5 @@ $$
 - [Ganin et al., Domain-Adversarial Training of Neural Networks](https://arxiv.org/abs/1505.07818)
 - [Denninger et al., BlenderProc](https://arxiv.org/abs/1911.01911)
 - [Nikolenko, Synthetic Data for Deep Learning](https://arxiv.org/abs/1909.11512)
+
 
