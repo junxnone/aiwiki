@@ -3,7 +3,7 @@
 | Title     | ML Tasks Image FineGrained                             |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:29:00Z`                                 |
-| Updated @ | `2026-12-07T14:29:00Z`                                 |
+| Updated @ | `2026-12-07T14:58:36Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1700) |
 
@@ -60,17 +60,18 @@ $$ B=\\sum\_{l}f\_A(l),f\_B(l)^{\\top} $$
 ### ViT 注意力选择 patch
 
 TransFG 用各层注意力权重逐层相乘得到每个 patch 的重要性，选出最重要的若干 patch，在最后一层 Transformer
-上单独处理，聚焦判别局部。也可用自监督特征（见 [DINOv2](ML_SSL_DINOv2)）的注意力图作为定位线索。
+上单独处理，聚焦判别局部。也可用自监督特征（见
+[DINOv2](1679_ML_SSL_DINOv2.md)）的注意力图作为定位线索。
 
 ## 实践建议
 
-1.  先用强预训练模型迁移学习（见 [迁移学习](ML_Transfer_Finetune)），提升输入分辨率（448 而非
+1.  先用强预训练模型迁移学习（见 [迁移学习](1676_ML_Transfer_Finetune.md)），提升输入分辨率（448 而非
     224），往往比换复杂结构更有效。
 2.  数据增强以保持局部纹理为主：随机裁剪、轻度颜色抖动；谨慎使用会破坏纹理的增强。
 3.  加入标签平滑或 Mixup 缓解过拟合；使用度量学习损失辅助区分近类。
 4.  误差分析：看混淆矩阵，找最易混淆的类对，补充这些类别的数据或标注细粒度属性。
 5.  数据集：CUB-200-2011（鸟）、Stanford Cars、FGVC-Aircraft、iNaturalist（长尾，见
-    [长尾识别](ML_Tasks_Image_LongTail)）。
+    [长尾识别](1701_ML_Tasks_Image_LongTail.md)）。
 
 ## 工业场景
 
