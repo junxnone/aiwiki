@@ -3,7 +3,7 @@
 | Title     | ML Op Convolution Depthwise                            |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:19:14Z`                                 |
-| Updated @ | `2026-12-07T14:19:14Z`                                 |
+| Updated @ | `2026-12-07T14:55:57Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1668) |
 
@@ -65,7 +65,7 @@ def dw_sep(cin, cout, stride=1):
 ```
 
 Depthwise 即 `groups = in_channels` 的分组卷积，分组卷积见
-[分组卷积与通道混洗](ML_Op_Convolution_Group)。
+[分组卷积与通道混洗](1672_ML_Op_Convolution_Group.md)。
 
 ## 局限与注意
 
