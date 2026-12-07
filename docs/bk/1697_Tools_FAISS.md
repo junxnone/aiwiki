@@ -3,7 +3,7 @@
 | Title     | Tools FAISS                                            |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:27:52Z`                                 |
-| Updated @ | `2026-12-07T14:27:52Z`                                 |
+| Updated @ | `2026-12-07T14:58:24Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1697) |
 
@@ -14,7 +14,7 @@
 FAISS（Facebook AI Similarity Search）是 Meta 开源的向量检索库，支持 CPU 与
 GPU，提供暴力检索、IVF、PQ、HNSW 等多种索引，用于图像检索、推荐、RAG 向量库等。算法原理见
 [ANN](0103_ML_NNS_ANN.md)、[IVF 与
-PQ](ML_NNS_ANN_IVFPQ)、[HNSW](0334_ML_NNS_ANN_HNSW.md)。
+PQ](1696_ML_NNS_ANN_IVFPQ.md)、[HNSW](0334_ML_NNS_ANN_HNSW.md)。
 
 ## 安装
 
@@ -71,10 +71,6 @@ index.nprobe = 16           # IVF 的搜索簇数
 
 表中是经验规则；调参指标是召回率@K 与延迟，以暴力检索结果为真值评估。
 
-``` python
-gt_D, gt_I = faiss.IndexFlatL2(d).add(xb) or None  # 示意：先用 Flat 得到真值，再计算 recall@K
-```
-
 ## 持久化与 GPU
 
 ``` python
@@ -86,9 +82,8 @@ gpu_index = faiss.index_cpu_to_gpu(res, 0, index)   # 移到 GPU 0
 
 ## 实际建议
 
-  - 图像检索：用 [DINOv2](ML_SSL_DINOv2) 或 [CLIP](0448_paper_CLIP.md)
-    提取特征，归一化后入库，见
-    [CBIR](0155_ML_Tasks_Image_Retrieval_CBIR.md)。
+  - 图像检索：用 [DINOv2](1679_ML_SSL_DINOv2.md) 或 [CLIP](0448_paper_CLIP.md)
+    提取特征，归一化后入库，见 [CBIR](0155_ML_Tasks_Image_Retrieval_CBIR.md)。
   - 数据持续增加：IVF/PQ 需要定期重新训练；HNSW 支持增量添加，但不支持删除（可用标记软删除）。
   - 过滤检索（按元数据过滤）：FAISS 原生支持有限，规模大时考虑 Milvus、Qdrant 等向量数据库（底层也常用 FAISS 或
     HNSW）。
