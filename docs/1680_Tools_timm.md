@@ -2,7 +2,7 @@
 Title | Tools timm
 -- | --
 Created @ | `2026-12-07T14:22:03Z`
-Updated @| `2026-12-07T14:22:03Z`
+Updated @| `2026-12-07T14:56:50Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1680)
 
@@ -35,7 +35,7 @@ tf = timm.data.create_transform(**cfg)
 
 常用功能：
 
-- `num_classes`：自动替换分类头，便于微调（见 [迁移学习](ML_Transfer_Finetune)）。
+- `num_classes`：自动替换分类头，便于微调（见 [迁移学习](1676_ML_Transfer_Finetune.md)）。
 - `features_only=True, out_indices=(1,2,3,4)`：返回多尺度特征图，作为检测、分割的骨干。
 - `drop_path_rate`：随机深度；`global_pool`：池化方式。
 - `model.pretrained_cfg`：查看训练所用的预处理参数，保证推理一致。
@@ -55,7 +55,7 @@ model = resnet50(weights=w).eval()
 preprocess = w.transforms()            # 与该权重配套的预处理
 ```
 
-此外 `torchvision.ops` 提供 `nms`、`roi_align`、`box_iou` 等通用算子，`torchvision.transforms.v2` 支持对图像、框、掩码同步变换（见 [数据增强](ML_PreP_DataAug_Geometric)）。
+此外 `torchvision.ops` 提供 `nms`、`roi_align`、`box_iou` 等通用算子，`torchvision.transforms.v2` 支持对图像、框、掩码同步变换（见 [数据增强](1745_ML_PreP_DataAug_Geometric.md)）。
 
 ## 选型建议
 
@@ -63,8 +63,8 @@ preprocess = w.transforms()            # 与该权重配套的预处理
 |---|---|
 | 快速基线 | `resnet50`、`convnext_tiny`、`efficientnet_b0` |
 | 轻量部署 | `mobilenetv3`、`efficientnet_lite`，见 [MobileNet](0045_ML_Tasks_Image_Classification_MobileNet.md) |
-| 高精度 | `convnext`、[Swin](ML_Transformer_Swin)、`eva02` |
-| 自监督特征 | [DINOv2](ML_SSL_DINOv2) |
+| 高精度 | `convnext`、[Swin](1674_ML_Transformer_Swin.md)、`eva02` |
+| 自监督特征 | [DINOv2](1679_ML_SSL_DINOv2.md) |
 | 检测 / 分割 | torchvision 或 Ultralytics、MMDetection |
 
 ## 注意事项
@@ -77,4 +77,5 @@ preprocess = w.transforms()            # 与该权重配套的预处理
 
 - [timm](https://github.com/huggingface/pytorch-image-models)
 - [torchvision models](https://pytorch.org/vision/stable/models.html)
+
 
