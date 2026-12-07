@@ -2,7 +2,7 @@
 Title | ML Tasks Image Detection FCOS
 -- | --
 Created @ | `2026-12-07T14:24:00Z`
-Updated @| `2026-12-07T14:24:00Z`
+Updated @| `2026-12-07T14:57:21Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1685)
 
@@ -47,7 +47,7 @@ $$
 其中：
 
 - 越靠近中心，左右、上下距离越接近，值越接近 1；在边缘处接近 0
-- 推理时，最终得分 = 分类得分 × center-ness，抑制低质量框，再做 NMS（见 [NMS](ML_Tasks_Image_Detection_NMS)）
+- 推理时，最终得分 = 分类得分 × center-ness，抑制低质量框，再做 NMS（见 [NMS](1692_ML_Tasks_Image_Detection_NMS.md)）
 
 ## 结构与损失
 
@@ -74,10 +74,11 @@ flowchart LR
 | 超参 | anchor 尺寸、比例、IoU 阈值 | 尺度范围、center-ness |
 | 精度 | 相当 | 相当或略高 |
 
-表中对比两者。FCOS 启发了后续 ATSS（自适应分配）、TOOD、[解耦头与 Anchor-Free](ML_Tasks_Image_Detection_Decoupled) 等设计。
+表中对比两者。FCOS 启发了后续 ATSS（自适应分配）、TOOD、[解耦头与 Anchor-Free](1682_ML_Tasks_Image_Detection_Decoupled.md) 等设计。
 
 ## Reference
 
 - [Tian et al., FCOS](https://arxiv.org/abs/1904.01355)
 - [Zhang et al., ATSS](https://arxiv.org/abs/1912.02424)
+
 
