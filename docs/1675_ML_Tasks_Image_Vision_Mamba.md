@@ -2,7 +2,7 @@
 Title | ML Tasks Image Vision Mamba
 -- | --
 Created @ | `2026-12-07T14:20:46Z`
-Updated @| `2026-12-07T14:20:46Z`
+Updated @| `2026-12-07T14:56:27Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1675)
 
@@ -72,7 +72,7 @@ flowchart LR
 
 ## 现状与评价
 
-- 在 ImageNet 分类、COCO 检测、ADE20K 分割上，VMamba 等达到与 [Swin](ML_Transformer_Swin) 相近甚至更好的精度，且在高分辨率输入下吞吐更高。
+- 在 ImageNet 分类、COCO 检测、ADE20K 分割上，VMamba 等达到与 [Swin](1674_ML_Transformer_Swin.md) 相近甚至更好的精度，且在高分辨率输入下吞吐更高。
 - 但在训练效率、精度上限、生态与部署支持方面尚不及成熟的 CNN / Transformer；有研究指出对于分类任务，Mamba 并非必要。
 - 适用建议：输入分辨率高、序列长（遥感、医学、视频）时值得尝试；一般场景优先成熟骨干。
 
@@ -81,4 +81,5 @@ flowchart LR
 - [Gu & Dao, Mamba: Linear-Time Sequence Modeling with Selective State Spaces](https://arxiv.org/abs/2312.00752)
 - [Zhu et al., Vision Mamba](https://arxiv.org/abs/2401.09417)
 - [Liu et al., VMamba](https://arxiv.org/abs/2401.10166)
+
 
