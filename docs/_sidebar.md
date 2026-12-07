@@ -1676,6 +1676,7 @@
       - [2:4 稀疏推理](/1033_MO_Pruning_LLM_Sparse24)
       - [SparseGPT 与 Wanda](/1034_MO_Pruning_LLM_SparseGPTWanda)
       - [层剪枝与深度压缩](/1035_MO_Pruning_LLM_LayerPruning)
+      - [CNN 结构化剪枝](/1748_MO_Pruning_CNN)
     - [知识蒸馏](/0207_MO_KD)
       - [知识蒸馏发展历史](/0336_MO_KD_Timeline)
       - [Distilling the Knowledge in a Neural Network](/0208_MO_KD_s)
@@ -1699,6 +1700,8 @@
     - [编译优化 torch.compile](/1039_MO_Compile_TorchCompile)
     - [算子融合与 Triton](/1040_MO_Compile_Triton)
     - [推理图优化](/1041_MO_Compile_GraphOptimization)
+    - Postprocess
+      - [NMS 的 CPU 与 GPU 实现，及后处理融合进模型](/1749_MO_Postprocess_NMS)
   - [OpenVINO](/0185_Tools_OV)
     - [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)
     - [安装与环境配置](/0933_Tools_OV_Install)
@@ -1745,6 +1748,7 @@
     - [Workbench](/0178_Tools_OV_Workbench)
     - [DevCloud](/0179_Tools_OV_DevCloud)
     - [~~POT~~](/0177_Tools_OV_POT)
+    - [OpenVINO 同步与异步推理](/1750_Tools_OV_AsyncInfer)
 - [工具与框架](/0415_Tools)
   - [Numpy](/0328_Tools_Numpy)
   - [Eigen](/0303_Tools_Eigen)
@@ -1780,6 +1784,8 @@
   - [论文阅读相关](/0072_Tools_ReadPapers)
   - [Training & Inference Tools History](/0005_Tools_TIHistory)
   - [FAISS 使用](/1697_Tools_FAISS)
+  - Jetson
+    - [Jetson 平台与 TensorRT](/1751_Tools_Jetson_TensorRT)
   - [Ultralytics 训练流程](/1681_Tools_Ultralytics)
   - [timm 与 torchvision 模型库](/1680_Tools_timm)
 - [论文 Papers](/0386_paper)
@@ -1844,4 +1850,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2246181207</sub></kbd>
+<kbd><sub>@2248011207</sub></kbd>

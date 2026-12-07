@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-07 22:47&nbsp;&nbsp; [Jetson 平台与 TensorRT](/1751_Tools_Jetson_TensorRT)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jetson :bookmark:TensorRT
+- 2026-12-07 22:46&nbsp;&nbsp; [OpenVINO 同步与异步推理](/1750_Tools_OV_AsyncInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AsyncInfer
+- 2026-12-07 22:46&nbsp;&nbsp; [NMS 的 CPU 与 GPU 实现，及后处理融合进模型](/1749_MO_Postprocess_NMS)&nbsp;&nbsp; :bookmark:MO :bookmark:Postprocess :bookmark:NMS
+- 2026-12-07 22:46&nbsp;&nbsp; [CNN 结构化剪枝](/1748_MO_Pruning_CNN)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:CNN
 - 2026-12-07 22:45&nbsp;&nbsp; [合成数据、域随机化与域适应](/1747_ML_PreP_DataAug_Synthetic)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:Synthetic
 - 2026-12-07 22:45&nbsp;&nbsp; [Mixup、CutMix 与 Mosaic](/1746_ML_PreP_DataAug_MixMosaic)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:MixMosaic
 - 2026-12-07 22:45&nbsp;&nbsp; [基础数据增强：几何、色彩与标注同步变换](/1745_ML_PreP_DataAug_Geometric)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:Geometric
@@ -1717,6 +1721,10 @@
 
 #### **Updated**
 
+- 2026-12-07 22:47&nbsp;&nbsp; [Jetson 平台与 TensorRT](/1751_Tools_Jetson_TensorRT)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jetson :bookmark:TensorRT
+- 2026-12-07 22:46&nbsp;&nbsp; [OpenVINO 同步与异步推理](/1750_Tools_OV_AsyncInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AsyncInfer
+- 2026-12-07 22:46&nbsp;&nbsp; [NMS 的 CPU 与 GPU 实现，及后处理融合进模型](/1749_MO_Postprocess_NMS)&nbsp;&nbsp; :bookmark:MO :bookmark:Postprocess :bookmark:NMS
+- 2026-12-07 22:46&nbsp;&nbsp; [CNN 结构化剪枝](/1748_MO_Pruning_CNN)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:CNN
 - 2026-12-07 22:45&nbsp;&nbsp; [合成数据、域随机化与域适应](/1747_ML_PreP_DataAug_Synthetic)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:Synthetic
 - 2026-12-07 22:45&nbsp;&nbsp; [Mixup、CutMix 与 Mosaic](/1746_ML_PreP_DataAug_MixMosaic)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:MixMosaic
 - 2026-12-07 22:45&nbsp;&nbsp; [基础数据增强：几何、色彩与标注同步变换](/1745_ML_PreP_DataAug_Geometric)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:Geometric

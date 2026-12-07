@@ -7813,6 +7813,42 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki MO Pruning CNN",
+      "group": 3,
+      "title": "CNN 结构化剪枝",
+      "url": "https://junxnone.github.io/aiwiki/#/1748_MO_Pruning_CNN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Postprocess NMS",
+      "group": 3,
+      "title": "NMS 的 CPU 与 GPU 实现，及后处理融合进模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1749_MO_Postprocess_NMS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV AsyncInfer",
+      "group": 3,
+      "title": "OpenVINO 同步与异步推理",
+      "url": "https://junxnone.github.io/aiwiki/#/1750_Tools_OV_AsyncInfer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools Jetson TensorRT",
+      "group": 3,
+      "title": "Jetson 平台与 TensorRT",
+      "url": "https://junxnone.github.io/aiwiki/#/1751_Tools_Jetson_TensorRT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -17579,6 +17615,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV AsyncInfer",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki MO KD",
       "target": "aiwiki MO KD s",
       "value": 3,
@@ -19254,6 +19297,13 @@
     {
       "source": "aiwiki MO Pruning",
       "target": "aiwiki MO Pruning History",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki MO Pruning",
+      "target": "aiwiki MO Pruning CNN",
       "value": 3,
       "visible": true,
       "expand": true
