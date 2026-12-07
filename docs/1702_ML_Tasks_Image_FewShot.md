@@ -2,7 +2,7 @@
 Title | ML Tasks Image FewShot
 -- | --
 Created @ | `2026-12-07T14:29:08Z`
-Updated @| `2026-12-07T14:29:08Z`
+Updated @| `2026-12-07T14:58:45Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1702)
 
@@ -49,7 +49,7 @@ flowchart LR
 
 因此现在的少样本通常这样做：
 
-1. 用 [DINOv2](ML_SSL_DINOv2) / CLIP 等强预训练模型提取特征。
+1. 用 [DINOv2](1679_ML_SSL_DINOv2.md) / CLIP 等强预训练模型提取特征。
 2. 对支持样本特征求原型或训练逻辑回归，对查询样本分类。
 
 ## 基于 CLIP 的少样本
@@ -81,8 +81,8 @@ $$
 
 - 样本极少且类别可用文字描述：直接用 CLIP 零样本，再用 1–4 张图增强。
 - 类别难以用文字描述（具体零件、缺陷）：用 DINOv2 特征 + 最近原型 / 线性头。
-- 少量数据 + 需要定位：用开放词汇检测（见 [OWL-ViT](ML_Tasks_Image_Detection_OWLViT)）或 SAM 辅助。
-- 微调策略见 [迁移学习](ML_Transfer_Finetune)；类别不均衡见 [长尾识别](ML_Tasks_Image_LongTail)。
+- 少量数据 + 需要定位：用开放词汇检测（见 [OWL-ViT](1688_ML_Tasks_Image_Detection_OWLViT.md)）或 SAM 辅助。
+- 微调策略见 [迁移学习](1676_ML_Transfer_Finetune.md)；类别不均衡见 [长尾识别](1701_ML_Tasks_Image_LongTail.md)。
 
 ## Reference
 
@@ -90,4 +90,5 @@ $$
 - [Chen et al., A Closer Look at Few-shot Classification](https://arxiv.org/abs/1904.04232)
 - [Zhou et al., Learning to Prompt for Vision-Language Models (CoOp)](https://arxiv.org/abs/2109.01134)
 - [Zhang et al., Tip-Adapter](https://arxiv.org/abs/2207.09519)
+
 
