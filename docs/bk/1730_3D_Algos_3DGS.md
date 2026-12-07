@@ -3,7 +3,7 @@
 | Title     | 3D Algos 3DGS                                          |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:39:19Z`                                 |
-| Updated @ | `2026-12-07T14:39:19Z`                                 |
+| Updated @ | `2026-12-07T15:00:37Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1730) |
 
@@ -13,7 +13,7 @@
 
 3DGS（Kerbl 等，SIGGRAPH 2023）用数百万个三维高斯椭球显式表示场景，通过可微的光栅化（splatting）渲染，既能达到
 NeRF 级别的质量，又能做到 1080p 实时渲染（≥ 100 FPS），训练仅需几十分钟。对比隐式方法见
-[NeRF](3D_Algos_NeRF)。
+[NeRF](1729_3D_Algos_NeRF.md)。
 
 ## 场景表示
 
@@ -35,7 +35,7 @@ x-\\boldsymbol\\mu)\\Big),\\qquad \\Sigma=R,S,S^{\\top}R^{\\top} $$
 其中：
 
   - $\\mathbf x$：三维空间中的点；$\\boldsymbol\\mu$：高斯中心
-  - $R$：由四元数表示的旋转矩阵（见 [旋转表示](3D_Rotation)）；$S$：三轴缩放的对角矩阵
+  - $R$：由四元数表示的旋转矩阵（见 [旋转表示](1723_3D_Rotation.md)）；$S$：三轴缩放的对角矩阵
   - 用 $R,S$ 参数化是为了在梯度下降中始终保持 $\\Sigma$ 为合法的协方差矩阵
 
 ## 渲染：投影与 α 混合
@@ -109,7 +109,8 @@ python train.py -s data/scene          # data/scene 含 images/ 与 sparse/ (COL
 python render.py -m output/xxxx
 ```
 
-初始化依赖 SfM（见 [SfM](3D_Algos_SfM)）；若没有 COLMAP 结果，可用 DUSt3R、VGGT 等估计。
+初始化依赖 SfM（见 [SfM](1727_3D_Algos_SfM.md)）；若没有 COLMAP 结果，可用 DUSt3R、VGGT
+等估计。
 
 ## 优缺点与扩展
 
@@ -122,7 +123,7 @@ python render.py -m output/xxxx
 | 动态场景      | 4DGS、Deformable 3DGS                           |
 | SLAM / 生成 | SplaTAM、GS-SLAM；DreamGaussian 等文本/图像到三维        |
 
-应用：新视角合成、数字孪生、AR/VR、机器人场景表示、与 [SLAM](3D_Algos_SLAM) 结合做稠密建图。
+应用：新视角合成、数字孪生、AR/VR、机器人场景表示、与 [SLAM](1728_3D_Algos_SLAM.md) 结合做稠密建图。
 
 ## Reference
 
