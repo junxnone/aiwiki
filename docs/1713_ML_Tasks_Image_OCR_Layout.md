@@ -2,14 +2,14 @@
 Title | ML Tasks Image OCR Layout
 -- | --
 Created @ | `2026-12-07T14:32:56Z`
-Updated @| `2026-12-07T14:32:56Z`
+Updated @| `2026-12-07T14:59:34Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1713)
 
 ---
 # 版面分析与检测
 
-版面分析（Layout Analysis）把文档页面划分为标题、正文、图片、表格、公式、页眉页脚等区域，并确定阅读顺序。它是文档解析流水线的第一步，决定后续用哪种识别器处理每个区域。OCR 总览见 [OCR 总览](0200_ML_Tasks_Image_OCR.md)，完整流程见 [文档解析流水线](ML_Tasks_Image_OCR_DocParsing)。
+版面分析（Layout Analysis）把文档页面划分为标题、正文、图片、表格、公式、页眉页脚等区域，并确定阅读顺序。它是文档解析流水线的第一步，决定后续用哪种识别器处理每个区域。OCR 总览见 [OCR 总览](0200_ML_Tasks_Image_OCR.md)，完整流程见 [文档解析流水线](1716_ML_Tasks_Image_OCR_DocParsing.md)。
 
 ## 任务定义
 
@@ -45,7 +45,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1713)
 | PubLayNet | 约 36 万页医学论文页面，5 类，自动标注 |
 | DocLayNet | 8 万页，覆盖财报、专利、手册等多种文档，11 类，人工标注 |
 | D4LA、M6Doc | 多样化文档与更细分类 |
-| PubTables-1M | 侧重表格，见 [表格结构识别](ML_Tasks_Image_OCR_Table) |
+| PubTables-1M | 侧重表格，见 [表格结构识别](1714_ML_Tasks_Image_OCR_Table.md) |
 
 ## 阅读顺序
 
@@ -71,9 +71,9 @@ res = YOLO("doclayout_yolo.pt")(image)
 ## 实践要点
 
 - 页面分辨率：检测输入通常需要 1024 以上，小字号元素才不致丢失。
-- 对跨页、旋转（先做方向矫正与去畸变，见 [畸变](Media_Image_Camera_Distortion)）、手机拍摄的透视（用 [透视变换](0345_Media_Image_PT.md) 校正）要预处理。
+- 对跨页、旋转（先做方向矫正与去畸变，见 [畸变](1644_Media_Image_Camera_Distortion.md)）、手机拍摄的透视（用 [透视变换](0345_Media_Image_PT.md) 校正）要预处理。
 - 领域迁移：在目标文档类型（发票、合同、论文）上用几百页微调，收益大于更换更大模型。
-- 后处理：按类别做 [NMS](ML_Tasks_Image_Detection_NMS)，并合并重叠的文本块。
+- 后处理：按类别做 [NMS](1692_ML_Tasks_Image_Detection_NMS.md)，并合并重叠的文本块。
 
 ## Reference
 
@@ -81,4 +81,5 @@ res = YOLO("doclayout_yolo.pt")(image)
 - [Pfitzmann et al., DocLayNet](https://arxiv.org/abs/2206.01062)
 - [Huang et al., LayoutLMv3](https://arxiv.org/abs/2204.08387)
 - [Shen et al., LayoutParser](https://arxiv.org/abs/2103.15348)
+
 
