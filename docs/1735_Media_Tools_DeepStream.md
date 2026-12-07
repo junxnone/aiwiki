@@ -2,7 +2,7 @@
 Title | Media Tools DeepStream
 -- | --
 Created @ | `2026-12-07T14:41:01Z`
-Updated @| `2026-12-07T14:41:01Z`
+Updated @| `2026-12-07T15:00:59Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1735)
 
@@ -45,7 +45,7 @@ flowchart LR
 | `nvv4l2decoder` | 硬件解码 |
 | `nvstreammux` | 多路合批，设置 batch-size、宽高 |
 | `nvinfer` | TensorRT 推理，配置文件指定模型、精度（FP16/INT8）、后处理 |
-| `nvtracker` | 多目标跟踪（IOU、NvDCF、DeepSORT），见 [多目标跟踪](ML_Tasks_Image_Tracking_SORT) |
+| `nvtracker` | 多目标跟踪（IOU、NvDCF、DeepSORT），见 [多目标跟踪](1703_ML_Tasks_Image_Tracking_SORT.md) |
 | `nvdsanalytics` | 区域入侵、越线、计数 |
 | `nvmsgconv` / `nvmsgbroker` | 输出元数据到 Kafka / MQTT |
 
@@ -98,15 +98,16 @@ gst-launch-1.0 urisourcebin uri=rtsp://ip/s ! decodebin3 \
 2. **零拷贝**：解码后帧保持在显存，避免 `videoconvert` 把帧拉回 CPU；缩放与色彩转换用 GPU/VPP 元件。
 3. **批处理**：合批提高推理利用率，但加大延迟；batch 取路数的整数倍；设置 `batched-push-timeout` 避免等待。
 4. **降频分析**：不必每帧推理，隔 N 帧检测、其余帧用跟踪器预测（`interval` 参数），可以成倍提升路数。
-5. **模型优化**：INT8 / FP16 量化，见 [量化总览](0312_MO_Quantization.md)；选择更小的模型；把 NMS 等后处理融合（见 [NMS 实现](MO_Postprocess_NMS)）。
+5. **模型优化**：INT8 / FP16 量化，见 [量化总览](0312_MO_Quantization.md)；选择更小的模型；把 NMS 等后处理融合（见 [NMS 实现](1749_MO_Postprocess_NMS.md)）。
 6. **队列与背压**：在耗时元件前加 `queue`，设置 `leaky=downstream` 在过载时丢帧而不是堆积延迟。
-7. **监控**：看各路帧率、GPU 利用率、解码引擎利用率、CPU 占用；用 `GST_DEBUG` 与 tracer 定位热点（见 [GPU 利用率](x_Pipeline_Serving)）。
+7. **监控**：看各路帧率、GPU 利用率、解码引擎利用率、CPU 占用；用 `GST_DEBUG` 与 tracer 定位热点（见 [GPU 利用率](1757_x_Pipeline_Serving.md)）。
 
 经验：在目标硬件上以“路数 × 帧率”为指标做基线，逐项开启上述优化并记录收益；一路 1080p@25fps 的 H.264 流解码开销远小于推理，通常瓶颈在推理与后处理。
 
 ## Reference
 
 - [NVIDIA DeepStream SDK](https://developer.nvidia.com/deepstream-sdk)
-- [Intel DL Streamer](https://github.com/open-edge-platform/edge-ai-libraries/tree/main/libraries/dl-streamer)
+- [Intel DL Streamer](https://dlstreamer.github.io/)
 - [GStreamer Documentation](https://gstreamer.freedesktop.org/documentation/)
+
 
