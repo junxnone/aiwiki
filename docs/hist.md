@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-07 22:26&nbsp;&nbsp; [图像抠图](/1695_ML_Tasks_Image_Matting)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Matting
+- 2026-12-07 22:26&nbsp;&nbsp; [SAM 2](/1694_ML_Tasks_Image_Segmentation_SAM2)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Segmentation :bookmark:SAM2
+- 2026-12-07 22:26&nbsp;&nbsp; [Mask2Former 与全景分割](/1693_ML_Tasks_Image_Segmentation_Mask2Former)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Segmentation :bookmark:Mask2Former
 - 2026-12-07 22:25&nbsp;&nbsp; [NMS、Soft-NMS 与 WBF](/1692_ML_Tasks_Image_Detection_NMS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:NMS
 - 2026-12-07 22:25&nbsp;&nbsp; [Anchor 设计与聚类](/1691_ML_Tasks_Image_Detection_Anchor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:Anchor
 - 2026-12-07 22:25&nbsp;&nbsp; [旋转框检测](/1690_ML_Tasks_Image_Detection_OBB)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:OBB
@@ -1662,6 +1665,9 @@
 
 #### **Updated**
 
+- 2026-12-07 22:26&nbsp;&nbsp; [图像抠图](/1695_ML_Tasks_Image_Matting)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Matting
+- 2026-12-07 22:26&nbsp;&nbsp; [SAM 2](/1694_ML_Tasks_Image_Segmentation_SAM2)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Segmentation :bookmark:SAM2
+- 2026-12-07 22:26&nbsp;&nbsp; [Mask2Former 与全景分割](/1693_ML_Tasks_Image_Segmentation_Mask2Former)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Segmentation :bookmark:Mask2Former
 - 2026-12-07 22:25&nbsp;&nbsp; [NMS、Soft-NMS 与 WBF](/1692_ML_Tasks_Image_Detection_NMS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:NMS
 - 2026-12-07 22:25&nbsp;&nbsp; [Anchor 设计与聚类](/1691_ML_Tasks_Image_Detection_Anchor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:Anchor
 - 2026-12-07 22:25&nbsp;&nbsp; [旋转框检测](/1690_ML_Tasks_Image_Detection_OBB)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:OBB

@@ -9415,6 +9415,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks Image Matting",
+      "group": 4,
+      "title": "图像抠图",
+      "url": "https://junxnone.github.io/aiwiki/#/1695_ML_Tasks_Image_Matting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification LeNet",
       "group": 5,
       "title": "LeNet",
@@ -14738,6 +14747,24 @@
       "group": 5,
       "title": "NMS、Soft-NMS 与 WBF",
       "url": "https://junxnone.github.io/aiwiki/#/1692_ML_Tasks_Image_Detection_NMS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Segmentation Mask2Former",
+      "group": 5,
+      "title": "Mask2Former 与全景分割",
+      "url": "https://junxnone.github.io/aiwiki/#/1693_ML_Tasks_Image_Segmentation_Mask2Former",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Segmentation SAM2",
+      "group": 5,
+      "title": "SAM 2",
+      "url": "https://junxnone.github.io/aiwiki/#/1694_ML_Tasks_Image_Segmentation_SAM2",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -20416,6 +20443,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image Matting",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki 3D Cloud Features",
       "target": "aiwiki 3D Cloud Features PFH",
       "value": 4,
@@ -21076,6 +21110,20 @@
     {
       "source": "aiwiki ML Tasks Image Segmentation",
       "target": "aiwiki ML Tasks Image Segmentation PSPNet",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Segmentation",
+      "target": "aiwiki ML Tasks Image Segmentation Mask2Former",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Segmentation",
+      "target": "aiwiki ML Tasks Image Segmentation SAM2",
       "value": 5,
       "visible": true,
       "expand": true

@@ -445,6 +445,8 @@
     - [Instance Segmentation 实例分割](/0167_ML_Tasks_Image_Segmentation_Instance)
     - [MaskRCNN](/0163_ML_Tasks_Image_Segmentation_MaskRCNN)
     - [Mask Scoring RCNN](/0164_ML_Tasks_Image_Segmentation_MSRCNN)
+    - [Mask2Former 与全景分割](/1693_ML_Tasks_Image_Segmentation_Mask2Former)
+    - [SAM 2](/1694_ML_Tasks_Image_Segmentation_SAM2)
   - [Image Retrieval](/0278_ML_Tasks_Image_Retrieval)
     - [CBIR](/0155_ML_Tasks_Image_Retrieval_CBIR)
       - [VLAD](/0154_ML_Tasks_Image_Retrieval_CBIR_VLAD)
@@ -480,6 +482,7 @@
   - [Metric Learning](/0157_ML_Tasks_MetricLearning)
   - [Motion Detection 运动侦测](/0243_ML_Tasks_MD)
   - [Specular Highlight Removal](/0540_ML_Tasks_Image_SHR)
+  - [图像抠图](/1695_ML_Tasks_Image_Matting)
   - [视觉任务对照与选型](/1628_ML_Tasks_Image_TaskTable)
   - Vision
     - [状态空间模型用于视觉](/1675_ML_Tasks_Image_Vision_Mamba)
@@ -1780,4 +1783,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2226361207</sub></kbd>
+<kbd><sub>@2227301207</sub></kbd>
