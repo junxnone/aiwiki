@@ -2,7 +2,7 @@
 Title | Media Video RTSP
 -- | --
 Created @ | `2026-12-07T14:40:53Z`
-Updated @| `2026-12-07T14:40:53Z`
+Updated @| `2026-12-07T15:00:50Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1733)
 
@@ -93,15 +93,16 @@ ffplay -rtsp_transport tcp rtsp://ip/stream
 gst-launch-1.0 rtspsrc location=rtsp://ip/stream latency=100 ! rtph264depay ! h264parse ! avdec_h264 ! autovideosink
 ```
 
-[FFmpeg](0774_Media_Tools_FFmpeg.md) 与 [GStreamer](0109_Media_Tools_GStreamer.md) 都能收取 RTSP；GStreamer 的 `latency` 参数控制抖动缓冲。服务端可用 MediaMTX（rtsp-simple-server）转发和重新分发。多路接入见 [多路视频吞吐](Media_Tools_DeepStream)。
+[FFmpeg](0774_Media_Tools_FFmpeg.md) 与 [GStreamer](0109_Media_Tools_GStreamer.md) 都能收取 RTSP；GStreamer 的 `latency` 参数控制抖动缓冲。服务端可用 MediaMTX（rtsp-simple-server）转发和重新分发。多路接入见 [多路视频吞吐](1735_Media_Tools_DeepStream.md)。
 
 ## 局限
 
-RTSP 不适合直接在浏览器播放（没有原生支持），需要转 WebRTC / HLS / WebSocket-FLV，见 [WebRTC](Media_Video_WebRTC)。
+RTSP 不适合直接在浏览器播放（没有原生支持），需要转 WebRTC / HLS / WebSocket-FLV，见 [WebRTC](1734_Media_Video_WebRTC.md)。
 
 ## Reference
 
 - [RFC 2326 RTSP](https://www.rfc-editor.org/rfc/rfc2326) / [RFC 7826 RTSP 2.0](https://www.rfc-editor.org/rfc/rfc7826)
 - [RFC 3550 RTP](https://www.rfc-editor.org/rfc/rfc3550)
 - [RFC 6184 RTP Payload Format for H.264 Video](https://www.rfc-editor.org/rfc/rfc6184)
+
 
