@@ -2,7 +2,7 @@
 Title | ML Tasks Image Detection NMS
 -- | --
 Created @ | `2026-12-07T14:25:36Z`
-Updated @| `2026-12-07T14:25:36Z`
+Updated @| `2026-12-07T14:58:02Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1692)
 
@@ -34,7 +34,7 @@ IoU 的定义见 [IoU](0383_ML_Metrics_Detection_IoU.md)。实践要点：
 - 按类别分别做 NMS（类内 NMS），不同类别的框不互相抑制；也可以用类无关 NMS 压制同一目标的多个类别预测。
 - 阈值：0.45–0.6 常见；太小会误删紧挨着的真实目标，太大会保留重复框。
 - 复杂度 $O(n^2)$，先用置信度阈值（如 0.25）过滤，再 NMS，通常只保留前 1000 个框。
-- 变体：DIoU-NMS 用中心距离修正，对遮挡目标更友好；旋转框用旋转 NMS，见 [旋转框检测](ML_Tasks_Image_Detection_OBB)。
+- 变体：DIoU-NMS 用中心距离修正，对遮挡目标更友好；旋转框用旋转 NMS，见 [旋转框检测](1690_ML_Tasks_Image_Detection_OBB.md)。
 
 ## Soft-NMS
 
@@ -80,11 +80,12 @@ $$
 | WBF | 加权平均融合 | 融合集成结果、框更准 | 速度慢，不适合单模型实时 |
 | NMS-free（DETR / YOLOv10） | 训练时一对一匹配，无后处理 | 端到端、延迟稳定 | 训练更难 |
 
-表中列出四种处理方式。部署时 NMS 在 CPU/GPU 的实现差异见 [NMS 实现](MO_Postprocess_NMS)，NMS-free 的思路见 [YOLO11](ML_Tasks_Image_Detection_YOLO_V11)、[DETR](0165_paper_DETR.md)。
+表中列出四种处理方式。部署时 NMS 在 CPU/GPU 的实现差异见 [NMS 实现](1749_MO_Postprocess_NMS.md)，NMS-free 的思路见 [YOLO11](1684_ML_Tasks_Image_Detection_YOLO_V11.md)、[DETR](0165_paper_DETR.md)。
 
 ## Reference
 
 - [Bodla et al., Soft-NMS](https://arxiv.org/abs/1704.04503)
 - [Solovyev et al., Weighted Boxes Fusion](https://arxiv.org/abs/1910.13302)
 - [ZFTurbo/Weighted-Boxes-Fusion](https://github.com/ZFTurbo/Weighted-Boxes-Fusion)
+
 
