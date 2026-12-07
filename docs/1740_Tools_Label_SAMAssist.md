@@ -2,7 +2,7 @@
 Title | Tools Label SAMAssist
 -- | --
 Created @ | `2026-12-07T14:43:31Z`
-Updated @| `2026-12-07T14:43:31Z`
+Updated @| `2026-12-07T15:01:20Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1740)
 
@@ -17,7 +17,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1740)
 |---|---|---|
 | 交互式（SAM） | 人点击/画框，SAM 实时输出掩码 | 分割掩码，类别不限，无需训练 |
 | 模型预标注 | 已有检测/分割模型批量预测，人工校正 | 已有一定标注量、类别固定 |
-| 开放词汇预标注 | 文本提示 → Grounding DINO / [OWL-ViT](ML_Tasks_Image_Detection_OWLViT) 出框 → SAM 出掩码 | 冷启动，类别可用文字描述 |
+| 开放词汇预标注 | 文本提示 → Grounding DINO / [OWL-ViT](1688_ML_Tasks_Image_Detection_OWLViT.md) 出框 → SAM 出掩码 | 冷启动，类别可用文字描述 |
 
 表中三种方式可组合：冷启动用开放词汇，积累后训练专用模型再做预标注。
 
@@ -30,7 +30,7 @@ SAM 的提示分割：给定点（正/负）、框或粗略掩码，输出目标
 3. 采纳或继续修正；多个候选掩码（整体/部分/子部分）可选；
 4. 保存多边形 / RLE 掩码。
 
-集成工具：CVAT（内置 SAM 与 SAM 2 交互）、Label Studio（ML Backend）、X-AnyLabeling、Labelme（AI 辅助）、Roboflow。视频标注可用 [SAM 2](ML_Tasks_Image_Segmentation_SAM2) 在一帧点击后自动传播到整段视频。
+集成工具：CVAT（内置 SAM 与 SAM 2 交互）、Label Studio（ML Backend）、X-AnyLabeling、Labelme（AI 辅助）、Roboflow。视频标注可用 [SAM 2](1694_ML_Tasks_Image_Segmentation_SAM2.md) 在一帧点击后自动传播到整段视频。
 
 ```python
 from segment_anything import sam_model_registry, SamPredictor
@@ -72,14 +72,14 @@ flowchart TD
 
 - 选择样本：主动学习（不确定性、多样性采样）优先标注信息量大的样本；
 - 校正代价：预标注质量需足够好，否则修改成本高于重标；先在小批量测算“校正时间 / 重标时间”；
-- 防止偏差：模型预标注会让标注员倾向接受模型结果（自动化偏见）。需要抽检审核，规范见 [标注规范与审核](Datasets_Label_Guideline)；
+- 防止偏差：模型预标注会让标注员倾向接受模型结果（自动化偏见）。需要抽检审核，规范见 [标注规范与审核](1741_Datasets_Label_Guideline.md)；
 - 在 CVAT 中可以通过 Nuclio 函数部署模型进行自动标注；Label Studio 通过 ML Backend 返回预测。
 
 ## 效果与注意事项
 
 - 经验：SAM 辅助分割标注，单个实例耗时从数十秒降到数秒；预标注+校正可节省 50–80% 的标注时间（取决于模型质量）。
 - 精度边界：SAM 掩码边缘偶有毛刺或漏掉细小结构，关键任务需要人工精修；
-- 质量检查：随机抽样叠加掩码目视检查；对比人工与辅助标注的一致性（见 [标注一致性度量](Datasets_Label_Guideline)）；
+- 质量检查：随机抽样叠加掩码目视检查；对比人工与辅助标注的一致性（见 [标注一致性度量](1741_Datasets_Label_Guideline.md)）；
 - 数据版本：记录哪些样本由模型预标注、模型版本是什么，避免训练-标注循环泄漏错误。
 
 ## Reference
@@ -88,4 +88,5 @@ flowchart TD
 - [Ravi et al., SAM 2](https://arxiv.org/abs/2408.00714)
 - [Ren et al., Grounded SAM](https://arxiv.org/abs/2401.14159)
 - [CVAT - Automatic Annotation](https://docs.cvat.ai/docs/manual/advanced/automatic-annotation/)
+
 
