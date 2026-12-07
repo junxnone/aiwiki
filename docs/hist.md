@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-07 22:09&nbsp;&nbsp; [论文复现与消融实验方法](/1633_CV_Practice_Reproduce)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Reproduce
+- 2026-12-07 22:09&nbsp;&nbsp; [工业项目：缺陷检测](/1632_CV_Practice_Defect)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Defect
+- 2026-12-07 22:09&nbsp;&nbsp; [进阶项目：目标检测落地](/1631_CV_Practice_Detection)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Detection
+- 2026-12-07 22:09&nbsp;&nbsp; [入门项目：手写数字与猫狗分类](/1630_CV_Practice_Classification)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Classification
+- 2026-12-07 22:08&nbsp;&nbsp; [CV 技术演进史](/1629_CV_History)&nbsp;&nbsp; :bookmark:CV :bookmark:History
+- 2026-12-07 22:08&nbsp;&nbsp; [视觉任务对照与选型](/1628_ML_Tasks_Image_TaskTable)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:TaskTable
 - 2026-12-05 13:36&nbsp;&nbsp; [案例复盘模板](/1627_ML_Tasks_TimeSeries_Competition_CaseTemplate)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:CaseTemplate
 - 2026-12-05 13:36&nbsp;&nbsp; [AIOps 竞赛案例](/1626_ML_Tasks_TimeSeries_Competition_AIOpsCases)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:AIOpsCases
 - 2026-12-05 13:35&nbsp;&nbsp; [PhysioNet 挑战案例](/1625_ML_Tasks_TimeSeries_Competition_PhysioNetCases)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:PhysioNetCases
@@ -1597,6 +1603,12 @@
 
 #### **Updated**
 
+- 2026-12-07 22:09&nbsp;&nbsp; [论文复现与消融实验方法](/1633_CV_Practice_Reproduce)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Reproduce
+- 2026-12-07 22:09&nbsp;&nbsp; [工业项目：缺陷检测](/1632_CV_Practice_Defect)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Defect
+- 2026-12-07 22:09&nbsp;&nbsp; [进阶项目：目标检测落地](/1631_CV_Practice_Detection)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Detection
+- 2026-12-07 22:09&nbsp;&nbsp; [入门项目：手写数字与猫狗分类](/1630_CV_Practice_Classification)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Classification
+- 2026-12-07 22:08&nbsp;&nbsp; [CV 技术演进史](/1629_CV_History)&nbsp;&nbsp; :bookmark:CV :bookmark:History
+- 2026-12-07 22:08&nbsp;&nbsp; [视觉任务对照与选型](/1628_ML_Tasks_Image_TaskTable)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:TaskTable
 - 2026-12-07 22:07&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
 - 2026-12-06 11:33&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-05 20:07&nbsp;&nbsp; [Calamari](/0201_ML_Tasks_Image_OCR_Calamari)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Calamari

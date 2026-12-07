@@ -1756,6 +1756,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki CV History",
+      "group": 2,
+      "title": "CV 技术演进史",
+      "url": "https://junxnone.github.io/aiwiki/#/1629_CV_History",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution",
       "group": 3,
       "title": "ML Op Convolution",
@@ -7237,6 +7246,42 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki CV Practice Classification",
+      "group": 3,
+      "title": "入门项目：手写数字与猫狗分类",
+      "url": "https://junxnone.github.io/aiwiki/#/1630_CV_Practice_Classification",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Practice Detection",
+      "group": 3,
+      "title": "进阶项目：目标检测落地",
+      "url": "https://junxnone.github.io/aiwiki/#/1631_CV_Practice_Detection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Practice Defect",
+      "group": 3,
+      "title": "工业项目：缺陷检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1632_CV_Practice_Defect",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Practice Reproduce",
+      "group": 3,
+      "title": "论文复现与消融实验方法",
+      "url": "https://junxnone.github.io/aiwiki/#/1633_CV_Practice_Reproduce",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -8960,6 +9005,15 @@
       "group": 4,
       "title": "[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)",
       "url": "https://junxnone.github.io/aiwiki/#/",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image TaskTable",
+      "group": 4,
+      "title": "视觉任务对照与选型",
+      "url": "https://junxnone.github.io/aiwiki/#/1628_ML_Tasks_Image_TaskTable",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -14770,6 +14824,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki CV",
+      "target": "aiwiki CV History",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki paper",
       "target": "aiwiki paper DETR",
       "value": 2,
@@ -19609,6 +19670,13 @@
     {
       "source": "aiwiki ML Tasks Image",
       "target": "aiwiki ML Tasks Image SHR",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image TaskTable",
       "value": 4,
       "visible": true,
       "expand": true

@@ -331,6 +331,12 @@
       - [OpenCV Performance Test](/0431_OpenCV_PerfTest)
     - [Debug OpenCV](/0434_OpenCV_Debug)
     - [OpenCV js](/0339_OpenCV_js)
+  - [CV 技术演进史](/1629_CV_History)
+  - Practice
+    - [入门项目：手写数字与猫狗分类](/1630_CV_Practice_Classification)
+    - [工业项目：缺陷检测](/1632_CV_Practice_Defect)
+    - [进阶项目：目标检测落地](/1631_CV_Practice_Detection)
+    - [论文复现与消融实验方法](/1633_CV_Practice_Reproduce)
 - [视觉任务 Image Tasks](/0420_ML_Tasks_Image)
   - [Classification](/0061_ML_Tasks_Image_Classification)
     - [History](/0166_ML_Tasks_Image_Classification_History)
@@ -408,6 +414,7 @@
   - [Metric Learning](/0157_ML_Tasks_MetricLearning)
   - [Motion Detection 运动侦测](/0243_ML_Tasks_MD)
   - [Specular Highlight Removal](/0540_ML_Tasks_Image_SHR)
+  - [视觉任务对照与选型](/1628_ML_Tasks_Image_TaskTable)
 - [3D](/0076_3D)
   - [3D Camera](/0040_3D_Camera)
     - [双目](/0307_3D_Camera_双目)
@@ -1703,4 +1710,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2208161207</sub></kbd>
+<kbd><sub>@2210241207</sub></kbd>
