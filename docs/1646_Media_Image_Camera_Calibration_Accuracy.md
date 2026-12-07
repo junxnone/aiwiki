@@ -2,7 +2,7 @@
 Title | Media Image Camera Calibration Accuracy
 -- | --
 Created @ | `2026-12-07T14:13:10Z`
-Updated @| `2026-12-07T14:13:10Z`
+Updated @| `2026-12-07T14:54:38Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1646)
 
@@ -45,16 +45,17 @@ RMS 低可能是过拟合：参数多、图像少、姿态单一时，误差也�
 
 - 采集 15–30 张，姿态覆盖倾斜、旋转、靠近与远离，板布满图像各区域（尤其四角）。
 - 标定板平整、尺寸精确（打印板需贴平，精度要求高用玻璃/陶瓷板）。
-- 使用亚像素角点（`cornerSubPix`），见 [亚像素边缘](CV_Subpixel)。
+- 使用亚像素角点（`cornerSubPix`），见 [亚像素边缘](1721_CV_Subpixel.md)。
 - 固定对焦和光圈，避免标定后又调整镜头。
 - 图像清晰无运动模糊，照明均匀无反光。
 
 ## 绝对精度验证
 
-标定完成后，用已知尺寸的物体（如标准块规、另一块标定板）测量长度，比较测量值与真值，得到长度误差（mm 或 px 当量）。这是对最终应用最直接的验收，见 [测量不确定度](CV_Measurement)。
+标定完成后，用已知尺寸的物体（如标准块规、另一块标定板）测量长度，比较测量值与真值，得到长度误差（mm 或 px 当量）。这是对最终应用最直接的验收，见 [测量不确定度](1722_CV_Measurement.md)。
 
 ## Reference
 
 - [OpenCV calibrateCamera](https://docs.opencv.org/4.x/d9/d0c/group__calib3d.html)
 - [Zhang, A Flexible New Technique for Camera Calibration](https://www.microsoft.com/en-us/research/publication/a-flexible-new-technique-for-camera-calibration/)
+
 
