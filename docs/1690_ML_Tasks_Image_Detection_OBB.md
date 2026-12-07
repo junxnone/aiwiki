@@ -2,7 +2,7 @@
 Title | ML Tasks Image Detection OBB
 -- | --
 Created @ | `2026-12-07T14:25:27Z`
-Updated @| `2026-12-07T14:25:27Z`
+Updated @| `2026-12-07T14:57:53Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1690)
 
@@ -64,9 +64,9 @@ $$
 ## 常见检测器与使用
 
 - 两阶段：RoI Transformer、Oriented R-CNN；单阶段：R3Det、S2A-Net、Rotated RetinaNet / FCOS。
-- Ultralytics YOLO 的 OBB 版本：`yolo11n-obb.pt`，训练标注格式为四个顶点的归一化坐标 `class x1 y1 x2 y2 x3 y3 x4 y4`，见 [Ultralytics](Tools_Ultralytics)。
+- Ultralytics YOLO 的 OBB 版本：`yolo11n-obb.pt`，训练标注格式为四个顶点的归一化坐标 `class x1 y1 x2 y2 x3 y3 x4 y4`，见 [Ultralytics](1681_Tools_Ultralytics.md)。
 - 数据集：DOTA、HRSC2016、DIOR-R；评估使用旋转 IoU 的 mAP。
-- 水平框 NMS 要替换为旋转 NMS，见 [NMS](ML_Tasks_Image_Detection_NMS)。
+- 水平框 NMS 要替换为旋转 NMS，见 [NMS](1692_ML_Tasks_Image_Detection_NMS.md)。
 
 ## 选型
 
@@ -77,4 +77,5 @@ $$
 - [Yang et al., Rethinking Rotated Object Detection with Gaussian Wasserstein Distance Loss](https://arxiv.org/abs/2101.11952)
 - [Llerena et al., Gaussian Bounding Boxes and Probabilistic Intersection-over-Union](https://arxiv.org/abs/2106.06072)
 - [DOTA Dataset](https://captain-whu.github.io/DOTA/)
+
 
