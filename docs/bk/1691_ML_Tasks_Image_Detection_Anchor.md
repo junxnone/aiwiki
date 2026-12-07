@@ -3,7 +3,7 @@
 | Title     | ML Tasks Image Detection Anchor                        |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:25:32Z`                                 |
-| Updated @ | `2026-12-07T14:25:32Z`                                 |
+| Updated @ | `2026-12-07T14:57:57Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1691) |
 
@@ -81,8 +81,8 @@ Possible Recall），低于阈值时重新聚类（AutoAnchor）。
     Loss](0284_ML_Arch_Func_LossFunction_FocalLoss.md)）等。
   - 对极端比例的目标泛化较差。
 
-因此 [Anchor-Free 方法](ML_Tasks_Image_Detection_Decoupled) 如
-[FCOS](ML_Tasks_Image_Detection_FCOS)、[CenterNet](ML_Tasks_Image_Detection_CenterNet)
+因此 [Anchor-Free 方法](1682_ML_Tasks_Image_Detection_Decoupled.md) 如
+[FCOS](1685_ML_Tasks_Image_Detection_FCOS.md)、[CenterNet](1686_ML_Tasks_Image_Detection_CenterNet.md)
 逐渐成为主流。但在理解 [Faster
 RCNN](0059_ML_Tasks_Image_Detection_FasterRCNN.md)、[SSD](0802_ML_Tasks_Image_Detection_SSD.md)
 以及维护旧 YOLO 项目时，anchor 仍是必须掌握的基础概念。
