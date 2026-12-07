@@ -2,7 +2,7 @@
 Title | Media Image Camera Distortion
 -- | --
 Created @ | `2026-12-07T14:12:51Z`
-Updated @| `2026-12-07T14:12:51Z`
+Updated @| `2026-12-07T14:54:34Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1644)
 
@@ -35,7 +35,7 @@ OpenCV 的畸变向量排列为 `(k1, k2, p1, p2, k3)`。
 
 1. 用棋盘格或圆点标定板，从多个角度拍 15–30 张图。
 2. 检测角点，调用 `cv2.calibrateCamera` 同时求内参矩阵和畸变系数。
-3. 评估重投影误差（见 [标定精度评估](Media_Image_Camera_Calibration_Accuracy)）。
+3. 评估重投影误差（见 [标定精度评估](1646_Media_Image_Camera_Calibration_Accuracy.md)）。
 4. 去畸变：`cv2.undistort`，或先用 `cv2.initUndistortRectifyMap` 预计算映射表，再对每帧 `cv2.remap`，速度更快。
 
 要点：
@@ -66,4 +66,5 @@ OpenCV 使用 `cv2.fisheye.calibrate`、`cv2.fisheye.undistortImage`；去畸变
 
 - [OpenCV Camera Calibration](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html)
 - [OpenCV Fisheye Camera Model](https://docs.opencv.org/4.x/db/d58/group__calib3d__fisheye.html)
+
 
