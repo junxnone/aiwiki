@@ -2,14 +2,14 @@
 Title | CV Geometry Homography
 -- | --
 Created @ | `2026-12-07T14:16:23Z`
-Updated @| `2026-12-07T14:16:23Z`
+Updated @| `2026-12-07T14:55:18Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1657)
 
 ---
 # 单应性估计与分解
 
-单应矩阵 $H$ 描述两个平面之间的射影映射，用于图像拼接、平面标定、文档矫正、AR 贴图。射影基础见 [射影几何](CV_Math_Projective)。
+单应矩阵 $H$ 描述两个平面之间的射影映射，用于图像拼接、平面标定、文档矫正、AR 贴图。射影基础见 [射影几何](1636_CV_Math_Projective.md)。
 
 ## 单应性模型
 
@@ -52,7 +52,7 @@ $$
 H, mask = cv2.findHomography(src_pts, dst_pts, cv2.RANSAC, ransacReprojThreshold=3.0)
 ```
 
-可替换为 `cv2.USAC_MAGSAC`，精度和稳定性更好。重投影阈值通常取 1–5 像素。匹配的获取见 [特征匹配](CV_Matching)。
+可替换为 `cv2.USAC_MAGSAC`，精度和稳定性更好。重投影阈值通常取 1–5 像素。匹配的获取见 [特征匹配](1656_CV_Matching.md)。
 
 ## 单应性分解
 
@@ -74,4 +74,5 @@ $$
 
 - [OpenCV Basic concepts of the homography explained with code](https://docs.opencv.org/4.x/d9/dab/tutorial_homography.html)
 - [Hartley & Zisserman, Multiple View Geometry, Ch.4](https://www.robots.ox.ac.uk/~vgg/hzbook/)
+
 
