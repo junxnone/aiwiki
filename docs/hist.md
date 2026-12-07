@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-07 22:10&nbsp;&nbsp; [射影几何：齐次坐标与消失点](/1636_CV_Math_Projective)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:Projective
+- 2026-12-07 22:10&nbsp;&nbsp; [二维 DFT 与频域滤波](/1635_CV_Math_DFT2D)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:DFT2D
+- 2026-12-07 22:10&nbsp;&nbsp; [卷积与互相关](/1634_CV_Math_Convolution)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:Convolution
 - 2026-12-07 22:09&nbsp;&nbsp; [论文复现与消融实验方法](/1633_CV_Practice_Reproduce)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Reproduce
 - 2026-12-07 22:09&nbsp;&nbsp; [工业项目：缺陷检测](/1632_CV_Practice_Defect)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Defect
 - 2026-12-07 22:09&nbsp;&nbsp; [进阶项目：目标检测落地](/1631_CV_Practice_Detection)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Detection
@@ -1603,6 +1606,9 @@
 
 #### **Updated**
 
+- 2026-12-07 22:10&nbsp;&nbsp; [射影几何：齐次坐标与消失点](/1636_CV_Math_Projective)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:Projective
+- 2026-12-07 22:10&nbsp;&nbsp; [二维 DFT 与频域滤波](/1635_CV_Math_DFT2D)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:DFT2D
+- 2026-12-07 22:10&nbsp;&nbsp; [卷积与互相关](/1634_CV_Math_Convolution)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:Convolution
 - 2026-12-07 22:09&nbsp;&nbsp; [论文复现与消融实验方法](/1633_CV_Practice_Reproduce)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Reproduce
 - 2026-12-07 22:09&nbsp;&nbsp; [工业项目：缺陷检测](/1632_CV_Practice_Defect)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Defect
 - 2026-12-07 22:09&nbsp;&nbsp; [进阶项目：目标检测落地](/1631_CV_Practice_Detection)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Detection

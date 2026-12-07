@@ -7282,6 +7282,33 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki CV Math Convolution",
+      "group": 3,
+      "title": "卷积与互相关",
+      "url": "https://junxnone.github.io/aiwiki/#/1634_CV_Math_Convolution",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Math DFT2D",
+      "group": 3,
+      "title": "二维 DFT 与频域滤波",
+      "url": "https://junxnone.github.io/aiwiki/#/1635_CV_Math_DFT2D",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Math Projective",
+      "group": 3,
+      "title": "射影几何：齐次坐标与消失点",
+      "url": "https://junxnone.github.io/aiwiki/#/1636_CV_Math_Projective",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",

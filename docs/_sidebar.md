@@ -332,6 +332,10 @@
     - [Debug OpenCV](/0434_OpenCV_Debug)
     - [OpenCV js](/0339_OpenCV_js)
   - [CV 技术演进史](/1629_CV_History)
+  - Math
+    - [卷积与互相关](/1634_CV_Math_Convolution)
+    - [二维 DFT 与频域滤波](/1635_CV_Math_DFT2D)
+    - [射影几何：齐次坐标与消失点](/1636_CV_Math_Projective)
   - Practice
     - [入门项目：手写数字与猫狗分类](/1630_CV_Practice_Classification)
     - [工业项目：缺陷检测](/1632_CV_Practice_Defect)
@@ -1710,4 +1714,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2210241207</sub></kbd>
+<kbd><sub>@2211001207</sub></kbd>
