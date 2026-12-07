@@ -14671,6 +14671,42 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks Image Detection FCOS",
+      "group": 5,
+      "title": "FCOS",
+      "url": "https://junxnone.github.io/aiwiki/#/1685_ML_Tasks_Image_Detection_FCOS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Detection CenterNet",
+      "group": 5,
+      "title": "CenterNet",
+      "url": "https://junxnone.github.io/aiwiki/#/1686_ML_Tasks_Image_Detection_CenterNet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Detection RTDETR",
+      "group": 5,
+      "title": "RT-DETR",
+      "url": "https://junxnone.github.io/aiwiki/#/1687_ML_Tasks_Image_Detection_RTDETR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Detection OWLViT",
+      "group": 5,
+      "title": "OWL-ViT",
+      "url": "https://junxnone.github.io/aiwiki/#/1688_ML_Tasks_Image_Detection_OWLViT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -20899,6 +20935,34 @@
     {
       "source": "aiwiki ML Tasks Image Detection",
       "target": "aiwiki ML Tasks Image Detection Decoupled",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Detection",
+      "target": "aiwiki ML Tasks Image Detection FCOS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Detection",
+      "target": "aiwiki ML Tasks Image Detection CenterNet",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Detection",
+      "target": "aiwiki ML Tasks Image Detection RTDETR",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Detection",
+      "target": "aiwiki ML Tasks Image Detection OWLViT",
       "value": 5,
       "visible": true,
       "expand": true

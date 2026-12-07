@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-07 22:24&nbsp;&nbsp; [OWL-ViT](/1688_ML_Tasks_Image_Detection_OWLViT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:OWLViT
+- 2026-12-07 22:24&nbsp;&nbsp; [RT-DETR](/1687_ML_Tasks_Image_Detection_RTDETR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:RTDETR
+- 2026-12-07 22:24&nbsp;&nbsp; [CenterNet](/1686_ML_Tasks_Image_Detection_CenterNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:CenterNet
+- 2026-12-07 22:24&nbsp;&nbsp; [FCOS](/1685_ML_Tasks_Image_Detection_FCOS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:FCOS
 - 2026-12-07 22:23&nbsp;&nbsp; [YOLO11](/1684_ML_Tasks_Image_Detection_YOLO_V11)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:YOLO :bookmark:V11
 - 2026-12-07 22:23&nbsp;&nbsp; [YOLOv9 与 YOLOv10](/1683_ML_Tasks_Image_Detection_YOLO_V9V10)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:YOLO :bookmark:V9V10
 - 2026-12-07 22:22&nbsp;&nbsp; [解耦头与 Anchor-Free](/1682_ML_Tasks_Image_Detection_Decoupled)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:Decoupled
@@ -1654,6 +1658,10 @@
 
 #### **Updated**
 
+- 2026-12-07 22:24&nbsp;&nbsp; [OWL-ViT](/1688_ML_Tasks_Image_Detection_OWLViT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:OWLViT
+- 2026-12-07 22:24&nbsp;&nbsp; [RT-DETR](/1687_ML_Tasks_Image_Detection_RTDETR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:RTDETR
+- 2026-12-07 22:24&nbsp;&nbsp; [CenterNet](/1686_ML_Tasks_Image_Detection_CenterNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:CenterNet
+- 2026-12-07 22:24&nbsp;&nbsp; [FCOS](/1685_ML_Tasks_Image_Detection_FCOS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:FCOS
 - 2026-12-07 22:23&nbsp;&nbsp; [YOLO11](/1684_ML_Tasks_Image_Detection_YOLO_V11)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:YOLO :bookmark:V11
 - 2026-12-07 22:23&nbsp;&nbsp; [YOLOv9 与 YOLOv10](/1683_ML_Tasks_Image_Detection_YOLO_V9V10)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:YOLO :bookmark:V9V10
 - 2026-12-07 22:22&nbsp;&nbsp; [解耦头与 Anchor-Free](/1682_ML_Tasks_Image_Detection_Decoupled)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:Decoupled
