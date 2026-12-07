@@ -3,7 +3,7 @@
 | Title     | 3D DL PointPillars                                     |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:39:23Z`                                 |
-| Updated @ | `2026-12-07T14:39:23Z`                                 |
+| Updated @ | `2026-12-07T15:00:41Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1731) |
 
@@ -57,15 +57,16 @@ flowchart LR
     $(x\_c,y\_c,z\_c)$ 是到所在 pillar 内点均值的偏移，$(x\_p,y\_p)$ 是到 pillar
     中心的偏移，$r$ 为反射强度。
   - 每个 pillar 最多取固定数量的点（如 100 个）、每帧最多固定数量 pillar（如 12000），不足补零，使张量规整。
-  - 检测头：使用 [Anchor](ML_Tasks_Image_Detection_Anchor)（每类固定尺寸、两个朝向 0° 和
-    90°）与 SSD 风格匹配；框回归为 $(\\Delta x,\\Delta y,\\Delta z,\\Delta
+  - 检测头：使用 [Anchor](1691_ML_Tasks_Image_Detection_Anchor.md)（每类固定尺寸、两个朝向
+    0° 和 90°）与 SSD 风格匹配；框回归为 $(\\Delta x,\\Delta y,\\Delta z,\\Delta
     l,\\Delta w,\\Delta h,\\Delta\\theta)$，朝向用 sin/cos 或方向分类辅助。
   - 损失：分类 Focal Loss（见 [Focal
     Loss](0284_ML_Arch_Func_LossFunction_FocalLoss.md)）、框回归 Smooth
     L1、方向分类的 Softmax。
 
-后续 CenterPoint 采用 [CenterNet](ML_Tasks_Image_Detection_CenterNet) 的思想：在
-BEV 特征上预测物体中心热图，无 anchor、更适合任意朝向，并可做跟踪。
+后续 CenterPoint 采用
+[CenterNet](1686_ML_Tasks_Image_Detection_CenterNet.md) 的思想：在 BEV
+特征上预测物体中心热图，无 anchor、更适合任意朝向，并可做跟踪。
 
 ## BEV（鸟瞰图）检测
 
