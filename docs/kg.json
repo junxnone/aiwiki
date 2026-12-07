@@ -1882,6 +1882,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki OpenCV DNN",
+      "group": 2,
+      "title": "OpenCV DNN 模块",
+      "url": "https://junxnone.github.io/aiwiki/#/1755_OpenCV_DNN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution",
       "group": 3,
       "title": "ML Op Convolution",
@@ -7844,6 +7853,33 @@
       "group": 3,
       "title": "Jetson 平台与 TensorRT",
       "url": "https://junxnone.github.io/aiwiki/#/1751_Tools_Jetson_TensorRT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Hardware Edge PowerBudget",
+      "group": 3,
+      "title": "边缘设备功耗约束",
+      "url": "https://junxnone.github.io/aiwiki/#/1752_Hardware_Edge_PowerBudget",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools Mobile NPU",
+      "group": 3,
+      "title": "手机 NPU 与端侧算子支持",
+      "url": "https://junxnone.github.io/aiwiki/#/1753_Tools_Mobile_NPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Quantization Edge",
+      "group": 3,
+      "title": "端侧量化与精度",
+      "url": "https://junxnone.github.io/aiwiki/#/1754_MO_Quantization_Edge",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -15767,6 +15803,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki OpenCV",
+      "target": "aiwiki OpenCV DNN",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki RL",
       "target": "aiwiki RL Tools",
       "value": 2,
@@ -17911,6 +17954,13 @@
     {
       "source": "aiwiki MO Quantization",
       "target": "aiwiki MO Quantization Tools",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki MO Quantization",
+      "target": "aiwiki MO Quantization Edge",
       "value": 3,
       "visible": true,
       "expand": true

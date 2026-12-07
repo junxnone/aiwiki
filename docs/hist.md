@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-07 22:48&nbsp;&nbsp; [OpenCV DNN 模块](/1755_OpenCV_DNN)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN
+- 2026-12-07 22:48&nbsp;&nbsp; [端侧量化与精度](/1754_MO_Quantization_Edge)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:Edge
+- 2026-12-07 22:48&nbsp;&nbsp; [手机 NPU 与端侧算子支持](/1753_Tools_Mobile_NPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:Mobile :bookmark:NPU
+- 2026-12-07 22:48&nbsp;&nbsp; [边缘设备功耗约束](/1752_Hardware_Edge_PowerBudget)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Edge :bookmark:PowerBudget
 - 2026-12-07 22:47&nbsp;&nbsp; [Jetson 平台与 TensorRT](/1751_Tools_Jetson_TensorRT)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jetson :bookmark:TensorRT
 - 2026-12-07 22:46&nbsp;&nbsp; [OpenVINO 同步与异步推理](/1750_Tools_OV_AsyncInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AsyncInfer
 - 2026-12-07 22:46&nbsp;&nbsp; [NMS 的 CPU 与 GPU 实现，及后处理融合进模型](/1749_MO_Postprocess_NMS)&nbsp;&nbsp; :bookmark:MO :bookmark:Postprocess :bookmark:NMS
@@ -1721,6 +1725,10 @@
 
 #### **Updated**
 
+- 2026-12-07 22:48&nbsp;&nbsp; [OpenCV DNN 模块](/1755_OpenCV_DNN)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN
+- 2026-12-07 22:48&nbsp;&nbsp; [端侧量化与精度](/1754_MO_Quantization_Edge)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:Edge
+- 2026-12-07 22:48&nbsp;&nbsp; [手机 NPU 与端侧算子支持](/1753_Tools_Mobile_NPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:Mobile :bookmark:NPU
+- 2026-12-07 22:48&nbsp;&nbsp; [边缘设备功耗约束](/1752_Hardware_Edge_PowerBudget)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Edge :bookmark:PowerBudget
 - 2026-12-07 22:47&nbsp;&nbsp; [Jetson 平台与 TensorRT](/1751_Tools_Jetson_TensorRT)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jetson :bookmark:TensorRT
 - 2026-12-07 22:46&nbsp;&nbsp; [OpenVINO 同步与异步推理](/1750_Tools_OV_AsyncInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AsyncInfer
 - 2026-12-07 22:46&nbsp;&nbsp; [NMS 的 CPU 与 GPU 实现，及后处理融合进模型](/1749_MO_Postprocess_NMS)&nbsp;&nbsp; :bookmark:MO :bookmark:Postprocess :bookmark:NMS

@@ -375,6 +375,7 @@
       - [OpenCV Performance Test](/0431_OpenCV_PerfTest)
     - [Debug OpenCV](/0434_OpenCV_Debug)
     - [OpenCV js](/0339_OpenCV_js)
+    - [OpenCV DNN 模块](/1755_OpenCV_DNN)
     - Python
       - [OpenCV Python：Mat 与 ndarray、BGR 与 RGB](/1665_OpenCV_Python_NumPy)
   - [视觉词袋 BoW](/1664_CV_BoW)
@@ -1664,6 +1665,7 @@
       - [KV Cache 压缩](/1028_MO_Quantization_LLM_KVCompression)
       - [量化精度评估](/1029_MO_Quantization_LLM_Evaluation)
       - [量化与吞吐实测](/1030_MO_Quantization_LLM_Benchmark)
+      - [端侧量化与精度](/1754_MO_Quantization_Edge)
     - [剪枝](/0808_MO_Pruning)
       - [剪枝发展历史](/0816_MO_Pruning_History)
       - [基础原理](/0809_MO_Pruning_Basics)
@@ -1786,6 +1788,8 @@
   - [FAISS 使用](/1697_Tools_FAISS)
   - Jetson
     - [Jetson 平台与 TensorRT](/1751_Tools_Jetson_TensorRT)
+  - Mobile
+    - [手机 NPU 与端侧算子支持](/1753_Tools_Mobile_NPU)
   - [Ultralytics 训练流程](/1681_Tools_Ultralytics)
   - [timm 与 torchvision 模型库](/1680_Tools_timm)
 - [论文 Papers](/0386_paper)
@@ -1847,7 +1851,11 @@
       - [相机、镜头、光源选型流程](/1718_x_Industrial_Selection)
 - [Knowledge Graph](/0329_KnowledgeGraph)
 - [资源参考](/0380_Reference)
+- 未归类
+  - Hardware
+    - Edge
+      - [边缘设备功耗约束](/1752_Hardware_Edge_PowerBudget)
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2248011207</sub></kbd>
+<kbd><sub>@2249351207</sub></kbd>
