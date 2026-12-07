@@ -3,7 +3,7 @@
 | Title     | CV Wavelet                                             |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:14:36Z`                                 |
-| Updated @ | `2026-12-07T14:14:36Z`                                 |
+| Updated @ | `2026-12-07T14:54:56Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1652) |
 
@@ -12,7 +12,7 @@
 # 小波分解与去噪
 
 傅里叶变换只给频率信息，不知道某频率出现在图像哪里。小波变换同时提供空间位置和尺度（频率）信息，适合分析边缘、纹理等局部特征。金字塔与多分辨率见
-[图像金字塔](Media_Image_Pyramid)。
+[图像金字塔](1641_Media_Image_Pyramid.md)。
 
 ## 一维离散小波分解
 
@@ -80,7 +80,8 @@ coeffs = [coeffs[0]] + [tuple(pywt.threshold(c, T, 'soft') for c in lvl) for lvl
 out = pywt.waverec2(coeffs, 'db4')
 ```
 
-小波去噪速度快，但质量通常不如 [NLM 与 BM3D](CV_Denoise_NLMBM3D)；它的价值在于思想：稀疏表示 + 收缩。
+小波去噪速度快，但质量通常不如 [NLM 与 BM3D](1649_CV_Denoise_NLMBM3D.md)；它的价值在于思想：稀疏表示 +
+收缩。
 
 ## Reference
 
