@@ -3,7 +3,7 @@
 | Title     | 3D Camera ToF                                          |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:37:09Z`                                 |
-| Updated @ | `2026-12-07T14:37:09Z`                                 |
+| Updated @ | `2026-12-07T15:00:14Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1724) |
 
@@ -93,7 +93,7 @@ $$ \\tilde s=\\sum\_{k}a\_k e^{-j\\varphi\_k} $$
 
 应用：手势识别、AR 遮挡、机器人避障与抓取（物流分拣）、人流量统计。相机基准评估见 [3D
 重建](0305_3D_Algos_Reconstruction.md)，与双目的几何对比见
-[视差与深度](3D_Camera_Stereo_Disparity)。
+[视差与深度](1725_3D_Camera_Stereo_Disparity.md)。
 
 ## Reference
 

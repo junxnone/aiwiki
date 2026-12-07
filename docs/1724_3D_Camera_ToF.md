@@ -2,7 +2,7 @@
 Title | 3D Camera ToF
 -- | --
 Created @ | `2026-12-07T14:37:09Z`
-Updated @| `2026-12-07T14:37:09Z`
+Updated @| `2026-12-07T15:00:14Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1724)
 
@@ -93,11 +93,12 @@ $$
 | 无需基线，体积小 | 对反光、半透明、黑色表面敏感 |
 | 受纹理影响小 | 环境光、多径、多机串扰（频率不同或时分） |
 
-应用：手势识别、AR 遮挡、机器人避障与抓取（物流分拣）、人流量统计。相机基准评估见 [3D 重建](0305_3D_Algos_Reconstruction.md)，与双目的几何对比见 [视差与深度](3D_Camera_Stereo_Disparity)。
+应用：手势识别、AR 遮挡、机器人避障与抓取（物流分拣）、人流量统计。相机基准评估见 [3D 重建](0305_3D_Algos_Reconstruction.md)，与双目的几何对比见 [视差与深度](1725_3D_Camera_Stereo_Disparity.md)。
 
 ## Reference
 
 - [Hansard et al., Time-of-Flight Cameras: Principles, Methods and Applications](https://hal.inria.fr/hal-00725654/document)
 - [Lange & Seitz, Solid-state time-of-flight range camera](https://ieeexplore.ieee.org/document/910448)
 - [Sell & O'Connor, The Xbox One System on a Chip and Kinect Sensor](https://ieeexplore.ieee.org/document/6756701)
+
 
