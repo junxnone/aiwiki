@@ -2,7 +2,7 @@
 Title | CV RoadMap
 -- | --
 Created @ | `2026-11-30T06:37:44Z`
-Updated @| `2026-12-07T14:07:14Z`
+Updated @| `2026-12-07T14:54:36Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
 
@@ -16,31 +16,22 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [CV 计算机视觉](/0371_CV)
   - [x] [CV Tools](/0063_CV_Tools)
   - [x] [Image Tasks 总览](/0420_ML_Tasks_Image)
-  - [ ] 任务输入输出对照表
-  - [ ] 各任务的典型指标
-  - [ ] 任务与数据集对应关系
-  - [ ] 任务选型决策树
+  - [x] [视觉任务对照与选型](/1628_ML_Tasks_Image_TaskTable)
 - 技术演进史
-  - [ ] 手工特征时代 SIFT 与 HOG
-  - [ ] CNN 时代 AlexNet 到 ResNet
-  - [ ] 检测与分割时代 R-CNN 到 YOLO
-  - [ ] Transformer 与基础模型
+  - [x] [CV 技术演进史](/1629_CV_History)
 - 实践项目
-  - [ ] 入门项目 手写数字与猫狗分类
-  - [ ] 进阶项目 目标检测落地
-  - [ ] 工业项目 缺陷检测
-  - [ ] 论文复现与消融实验方法
+  - [x] [入门项目 手写数字与猫狗分类](/1630_CV_Practice_Classification)
+  - [x] [进阶项目 目标检测落地](/1631_CV_Practice_Detection)
+  - [x] [工业项目 缺陷检测](/1632_CV_Practice_Defect)
+  - [x] [论文复现与消融实验方法](/1633_CV_Practice_Reproduce)
 - 数学与信号基础
   - [x] [采样定理](https://junxnone.github.io/math/#/0103_信号与傅里叶变换_采样定理)
   - [x] [滤波器](https://junxnone.github.io/math/#/0104_信号与傅里叶变换_滤波器)
   - [x] [刚体变换与齐次坐标](https://junxnone.github.io/math/#/0136_线性代数_线性变换_刚体变换与齐次坐标)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
-  - [ ] 卷积与互相关的区别
-  - [ ] 卷积的可分离性
-  - [ ] 二维 DFT 与频谱解读
-  - [ ] 频域滤波与空域滤波的等价关系
-  - [ ] 齐次坐标与射影变换
-  - [ ] 消失点与无穷远点
+  - [x] [卷积与互相关 可分离性](/1634_CV_Math_Convolution)
+  - [x] [二维 DFT 与频域滤波](/1635_CV_Math_DFT2D)
+  - [x] [齐次坐标与射影变换 消失点](/1636_CV_Math_Projective)
 
 ## 2 图像基础
 
@@ -50,13 +41,10 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [Image Format](/0782_Media_Image_Format)
   - [x] [直方图](/0342_Media_Image_Histogram)
 - 图像压缩
-  - [ ] JPEG 的 DCT 与量化
-  - [ ] 块效应与压缩伪影
-  - [ ] PNG 无损压缩与滤波
-  - [ ] 压缩伪影对模型精度的影响
+  - [x] [JPEG DCT 量化与压缩伪影](/1637_Media_Image_Compression_JPEG)
+  - [x] [PNG 无损压缩与滤波](/1638_Media_Image_Compression_PNG)
 - 动态范围
-  - [ ] 位深与动态范围
-  - [ ] HDR 合成与色调映射
+  - [x] [位深 动态范围与 HDR](/1639_Media_Image_HDR)
 - 色彩
   - [x] [Color 总览](/0126_Media_Image_Color)
   - [x] [色彩模型](/0125_Media_Image_Color_Model)
@@ -70,13 +58,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [最近邻插值](/0397_CV_NearestNeighborInterpolation)
   - [x] [Affine 仿射变换](/0786_Media_Image_Affine)
   - [x] [透视变换](/0345_Media_Image_PT)
-  - [ ] 双线性插值公式
-  - [ ] 双三次插值
-  - [ ] 缩放中的抗混叠
-  - [ ] 插值方式对模型精度的影响
-  - [ ] 高斯金字塔
-  - [ ] 拉普拉斯金字塔
-  - [ ] 多尺度处理与检测
+  - [x] [双线性 双三次与抗混叠](/1640_Media_Image_Interpolation)
+  - [x] [高斯金字塔与拉普拉斯金字塔](/1641_Media_Image_Pyramid)
 
 ## 3 成像与相机
 
@@ -87,13 +70,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [Bayer](/0784_Media_Image_Bayer)
   - [x] [ISP](/0785_Media_Image_ISP)
   - [x] [像素格式](/0119_Media_Image_Camera_PixelFormat)
-  - [ ] 焦距与视场角计算
-  - [ ] 光圈与景深
-  - [ ] 镜头分辨率与传感器匹配
-  - [ ] 远心镜头
-  - [ ] 光源类型 环形 条形 同轴
-  - [ ] 明场与暗场照明
-  - [ ] 频闪与相机同步
+  - [x] [镜头：焦距 视场 景深 分辨率 远心](/1642_Media_Image_Camera_Lens)
+  - [x] [光源类型 照明方式与频闪](/1643_Media_Image_Camera_Lighting)
 - 工业相机
   - [x] [GenICam](/0106_Media_Image_Camera_GenICam)
   - [x] [Aravis](/0108_Media_Image_Camera_GenICam_Aravis)
@@ -103,12 +81,9 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [Calibration 标定](/0787_Media_Image_Camera_Calibration)
   - [x] [相机内参](/0547_Media_Image_Camera_相机内参)
   - [x] [相机坐标系](/0548_Media_Image_Camera_相机坐标系)
-  - [ ] 径向与切向畸变模型
-  - [ ] 畸变标定与去畸变
-  - [ ] 鱼眼相机模型
-  - [ ] eye-in-hand 与 eye-to-hand
-  - [ ] AX=XB 求解
-  - [ ] 标定精度评估
+  - [x] [畸变模型 去畸变与鱼眼](/1644_Media_Image_Camera_Distortion)
+  - [x] [手眼标定 eye-in-hand 与 AX=XB](/1645_Media_Image_Camera_HandEye)
+  - [x] [标定精度评估](/1646_Media_Image_Camera_Calibration_Accuracy)
 
 ## 4 传统图像处理
 
@@ -117,32 +92,27 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [直方图均衡](/0100_CV_HE)
   - [x] [CLAHE](/0341_OpenCV_CLAHE)
   - [x] [Gamma 校正](/0783_Media_Image_Color_Gamma)
-  - [ ] 线性变换与对比度拉伸
-  - [ ] 自动曝光与白平衡
+  - [x] [对比度拉伸 自动曝光与白平衡](/1647_CV_Enhance_Contrast)
 - 空间滤波
   - [x] [Image Filtering](/0363_OpenCV_IP_Filter)
   - [x] [GaussianBlur](/0320_OpenCV_IP_Filter_GaussianBlur)
   - [x] [双边滤波](/0317_OpenCV_IP_Filter_bilateralFilter)
   - [x] [medianBlur](/0442_OpenCV_IP_Filter_medianBlur)
   - [x] [Sobel](/0443_OpenCV_IP_Filter_Sobel)
-  - [ ] 常见噪声模型 高斯 椒盐 泊松
-  - [ ] 非局部均值 NLM
-  - [ ] BM3D
+  - [x] [常见噪声模型](/1648_CV_Noise)
+  - [x] [非局部均值 NLM 与 BM3D](/1649_CV_Denoise_NLMBM3D)
 - 形态学与轮廓
   - [x] [膨胀腐蚀](/0344_OpenCV_IP_Filter_morphology)
   - [x] [distanceTransform](/0346_OpenCV_IP_misc_distanceTransform)
   - [x] [Contours](/0343_OpenCV_IP_shape_Contours)
-  - [ ] 连通域标记算法
-  - [ ] 连通域统计与过滤
+  - [x] [连通域标记 统计与过滤](/1650_CV_ConnectedComponents)
 - 边缘
   - [x] [边缘](/0065_CV_Edge)
   - [x] [Canny](/0101_CV_Edge_Canny)
   - [x] [结构张量](/0070_CV_StructureTensor)
 - 频域
-  - [ ] 低通 高通与带阻滤波
-  - [ ] 陷波滤波去周期噪声
-  - [ ] 小波分解与多分辨率
-  - [ ] 小波去噪
+  - [x] [频域滤波：低通 高通 带阻与陷波](/1651_CV_FrequencyFilter)
+  - [x] [小波分解与去噪](/1652_CV_Wavelet)
 
 ## 5 特征与传统视觉任务
 
@@ -152,42 +122,29 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [Harris Corner](/0067_CV_Feature_Harris)
   - [x] [Blob Detection](/0068_CV_Blob)
   - [x] [SIFT](/0069_CV_Feature_SIFT)
-  - [ ] FAST 角点
-  - [ ] SURF
-  - [ ] BRIEF 二进制描述子
-  - [ ] ORB 旋转不变与尺度不变
-  - [ ] HOG 特征计算
-  - [ ] HOG 与 SVM 行人检测
+  - [x] [FAST BRIEF 与 ORB](/1654_CV_Feature_ORB)
+  - [x] [SURF](/1653_CV_Feature_SURF)
+  - [x] [HOG 特征与行人检测](/1655_CV_Feature_HOG)
 - 匹配与几何
   - [x] [BRISK 特征匹配](/0348_OpenCV_Brisk)
   - [x] [模板匹配](/0433_OpenCV_IP_MatchTemplate)
   - [x] [霍夫变换](/0071_CV_HoughTransform)
-  - [ ] 暴力匹配
+  - [x] [特征匹配：暴力匹配与 ratio test](/1656_CV_Matching)
   - [x] [FLANN](/0122_ML_NNS_KDTree_FLANN)
-  - [ ] Lowe ratio test
-  - [ ] RANSAC 估计单应性
-  - [ ] 单应性分解
-  - [ ] 本质矩阵与基础矩阵
-  - [ ] 八点法
-  - [ ] 三角化
-  - [ ] 特征配准与曝光补偿
-  - [ ] 融合与接缝处理
+  - [x] [RANSAC 估计单应性与分解](/1657_CV_Geometry_Homography)
+  - [x] [对极几何：本质矩阵 基础矩阵 八点法 三角化](/1658_CV_Geometry_Epipolar)
+  - [x] [图像拼接：配准 曝光补偿与融合](/1659_CV_Stitching)
 - 运动分析
   - [x] [光流](/0559_CV_OpticalFlow)
   - [x] [运动侦测](/0243_ML_Tasks_MD)
-  - [ ] 帧差法
-  - [ ] 高斯混合 MOG2
-  - [ ] 前景后处理
-  - [ ] 相关滤波原理
-  - [ ] KCF 与 CSRT
-  - [ ] OTB 评测
+  - [x] [帧差法与背景建模 MOG2](/1660_CV_Motion_Background)
+  - [x] [相关滤波跟踪 KCF CSRT 与 OTB](/1661_CV_Tracking_Correlation)
 - 传统分割与识别
   - [x] [传统图像分割](/0158_CV_TIS)
   - [x] [传统 OCR](/0199_CV_TOCR)
-  - [ ] 分水岭算法
-  - [ ] GrabCut 与图割
-  - [ ] 视觉词袋 BoW
-  - [ ] BoW 与 SVM 分类流程
+  - [x] [分水岭算法](/1662_CV_Segmentation_Watershed)
+  - [x] [GrabCut 与图割](/1663_CV_Segmentation_GrabCut)
+  - [x] [视觉词袋 BoW 与分类流程](/1664_CV_BoW)
 
 ## 6 OpenCV 实战
 
@@ -204,8 +161,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
 - 模块
   - [x] [Image Processing 总览](/0316_OpenCV_IP)
   - [x] [UseCase 总览](/0362_OpenCV_UC)
-  - [ ] Mat 与 ndarray 内存共享
-  - [ ] 通道顺序 BGR 与 RGB 陷阱
+  - [x] [Mat 与 ndarray 以及 BGR 与 RGB](/1665_OpenCV_Python_NumPy)
 - 性能优化
   - [x] [CPU Optimizations](/0438_OpenCV_CPUOpt)
   - [x] [HAL Universal Intrinsics](/0435_OpenCV_HAL)
@@ -223,12 +179,11 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [Pooling](/0268_ML_Op_Pooling)
   - [x] [Global Average Pooling](/0267_ML_Op_Pooling_GAP)
   - [x] [BatchNorm](/0614_ML_Op_Norm_BatchNorm)
-  - [ ] 感受野计算
-  - [ ] 有效感受野
-  - [ ] 空洞卷积
-  - [ ] 深度可分离卷积
-  - [ ] 转置卷积与上采样
-  - [ ] 可变形卷积
+  - [x] [感受野与有效感受野](/1666_ML_Op_Convolution_ReceptiveField)
+  - [x] [空洞卷积](/1667_ML_Op_Convolution_Dilated)
+  - [x] [深度可分离卷积](/1668_ML_Op_Convolution_Depthwise)
+  - [x] [转置卷积与上采样](/1669_ML_Op_Convolution_Transposed)
+  - [x] [可变形卷积](/1670_ML_Op_Convolution_Deformable)
 - 经典 CNN
   - [x] [分类网络总览](/0061_ML_Tasks_Image_Classification)
   - [x] [分类网络 History](/0166_ML_Tasks_Image_Classification_History)
@@ -240,32 +195,28 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [DenseNet](/0799_ML_Tasks_Image_Classification_DenseNet)
   - [x] [SENet](/0800_ML_Tasks_Image_Classification_SENet)
   - [x] [EfficientNet](/0801_ML_Tasks_Image_Classification_EfficientNet)
-  - [ ] ConvNeXt 设计演进
+  - [x] [ConvNeXt 设计演进](/1671_ML_Tasks_Image_Classification_ConvNeXt)
 - 轻量网络
   - [x] [MobileNet](/0045_ML_Tasks_Image_Classification_MobileNet)
   - [x] [Xception](/0050_ML_Tasks_Image_Classification_Xception)
   - [x] [CSPNet](/0385_paper_CSPNet)
-  - [ ] 通道混洗与分组卷积
-  - [ ] Ghost 模块
+  - [x] [分组卷积与通道混洗](/1672_ML_Op_Convolution_Group)
+  - [x] [Ghost 模块](/1673_ML_Tasks_Image_Classification_GhostNet)
 - Vision Transformer
   - [x] [Vision Transformer 总览](/0226_ML_Transformer_Vision)
   - [x] [ViT](/0223_ML_Transformer_ViT)
   - [x] [DeiT](/0253_ML_Transformer_DeiT)
   - [x] [T2T-ViT](/0227_ML_Transformer_T2TViT)
-  - [ ] 窗口注意力与移位窗口
-  - [ ] 层级特征与下游任务
-  - [ ] 状态空间模型用于视觉
+  - [x] [Swin 窗口注意力与层级特征](/1674_ML_Transformer_Swin)
+  - [x] [状态空间模型用于视觉](/1675_ML_Tasks_Image_Vision_Mamba)
 - 训练与迁移
   - [x] [损失函数](/0281_ML_Arch_Func_LossFunction)
   - [x] [数据增强 AutoAugment](/0256_ML_PreP_DataAug_AutoAugment)
-  - [ ] 预训练权重加载与冻结策略
-  - [ ] 分层学习率
-  - [ ] 小数据集微调
-  - [ ] 对比学习 SimCLR 与 MoCo
-  - [ ] MAE 掩码重建
-  - [ ] DINO 与 DINOv2
-  - [ ] timm 与 torchvision 模型库
-  - [ ] 线性探测与特征提取
+  - [x] [迁移学习与微调](/1676_ML_Transfer_Finetune)
+  - [x] [对比学习 SimCLR 与 MoCo](/1677_ML_SSL_Contrastive)
+  - [x] [MAE 掩码自编码器](/1678_ML_SSL_MAE)
+  - [x] [DINO 与 DINOv2 自监督](/1679_ML_SSL_DINOv2)
+  - [x] [timm 与 torchvision 模型库](/1680_Tools_timm)
 
 ## 8 目标检测
 
@@ -285,36 +236,31 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [YOLO V3](/0056_ML_Tasks_Image_Detection_YOLO_V3)
   - [x] [YOLO V5](/0379_ML_Tasks_Image_Detection_YOLO_V5)
   - [x] [YOLO tiny](/0052_ML_Tasks_Image_Detection_YOLO_tiny)
-  - [ ] Ultralytics 训练流程
-  - [ ] 解耦头与 Anchor-Free
-  - [ ] 训练技巧与数据格式
-  - [ ] YOLOv9 与 YOLOv10 差异
-  - [ ] YOLO11 与 NMS-free
+  - [x] [Ultralytics 训练流程与数据格式](/1681_Tools_Ultralytics)
+  - [x] [解耦头与 Anchor-Free](/1682_ML_Tasks_Image_Detection_Decoupled)
+  - [x] [YOLOv9 与 YOLOv10 差异](/1683_ML_Tasks_Image_Detection_YOLO_V9V10)
+  - [x] [YOLO11 与 NMS-free](/1684_ML_Tasks_Image_Detection_YOLO_V11)
 - Anchor-Free 与 DETR
-  - [ ] FCOS
-  - [ ] CenterNet
+  - [x] [FCOS](/1685_ML_Tasks_Image_Detection_FCOS)
+  - [x] [CenterNet](/1686_ML_Tasks_Image_Detection_CenterNet)
   - [x] [DETR](/0165_paper_DETR)
   - [x] [Deformable DETR](/0484_paper_DeformableDETR)
   - [x] [DINO](/0483_paper_DINO)
-  - [ ] RT-DETR 实时 DETR
+  - [x] [RT-DETR 实时 DETR](/1687_ML_Tasks_Image_Detection_RTDETR)
 - 开放词汇检测
   - [x] [GLIP](/0463_LM_VLM_GLIP)
   - [x] [Grounding DINO](/0464_paper_GroundingDINO)
   - [x] [YOLO-World](/0465_paper_YOLOWorld)
-  - [ ] OWL-ViT 开放词汇检测
+  - [x] [OWL-ViT 开放词汇检测](/1688_ML_Tasks_Image_Detection_OWLViT)
 - 检测要素
   - [x] [检测 Loss](/0805_ML_Tasks_Image_Detection_Loss)
   - [x] [BBox Format](/0488_Datasets_Image2D_Detection_BBox)
   - [x] [IoU](/0383_ML_Metrics_Detection_IoU)
   - [x] [GIoU](/0232_ML_Metrics_Detection_GIoU)
-  - [ ] 切片推理 SAHI
-  - [ ] 高分辨率输入与多尺度
-  - [ ] 小目标的特征金字塔改进
-  - [ ] 旋转框表示
-  - [ ] 旋转 IoU 与损失
-  - [ ] Anchor 设计与聚类
-  - [ ] NMS 与 Soft-NMS
-  - [ ] WBF 加权框融合
+  - [x] [小目标检测：SAHI 切片 多尺度与特征金字塔](/1689_ML_Tasks_Image_Detection_SAHI)
+  - [x] [旋转框检测：表示与旋转 IoU](/1690_ML_Tasks_Image_Detection_OBB)
+  - [x] [Anchor 设计与聚类](/1691_ML_Tasks_Image_Detection_Anchor)
+  - [x] [NMS Soft-NMS 与 WBF](/1692_ML_Tasks_Image_Detection_NMS)
 
 ## 9 图像分割
 
@@ -330,15 +276,12 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [MaskRCNN](/0163_ML_Tasks_Image_Segmentation_MaskRCNN)
   - [x] [Mask Scoring RCNN](/0164_ML_Tasks_Image_Segmentation_MSRCNN)
   - [x] [IS-Net](/0734_paper_ISNet)
-  - [ ] Mask2Former 统一分割架构
+  - [x] [Mask2Former 与全景分割](/1693_ML_Tasks_Image_Segmentation_Mask2Former)
   - [x] [全景分割 PQ 指标](/0713_ML_Metrics_Segmentation_PQ)
-  - [ ] 全景分割任务与方法
 - 基础模型
   - [x] [SAM](/0414_LM_VLM_SAM)
-  - [ ] SAM 2 视频分割
-  - [ ] 提示词与记忆机制
-  - [ ] Trimap 抠图
-  - [ ] 无 Trimap 抠图
+  - [x] [SAM 2 视频分割与记忆机制](/1694_ML_Tasks_Image_Segmentation_SAM2)
+  - [x] [图像抠图：Trimap 与无 Trimap](/1695_ML_Tasks_Image_Matting)
 - 评估
   - [x] [分割指标](/0231_ML_Metrics_Segmentation)
 
@@ -353,55 +296,39 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [ArcFace](/0807_ML_Tasks_Image_Retrieval_ArcFace)
   - [x] [ANN 近似最近邻](/0103_ML_NNS_ANN)
   - [x] [HNSW](/0334_ML_NNS_ANN_HNSW)
-  - [ ] IVF 倒排索引
-  - [ ] 乘积量化 PQ
-  - [ ] FAISS 使用
+  - [x] [IVF 倒排索引与乘积量化 PQ](/1696_ML_NNS_ANN_IVFPQ)
+  - [x] [FAISS 使用](/1697_Tools_FAISS)
 - 人脸与行人
   - [x] [人脸数据集](/0238_Datasets_Image2D_Face)
-  - [ ] MTCNN 与 RetinaFace
-  - [ ] 人脸对齐
-  - [ ] 检测 对齐 特征 比对流程
-  - [ ] 阈值选择与 ROC
-  - [ ] ReID 基线与损失
-  - [ ] 跨相机域差异
+  - [x] [人脸识别流程：检测 对齐 比对与阈值](/1698_ML_Tasks_Image_Face_Pipeline)
+  - [x] [行人重识别 ReID](/1699_ML_Tasks_Image_ReID)
 - 细粒度与长尾
-  - [ ] 局部定位与注意力
-  - [ ] 重采样与重加权
-  - [ ] 长尾损失函数
-  - [ ] 原型网络
-  - [ ] 基于 CLIP 的少样本
+  - [x] [细粒度识别：局部定位与注意力](/1700_ML_Tasks_Image_FineGrained)
+  - [x] [长尾识别：重采样 重加权与损失](/1701_ML_Tasks_Image_LongTail)
+  - [x] [少样本学习：原型网络与 CLIP](/1702_ML_Tasks_Image_FewShot)
 
 ## 11 跟踪 姿态与其他任务
 
 - 深度学习多目标与单目标跟踪
-  - [ ] SORT 与卡尔曼滤波
-  - [ ] DeepSORT 外观特征
-  - [ ] ByteTrack 低分框关联
-  - [ ] 孪生网络跟踪 SiamFC
-  - [ ] Transformer 跟踪
+  - [x] [多目标跟踪：SORT DeepSORT ByteTrack](/1703_ML_Tasks_Image_Tracking_SORT)
+  - [x] [单目标跟踪：SiamFC 与 Transformer 跟踪](/1704_ML_Tasks_Image_Tracking_SOT)
 - 视频理解
-  - [ ] 双流网络与 3D 卷积
-  - [ ] 视频 Transformer
-  - [ ] 动作提议与定位
+  - [x] [视频理解：双流 3D 卷积 视频 Transformer 与动作定位](/1705_ML_Tasks_Video_Action)
 - 人体与关键点
   - [x] [关键点数据集](/0248_Datasets_Image2D_KeyPoint)
-  - [ ] 自顶向下与自底向上
-  - [ ] 热图回归 HRNet
+  - [x] [人体姿态估计与手部关键点](/1706_ML_Tasks_Image_Pose)
   - [x] [关键点指标 OKS](/0717_ML_Metrics_Keypoint)
-  - [ ] 手部关键点检测
 - 低层视觉
   - [x] [高光去除](/0540_ML_Tasks_Image_SHR)
   - [x] [Uformer](/0539_paper_Uformer)
   - [x] [LaMa 图像修复](/0404_LM_VLM_LaMa)
-  - [ ] SRCNN 到 ESRGAN
-  - [ ] 真实场景超分
-  - [ ] 深度去噪
-  - [ ] 运动模糊与去模糊
-  - [ ] Retinex 与深度低光增强
+  - [x] [图像超分：SRCNN 到 ESRGAN 与真实场景超分](/1707_ML_Tasks_Image_SuperResolution)
+  - [x] [深度去噪](/1708_ML_Tasks_Image_Denoise)
+  - [x] [运动模糊与去模糊](/1709_ML_Tasks_Image_Deblur)
+  - [x] [低光增强：Retinex 与深度方法](/1710_ML_Tasks_Image_LowLight)
 - 深度与光流估计
-  - [ ] 相对深度与绝对深度
-  - [ ] Depth Anything
-  - [ ] FlowNet 与 RAFT
+  - [x] [单目深度估计：相对深度与 Depth Anything](/1711_ML_Tasks_Image_Depth)
+  - [x] [深度光流：FlowNet 与 RAFT](/1712_ML_Tasks_Image_OpticalFlow)
 
 ## 12 OCR 与文档
 
@@ -425,10 +352,10 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [Tesseract](/0792_ML_Tasks_Image_OCR_Tesseract)
   - [x] [OCR 数据增强](/0203_ML_Tasks_Image_OCR_Augmentation)
 - 文档解析
-  - [ ] 版面检测
-  - [ ] 表格结构识别
-  - [ ] 公式识别
-  - [ ] 文档解析流水线
+  - [x] [版面检测](/1713_ML_Tasks_Image_OCR_Layout)
+  - [x] [表格结构识别](/1714_ML_Tasks_Image_OCR_Table)
+  - [x] [公式识别](/1715_ML_Tasks_Image_OCR_Formula)
+  - [x] [文档解析流水线](/1716_ML_Tasks_Image_OCR_DocParsing)
 
 ## 13 视觉异常检测与工业视觉
 
@@ -450,15 +377,12 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
 - 工业视觉系统
   - [x] [缺陷数据集](/0245_Datasets_Image2D_Defect)
   - [x] [缺陷图片生成](/0403_x_DefectGen)
-  - [ ] 需求与节拍分析
-  - [ ] 视野与精度计算
-  - [ ] 相机镜头光源选型流程
-  - [ ] 数据采集与标注规范
-  - [ ] 漏检率与误检率验收指标
-  - [ ] 上线后数据漂移监控
-  - [ ] 亚像素边缘
-  - [ ] 标定板与像素当量
-  - [ ] 测量不确定度
+  - [x] [工业视觉：需求 节拍 视野与精度](/1717_x_Industrial_Requirement)
+  - [x] [相机 镜头 光源选型流程](/1718_x_Industrial_Selection)
+  - [x] [工业视觉数据采集与标注规范](/1719_x_Industrial_Data)
+  - [x] [工业视觉验收指标与漂移监控](/1720_x_Industrial_Acceptance)
+  - [x] [亚像素边缘与角点](/1721_CV_Subpixel)
+  - [x] [视觉测量：像素当量与不确定度](/1722_CV_Measurement)
 - 更多方法
   - [x] [更多方法见 AI RoadMap](/0855_RoadMap)
 
@@ -468,49 +392,39 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [3D 总览](/0076_3D)
   - [x] [3D 图像](/0039_Media_Image_3DImage)
   - [x] [旋转矩阵](/0234_3D_Cloud_RM)
-  - [ ] 欧拉角与万向锁
-  - [ ] 四元数与旋转插值
+  - [x] [旋转表示：欧拉角 万向锁与四元数](/1723_3D_Rotation)
 - 3D 相机
   - [x] [3D Camera](/0040_3D_Camera)
   - [x] [双目](/0307_3D_Camera_双目)
   - [x] [结构光](/0308_3D_Camera_结构光)
-  - [ ] ToF 原理与多径干扰
-  - [ ] 视差与深度关系
-  - [ ] SGM 半全局匹配
+  - [x] [ToF 相机原理与多径干扰](/1724_3D_Camera_ToF)
+  - [x] [双目视差与深度关系及 SGM](/1725_3D_Camera_Stereo_Disparity)
 - 点云
   - [x] [点云总览](/0423_3D_Cloud)
   - [x] [降采样](/0285_3D_Cloud_Sampling)
   - [x] [离群点移除](/0287_3D_Cloud_SOR)
   - [x] [特征描述子总览](/0424_3D_Cloud_Features)
   - [x] [FPFH](/0299_3D_Cloud_Features_FPFH)
-  - [ ] PCA 法向量估计
-  - [ ] 法向量朝向一致性
+  - [x] [点云法向量：PCA 估计与朝向一致](/1726_3D_Cloud_Normal)
 - 配准与重建
   - [x] [配准总览](/0235_3D_Algos_Registration)
   - [x] [RANSAC](/0595_3D_Algos_Registration_RANSAC)
   - [x] [ICP](/0086_3D_Algos_Registration_ICP)
   - [x] [3D 重建](/0305_3D_Algos_Reconstruction)
-  - [ ] 增量式 SfM
-  - [ ] COLMAP 使用
-  - [ ] 视觉里程计
-  - [ ] 回环检测与后端优化
-  - [ ] ORB-SLAM
-  - [ ] NeRF 体渲染原理
-  - [ ] NeRF 加速
-  - [ ] 3DGS 表示与渲染
-  - [ ] 3DGS 训练流程
+  - [x] [SfM 与 COLMAP](/1727_3D_Algos_SfM)
+  - [x] [视觉 SLAM：里程计 回环与 ORB-SLAM](/1728_3D_Algos_SLAM)
+  - [x] [NeRF 体渲染原理与加速](/1729_3D_Algos_NeRF)
+  - [x] [3DGS 表示 渲染与训练](/1730_3D_Algos_3DGS)
 - 3D 深度学习与位姿
   - [x] [3D 深度学习综述](/0233_3D_DL)
   - [x] [PointNet++](/0541_paper_PointNet)
   - [x] [FoundationStereo](/0542_paper_FoundationStereo)
   - [x] [FoundationPose](/0549_paper_FoundationPose)
   - [x] [SAM-6D](/0545_paper_sam6d)
-  - [ ] PointPillars
-  - [ ] 体素与 BEV 检测
+  - [x] [PointPillars 与体素 BEV 3D 检测](/1731_3D_DL_PointPillars)
 - 工具
   - [x] [PCL](/0077_3D_Tools_PCL)
-  - [ ] Open3D 基础操作
-  - [ ] Open3D 配准与重建
+  - [x] [Open3D：基础操作 配准与重建](/1732_3D_Tools_Open3D)
 
 ## 15 视频 多模态与生成
 
@@ -521,28 +435,25 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [Video Streaming](/0771_Media_Video_Streaming)
   - [x] [FFmpeg](/0774_Media_Tools_FFmpeg)
   - [x] [GStreamer](/0109_Media_Tools_GStreamer)
-  - [ ] RTSP 与 RTP 协议
-  - [ ] WebRTC 低延迟传输
-  - [ ] DeepStream 流水线
-  - [ ] DL Streamer 流水线
-  - [ ] 多路视频吞吐优化
+  - [x] [RTSP 与 RTP 协议](/1733_Media_Video_RTSP)
+  - [x] [WebRTC 低延迟传输](/1734_Media_Video_WebRTC)
+  - [x] [DeepStream 与 DL Streamer 视频分析流水线](/1735_Media_Tools_DeepStream)
 - 视觉语言模型
   - [x] [VLM 总览](/0506_LM_VLM)
   - [x] [CLIP](/0448_paper_CLIP)
   - [x] [CLIP Finetune](/0487_paper_CLIP_Finetune)
   - [x] [LLaVA](/1117_LM_VLM_LLaVA)
-  - [ ] 视觉编码器与投影层
-  - [ ] 文档 VQA
-  - [ ] 图表理解
+  - [x] [VLM 架构：视觉编码器与投影层](/1736_LM_VLM_Architecture)
+  - [x] [文档 VQA 与图表理解](/1737_LM_VLM_DocVQA)
 - 生成
   - [x] [Diffusion Model](/0512_x_DM)
   - [x] [Stable Diffusion](/0402_LM_VLM_StableDiffusion)
   - [x] [Latent Space](/0455_LM_VLM_LatentSpace)
-  - [ ] GAN 基础
+  - [x] [GAN 基础](/1738_ML_Generative_GAN)
   - [x] [VAE](/1136_LM_Diffusion_VAE)
   - [x] [ControlNet](/0407_paper_ControlNet)
   - [x] [LoRA](/0406_LM_FT_LoRA)
-  - [ ] 视频扩散模型
+  - [x] [视频扩散模型](/1739_LM_Diffusion_Video)
 
 ## 16 数据 标注与评估
 
@@ -560,31 +471,22 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [CVAT](/0073_Tools_Label_CVAT)
   - [x] [Labelme](/0074_Tools_Label_Labelme)
   - [x] [LabelImg](/0250_Tools_Label_LabelImg)
-  - [ ] SAM 辅助分割标注
-  - [ ] 模型预标注与人工校正
-  - [ ] 标注规范与审核
-  - [ ] 标注一致性度量
-  - [ ] 三种格式对比
-  - [ ] 格式转换脚本
+  - [x] [SAM 辅助标注与模型预标注](/1740_Tools_Label_SAMAssist)
+  - [x] [标注规范审核与一致性度量](/1741_Datasets_Label_Guideline)
+  - [x] [检测数据集格式对比与转换](/1742_Datasets_Image2D_Format)
 - 指标
   - [x] [指标总览](/0138_ML_Metrics)
   - [x] [分类指标](/0137_ML_Metrics_Classification)
   - [x] [检测指标 AP mAP](/0382_ML_Metrics_Detection_APmAPAR)
   - [x] [COCO 指标](/0384_ML_Metrics_Detection_COCO)
   - [x] [分割指标](/0231_ML_Metrics_Segmentation)
-  - [ ] MOTA 与 MOTP
-  - [ ] IDF1 与 HOTA
-  - [ ] PSNR 与 SSIM
-  - [ ] LPIPS 与 FID
+  - [x] [多目标跟踪指标：MOTA MOTP IDF1 HOTA](/1743_ML_Metrics_Tracking)
+  - [x] [图像质量指标：PSNR SSIM LPIPS FID](/1744_ML_Metrics_Image_Quality)
 - 数据增强
   - [x] [AutoAugment](/0256_ML_PreP_DataAug_AutoAugment)
-  - [ ] 翻转 旋转 裁剪
-  - [ ] 色彩抖动与噪声
-  - [ ] 增强对标注框的同步变换
-  - [ ] Mixup 与 CutMix
-  - [ ] Mosaic 增强
-  - [ ] 渲染合成数据
-  - [ ] 域随机化与域适应
+  - [x] [几何与色彩增强及标注同步变换](/1745_ML_PreP_DataAug_Geometric)
+  - [x] [Mixup CutMix 与 Mosaic](/1746_ML_PreP_DataAug_MixMosaic)
+  - [x] [合成数据 域随机化与域适应](/1747_ML_PreP_DataAug_Synthetic)
 
 ## 17 部署与性能优化
 
@@ -592,9 +494,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [模型性能优化总览](/0471_MO)
   - [x] [量化总览](/0312_MO_Quantization)
   - [x] [知识蒸馏总览](/0207_MO_KD)
-  - [ ] 结构化剪枝在 CNN 上的应用
-  - [ ] NMS 的 CPU 与 GPU 实现
-  - [ ] 后处理融合进模型
+  - [x] [CNN 结构化剪枝](/1748_MO_Pruning_CNN)
+  - [x] [NMS 的 CPU 与 GPU 实现及后处理融合](/1749_MO_Postprocess_NMS)
 - OpenVINO
   - [x] [OpenVINO 总览](/0185_Tools_OV)
   - [x] [Inference Engine](/0180_Tools_OV_IE)
@@ -602,7 +503,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [OpenVINO 优化](/0509_Tools_OV_Optimizations)
   - [x] [GPU Impl](/0531_Tools_OV_OPs_GPUImpl)
   - [x] [benchmark_app](/0937_Tools_OV_BenchmarkApp)
-  - [ ] 同步与异步推理
+  - [x] [OpenVINO 同步与异步推理](/1750_Tools_OV_AsyncInfer)
 - 硬件基础
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
   - [x] [SIMD 原理](https://junxnone.github.io/xwiki/#/0007_Hardware_SIMD)
@@ -611,20 +512,16 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [Roofline 模型](https://junxnone.github.io/xwiki/#/0406_Hardware_Perf_Roofline)
   - [x] [硬件选型指南](https://junxnone.github.io/xwiki/#/0450_Hardware_Practice_Selection)
 - 边缘与端侧
-  - [ ] Jetson 平台与 TensorRT
-  - [ ] 边缘功耗约束
+  - [x] [Jetson 平台与 TensorRT](/1751_Tools_Jetson_TensorRT)
+  - [x] [边缘设备功耗约束](/1752_Hardware_Edge_PowerBudget)
   - [x] [NPU Impl](/0575_Tools_OV_OPs_NPUImpl)
-  - [ ] 手机 NPU 与端侧算子支持
-  - [ ] 端侧量化与精度
+  - [x] [手机 NPU 与端侧算子支持](/1753_Tools_Mobile_NPU)
+  - [x] [端侧量化与精度](/1754_MO_Quantization_Edge)
 - OpenCV DNN 部署
-  - [ ] DNN 模块加载 ONNX
-  - [ ] DNN 后端 CPU OpenVINO CUDA
-  - [ ] DNN 推理速度与精度对比
+  - [x] [OpenCV DNN 模块：加载 ONNX 与后端对比](/1755_OpenCV_DNN)
 - 端到端流水线与服务化
-  - [ ] 延迟预算分解 采集 预处理 推理 后处理
-  - [ ] 流水线并行与零拷贝
-  - [ ] 服务化框架与动态批处理
-  - [ ] GPU 利用率与并发
+  - [x] [延迟预算分解与流水线并行零拷贝](/1756_x_Pipeline_LatencyBudget)
+  - [x] [服务化框架 动态批处理与 GPU 利用率](/1757_x_Pipeline_Serving)
 
 ## 18 相关 RoadMap
 
@@ -634,6 +531,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/857)
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
   - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
   - [x] [Math RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
+
 
 
 
