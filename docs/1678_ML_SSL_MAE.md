@@ -2,7 +2,7 @@
 Title | ML SSL MAE
 -- | --
 Created @ | `2026-12-07T14:21:55Z`
-Updated @| `2026-12-07T14:21:55Z`
+Updated @| `2026-12-07T14:56:41Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1678)
 
@@ -53,13 +53,13 @@ $$
 | 训练成本 | 大批量或队列 | 高效（只编码 25% patch） |
 | 适合 | 线性评估、少样本 | 微调、密集预测 |
 
-表中说明：MAE 的特征线性探测不如对比学习，但微调后在 ImageNet 上可达 ViT-L 85.9%、ViT-H 87.8%（仅用 ImageNet-1K 数据）。对比见 [对比学习](ML_SSL_Contrastive)。
+表中说明：MAE 的特征线性探测不如对比学习，但微调后在 ImageNet 上可达 ViT-L 85.9%、ViT-H 87.8%（仅用 ImageNet-1K 数据）。对比见 [对比学习](1677_ML_SSL_Contrastive.md)。
 
 ## 扩展
 
 - VideoMAE：视频遮挡比例可达 90%，利用时间冗余。
 - SimMIM：更简单的掩码图像建模，直接线性解码。
-- ConvNeXt V2 的 FCMAE：把掩码预训练用于卷积网络，见 [ConvNeXt](ML_Tasks_Image_Classification_ConvNeXt)。
+- ConvNeXt V2 的 FCMAE：把掩码预训练用于卷积网络，见 [ConvNeXt](1671_ML_Tasks_Image_Classification_ConvNeXt.md)。
 - 作为骨干使用：[ViT](0223_ML_Transformer_ViT.md) 经 MAE 预训练后迁移到检测、分割。
 
 ## 代码要点
@@ -77,4 +77,5 @@ x_visible = torch.gather(x, 1, ids_keep.unsqueeze(-1).expand(-1, -1, D))
 - [He et al., Masked Autoencoders Are Scalable Vision Learners](https://arxiv.org/abs/2111.06377)
 - [Tong et al., VideoMAE](https://arxiv.org/abs/2203.12602)
 - [Xie et al., SimMIM](https://arxiv.org/abs/2111.09886)
+
 
