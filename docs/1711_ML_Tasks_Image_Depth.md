@@ -2,7 +2,7 @@
 Title | ML Tasks Image Depth
 -- | --
 Created @ | `2026-12-07T14:32:47Z`
-Updated @| `2026-12-07T14:32:47Z`
+Updated @| `2026-12-07T14:59:25Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1711)
 
@@ -48,7 +48,7 @@ $$
 ## 零样本相对深度：MiDaS 与 Depth Anything
 
 - **MiDaS**：混合多个异构数据集（不同深度来源、尺度）训练，使用尺度平移不变损失，实现跨场景零样本相对深度估计。后续 DPT 使用 ViT 骨干。
-- **Depth Anything（v1, 2024）**：采用 [DINOv2](ML_SSL_DINOv2) 作为编码器 + DPT 解码器；利用约 6200 万未标注图像，通过教师模型生成伪标签进行自训练，并加入强扰动（颜色、CutMix）与保持语义特征对齐（用 DINOv2 特征作辅助监督），显著提升泛化与细节。
+- **Depth Anything（v1, 2024）**：采用 [DINOv2](1679_ML_SSL_DINOv2.md) 作为编码器 + DPT 解码器；利用约 6200 万未标注图像，通过教师模型生成伪标签进行自训练，并加入强扰动（颜色、CutMix）与保持语义特征对齐（用 DINOv2 特征作辅助监督），显著提升泛化与细节。
 - **Depth Anything V2**：用高质量合成数据训练教师模型（合成数据标签精确，边界细节好），再用教师的伪标签训练学生；提供小到大多种尺寸（Small 约 25M 参数）。
 - **度量深度**：Depth Pro、Metric3D、UniDepth 等通过输入相机内参或联合估计焦距得到绝对尺度；也可以对 Depth Anything 在特定场景（室内 NYU、室外 KITTI）上微调得到度量版本。
 
@@ -90,4 +90,5 @@ $$
 - [Yang et al., Depth Anything](https://arxiv.org/abs/2401.10891)
 - [Yang et al., Depth Anything V2](https://arxiv.org/abs/2406.09414)
 - [Eigen et al., Depth Map Prediction from a Single Image using a Multi-Scale Deep Network](https://arxiv.org/abs/1406.2283)
+
 
