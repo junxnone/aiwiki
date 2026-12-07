@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-07 22:25&nbsp;&nbsp; [NMS、Soft-NMS 与 WBF](/1692_ML_Tasks_Image_Detection_NMS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:NMS
+- 2026-12-07 22:25&nbsp;&nbsp; [Anchor 设计与聚类](/1691_ML_Tasks_Image_Detection_Anchor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:Anchor
+- 2026-12-07 22:25&nbsp;&nbsp; [旋转框检测](/1690_ML_Tasks_Image_Detection_OBB)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:OBB
+- 2026-12-07 22:25&nbsp;&nbsp; [小目标检测：SAHI、高分辨率与特征金字塔](/1689_ML_Tasks_Image_Detection_SAHI)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:SAHI
 - 2026-12-07 22:24&nbsp;&nbsp; [OWL-ViT](/1688_ML_Tasks_Image_Detection_OWLViT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:OWLViT
 - 2026-12-07 22:24&nbsp;&nbsp; [RT-DETR](/1687_ML_Tasks_Image_Detection_RTDETR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:RTDETR
 - 2026-12-07 22:24&nbsp;&nbsp; [CenterNet](/1686_ML_Tasks_Image_Detection_CenterNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:CenterNet
@@ -1658,6 +1662,10 @@
 
 #### **Updated**
 
+- 2026-12-07 22:25&nbsp;&nbsp; [NMS、Soft-NMS 与 WBF](/1692_ML_Tasks_Image_Detection_NMS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:NMS
+- 2026-12-07 22:25&nbsp;&nbsp; [Anchor 设计与聚类](/1691_ML_Tasks_Image_Detection_Anchor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:Anchor
+- 2026-12-07 22:25&nbsp;&nbsp; [旋转框检测](/1690_ML_Tasks_Image_Detection_OBB)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:OBB
+- 2026-12-07 22:25&nbsp;&nbsp; [小目标检测：SAHI、高分辨率与特征金字塔](/1689_ML_Tasks_Image_Detection_SAHI)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:SAHI
 - 2026-12-07 22:24&nbsp;&nbsp; [OWL-ViT](/1688_ML_Tasks_Image_Detection_OWLViT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:OWLViT
 - 2026-12-07 22:24&nbsp;&nbsp; [RT-DETR](/1687_ML_Tasks_Image_Detection_RTDETR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:RTDETR
 - 2026-12-07 22:24&nbsp;&nbsp; [CenterNet](/1686_ML_Tasks_Image_Detection_CenterNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:CenterNet

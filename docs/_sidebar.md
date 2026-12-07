@@ -428,11 +428,15 @@
     - [SSD](/0802_ML_Tasks_Image_Detection_SSD)
     - [RetinaNet](/0804_ML_Tasks_Image_Detection_RetinaNet)
     - [Loss](/0805_ML_Tasks_Image_Detection_Loss)
+    - [Anchor 设计与聚类](/1691_ML_Tasks_Image_Detection_Anchor)
     - [CenterNet](/1686_ML_Tasks_Image_Detection_CenterNet)
     - [解耦头与 Anchor-Free](/1682_ML_Tasks_Image_Detection_Decoupled)
     - [FCOS](/1685_ML_Tasks_Image_Detection_FCOS)
+    - [NMS、Soft-NMS 与 WBF](/1692_ML_Tasks_Image_Detection_NMS)
+    - [旋转框检测](/1690_ML_Tasks_Image_Detection_OBB)
     - [OWL-ViT](/1688_ML_Tasks_Image_Detection_OWLViT)
     - [RT-DETR](/1687_ML_Tasks_Image_Detection_RTDETR)
+    - [小目标检测：SAHI、高分辨率与特征金字塔](/1689_ML_Tasks_Image_Detection_SAHI)
   - [Segmentation](/0159_ML_Tasks_Image_Segmentation)
     - [FCN](/0160_ML_Tasks_Image_Segmentation_FCN)
     - [UNet](/0161_ML_Tasks_Image_Segmentation_UNet)
@@ -1776,4 +1780,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2225141207</sub></kbd>
+<kbd><sub>@2226361207</sub></kbd>

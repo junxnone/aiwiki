@@ -14707,6 +14707,42 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks Image Detection SAHI",
+      "group": 5,
+      "title": "小目标检测：SAHI、高分辨率与特征金字塔",
+      "url": "https://junxnone.github.io/aiwiki/#/1689_ML_Tasks_Image_Detection_SAHI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Detection OBB",
+      "group": 5,
+      "title": "旋转框检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1690_ML_Tasks_Image_Detection_OBB",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Detection Anchor",
+      "group": 5,
+      "title": "Anchor 设计与聚类",
+      "url": "https://junxnone.github.io/aiwiki/#/1691_ML_Tasks_Image_Detection_Anchor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Detection NMS",
+      "group": 5,
+      "title": "NMS、Soft-NMS 与 WBF",
+      "url": "https://junxnone.github.io/aiwiki/#/1692_ML_Tasks_Image_Detection_NMS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -20963,6 +20999,34 @@
     {
       "source": "aiwiki ML Tasks Image Detection",
       "target": "aiwiki ML Tasks Image Detection OWLViT",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Detection",
+      "target": "aiwiki ML Tasks Image Detection SAHI",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Detection",
+      "target": "aiwiki ML Tasks Image Detection OBB",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Detection",
+      "target": "aiwiki ML Tasks Image Detection Anchor",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Detection",
+      "target": "aiwiki ML Tasks Image Detection NMS",
       "value": 5,
       "visible": true,
       "expand": true
