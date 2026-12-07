@@ -3,7 +3,7 @@
 | Title     | x Industrial Data                                      |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:35:38Z`                                 |
-| Updated @ | `2026-12-07T14:35:38Z`                                 |
+| Updated @ | `2026-12-07T15:00:01Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1719) |
 
@@ -35,7 +35,7 @@
   - 异常检测：仅需几十到几百张良品，见 [异常检测](0277_ML_Tasks_Image_Anomaly.md)。
 
 保存格式：使用无损格式（PNG / BMP / TIFF）保存原图，避免 JPEG 压缩伪影改变缺陷细节，见 [JPEG
-压缩](Media_Image_Compression_JPEG)；保存原始位深。
+压缩](1637_Media_Image_Compression_JPEG.md)；保存原始位深。
 
 ## 数据划分
 
@@ -58,14 +58,15 @@
 
 表中是标注规范的核心条目。工具与格式见
 [CVAT](0073_Tools_Label_CVAT.md)、[Labelme](0074_Tools_Label_Labelme.md)、[LabelImg](0250_Tools_Label_LabelImg.md)；审核与一致性度量见
-[标注规范与审核](Datasets_Label_Guideline)。
+[标注规范与审核](1741_Datasets_Label_Guideline.md)。
 
 ## 质量保障
 
 1.  试标：2–3 名标注员对同一批 50–100 张独立标注，计算一致性（见
-    [标注一致性度量](Datasets_Label_Guideline)），不一致处修订规范。
+    [标注一致性度量](1741_Datasets_Label_Guideline.md)），不一致处修订规范。
 2.  抽检：审核员按一定比例（如 10–20%）复核，错误率超标则返工。
-3.  模型辅助：用初版模型预标注，人工校正，可大幅提升效率（见 [SAM 辅助标注](Tools_Label_SAMAssist)）。
+3.  模型辅助：用初版模型预标注，人工校正，可大幅提升效率（见 [SAM
+    辅助标注](1740_Tools_Label_SAMAssist.md)）。
 4.  回查：训练后分析模型预测与标注冲突最大的样本，往往暴露标注错误（“置信学习”思想）。
 
 ## 元数据与版本
