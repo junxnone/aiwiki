@@ -2,14 +2,14 @@
 Title | ML PreP DataAug MixMosaic
 -- | --
 Created @ | `2026-12-07T14:45:15Z`
-Updated @| `2026-12-07T14:45:15Z`
+Updated @| `2026-12-07T15:01:44Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1746)
 
 ---
 # Mixup、CutMix 与 Mosaic
 
-这三种增强把多张图像混合在一起，是强正则化手段，能明显缓解过拟合、提升泛化。Mixup 与 CutMix 主要用于分类，Mosaic 主要用于检测。基础增强见 [基础数据增强](ML_PreP_DataAug_Geometric)。
+这三种增强把多张图像混合在一起，是强正则化手段，能明显缓解过拟合、提升泛化。Mixup 与 CutMix 主要用于分类，Mosaic 主要用于检测。基础增强见 [基础数据增强](1745_ML_PreP_DataAug_Geometric.md)。
 
 ## Mixup
 
@@ -97,7 +97,7 @@ flowchart LR
 ## 注意事项
 
 1. 强混合增强需要更长的训练轮数才能收敛（分类通常 300 epoch 以上），短训练可能反而降低精度；
-2. 小数据或类别细微差别（细粒度，见 [细粒度识别](ML_Tasks_Image_FineGrained)）任务需谨慎使用 Mixup/CutMix，会混淆判别性局部；
+2. 小数据或类别细微差别（细粒度，见 [细粒度识别](1700_ML_Tasks_Image_FineGrained.md)）任务需谨慎使用 Mixup/CutMix，会混淆判别性局部；
 3. 与标签平滑、随机深度等正则合用时注意总体正则强度；
 4. 评估必须在无混合的原始验证集上进行。
 
@@ -107,4 +107,5 @@ flowchart LR
 - [Yun et al., CutMix](https://arxiv.org/abs/1905.04899)
 - [Bochkovskiy et al., YOLOv4](https://arxiv.org/abs/2004.10934)
 - [Ghiasi et al., Simple Copy-Paste is a Strong Data Augmentation Method](https://arxiv.org/abs/2012.07177)
+
 
