@@ -3,7 +3,7 @@
 | Title     | ML Tasks Image OpticalFlow                             |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:32:52Z`                                 |
-| Updated @ | `2026-12-07T14:32:52Z`                                 |
+| Updated @ | `2026-12-07T14:59:30Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1712) |
 
@@ -112,8 +112,9 @@ flow_list = model(img1_batch, img2_batch)    # 列表，最后一个为最终光
 ## 应用
 
 视频补帧与插帧、视频稳像、动作识别的运动特征（见
-[视频理解](ML_Tasks_Video_Action)）、跟踪、自动驾驶中的运动估计，以及场景流与
-SLAM。与立体匹配的关系：立体匹配是一维（沿极线）的光流，见 [视差与深度](3D_Camera_Stereo_Disparity)。
+[视频理解](1705_ML_Tasks_Video_Action.md)）、跟踪、自动驾驶中的运动估计，以及场景流与
+SLAM。与立体匹配的关系：立体匹配是一维（沿极线）的光流，见
+[视差与深度](1725_3D_Camera_Stereo_Disparity.md)。
 
 ## Reference
 
