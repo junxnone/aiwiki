@@ -2,14 +2,14 @@
 Title | MO Postprocess NMS
 -- | --
 Created @ | `2026-12-07T14:46:54Z`
-Updated @| `2026-12-07T14:46:54Z`
+Updated @| `2026-12-07T15:01:53Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1749)
 
 ---
 # NMS 的 CPU 与 GPU 实现，及后处理融合进模型
 
-检测器的后处理（解码、置信度过滤、NMS）常是端到端延迟的瓶颈，尤其在目标多、模型本身很快的时候。理解 NMS 的实现差异，并把后处理融合进模型导出，可以显著简化部署。NMS 算法本身见 [NMS](ML_Tasks_Image_Detection_NMS)。
+检测器的后处理（解码、置信度过滤、NMS）常是端到端延迟的瓶颈，尤其在目标多、模型本身很快的时候。理解 NMS 的实现差异，并把后处理融合进模型导出，可以显著简化部署。NMS 算法本身见 [NMS](1692_ML_Tasks_Image_Detection_NMS.md)。
 
 ## 为什么后处理会成为瓶颈
 
@@ -73,7 +73,7 @@ flowchart LR
 | 框架导出选项 | Ultralytics：`model.export(format="onnx", nms=True)`；OpenVINO 导出同理 | 导出的模型体积略增，需要验证与 Python 后处理结果一致 |
 | TensorRT EfficientNMS 插件 | 在 TensorRT 引擎中直接用插件执行 | 输出固定上限数量（padding） |
 | OpenVINO `NonMaxSuppression` / `MulticlassNms` | 图中算子，GPU/CPU 都有实现，见 [OpenVINO 总览](0185_Tools_OV.md) | 与 [PPP](0509_Tools_OV_Optimizations.md) 预处理一并融合 |
-| 完全去掉 NMS | 使用 NMS-free 模型（[YOLOv10](ML_Tasks_Image_Detection_YOLO_V9V10)、[RT-DETR](ML_Tasks_Image_Detection_RTDETR)、DETR） | 训练即端到端，部署最简 |
+| 完全去掉 NMS | 使用 NMS-free 模型（[YOLOv10](1683_ML_Tasks_Image_Detection_YOLO_V9V10.md)、[RT-DETR](1687_ML_Tasks_Image_Detection_RTDETR.md)、DETR） | 训练即端到端，部署最简 |
 
 表中从“图内算子”到“根本不需要”。融合的好处：减少主机–设备往返、避免 Python 瓶颈、统一多语言/多平台行为；坏处：动态形状输出可能限制某些加速器，量化时需要保证后处理在高精度。
 
@@ -93,4 +93,5 @@ flowchart LR
 - [Bolya et al., YOLACT (Fast NMS)](https://arxiv.org/abs/1904.02689)
 - [ONNX NonMaxSuppression](https://onnx.ai/onnx/operators/onnx__NonMaxSuppression.html)
 - [TensorRT EfficientNMS Plugin](https://github.com/NVIDIA/TensorRT/tree/main/plugin/efficientNMSPlugin)
+
 
