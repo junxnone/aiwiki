@@ -2,7 +2,7 @@
 Title | ML Tasks Image Pose
 -- | --
 Created @ | `2026-12-07T14:30:30Z`
-Updated @| `2026-12-07T14:30:30Z`
+Updated @| `2026-12-07T14:59:03Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1706)
 
@@ -81,7 +81,7 @@ kps = res[0].keypoints.xy        # (人数, 17, 2)
 
 ## 应用
 
-动作识别（见 [视频理解](ML_Tasks_Video_Action) 中基于骨架的方法）、健身与康复评估、跌倒检测、手势交互、动画驱动。
+动作识别（见 [视频理解](1705_ML_Tasks_Video_Action.md) 中基于骨架的方法）、健身与康复评估、跌倒检测、手势交互、动画驱动。
 
 ## Reference
 
@@ -89,4 +89,5 @@ kps = res[0].keypoints.xy        # (人数, 17, 2)
 - [Cao et al., OpenPose](https://arxiv.org/abs/1812.08008)
 - [Jiang et al., RTMPose](https://arxiv.org/abs/2303.07399)
 - [Zhang et al., MediaPipe Hands](https://arxiv.org/abs/2006.10214)
+
 
