@@ -3,7 +3,7 @@
 | Title     | ML Tasks Image Denoise                                 |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:31:37Z`                                 |
-| Updated @ | `2026-12-07T14:31:37Z`                                 |
+| Updated @ | `2026-12-07T14:59:12Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1708) |
 
@@ -12,8 +12,8 @@
 # 深度图像去噪
 
 传统去噪（见 [NLM 与
-BM3D](CV_Denoise_NLMBM3D)、[小波去噪](CV_Wavelet)）基于手工先验。深度去噪让网络从数据中学习噪声与干净图像的映射，质量与速度都更优。噪声模型见
-[噪声模型](CV_Noise)。
+BM3D](1649_CV_Denoise_NLMBM3D.md)、[小波去噪](1652_CV_Wavelet.md)）基于手工先验。深度去噪让网络从数据中学习噪声与干净图像的映射，质量与速度都更优。噪声模型见
+[噪声模型](1648_CV_Noise.md)。
 
 ## 问题设定
 
