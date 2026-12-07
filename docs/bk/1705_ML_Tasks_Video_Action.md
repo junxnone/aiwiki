@@ -3,7 +3,7 @@
 | Title     | ML Tasks Video Action                                  |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:30:25Z`                                 |
-| Updated @ | `2026-12-07T14:30:25Z`                                 |
+| Updated @ | `2026-12-07T14:58:58Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1705) |
 
@@ -57,7 +57,7 @@ $$ y(t,h,w)=\\sum\_{\\tau,i,j}K(\\tau,i,j),x(t+\\tau,h+i,w+j) $$
 | SlowFast      | 慢通路（低帧率，高通道）捕获空间语义，快通路（高帧率，低通道）捕获运动，侧向连接融合  |
 
 表中从上到下参数和计算越来越合理，其中 R(2+1)D 的分解思想与
-[深度可分离卷积](ML_Op_Convolution_Depthwise) 类似。
+[深度可分离卷积](1668_ML_Op_Convolution_Depthwise.md) 类似。
 
 ## 视频 Transformer
 
@@ -65,8 +65,9 @@ $$ y(t,h,w)=\\sum\_{\\tau,i,j}K(\\tau,i,j),x(t+\\tau,h+i,w+j) $$
     扩展到视频，分离的时空注意力（先时间、后空间）降低 $O(T^2
     N^2)$ 的代价。
   - **ViViT**：对视频切时空管（tubelet）嵌入，多种因子化编码器。
-  - **Video Swin**：把 [Swin](ML_Transformer_Swin) 的窗口扩展到 3D 时空窗口。
-  - **VideoMAE**：对视频使用 90% 高比例掩码重建预训练，高效、数据利用率高，见 [MAE](ML_SSL_MAE)。
+  - **Video Swin**：把 [Swin](1674_ML_Transformer_Swin.md) 的窗口扩展到 3D 时空窗口。
+  - **VideoMAE**：对视频使用 90% 高比例掩码重建预训练，高效、数据利用率高，见
+    [MAE](1678_ML_SSL_MAE.md)。
   - 视频-语言：把视频帧编码器接大语言模型（Video-LLaVA 等），见 [VLM](0506_LM_VLM.md)。
 
 对比：Transformer 在大规模预训练下精度最高，但 token 数量随帧数增长，长视频成本高；工程中常通过稀疏帧采样（如每 8–32
@@ -90,7 +91,7 @@ $$
   - $\[s\_p,e\_p\]$：预测片段的起止时间；$\[s\_g,e\_g\]$：真值片段的起止时间
 
 端到端的 TAD 方法（ActionFormer、TriDet）直接在时序特征上做类似“一维检测”的预测，借鉴了
-[FCOS](ML_Tasks_Image_Detection_FCOS) 的无 anchor 设计。时空动作检测（AVA
+[FCOS](1685_ML_Tasks_Image_Detection_FCOS.md) 的无 anchor 设计。时空动作检测（AVA
 数据集）则在检测人的基础上预测其动作标签。
 
 ## 数据集
