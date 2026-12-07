@@ -3,7 +3,7 @@
 | Title     | x Pipeline Serving                                     |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:49:37Z`                                 |
-| Updated @ | `2026-12-07T14:49:37Z`                                 |
+| Updated @ | `2026-12-07T15:02:42Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1757) |
 
@@ -111,8 +111,9 @@ Prometheus 指标（`nv_inference_queue_duration_us` 等），配合 Grafana 看
   - 图像传输占带宽：在客户端缩放/压缩（JPEG），或使用共享内存、gRPC 二进制；避免 base64 的 JSON；
   - 预处理放服务端并融合进模型（见 [OpenVINO
     优化](0509_Tools_OV_Optimizations.md)），保证训练推理一致；
-  - 后处理（NMS 等）可以做成 ensemble 的一个步骤，或融合进模型，见 [NMS 实现](MO_Postprocess_NMS)；
-  - 视频流场景更适合流水线框架（见 [视频分析流水线](Media_Tools_DeepStream)）而不是逐帧请求；
+  - 后处理（NMS 等）可以做成 ensemble 的一个步骤，或融合进模型，见 [NMS
+    实现](1749_MO_Postprocess_NMS.md)；
+  - 视频流场景更适合流水线框架（见 [视频分析流水线](1735_Media_Tools_DeepStream.md)）而不是逐帧请求；
   - 模型版本管理、灰度发布、回滚；
   - 冷启动：模型加载与编译（TensorRT 引擎、OpenVINO 编译缓存）耗时，需要预热请求。
 
