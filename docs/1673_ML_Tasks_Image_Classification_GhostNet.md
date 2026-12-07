@@ -2,7 +2,7 @@
 Title | ML Tasks Image Classification GhostNet
 -- | --
 Created @ | `2026-12-07T14:20:37Z`
-Updated @| `2026-12-07T14:20:37Z`
+Updated @| `2026-12-07T14:56:17Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1673)
 
@@ -53,8 +53,8 @@ $$
 
 | 方法 | 降低计算的方式 |
 |---|---|
-| [深度可分离卷积](ML_Op_Convolution_Depthwise) | 拆分空间与通道 |
-| [分组卷积 / 通道混洗](ML_Op_Convolution_Group) | 减少通道连接 |
+| [深度可分离卷积](1668_ML_Op_Convolution_Depthwise.md) | 拆分空间与通道 |
+| [分组卷积 / 通道混洗](1672_ML_Op_Convolution_Group.md) | 减少通道连接 |
 | Ghost 模块 | 利用特征冗余，廉价生成部分特征 |
 
 表中三者降低计算量的出发点不同，实际网络常组合使用；与 [MobileNet](0045_ML_Tasks_Image_Classification_MobileNet.md) 相比，Ghost 在 FLOPs 上占优，但 GPU 上的实际延迟收益并不总是与 FLOPs 同比例，原因同 Depthwise 卷积。
@@ -63,4 +63,5 @@ $$
 
 - [Han et al., GhostNet: More Features from Cheap Operations](https://arxiv.org/abs/1911.11907)
 - [Tang et al., GhostNetV2](https://arxiv.org/abs/2211.12905)
+
 
