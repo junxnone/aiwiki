@@ -2,7 +2,7 @@
 Title | ML Tasks Image SuperResolution
 -- | --
 Created @ | `2026-12-07T14:31:33Z`
-Updated @| `2026-12-07T14:31:33Z`
+Updated @| `2026-12-07T14:59:07Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1707)
 
@@ -29,7 +29,7 @@ $$
 | 模型 | 年份 | 关键思想 |
 |---|---|---|
 | SRCNN | 2014 | 首个 CNN 超分：先双三次插值放大，再用 3 层卷积（特征提取、非线性映射、重建） |
-| FSRCNN / ESPCN | 2016 | 在低分辨率空间计算，末端用转置卷积/亚像素卷积（PixelShuffle）上采样，速度快，见 [转置卷积与上采样](ML_Op_Convolution_Transposed) |
+| FSRCNN / ESPCN | 2016 | 在低分辨率空间计算，末端用转置卷积/亚像素卷积（PixelShuffle）上采样，速度快，见 [转置卷积与上采样](1669_ML_Op_Convolution_Transposed.md) |
 | VDSR / EDSR | 2016–17 | 更深网络与残差学习，EDSR 去掉 BN 并加大宽度 |
 | RCAN / SwinIR | 2018–21 | 通道注意力、Swin Transformer 骨干 |
 | SRGAN | 2017 | 引入对抗损失与感知损失，生成更真实的纹理 |
@@ -57,7 +57,7 @@ ESRGAN 的总损失：$\mathcal{L}=\mathcal{L}_{perc}+\lambda\mathcal{L}_{G}+\et
 
 用 bicubic 合成数据训练的模型，遇到真实照片（噪声、压缩、未知模糊）往往效果很差。
 
-- **Real-ESRGAN**：用高阶退化模型合成训练数据——对 HR 图像多次随机应用模糊、缩放、噪声、JPEG 压缩（见 [JPEG](Media_Image_Compression_JPEG)），并加入 sinc 滤波模拟振铃；判别器改用 U-Net 判别器 + 谱归一化；只用纯合成数据训练，却能很好地处理真实图像。
+- **Real-ESRGAN**：用高阶退化模型合成训练数据——对 HR 图像多次随机应用模糊、缩放、噪声、JPEG 压缩（见 [JPEG](1637_Media_Image_Compression_JPEG.md)），并加入 sinc 滤波模拟振铃；判别器改用 U-Net 判别器 + 谱归一化；只用纯合成数据训练，却能很好地处理真实图像。
 - **BSRGAN**：随机打乱退化顺序的实用退化模型。
 - **盲超分**：先估计模糊核再超分（IKC、DAN），或隐式学习退化表示（DASR）。
 - **扩散模型超分**：SR3、StableSR、SUPIR、DiffBIR 等利用扩散先验生成更自然的细节，代价是速度慢且可能“幻觉”出不存在的内容。
@@ -65,7 +65,7 @@ ESRGAN 的总损失：$\mathcal{L}=\mathcal{L}_{perc}+\lambda\mathcal{L}_{G}+\et
 
 ## 评价指标
 
-PSNR、SSIM（保真度）；LPIPS、NIQE、FID（感知质量）；无参考指标 MUSIQ、MANIQA。详见 [图像质量指标](ML_Metrics_Image_Quality)。
+PSNR、SSIM（保真度）；LPIPS、NIQE、FID（感知质量）；无参考指标 MUSIQ、MANIQA。详见 [图像质量指标](1744_ML_Metrics_Image_Quality.md)。
 
 ## 使用
 
@@ -83,4 +83,5 @@ output, _ = upsampler.enhance(img, outscale=4)
 - [Wang et al., ESRGAN](https://arxiv.org/abs/1809.00219)
 - [Wang et al., Real-ESRGAN](https://arxiv.org/abs/2107.10833)
 - [Liang et al., SwinIR](https://arxiv.org/abs/2108.10257)
+
 
