@@ -2,7 +2,7 @@
 Title | CV Subpixel
 -- | --
 Created @ | `2026-12-07T14:35:47Z`
-Updated @| `2026-12-07T14:35:47Z`
+Updated @| `2026-12-07T15:00:05Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1721)
 
@@ -50,7 +50,7 @@ $$
 \sum_{p_i\in W}\nabla I(p_i)\,\nabla I(p_i)^{\top}\,(q-p_i)=0
 $$
 
-其中：$q$ 为亚像素角点位置，$p_i$ 为窗口内像素，$\nabla I(p_i)$ 为该点图像梯度；该方程对 $q$ 解线性方程组，迭代到收敛。标定应用见 [标定精度评估](Media_Image_Camera_Calibration_Accuracy)。
+其中：$q$ 为亚像素角点位置，$p_i$ 为窗口内像素，$\nabla I(p_i)$ 为该点图像梯度；该方程对 $q$ 解线性方程组，迭代到收敛。标定应用见 [标定精度评估](1646_Media_Image_Camera_Calibration_Accuracy.md)。
 
 - 圆与椭圆：对边缘点做椭圆拟合（`cv2.fitEllipse`），用大量边缘点平均可获得远优于像素的圆心精度；孔位、圆点标定板常用。
 - 直线：对多个亚像素边缘点做最小二乘直线拟合，精度随点数提高。
@@ -61,11 +61,11 @@ $$
 |---|---|---|
 | 噪声 | 抖动边缘位置 | 平均、适度平滑（不要过度） |
 | 光照变化、照明不均匀 | 边缘偏移 | 稳定光源、背光、远心照明 |
-| 镜头畸变 | 位置系统偏差 | 标定与去畸变，见 [畸变](Media_Image_Camera_Distortion) |
+| 镜头畸变 | 位置系统偏差 | 标定与去畸变，见 [畸变](1644_Media_Image_Camera_Distortion.md) |
 | 边缘模糊度（离焦） | 剖面形状变化 | 聚焦准确，景深内 |
 | 像素填充率与 ADC 量化 | 灰度分辨率不足 | 高位深相机 |
 
-表中列出影响因素与对策。亚像素精度的前提是图像质量稳定；在不稳定成像上做亚像素往往只是增加噪声，要用重复测量验证真实精度，见 [测量不确定度](CV_Measurement)。
+表中列出影响因素与对策。亚像素精度的前提是图像质量稳定；在不稳定成像上做亚像素往往只是增加噪声，要用重复测量验证真实精度，见 [测量不确定度](1722_CV_Measurement.md)。
 
 ## 使用示例
 
@@ -78,4 +78,5 @@ corners = cv2.cornerSubPix(gray, np.float32(corners), (5, 5), (-1, -1),
 
 - [Steger, An Unbiased Detector of Curvilinear Structures](https://ieeexplore.ieee.org/document/659930)
 - [OpenCV cornerSubPix](https://docs.opencv.org/4.x/dd/d1a/group__imgproc__feature.html)
+
 
