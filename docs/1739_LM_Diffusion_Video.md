@@ -2,7 +2,7 @@
 Title | LM Diffusion Video
 -- | --
 Created @ | `2026-12-07T14:42:13Z`
-Updated @| `2026-12-07T14:42:13Z`
+Updated @| `2026-12-07T15:01:16Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1739)
 
@@ -71,7 +71,7 @@ $$
 ## 长视频与加速
 
 - 自回归/滑窗：把前一段的末帧作为下一段的条件，或使用 diffusion forcing 逐帧不同噪声级；
-- 分层生成：先生成关键帧或低帧率、低分辨率，再做时间插帧和超分（见 [图像超分](ML_Tasks_Image_SuperResolution)）；
+- 分层生成：先生成关键帧或低帧率、低分辨率，再做时间插帧和超分（见 [图像超分](1707_ML_Tasks_Image_SuperResolution.md)）；
 - 采样加速：蒸馏（一致性模型、对抗蒸馏）、缓存注意力、减少步数、量化；
 - 训练效率：低分辨率与图像联合训练、渐进式分辨率与时长。
 
@@ -104,4 +104,5 @@ video = pipe(prompt="一只猫在草地上追蝴蝶", num_frames=49, num_inferen
 - [Yang et al., CogVideoX](https://arxiv.org/abs/2408.06072)
 - [Peebles & Xie, Scalable Diffusion Models with Transformers (DiT)](https://arxiv.org/abs/2212.09748)
 - [Huang et al., VBench](https://arxiv.org/abs/2311.17982)
+
 
