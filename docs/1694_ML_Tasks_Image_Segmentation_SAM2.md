@@ -2,7 +2,7 @@
 Title | ML Tasks Image Segmentation SAM2
 -- | --
 Created @ | `2026-12-07T14:26:29Z`
-Updated @| `2026-12-07T14:26:29Z`
+Updated @| `2026-12-07T14:58:11Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1694)
 
@@ -74,12 +74,13 @@ for f, ids, masks in predictor.propagate_in_video(state): ...
 
 ## 应用与局限
 
-- 视频标注与预标注：一次点击得到整段掩码，见 [SAM 辅助标注](Tools_Label_SAMAssist)。
-- 视频编辑、目标跟踪（可替代部分 [跟踪](ML_Tasks_Image_Tracking_SOT) 任务）。
+- 视频标注与预标注：一次点击得到整段掩码，见 [SAM 辅助标注](1740_Tools_Label_SAMAssist.md)。
+- 视频编辑、目标跟踪（可替代部分 [跟踪](1704_ML_Tasks_Image_Tracking_SOT.md) 任务）。
 - 局限：长视频记忆有限；多个相似目标互相遮挡时可能串 ID；快速运动、极小目标仍然困难；没有语义类别（需要配合分类/检测模型使用）。
 
 ## Reference
 
 - [Ravi et al., SAM 2: Segment Anything in Images and Videos](https://arxiv.org/abs/2408.00714)
 - [facebookresearch/sam2](https://github.com/facebookresearch/sam2)
+
 
