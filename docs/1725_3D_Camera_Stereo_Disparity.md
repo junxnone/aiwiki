@@ -2,14 +2,14 @@
 Title | 3D Camera Stereo Disparity
 -- | --
 Created @ | `2026-12-07T14:37:14Z`
-Updated @| `2026-12-07T14:37:14Z`
+Updated @| `2026-12-07T15:00:19Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1725)
 
 ---
 # 双目视差、深度与 SGM
 
-双目视觉用两个已标定的相机从不同位置同时拍摄，通过比较同一点在两幅图中的位置差（视差）恢复深度。设备与原理见 [双目](0307_3D_Camera_双目.md)，一般的多视图几何见 [对极几何](CV_Geometry_Epipolar)。
+双目视觉用两个已标定的相机从不同位置同时拍摄，通过比较同一点在两幅图中的位置差（视差）恢复深度。设备与原理见 [双目](0307_3D_Camera_双目.md)，一般的多视图几何见 [对极几何](1658_CV_Geometry_Epipolar.md)。
 
 ## 视差与深度的关系
 
@@ -110,4 +110,5 @@ OpenCV 返回的视差是 16 倍定点数（4 位小数）。
 - [Hirschmüller, Stereo Processing by Semiglobal Matching and Mutual Information](https://ieeexplore.ieee.org/document/4359315)
 - [OpenCV StereoSGBM](https://docs.opencv.org/4.x/d2/d85/classcv_1_1StereoSGBM.html)
 - [Lipson et al., RAFT-Stereo](https://arxiv.org/abs/2109.07547)
+
 
