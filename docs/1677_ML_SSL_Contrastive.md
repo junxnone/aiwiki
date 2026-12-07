@@ -2,7 +2,7 @@
 Title | ML SSL Contrastive
 -- | --
 Created @ | `2026-12-07T14:21:51Z`
-Updated @| `2026-12-07T14:21:51Z`
+Updated @| `2026-12-07T14:56:36Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1677)
 
@@ -63,15 +63,15 @@ $$
 | SimCLR | 同批次其他样本 | 很大 |
 | MoCo v1/v2 | 动量编码器队列 | 普通 |
 | BYOL / SimSiam | 无负样本（预测器 + 停梯度） | 普通 |
-| [DINO / DINOv2](ML_SSL_DINOv2) | 自蒸馏，无负样本 | 普通 |
+| [DINO / DINOv2](1679_ML_SSL_DINOv2.md) | 自蒸馏，无负样本 | 普通 |
 
 表中展示发展方向：逐渐去掉对大批量负样本的依赖。
 
 ## 使用
 
 - 预训练后在 ImageNet 上线性评估，SimCLR / MoCo v3 可达到接近有监督的精度。
-- 下游迁移（检测、分割）时通常微调整个网络，见 [迁移学习](ML_Transfer_Finetune)。
-- 生成式自监督的另一路线见 [MAE](ML_SSL_MAE)。
+- 下游迁移（检测、分割）时通常微调整个网络，见 [迁移学习](1676_ML_Transfer_Finetune.md)。
+- 生成式自监督的另一路线见 [MAE](1678_ML_SSL_MAE.md)。
 - 多模态对比学习：[CLIP](0448_paper_CLIP.md) 把图像与文本作为正样本对。
 
 ## Reference
@@ -79,4 +79,5 @@ $$
 - [Chen et al., A Simple Framework for Contrastive Learning of Visual Representations](https://arxiv.org/abs/2002.05709)
 - [He et al., Momentum Contrast for Unsupervised Visual Representation Learning](https://arxiv.org/abs/1911.05722)
 - [Grill et al., BYOL](https://arxiv.org/abs/2006.07733)
+
 
