@@ -3,7 +3,7 @@
 | Title     | x Pipeline LatencyBudget                               |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:49:32Z`                                 |
-| Updated @ | `2026-12-07T14:49:32Z`                                 |
+| Updated @ | `2026-12-07T15:02:37Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1756) |
 
@@ -30,8 +30,8 @@ flowchart LR
 | 解码    | 2–20 ms  | 编码格式、GOP、软/硬解            | 硬件解码，见 [硬件编解码](0772_Media_Video_HWCodec.md)；缩短 GOP（见 [低延迟](0037_Media_Image_Camera_LowLatency.md)） |
 | 预处理   | 1–15 ms  | resize、颜色转换、归一化（CPU 常较慢） | GPU / VPP、融合进模型（见 [OpenVINO 优化](0509_Tools_OV_Optimizations.md)）                                   |
 | 推理    | 2–100 ms | 模型、精度、硬件                 | 量化、剪枝、换更小模型，见 [量化总览](0312_MO_Quantization.md)                                                      |
-| 后处理   | 1–20 ms  | 候选框数、NMS 实现、跟踪           | 融合/并行，见 [NMS 实现](MO_Postprocess_NMS)                                                               |
-| 输出    | 1–20 ms  | 显示刷新、控制总线、编码推流           | 异步输出、WebRTC，见 [WebRTC](Media_Video_WebRTC)                                                         |
+| 后处理   | 1–20 ms  | 候选框数、NMS 实现、跟踪           | 融合/并行，见 [NMS 实现](1749_MO_Postprocess_NMS.md)                                                       |
+| 输出    | 1–20 ms  | 显示刷新、控制总线、编码推流           | 异步输出、WebRTC，见 [WebRTC](1734_Media_Video_WebRTC.md)                                                 |
 
 表中耗时仅为量级，务必在目标系统实测。
 
@@ -63,25 +63,25 @@ L*{pipe}\\approx\\sum\_i t\_i+\\text{排队时间} $$
   - **队列深度要小**：深队列提高吞吐但增加延迟；实时场景用深度 1–2 的队列，满了就丢弃旧帧（`leaky`/“只处理最新帧”）；
   - **背压与丢帧**：下游处理不过来时丢帧，而不是无限堆积；
   - **线程模型**：采集线程、预处理线程、推理线程（异步，见
-    [同步与异步推理](Tools_OV_AsyncInfer)）、后处理线程；Python
+    [同步与异步推理](1750_Tools_OV_AsyncInfer.md)）、后处理线程；Python
     注意 GIL，重计算放在释放 GIL 的原生库中，或使用多进程；
   - **批处理的权衡**：多路视频合批提高吞吐，但需要等待凑批，增加延迟；
   - 框架：GStreamer / DeepStream / DL Streamer 天然是流水线，见
-    [视频分析流水线](Media_Tools_DeepStream)。
+    [视频分析流水线](1735_Media_Tools_DeepStream.md)。
 
 ## 零拷贝
 
 数据在 CPU 与 GPU / 加速器之间拷贝既耗时又占带宽，应尽可能避免：
 
-| 手段            | 说明                                                                        |
-| ------------- | ------------------------------------------------------------------------- |
-| 硬件解码输出显存帧     | 解码结果直接留在 GPU 显存（VA-API / NVDEC 的 DMABuf / CUDA 内存），不回读到系统内存               |
-| GPU 预处理       | 缩放、颜色转换在 GPU 上完成，直接作为推理输入（remote tensor / `cudaMemcpy` 之外的共享）             |
-| 共享内存 / DMABuf | 进程间、设备间共享同一块物理内存，不复制                                                      |
-| 统一内存          | 嵌入式 SoC（Jetson、集成显卡）CPU/GPU 共享内存，映射而非拷贝，见 [Jetson](Tools_Jetson_TensorRT) |
-| 固定页锁定内存       | `pinned memory` 加速 CPU↔GPU 传输，可与计算重叠（异步拷贝流）                               |
-| 避免 NumPy 往返   | 不要在 Python 中把张量 `.cpu().numpy()` 再送回设备；全程在设备端                             |
-| 输出只传结果        | 后处理在设备端完成，只回传最终的几十个框而非整张特征图                                               |
+| 手段            | 说明                                                                                |
+| ------------- | --------------------------------------------------------------------------------- |
+| 硬件解码输出显存帧     | 解码结果直接留在 GPU 显存（VA-API / NVDEC 的 DMABuf / CUDA 内存），不回读到系统内存                       |
+| GPU 预处理       | 缩放、颜色转换在 GPU 上完成，直接作为推理输入（remote tensor / `cudaMemcpy` 之外的共享）                     |
+| 共享内存 / DMABuf | 进程间、设备间共享同一块物理内存，不复制                                                              |
+| 统一内存          | 嵌入式 SoC（Jetson、集成显卡）CPU/GPU 共享内存，映射而非拷贝，见 [Jetson](1751_Tools_Jetson_TensorRT.md) |
+| 固定页锁定内存       | `pinned memory` 加速 CPU↔GPU 传输，可与计算重叠（异步拷贝流）                                       |
+| 避免 NumPy 往返   | 不要在 Python 中把张量 `.cpu().numpy()` 再送回设备；全程在设备端                                     |
+| 输出只传结果        | 后处理在设备端完成，只回传最终的几十个框而非整张特征图                                                       |
 
 表中从高层到底层。OpenVINO 中使用 Remote Tensor / `GPU` 插件的 DMABuf / VA
 共享，实现解码到推理零拷贝；GStreamer 则通过
