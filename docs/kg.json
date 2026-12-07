@@ -9298,6 +9298,51 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Op Convolution ReceptiveField",
+      "group": 4,
+      "title": "感受野与有效感受野",
+      "url": "https://junxnone.github.io/aiwiki/#/1666_ML_Op_Convolution_ReceptiveField",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Op Convolution Dilated",
+      "group": 4,
+      "title": "空洞卷积",
+      "url": "https://junxnone.github.io/aiwiki/#/1667_ML_Op_Convolution_Dilated",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Op Convolution Depthwise",
+      "group": 4,
+      "title": "深度可分离卷积",
+      "url": "https://junxnone.github.io/aiwiki/#/1668_ML_Op_Convolution_Depthwise",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Op Convolution Transposed",
+      "group": 4,
+      "title": "转置卷积与上采样",
+      "url": "https://junxnone.github.io/aiwiki/#/1669_ML_Op_Convolution_Transposed",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Op Convolution Deformable",
+      "group": 4,
+      "title": "可变形卷积",
+      "url": "https://junxnone.github.io/aiwiki/#/1670_ML_Op_Convolution_Deformable",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification LeNet",
       "group": 5,
       "title": "LeNet",
@@ -19125,6 +19170,41 @@
     {
       "source": "aiwiki ML Op Convolution",
       "target": "aiwiki ML Op Convolution ConvFlops",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Op Convolution",
+      "target": "aiwiki ML Op Convolution ReceptiveField",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Op Convolution",
+      "target": "aiwiki ML Op Convolution Dilated",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Op Convolution",
+      "target": "aiwiki ML Op Convolution Depthwise",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Op Convolution",
+      "target": "aiwiki ML Op Convolution Transposed",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Op Convolution",
+      "target": "aiwiki ML Op Convolution Deformable",
       "value": 4,
       "visible": true,
       "expand": true

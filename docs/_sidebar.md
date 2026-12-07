@@ -77,6 +77,11 @@
       - [卷积 数学定义](/0010_ML_Op_Convolution_Math)
       - [卷积在 DL 中的应用](/0011_ML_Op_Convolution_DL)
       - [Convolution Flops](/0396_ML_Op_Convolution_ConvFlops)
+      - [可变形卷积](/1670_ML_Op_Convolution_Deformable)
+      - [深度可分离卷积](/1668_ML_Op_Convolution_Depthwise)
+      - [空洞卷积](/1667_ML_Op_Convolution_Dilated)
+      - [感受野与有效感受野](/1666_ML_Op_Convolution_ReceptiveField)
+      - [转置卷积与上采样](/1669_ML_Op_Convolution_Transposed)
     - [Pooling 池化](/0268_ML_Op_Pooling)
       - [Global Average Pooling](/0267_ML_Op_Pooling_GAP)
       - [Spatial Pyramid Pooling - 空间金字塔池化](/0365_ML_Op_Pooling_SPP)
@@ -1751,4 +1756,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2218521207</sub></kbd>
+<kbd><sub>@2220221207</sub></kbd>

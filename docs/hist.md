@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-12-07 22:19&nbsp;&nbsp; [可变形卷积](/1670_ML_Op_Convolution_Deformable)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Deformable
+- 2026-12-07 22:19&nbsp;&nbsp; [转置卷积与上采样](/1669_ML_Op_Convolution_Transposed)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Transposed
+- 2026-12-07 22:19&nbsp;&nbsp; [深度可分离卷积](/1668_ML_Op_Convolution_Depthwise)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Depthwise
+- 2026-12-07 22:19&nbsp;&nbsp; [空洞卷积](/1667_ML_Op_Convolution_Dilated)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Dilated
+- 2026-12-07 22:19&nbsp;&nbsp; [感受野与有效感受野](/1666_ML_Op_Convolution_ReceptiveField)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:ReceptiveField
 - 2026-12-07 22:18&nbsp;&nbsp; [OpenCV Python：Mat 与 ndarray、BGR 与 RGB](/1665_OpenCV_Python_NumPy)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Python :bookmark:NumPy
 - 2026-12-07 22:17&nbsp;&nbsp; [视觉词袋 BoW](/1664_CV_BoW)&nbsp;&nbsp; :bookmark:CV :bookmark:BoW
 - 2026-12-07 22:17&nbsp;&nbsp; [GrabCut 与图割](/1663_CV_Segmentation_GrabCut)&nbsp;&nbsp; :bookmark:CV :bookmark:Segmentation :bookmark:GrabCut
@@ -1635,6 +1640,11 @@
 
 #### **Updated**
 
+- 2026-12-07 22:19&nbsp;&nbsp; [可变形卷积](/1670_ML_Op_Convolution_Deformable)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Deformable
+- 2026-12-07 22:19&nbsp;&nbsp; [转置卷积与上采样](/1669_ML_Op_Convolution_Transposed)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Transposed
+- 2026-12-07 22:19&nbsp;&nbsp; [深度可分离卷积](/1668_ML_Op_Convolution_Depthwise)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Depthwise
+- 2026-12-07 22:19&nbsp;&nbsp; [空洞卷积](/1667_ML_Op_Convolution_Dilated)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Dilated
+- 2026-12-07 22:19&nbsp;&nbsp; [感受野与有效感受野](/1666_ML_Op_Convolution_ReceptiveField)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:ReceptiveField
 - 2026-12-07 22:18&nbsp;&nbsp; [OpenCV Python：Mat 与 ndarray、BGR 与 RGB](/1665_OpenCV_Python_NumPy)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Python :bookmark:NumPy
 - 2026-12-07 22:17&nbsp;&nbsp; [视觉词袋 BoW](/1664_CV_BoW)&nbsp;&nbsp; :bookmark:CV :bookmark:BoW
 - 2026-12-07 22:17&nbsp;&nbsp; [GrabCut 与图割](/1663_CV_Segmentation_GrabCut)&nbsp;&nbsp; :bookmark:CV :bookmark:Segmentation :bookmark:GrabCut
