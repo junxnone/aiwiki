@@ -3,7 +3,7 @@
 | Title     | ML Op Convolution Dilated                              |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:19:10Z`                                 |
-| Updated @ | `2026-12-07T14:19:10Z`                                 |
+| Updated @ | `2026-12-07T14:55:53Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1667) |
 
@@ -38,7 +38,8 @@ $$ y\[i\]=\\sum\_{k=1}^{K}x\[i+d\\cdot k\];w\[k\] $$
 | 5×5 大核         | 不变  | 增大  | 增加 |
 | 3×3，$d=2$      | 不变  | 增大  | 不变 |
 
-表中展示空洞卷积在“分辨率不变且参数不变”下提升感受野，原理见 [感受野](ML_Op_Convolution_ReceptiveField)。
+表中展示空洞卷积在“分辨率不变且参数不变”下提升感受野，原理见
+[感受野](1666_ML_Op_Convolution_ReceptiveField.md)。
 
 ## 应用
 
