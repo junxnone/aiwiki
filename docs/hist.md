@@ -1727,6 +1727,8 @@
 
 #### **Updated**
 
+- 2026-12-07 22:57&nbsp;&nbsp; [OWL-ViT](/1688_ML_Tasks_Image_Detection_OWLViT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:OWLViT
+- 2026-12-07 22:57&nbsp;&nbsp; [RT-DETR](/1687_ML_Tasks_Image_Detection_RTDETR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:RTDETR
 - 2026-12-07 22:57&nbsp;&nbsp; [CenterNet](/1686_ML_Tasks_Image_Detection_CenterNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:CenterNet
 - 2026-12-07 22:57&nbsp;&nbsp; [FCOS](/1685_ML_Tasks_Image_Detection_FCOS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:FCOS
 - 2026-12-07 22:57&nbsp;&nbsp; [YOLO11](/1684_ML_Tasks_Image_Detection_YOLO_V11)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:YOLO :bookmark:V11
@@ -1839,8 +1841,6 @@
 - 2026-12-07 22:25&nbsp;&nbsp; [Anchor 设计与聚类](/1691_ML_Tasks_Image_Detection_Anchor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:Anchor
 - 2026-12-07 22:25&nbsp;&nbsp; [旋转框检测](/1690_ML_Tasks_Image_Detection_OBB)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:OBB
 - 2026-12-07 22:25&nbsp;&nbsp; [小目标检测：SAHI、高分辨率与特征金字塔](/1689_ML_Tasks_Image_Detection_SAHI)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:SAHI
-- 2026-12-07 22:24&nbsp;&nbsp; [OWL-ViT](/1688_ML_Tasks_Image_Detection_OWLViT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:OWLViT
-- 2026-12-07 22:24&nbsp;&nbsp; [RT-DETR](/1687_ML_Tasks_Image_Detection_RTDETR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:RTDETR
 - 2026-12-07 22:19&nbsp;&nbsp; [可变形卷积](/1670_ML_Op_Convolution_Deformable)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Deformable
 - 2026-12-07 22:18&nbsp;&nbsp; [OpenCV Python：Mat 与 ndarray、BGR 与 RGB](/1665_OpenCV_Python_NumPy)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Python :bookmark:NumPy
 - 2026-12-07 22:17&nbsp;&nbsp; [分水岭算法](/1662_CV_Segmentation_Watershed)&nbsp;&nbsp; :bookmark:CV :bookmark:Segmentation :bookmark:Watershed
