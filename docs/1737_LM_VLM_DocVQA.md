@@ -2,14 +2,14 @@
 Title | LM VLM DocVQA
 -- | --
 Created @ | `2026-12-07T14:42:04Z`
-Updated @| `2026-12-07T14:42:04Z`
+Updated @| `2026-12-07T15:01:07Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1737)
 
 ---
 # 文档 VQA 与图表理解
 
-文档 VQA（DocVQA）：给定文档图像（扫描件、网页截图、表单、幻灯片）与自然语言问题，回答问题。图表理解（Chart Understanding）：对图表（折线、柱状、饼图）回答数值、趋势问题，或转成数据表。二者都要求模型同时具备 OCR、版面理解与推理能力。结构基础见 [VLM 架构](LM_VLM_Architecture)，OCR 总览见 [OCR 总览](0200_ML_Tasks_Image_OCR.md)。
+文档 VQA（DocVQA）：给定文档图像（扫描件、网页截图、表单、幻灯片）与自然语言问题，回答问题。图表理解（Chart Understanding）：对图表（折线、柱状、饼图）回答数值、趋势问题，或转成数据表。二者都要求模型同时具备 OCR、版面理解与推理能力。结构基础见 [VLM 架构](1736_LM_VLM_Architecture.md)，OCR 总览见 [OCR 总览](0200_ML_Tasks_Image_OCR.md)。
 
 ## 两类做法
 
@@ -36,7 +36,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1737)
 ## 关键难点与对策
 
 - **高分辨率与小字**：文档文字小，需要高分辨率输入。对策：动态切片（AnyRes）、原生分辨率编码；
-- **版面与阅读顺序**：多栏、表格、跨页，需要版面感知。可以先做 [版面检测](ML_Tasks_Image_OCR_Layout) 再分区域问答，或用 Markdown / HTML 作为中间表示（见 [文档解析流水线](ML_Tasks_Image_OCR_DocParsing)）；
+- **版面与阅读顺序**：多栏、表格、跨页，需要版面感知。可以先做 [版面检测](1713_ML_Tasks_Image_OCR_Layout.md) 再分区域问答，或用 Markdown / HTML 作为中间表示（见 [文档解析流水线](1716_ML_Tasks_Image_OCR_DocParsing.md)）；
 - **长文档**：多页文档的上下文很长，需要检索（先用视觉检索 ColPali 找到相关页面，再回答）；
 - **数值推理**：图表中读数、比较、计算。对策：先抽取数据表，再用代码/计算器计算（工具调用），减少算术错误；
 - **幻觉**：回答中编造不存在的内容。对策：让模型引用页面位置、用提取式问答约束输出，必要时与 OCR 文本交叉验证。
@@ -96,4 +96,5 @@ msgs = [{"role": "user", "content": [{"type": "image", "image": "invoice.png"},
 - [Lee et al., Pix2Struct](https://arxiv.org/abs/2210.03347)
 - [Liu et al., DePlot](https://arxiv.org/abs/2212.10505)
 - [Faysse et al., ColPali](https://arxiv.org/abs/2407.01449)
+
 
