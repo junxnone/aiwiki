@@ -1727,6 +1727,28 @@
 
 #### **Updated**
 
+- 2026-12-07 22:55&nbsp;&nbsp; [GrabCut 与图割](/1663_CV_Segmentation_GrabCut)&nbsp;&nbsp; :bookmark:CV :bookmark:Segmentation :bookmark:GrabCut
+- 2026-12-07 22:55&nbsp;&nbsp; [相关滤波跟踪：KCF、CSRT 与 OTB 评测](/1661_CV_Tracking_Correlation)&nbsp;&nbsp; :bookmark:CV :bookmark:Tracking :bookmark:Correlation
+- 2026-12-07 22:55&nbsp;&nbsp; [运动检测：帧差法、背景建模与后处理](/1660_CV_Motion_Background)&nbsp;&nbsp; :bookmark:CV :bookmark:Motion :bookmark:Background
+- 2026-12-07 22:55&nbsp;&nbsp; [图像拼接](/1659_CV_Stitching)&nbsp;&nbsp; :bookmark:CV :bookmark:Stitching
+- 2026-12-07 22:55&nbsp;&nbsp; [对极几何与三角化](/1658_CV_Geometry_Epipolar)&nbsp;&nbsp; :bookmark:CV :bookmark:Geometry :bookmark:Epipolar
+- 2026-12-07 22:55&nbsp;&nbsp; [单应性估计与分解](/1657_CV_Geometry_Homography)&nbsp;&nbsp; :bookmark:CV :bookmark:Geometry :bookmark:Homography
+- 2026-12-07 22:55&nbsp;&nbsp; [特征匹配：暴力匹配与 Lowe ratio test](/1656_CV_Matching)&nbsp;&nbsp; :bookmark:CV :bookmark:Matching
+- 2026-12-07 22:55&nbsp;&nbsp; [HOG 特征与行人检测](/1655_CV_Feature_HOG)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:HOG
+- 2026-12-07 22:55&nbsp;&nbsp; [FAST、BRIEF 与 ORB](/1654_CV_Feature_ORB)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:ORB
+- 2026-12-07 22:55&nbsp;&nbsp; [SURF 加速稳健特征](/1653_CV_Feature_SURF)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:SURF
+- 2026-12-07 22:54&nbsp;&nbsp; [小波分解与去噪](/1652_CV_Wavelet)&nbsp;&nbsp; :bookmark:CV :bookmark:Wavelet
+- 2026-12-07 22:54&nbsp;&nbsp; [频域滤波器](/1651_CV_FrequencyFilter)&nbsp;&nbsp; :bookmark:CV :bookmark:FrequencyFilter
+- 2026-12-07 22:54&nbsp;&nbsp; [非局部均值（NLM）与 BM3D](/1649_CV_Denoise_NLMBM3D)&nbsp;&nbsp; :bookmark:CV :bookmark:Denoise :bookmark:NLMBM3D
+- 2026-12-07 22:54&nbsp;&nbsp; [图像噪声模型](/1648_CV_Noise)&nbsp;&nbsp; :bookmark:CV :bookmark:Noise
+- 2026-12-07 22:54&nbsp;&nbsp; [标定精度评估](/1646_Media_Image_Camera_Calibration_Accuracy)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:Calibration :bookmark:Accuracy
+- 2026-12-07 22:54&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
+- 2026-12-07 22:54&nbsp;&nbsp; [镜头畸变与去畸变](/1644_Media_Image_Camera_Distortion)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:Distortion
+- 2026-12-07 22:54&nbsp;&nbsp; [图像金字塔](/1641_Media_Image_Pyramid)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Pyramid
+- 2026-12-07 22:54&nbsp;&nbsp; [PNG 无损压缩](/1638_Media_Image_Compression_PNG)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Compression :bookmark:PNG
+- 2026-12-07 22:54&nbsp;&nbsp; [二维 DFT 与频域滤波](/1635_CV_Math_DFT2D)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:DFT2D
+- 2026-12-07 22:54&nbsp;&nbsp; [卷积与互相关](/1634_CV_Math_Convolution)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:Convolution
+- 2026-12-07 22:54&nbsp;&nbsp; [CV 技术演进史](/1629_CV_History)&nbsp;&nbsp; :bookmark:CV :bookmark:History
 - 2026-12-07 22:49&nbsp;&nbsp; [服务化推理：框架、动态批处理与 GPU 利用率](/1757_x_Pipeline_Serving)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:Serving
 - 2026-12-07 22:49&nbsp;&nbsp; [延迟预算分解、流水线并行与零拷贝](/1756_x_Pipeline_LatencyBudget)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:LatencyBudget
 - 2026-12-07 22:48&nbsp;&nbsp; [OpenCV DNN 模块](/1755_OpenCV_DNN)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN
@@ -1821,43 +1843,21 @@
 - 2026-12-07 22:19&nbsp;&nbsp; [感受野与有效感受野](/1666_ML_Op_Convolution_ReceptiveField)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:ReceptiveField
 - 2026-12-07 22:18&nbsp;&nbsp; [OpenCV Python：Mat 与 ndarray、BGR 与 RGB](/1665_OpenCV_Python_NumPy)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Python :bookmark:NumPy
 - 2026-12-07 22:17&nbsp;&nbsp; [视觉词袋 BoW](/1664_CV_BoW)&nbsp;&nbsp; :bookmark:CV :bookmark:BoW
-- 2026-12-07 22:17&nbsp;&nbsp; [GrabCut 与图割](/1663_CV_Segmentation_GrabCut)&nbsp;&nbsp; :bookmark:CV :bookmark:Segmentation :bookmark:GrabCut
 - 2026-12-07 22:17&nbsp;&nbsp; [分水岭算法](/1662_CV_Segmentation_Watershed)&nbsp;&nbsp; :bookmark:CV :bookmark:Segmentation :bookmark:Watershed
-- 2026-12-07 22:17&nbsp;&nbsp; [相关滤波跟踪：KCF、CSRT 与 OTB 评测](/1661_CV_Tracking_Correlation)&nbsp;&nbsp; :bookmark:CV :bookmark:Tracking :bookmark:Correlation
-- 2026-12-07 22:16&nbsp;&nbsp; [运动检测：帧差法、背景建模与后处理](/1660_CV_Motion_Background)&nbsp;&nbsp; :bookmark:CV :bookmark:Motion :bookmark:Background
-- 2026-12-07 22:16&nbsp;&nbsp; [图像拼接](/1659_CV_Stitching)&nbsp;&nbsp; :bookmark:CV :bookmark:Stitching
-- 2026-12-07 22:16&nbsp;&nbsp; [对极几何与三角化](/1658_CV_Geometry_Epipolar)&nbsp;&nbsp; :bookmark:CV :bookmark:Geometry :bookmark:Epipolar
-- 2026-12-07 22:16&nbsp;&nbsp; [单应性估计与分解](/1657_CV_Geometry_Homography)&nbsp;&nbsp; :bookmark:CV :bookmark:Geometry :bookmark:Homography
-- 2026-12-07 22:15&nbsp;&nbsp; [特征匹配：暴力匹配与 Lowe ratio test](/1656_CV_Matching)&nbsp;&nbsp; :bookmark:CV :bookmark:Matching
-- 2026-12-07 22:15&nbsp;&nbsp; [HOG 特征与行人检测](/1655_CV_Feature_HOG)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:HOG
-- 2026-12-07 22:15&nbsp;&nbsp; [FAST、BRIEF 与 ORB](/1654_CV_Feature_ORB)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:ORB
-- 2026-12-07 22:15&nbsp;&nbsp; [SURF 加速稳健特征](/1653_CV_Feature_SURF)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:SURF
-- 2026-12-07 22:14&nbsp;&nbsp; [小波分解与去噪](/1652_CV_Wavelet)&nbsp;&nbsp; :bookmark:CV :bookmark:Wavelet
-- 2026-12-07 22:14&nbsp;&nbsp; [频域滤波器](/1651_CV_FrequencyFilter)&nbsp;&nbsp; :bookmark:CV :bookmark:FrequencyFilter
 - 2026-12-07 22:14&nbsp;&nbsp; [连通域分析](/1650_CV_ConnectedComponents)&nbsp;&nbsp; :bookmark:CV :bookmark:ConnectedComponents
-- 2026-12-07 22:14&nbsp;&nbsp; [非局部均值（NLM）与 BM3D](/1649_CV_Denoise_NLMBM3D)&nbsp;&nbsp; :bookmark:CV :bookmark:Denoise :bookmark:NLMBM3D
-- 2026-12-07 22:14&nbsp;&nbsp; [图像噪声模型](/1648_CV_Noise)&nbsp;&nbsp; :bookmark:CV :bookmark:Noise
 - 2026-12-07 22:14&nbsp;&nbsp; [对比度拉伸、自动曝光与白平衡](/1647_CV_Enhance_Contrast)&nbsp;&nbsp; :bookmark:CV :bookmark:Enhance :bookmark:Contrast
-- 2026-12-07 22:13&nbsp;&nbsp; [标定精度评估](/1646_Media_Image_Camera_Calibration_Accuracy)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:Calibration :bookmark:Accuracy
 - 2026-12-07 22:12&nbsp;&nbsp; [手眼标定](/1645_Media_Image_Camera_HandEye)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:HandEye
-- 2026-12-07 22:12&nbsp;&nbsp; [镜头畸变与去畸变](/1644_Media_Image_Camera_Distortion)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:Distortion
 - 2026-12-07 22:12&nbsp;&nbsp; [工业光源与照明方式](/1643_Media_Image_Camera_Lighting)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:Lighting
 - 2026-12-07 22:12&nbsp;&nbsp; [镜头选型：焦距、视场、景深与远心](/1642_Media_Image_Camera_Lens)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:Lens
-- 2026-12-07 22:11&nbsp;&nbsp; [图像金字塔](/1641_Media_Image_Pyramid)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Pyramid
 - 2026-12-07 22:11&nbsp;&nbsp; [图像插值：双线性、双三次与抗混叠](/1640_Media_Image_Interpolation)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Interpolation
 - 2026-12-07 22:11&nbsp;&nbsp; [位深、动态范围与 HDR](/1639_Media_Image_HDR)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:HDR
-- 2026-12-07 22:10&nbsp;&nbsp; [PNG 无损压缩](/1638_Media_Image_Compression_PNG)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Compression :bookmark:PNG
 - 2026-12-07 22:10&nbsp;&nbsp; [JPEG 压缩](/1637_Media_Image_Compression_JPEG)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Compression :bookmark:JPEG
 - 2026-12-07 22:10&nbsp;&nbsp; [射影几何：齐次坐标与消失点](/1636_CV_Math_Projective)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:Projective
-- 2026-12-07 22:10&nbsp;&nbsp; [二维 DFT 与频域滤波](/1635_CV_Math_DFT2D)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:DFT2D
-- 2026-12-07 22:10&nbsp;&nbsp; [卷积与互相关](/1634_CV_Math_Convolution)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:Convolution
 - 2026-12-07 22:09&nbsp;&nbsp; [论文复现与消融实验方法](/1633_CV_Practice_Reproduce)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Reproduce
 - 2026-12-07 22:09&nbsp;&nbsp; [工业项目：缺陷检测](/1632_CV_Practice_Defect)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Defect
 - 2026-12-07 22:09&nbsp;&nbsp; [进阶项目：目标检测落地](/1631_CV_Practice_Detection)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Detection
 - 2026-12-07 22:09&nbsp;&nbsp; [入门项目：手写数字与猫狗分类](/1630_CV_Practice_Classification)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Classification
-- 2026-12-07 22:08&nbsp;&nbsp; [CV 技术演进史](/1629_CV_History)&nbsp;&nbsp; :bookmark:CV :bookmark:History
 - 2026-12-07 22:08&nbsp;&nbsp; [视觉任务对照与选型](/1628_ML_Tasks_Image_TaskTable)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:TaskTable
-- 2026-12-07 22:07&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
 - 2026-12-06 11:33&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-05 20:07&nbsp;&nbsp; [Calamari](/0201_ML_Tasks_Image_OCR_Calamari)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Calamari
 - 2026-12-05 13:44&nbsp;&nbsp; [DCdetector 对比检测](/1527_ML_Tasks_TimeSeries_Anomaly_DCdetector)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DCdetector
