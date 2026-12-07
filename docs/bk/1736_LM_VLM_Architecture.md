@@ -3,7 +3,7 @@
 | Title     | LM VLM Architecture                                    |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:41:06Z`                                 |
-| Updated @ | `2026-12-07T14:41:06Z`                                 |
+| Updated @ | `2026-12-07T15:01:03Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1736) |
 
@@ -34,19 +34,20 @@ LLM 自回归生成回答。
 
 ## 视觉编码器
 
-| 编码器                                       | 特点                                                            |
-| ----------------------------------------- | ------------------------------------------------------------- |
-| CLIP ViT-L/14（[CLIP](0448_paper_CLIP.md)） | 与文本对齐，最常用（LLaVA）                                              |
-| SigLIP                                    | 用 sigmoid 损失的对比学习，效果更好，PaliGemma、较新 VLM 采用                    |
-| EVA-CLIP / InternViT                      | 更大的编码器，InternVL 把编码器扩展到数十亿参数                                  |
-| DINOv2                                    | 密集特征更好，见 [DINOv2](ML_SSL_DINOv2)，常与 CLIP 混合使用（Cambrian、Eagle） |
-| 从头训练的 / 原生分辨率                             | Qwen2-VL 的 ViT 支持任意分辨率                                        |
+| 编码器                                       | 特点                                                                    |
+| ----------------------------------------- | --------------------------------------------------------------------- |
+| CLIP ViT-L/14（[CLIP](0448_paper_CLIP.md)） | 与文本对齐，最常用（LLaVA）                                                      |
+| SigLIP                                    | 用 sigmoid 损失的对比学习，效果更好，PaliGemma、较新 VLM 采用                            |
+| EVA-CLIP / InternViT                      | 更大的编码器，InternVL 把编码器扩展到数十亿参数                                          |
+| DINOv2                                    | 密集特征更好，见 [DINOv2](1679_ML_SSL_DINOv2.md)，常与 CLIP 混合使用（Cambrian、Eagle） |
+| 从头训练的 / 原生分辨率                             | Qwen2-VL 的 ViT 支持任意分辨率                                                |
 
 表中是常见视觉编码器。设计要点：
 
   - 取哪层的特征：多数取倒数第二层（最后一层偏向对比学习的全局语义，丢失细节）。
   - 分辨率：CLIP 常用 224/336，细节（文字、图表）不足，所以需要高分辨率方案（见下）。
-  - 是否冻结：第一阶段通常冻结，第二阶段可解冻微调，视觉编码器的 [迁移](ML_Transfer_Finetune) 策略类似。
+  - 是否冻结：第一阶段通常冻结，第二阶段可解冻微调，视觉编码器的 [迁移](1676_ML_Transfer_Finetune.md)
+    策略类似。
 
 ## 投影层（连接器）
 
@@ -94,7 +95,7 @@ $$ H\_v=W\_2,\\sigma(W\_1 Z\_v+b\_1)+b\_2 $$
 ## 选型与实践
 
   - 需要读文字、图表：选高分辨率（原生分辨率或 AnyRes）模型，如 Qwen2-VL、InternVL，对应 [文档
-    VQA](LM_VLM_DocVQA)。
+    VQA](1737_LM_VLM_DocVQA.md)。
   - 部署成本：视觉 token 数量决定首 token 延迟，考虑压缩连接器与量化。
   - 微调自有数据：先固定视觉编码器，仅用 LoRA 微调 LLM 与投影层，见 [LoRA](0406_LM_FT_LoRA.md)。
 
