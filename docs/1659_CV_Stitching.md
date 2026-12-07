@@ -2,7 +2,7 @@
 Title | CV Stitching
 -- | --
 Created @ | `2026-12-07T14:16:32Z`
-Updated @| `2026-12-07T14:16:32Z`
+Updated @| `2026-12-07T14:55:27Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1659)
 
@@ -27,8 +27,8 @@ flowchart LR
 
 ## 特征配准
 
-1. 在重叠区域提取并匹配特征（SIFT/ORB，见 [特征匹配](CV_Matching)）。
-2. 用 [RANSAC](CV_Geometry_Homography) 估计两两单应，过滤外点。
+1. 在重叠区域提取并匹配特征（SIFT/ORB，见 [特征匹配](1656_CV_Matching.md)）。
+2. 用 [RANSAC](1657_CV_Geometry_Homography.md) 估计两两单应，过滤外点。
 3. 光束法平差（Bundle Adjustment）：联合优化所有相机的旋转和焦距，使整体重投影误差最小，避免两两配准的误差累积造成大图弯曲。
 4. 波形矫正（wave correction）：保持水平线水平，防止全景图整体倾斜。
 
@@ -56,7 +56,7 @@ $$
 |---|---|---|
 | 直接叠加 / 羽化 | 重叠区线性加权 | 简单，运动物体会产生鬼影 |
 | 最佳接缝（Graph Cut / DP） | 在重叠区找代价最小的路径，每侧只取一幅图 | 绕开运动物体和视差明显区域 |
-| 多频段融合 | 在 [拉普拉斯金字塔](Media_Image_Pyramid) 上分层按掩码混合 | 低频平滑过渡、高频保持细节 |
+| 多频段融合 | 在 [拉普拉斯金字塔](1641_Media_Image_Pyramid.md) 上分层按掩码混合 | 低频平滑过渡、高频保持细节 |
 
 表中从上到下效果更好、耗时更长。常见组合：最佳接缝决定掩码，多频段融合消除接缝痕迹。
 
@@ -67,10 +67,11 @@ status, pano = stitcher.stitch(images)
 
 ## 工业应用提示
 
-大视野检测拼接常用平移台，位移已知，此时可以直接用标定的像素当量与平移量拼接，比特征配准更稳定；需要保证相机标定（见 [畸变](Media_Image_Camera_Distortion)）和照明一致。
+大视野检测拼接常用平移台，位移已知，此时可以直接用标定的像素当量与平移量拼接，比特征配准更稳定；需要保证相机标定（见 [畸变](1644_Media_Image_Camera_Distortion.md)）和照明一致。
 
 ## Reference
 
 - [Brown & Lowe, Automatic Panoramic Image Stitching using Invariant Features](https://link.springer.com/article/10.1007/s11263-006-0002-3)
 - [OpenCV Stitching](https://docs.opencv.org/4.x/d1/d46/group__stitching.html)
+
 
