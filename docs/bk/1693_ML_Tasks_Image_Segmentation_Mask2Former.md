@@ -3,7 +3,7 @@
 | Title     | ML Tasks Image Segmentation Mask2Former                |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:26:24Z`                                 |
-| Updated @ | `2026-12-07T14:26:24Z`                                 |
+| Updated @ | `2026-12-07T14:58:06Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1693) |
 
@@ -96,7 +96,7 @@ model = Mask2FormerForUniversalSegmentation.from_pretrained("facebook/mask2forme
 ```
 
 提示：Mask2Former 属于闭集分割；开放词汇与交互式分割见 [SAM](0414_LM_VLM_SAM.md)、[SAM
-2](ML_Tasks_Image_Segmentation_SAM2)。
+2](1694_ML_Tasks_Image_Segmentation_SAM2.md)。
 
 ## Reference
 

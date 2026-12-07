@@ -2,7 +2,7 @@
 Title | ML Tasks Image Segmentation Mask2Former
 -- | --
 Created @ | `2026-12-07T14:26:24Z`
-Updated @| `2026-12-07T14:26:24Z`
+Updated @| `2026-12-07T14:58:06Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1693)
 
@@ -83,11 +83,12 @@ proc = AutoImageProcessor.from_pretrained("facebook/mask2former-swin-tiny-coco-p
 model = Mask2FormerForUniversalSegmentation.from_pretrained("facebook/mask2former-swin-tiny-coco-panoptic")
 ```
 
-提示：Mask2Former 属于闭集分割；开放词汇与交互式分割见 [SAM](0414_LM_VLM_SAM.md)、[SAM 2](ML_Tasks_Image_Segmentation_SAM2)。
+提示：Mask2Former 属于闭集分割；开放词汇与交互式分割见 [SAM](0414_LM_VLM_SAM.md)、[SAM 2](1694_ML_Tasks_Image_Segmentation_SAM2.md)。
 
 ## Reference
 
 - [Cheng et al., Masked-attention Mask Transformer for Universal Image Segmentation](https://arxiv.org/abs/2112.01527)
 - [Cheng et al., Per-Pixel Classification is Not All You Need (MaskFormer)](https://arxiv.org/abs/2107.06278)
 - [Kirillov et al., Panoptic Segmentation](https://arxiv.org/abs/1801.00868)
+
 
