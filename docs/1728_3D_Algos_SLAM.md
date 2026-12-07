@@ -2,7 +2,7 @@
 Title | 3D Algos SLAM
 -- | --
 Created @ | `2026-12-07T14:39:10Z`
-Updated @| `2026-12-07T14:39:10Z`
+Updated @| `2026-12-07T15:00:28Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1728)
 
@@ -38,7 +38,7 @@ flowchart LR
 
 表中四类路线。特征点法的位姿估计：
 
-- 2D–2D：用 [对极几何](CV_Geometry_Epipolar) 估计本质矩阵并分解得 $R,\mathbf t$（初始化阶段，单目需要平移带来的视差）。
+- 2D–2D：用 [对极几何](1658_CV_Geometry_Epipolar.md) 估计本质矩阵并分解得 $R,\mathbf t$（初始化阶段，单目需要平移带来的视差）。
 - 3D–2D：已有地图点，用 PnP 求当前位姿。
 - 3D–3D：RGB-D / 双目，用 [ICP](0086_3D_Algos_Registration_ICP.md) 对齐。
 
@@ -59,14 +59,14 @@ $$
 
 前端估计的位姿有噪声与漂移，后端用非线性优化整体精化：
 
-- **BA（光束法平差）**：联合优化位姿与地图点的重投影误差，见 [SfM](3D_Algos_SfM)。实时系统只对关键帧窗口做局部 BA。
+- **BA（光束法平差）**：联合优化位姿与地图点的重投影误差，见 [SfM](1727_3D_Algos_SfM.md)。实时系统只对关键帧窗口做局部 BA。
 - **位姿图优化**：把关键帧位姿作为节点、相对运动作为边约束，只优化位姿，计算量小，用于回环后快速修正全局。
 - **滤波 vs 优化**：EKF-SLAM（滤波）已较少使用；基于关键帧的 BA 精度更高，是主流。
 
 ## 回环检测
 
 - 目的：识别“回到曾去过的位置”，加入长程约束，消除累积漂移。
-- 方法：词袋模型（DBoW2/DBoW3），为每帧计算视觉词汇直方图，检索相似历史帧（见 [视觉词袋 BoW](CV_BoW)）；再用几何验证（RANSAC 估计相对位姿，要求足够内点）确认回环。
+- 方法：词袋模型（DBoW2/DBoW3），为每帧计算视觉词汇直方图，检索相似历史帧（见 [视觉词袋 BoW](1664_CV_BoW.md)）；再用几何验证（RANSAC 估计相对位姿，要求足够内点）确认回环。
 - 回环后：计算相对 Sim(3)（单目含尺度漂移）并在位姿图中加入回环约束，做全局优化。
 - 误回环会毁掉地图，因此需要严格的时序一致性与几何校验。
 - 学习式：NetVLAD、AnyLoc 等全局描述子，对光照与季节变化更鲁棒。
@@ -77,7 +77,7 @@ ORB-SLAM（Mur-Artal 等，2015；ORB-SLAM2/3 扩展）是特征点法的经典�
 
 | 模块 | 说明 |
 |---|---|
-| 特征 | 统一使用 ORB（见 [ORB](CV_Feature_ORB)），旋转不变，速度快 |
+| 特征 | 统一使用 ORB（见 [ORB](1654_CV_Feature_ORB.md)），旋转不变，速度快 |
 | Tracking 线程 | 逐帧提特征、跟踪局部地图、位姿优化，判断是否插入关键帧 |
 | Local Mapping 线程 | 关键帧插入、三角化新地图点、局部 BA、剔除冗余 |
 | Loop Closing 线程 | DBoW2 检测回环，Sim(3) 计算，位姿图优化 + 全局 BA |
@@ -97,7 +97,7 @@ ORB-SLAM（Mur-Artal 等，2015；ORB-SLAM2/3 扩展）是特征点法的经典�
 
 ## 局限与进展
 
-特征点法在弱纹理、快速运动、动态物体、光照剧变下容易丢失；解决方案包括融合 IMU（VINS-Mono、ORB-SLAM3）、动态物体剔除（语义）、学习式特征（SuperPoint+LightGlue）、DROID-SLAM 等端到端方法，以及用 [NeRF](3D_Algos_NeRF) / [3DGS](3D_Algos_3DGS) 作为稠密地图表示（SplaTAM、GS-SLAM）。
+特征点法在弱纹理、快速运动、动态物体、光照剧变下容易丢失；解决方案包括融合 IMU（VINS-Mono、ORB-SLAM3）、动态物体剔除（语义）、学习式特征（SuperPoint+LightGlue）、DROID-SLAM 等端到端方法，以及用 [NeRF](1729_3D_Algos_NeRF.md) / [3DGS](1730_3D_Algos_3DGS.md) 作为稠密地图表示（SplaTAM、GS-SLAM）。
 
 ## Reference
 
@@ -106,4 +106,5 @@ ORB-SLAM（Mur-Artal 等，2015；ORB-SLAM2/3 扩展）是特征点法的经典�
 - [Engel et al., Direct Sparse Odometry](https://arxiv.org/abs/1607.02565)
 - [Teed & Deng, DROID-SLAM](https://arxiv.org/abs/2108.10869)
 - [高翔，视觉 SLAM 十四讲](https://github.com/gaoxiang12/slambook2)
+
 
