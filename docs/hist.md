@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-07 22:14&nbsp;&nbsp; [小波分解与去噪](/1652_CV_Wavelet)&nbsp;&nbsp; :bookmark:CV :bookmark:Wavelet
+- 2026-12-07 22:14&nbsp;&nbsp; [频域滤波器](/1651_CV_FrequencyFilter)&nbsp;&nbsp; :bookmark:CV :bookmark:FrequencyFilter
+- 2026-12-07 22:14&nbsp;&nbsp; [连通域分析](/1650_CV_ConnectedComponents)&nbsp;&nbsp; :bookmark:CV :bookmark:ConnectedComponents
+- 2026-12-07 22:14&nbsp;&nbsp; [非局部均值（NLM）与 BM3D](/1649_CV_Denoise_NLMBM3D)&nbsp;&nbsp; :bookmark:CV :bookmark:Denoise :bookmark:NLMBM3D
+- 2026-12-07 22:14&nbsp;&nbsp; [图像噪声模型](/1648_CV_Noise)&nbsp;&nbsp; :bookmark:CV :bookmark:Noise
+- 2026-12-07 22:14&nbsp;&nbsp; [对比度拉伸、自动曝光与白平衡](/1647_CV_Enhance_Contrast)&nbsp;&nbsp; :bookmark:CV :bookmark:Enhance :bookmark:Contrast
 - 2026-12-07 22:13&nbsp;&nbsp; [标定精度评估](/1646_Media_Image_Camera_Calibration_Accuracy)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:Calibration :bookmark:Accuracy
 - 2026-12-07 22:12&nbsp;&nbsp; [手眼标定](/1645_Media_Image_Camera_HandEye)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:HandEye
 - 2026-12-07 22:12&nbsp;&nbsp; [镜头畸变与去畸变](/1644_Media_Image_Camera_Distortion)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:Distortion
@@ -1616,6 +1622,12 @@
 
 #### **Updated**
 
+- 2026-12-07 22:14&nbsp;&nbsp; [小波分解与去噪](/1652_CV_Wavelet)&nbsp;&nbsp; :bookmark:CV :bookmark:Wavelet
+- 2026-12-07 22:14&nbsp;&nbsp; [频域滤波器](/1651_CV_FrequencyFilter)&nbsp;&nbsp; :bookmark:CV :bookmark:FrequencyFilter
+- 2026-12-07 22:14&nbsp;&nbsp; [连通域分析](/1650_CV_ConnectedComponents)&nbsp;&nbsp; :bookmark:CV :bookmark:ConnectedComponents
+- 2026-12-07 22:14&nbsp;&nbsp; [非局部均值（NLM）与 BM3D](/1649_CV_Denoise_NLMBM3D)&nbsp;&nbsp; :bookmark:CV :bookmark:Denoise :bookmark:NLMBM3D
+- 2026-12-07 22:14&nbsp;&nbsp; [图像噪声模型](/1648_CV_Noise)&nbsp;&nbsp; :bookmark:CV :bookmark:Noise
+- 2026-12-07 22:14&nbsp;&nbsp; [对比度拉伸、自动曝光与白平衡](/1647_CV_Enhance_Contrast)&nbsp;&nbsp; :bookmark:CV :bookmark:Enhance :bookmark:Contrast
 - 2026-12-07 22:13&nbsp;&nbsp; [标定精度评估](/1646_Media_Image_Camera_Calibration_Accuracy)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:Calibration :bookmark:Accuracy
 - 2026-12-07 22:12&nbsp;&nbsp; [手眼标定](/1645_Media_Image_Camera_HandEye)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:HandEye
 - 2026-12-07 22:12&nbsp;&nbsp; [镜头畸变与去畸变](/1644_Media_Image_Camera_Distortion)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:Distortion

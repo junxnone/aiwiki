@@ -1765,6 +1765,42 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki CV Noise",
+      "group": 2,
+      "title": "图像噪声模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1648_CV_Noise",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV ConnectedComponents",
+      "group": 2,
+      "title": "连通域分析",
+      "url": "https://junxnone.github.io/aiwiki/#/1650_CV_ConnectedComponents",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV FrequencyFilter",
+      "group": 2,
+      "title": "频域滤波器",
+      "url": "https://junxnone.github.io/aiwiki/#/1651_CV_FrequencyFilter",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Wavelet",
+      "group": 2,
+      "title": "小波分解与去噪",
+      "url": "https://junxnone.github.io/aiwiki/#/1652_CV_Wavelet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution",
       "group": 3,
       "title": "ML Op Convolution",
@@ -7331,6 +7367,24 @@
       "group": 3,
       "title": "图像金字塔",
       "url": "https://junxnone.github.io/aiwiki/#/1641_Media_Image_Pyramid",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Enhance Contrast",
+      "group": 3,
+      "title": "对比度拉伸、自动曝光与白平衡",
+      "url": "https://junxnone.github.io/aiwiki/#/1647_CV_Enhance_Contrast",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Denoise NLMBM3D",
+      "group": 3,
+      "title": "非局部均值（NLM）与 BM3D",
+      "url": "https://junxnone.github.io/aiwiki/#/1649_CV_Denoise_NLMBM3D",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -14943,6 +14997,34 @@
     {
       "source": "aiwiki CV",
       "target": "aiwiki CV History",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV",
+      "target": "aiwiki CV Noise",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV",
+      "target": "aiwiki CV ConnectedComponents",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV",
+      "target": "aiwiki CV FrequencyFilter",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV",
+      "target": "aiwiki CV Wavelet",
       "value": 2,
       "visible": true,
       "expand": true

@@ -342,16 +342,24 @@
       - [OpenCV Performance Test](/0431_OpenCV_PerfTest)
     - [Debug OpenCV](/0434_OpenCV_Debug)
     - [OpenCV js](/0339_OpenCV_js)
+  - [连通域分析](/1650_CV_ConnectedComponents)
+  - Denoise
+    - [非局部均值（NLM）与 BM3D](/1649_CV_Denoise_NLMBM3D)
+  - Enhance
+    - [对比度拉伸、自动曝光与白平衡](/1647_CV_Enhance_Contrast)
+  - [频域滤波器](/1651_CV_FrequencyFilter)
   - [CV 技术演进史](/1629_CV_History)
   - Math
     - [卷积与互相关](/1634_CV_Math_Convolution)
     - [二维 DFT 与频域滤波](/1635_CV_Math_DFT2D)
     - [射影几何：齐次坐标与消失点](/1636_CV_Math_Projective)
+  - [图像噪声模型](/1648_CV_Noise)
   - Practice
     - [入门项目：手写数字与猫狗分类](/1630_CV_Practice_Classification)
     - [工业项目：缺陷检测](/1632_CV_Practice_Defect)
     - [进阶项目：目标检测落地](/1631_CV_Practice_Detection)
     - [论文复现与消融实验方法](/1633_CV_Practice_Reproduce)
+  - [小波分解与去噪](/1652_CV_Wavelet)
 - [视觉任务 Image Tasks](/0420_ML_Tasks_Image)
   - [Classification](/0061_ML_Tasks_Image_Classification)
     - [History](/0166_ML_Tasks_Image_Classification_History)
@@ -1725,4 +1733,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2213521207</sub></kbd>
+<kbd><sub>@2215331207</sub></kbd>
