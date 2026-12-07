@@ -3,7 +3,7 @@
 | Title     | Tools OV AsyncInfer                                    |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:46:59Z`                                 |
-| Updated @ | `2026-12-07T14:46:59Z`                                 |
+| Updated @ | `2026-12-07T15:01:58Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1750) |
 
@@ -116,7 +116,7 @@ req.start_async({0: x}); req.wait()                       # 等待完成
 3.  **回调要轻量**：回调在 OpenVINO 的内部线程执行，重计算会阻塞推理流水；重活丢给工作线程池；
 4.  **保持顺序**：异步完成顺序可能乱序，用 `userdata` 带帧号，输出端按帧号重排；
 5.  **多路视频**：多个视频流共用一个 `AsyncInferQueue`，批量合帧也可以（见
-    [视频流水线](Media_Tools_DeepStream)）；
+    [视频流水线](1735_Media_Tools_DeepStream.md)）；
 6.  **用 benchmark\_app 验证**：`benchmark_app -m model.xml -d GPU -hint
     throughput`（异步模式）与 `-api sync` 对比，找出最佳请求数与流数；
 7.  **GPU 与 CPU 绑定**：在 GPU 推理时，CPU 空闲线程可处理其他任务；多设备推理见 `AUTO` / `MULTI`
