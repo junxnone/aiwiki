@@ -2,7 +2,7 @@
 Title | Hardware Edge PowerBudget
 -- | --
 Created @ | `2026-12-07T14:48:30Z`
-Updated @| `2026-12-07T14:48:30Z`
+Updated @| `2026-12-07T15:02:08Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1752)
 
@@ -65,12 +65,12 @@ flowchart TD
 
 | 手段 | 说明 |
 |---|---|
-| 模型压缩 | INT8 量化比 FP32 能耗约降到 1/4 到 1/10（访存与计算都减少），见 [量化总览](0312_MO_Quantization.md)、[端侧量化](MO_Quantization_Edge)、[剪枝](MO_Pruning_CNN) |
+| 模型压缩 | INT8 量化比 FP32 能耗约降到 1/4 到 1/10（访存与计算都减少），见 [量化总览](0312_MO_Quantization.md)、[端侧量化](1754_MO_Quantization_Edge.md)、[剪枝](1748_MO_Pruning_CNN.md) |
 | 降低输入 | 降低分辨率和帧率；感兴趣区域（ROI）裁剪；运动触发再检测（见 [运动侦测](0243_ML_Tasks_MD.md)） |
-| 隔帧推理 | 每 N 帧检测一次，其余帧用跟踪器预测（见 [多目标跟踪](ML_Tasks_Image_Tracking_SORT)） |
+| 隔帧推理 | 每 N 帧检测一次，其余帧用跟踪器预测（见 [多目标跟踪](1703_ML_Tasks_Image_Tracking_SORT.md)） |
 | 级联 | 先用极轻的模型/传感器触发，再唤醒大模型 |
-| 专用加速器 | NPU / DLA 的能效通常比 GPU/CPU 高数倍，见 [手机 NPU](Tools_Mobile_NPU) |
-| 功耗模式 | 设备提供的功耗档位（如 Jetson `nvpmodel`，见 [Jetson](Tools_Jetson_TensorRT)；Intel 的 TDP 设定 / 能效核）限制频率与核数 |
+| 专用加速器 | NPU / DLA 的能效通常比 GPU/CPU 高数倍，见 [手机 NPU](1753_Tools_Mobile_NPU.md) |
+| 功耗模式 | 设备提供的功耗档位（如 Jetson `nvpmodel`，见 [Jetson](1751_Tools_Jetson_TensorRT.md)；Intel 的 TDP 设定 / 能效核）限制频率与核数 |
 | 减少访存 | 内存访问能耗远高于计算（DRAM 访问约比一次 MAC 高两个数量级），算子融合、片上缓存复用、零拷贝可显著省电 |
 | 休眠 | 无任务时进入低功耗态；批量突发处理再休眠（race-to-sleep） |
 
@@ -83,7 +83,7 @@ flowchart TD
 3. **每帧能量**：$E_{frame}=\dfrac{P_{avg}}{\mathrm{FPS}}$，比较不同模型/精度；
 4. **温度**：在目标环境温度（高温箱）下测稳态性能；
 5. **电源余量**：峰值功耗应留 20–30% 余量，避免电压跌落导致重启；
-6. **精度回归**：每次降功耗手段（量化、降分辨率）后重新验证任务精度，见 [验收指标](x_Industrial_Acceptance)。
+6. **精度回归**：每次降功耗手段（量化、降分辨率）后重新验证任务精度，见 [验收指标](1720_x_Industrial_Acceptance.md)。
 
 ## 设计示例
 
@@ -94,4 +94,5 @@ flowchart TD
 - [IEEE 802.3 PoE](https://standards.ieee.org/ieee/802.3bt/6749/)
 - [Horowitz, Computing's Energy Problem](https://ieeexplore.ieee.org/document/6757323)
 - [NVIDIA Jetson Power Management](https://docs.nvidia.com/jetson/archives/r36.3/DeveloperGuide/SD/PlatformPowerAndPerformance.html)
+
 
