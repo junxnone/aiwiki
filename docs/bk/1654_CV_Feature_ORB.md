@@ -3,7 +3,7 @@
 | Title     | CV Feature ORB                                         |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:15:25Z`                                 |
-| Updated @ | `2026-12-07T14:15:25Z`                                 |
+| Updated @ | `2026-12-07T14:55:05Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1654) |
 
@@ -11,9 +11,10 @@
 
 # FAST、BRIEF 与 ORB
 
-[SIFT](0069_CV_Feature_SIFT.md)、[SURF](CV_Feature_SURF)
+[SIFT](0069_CV_Feature_SIFT.md)、[SURF](1653_CV_Feature_SURF.md)
 使用浮点描述子，计算和匹配都比较慢。ORB 把 FAST 检测、BRIEF
-描述子结合并补上旋转与尺度不变性，免费且速度快，是 SLAM 和实时应用的主力。
+描述子结合并补上旋转与尺度不变性，免费且速度快，是 SLAM
+和实时应用的主力。
 
 ## FAST 角点
 
@@ -74,7 +75,7 @@ matches = bf.match(des1, des2)
 | ORB   | 256 位二进制 | 是    | 是    | 快  | 自由                                 |
 | BRISK | 二进制      | 是    | 是    | 快  | 自由，见 [BRISK](0348_OpenCV_Brisk.md) |
 
-表中从精度看 SIFT 更好，从速度和部署看 ORB 更优。匹配与后续几何校验见 [特征匹配](CV_Matching)。
+表中从精度看 SIFT 更好，从速度和部署看 ORB 更优。匹配与后续几何校验见 [特征匹配](1656_CV_Matching.md)。
 
 ## Reference
 
