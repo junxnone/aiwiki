@@ -3,7 +3,7 @@
 | Title     | ML Tasks Image Detection CenterNet                     |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:24:04Z`                                 |
-| Updated @ | `2026-12-07T14:24:04Z`                                 |
+| Updated @ | `2026-12-07T14:57:26Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1686) |
 
@@ -74,9 +74,9 @@ h}{2}\\right) $$
 | 无 anchor、无 NMS 后处理        | 热图下采样 4 倍，小目标定位受限 |
 | 易扩展到姿态、3D、跟踪（CenterTrack） | 大目标回归尺寸较难         |
 
-表中说明利弊。与 [FCOS](ML_Tasks_Image_Detection_FCOS) 的区别：FCOS 对框内所有位置回归，需要
-NMS；CenterNet 只用中心点，一个目标一个正样本，因此不需要 NMS。关键点热图的思想也用于
-[姿态估计](ML_Tasks_Image_Pose)。
+表中说明利弊。与 [FCOS](1685_ML_Tasks_Image_Detection_FCOS.md) 的区别：FCOS
+对框内所有位置回归，需要 NMS；CenterNet 只用中心点，一个目标一个正样本，因此不需要
+NMS。关键点热图的思想也用于 [姿态估计](1706_ML_Tasks_Image_Pose.md)。
 
 ## Reference
 
