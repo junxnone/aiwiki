@@ -2,7 +2,7 @@
 Title | ML Tasks Image ReID
 -- | --
 Created @ | `2026-12-07T14:28:00Z`
-Updated @| `2026-12-07T14:28:00Z`
+Updated @| `2026-12-07T14:58:32Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1699)
 
@@ -74,11 +74,12 @@ Market-1501、DukeMTMC-reID（已撤回）、MSMT17；车辆：VeRi-776；换衣
 
 ## 在系统中的位置
 
-ReID 常与检测、[多目标跟踪](ML_Tasks_Image_Tracking_SORT) 配合：跟踪内利用外观特征（DeepSORT）做关联，跨相机跟踪则依赖 ReID 做轨迹匹配。
+ReID 常与检测、[多目标跟踪](1703_ML_Tasks_Image_Tracking_SORT.md) 配合：跟踪内利用外观特征（DeepSORT）做关联，跨相机跟踪则依赖 ReID 做轨迹匹配。
 
 ## Reference
 
 - [Luo et al., Bag of Tricks and A Strong Baseline for Deep Person Re-identification](https://arxiv.org/abs/1903.07071)
 - [Hermans et al., In Defense of the Triplet Loss for Person Re-Identification](https://arxiv.org/abs/1703.07737)
 - [Ge et al., Self-paced Contrastive Learning with Hybrid Memory for Domain Adaptive Object Re-ID](https://arxiv.org/abs/2006.02713)
+
 
