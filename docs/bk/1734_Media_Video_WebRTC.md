@@ -3,7 +3,7 @@
 | Title     | Media Video WebRTC                                     |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:40:57Z`                                 |
-| Updated @ | `2026-12-07T14:40:57Z`                                 |
+| Updated @ | `2026-12-07T15:00:55Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1734) |
 
@@ -14,7 +14,7 @@
 WebRTC 是浏览器原生支持的实时通信技术，端到端延迟可低至 100–500
 ms，广泛用于视频会议、云游戏、远程操控与安防视频的网页预览。对比传统流媒体见
 [Video
-Streaming](0771_Media_Video_Streaming.md)、[RTSP](Media_Video_RTSP)。
+Streaming](0771_Media_Video_Streaming.md)、[RTSP](1733_Media_Video_RTSP.md)。
 
 ## 延迟对比
 
@@ -48,7 +48,7 @@ flowchart LR
 | 信令                | 交换 SDP（媒体能力、编解码器）与 ICE 候选；协议未标准化，常用 WebSocket / HTTP（WHIP/WHEP 提供了标准化的 HTTP 接口） |
 | ICE / STUN / TURN | NAT 穿透：STUN 获取公网地址，TURN 中继兜底                                                    |
 | DTLS-SRTP         | 加密：用 DTLS 握手协商密钥，用 SRTP 传输媒体（强制加密）                                              |
-| RTP / RTCP        | 媒体传输与质量反馈（底层同 [RTSP](Media_Video_RTSP) 的 RTP）                                   |
+| RTP / RTCP        | 媒体传输与质量反馈（底层同 [RTSP](1733_Media_Video_RTSP.md) 的 RTP）                           |
 | DataChannel       | 基于 SCTP 的双向数据通道，可传控制指令、检测结果                                                     |
 
 表中是 WebRTC 栈的主要组成部分。
@@ -66,7 +66,7 @@ flowchart LR
 ## 与 AI 视频分析结合
 
 典型场景：摄像头 RTSP → 服务器解码 + 推理（见 [DeepStream / DL
-Streamer](Media_Tools_DeepStream)）→ 叠加结果 → WebRTC 推给浏览器实时预览。
+Streamer](1735_Media_Tools_DeepStream.md)）→ 叠加结果 → WebRTC 推给浏览器实时预览。
 
 实现方案：
 
