@@ -3,7 +3,7 @@
 | Title     | ML Tasks Image OCR Formula                             |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:33:50Z`                                 |
-| Updated @ | `2026-12-07T14:33:50Z`                                 |
+| Updated @ | `2026-12-07T14:59:43Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1715) |
 
@@ -70,7 +70,7 @@ flowchart LR
 ## 工程提示
 
 1.  先版面检测定位公式（见
-    [版面检测](ML_Tasks_Image_OCR_Layout)），区分行内公式与行间公式；行内公式的裁剪位置难以精确。
+    [版面检测](1713_ML_Tasks_Image_OCR_Layout.md)），区分行内公式与行间公式；行内公式的裁剪位置难以精确。
 2.  输入尺寸与长宽比：公式细长，应保持长宽比缩放并填充，避免拉伸。
 3.  解码后用 LaTeX 编译器或解析器校验语法，对不合法输出可做束搜索重选。
 4.  使用开源工具：
@@ -86,8 +86,8 @@ print(model(pil_img))        # 输出 LaTeX
 ## 应用
 
 论文数字化、教材与题库录入、手写公式输入法、科技文档转 Markdown；与
-[文档解析流水线](ML_Tasks_Image_OCR_DocParsing) 联动，将公式嵌入完整的
-Markdown 输出。
+[文档解析流水线](1716_ML_Tasks_Image_OCR_DocParsing.md)
+联动，将公式嵌入完整的 Markdown 输出。
 
 ## Reference
 
