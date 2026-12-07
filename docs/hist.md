@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-07 22:28&nbsp;&nbsp; [行人重识别 ReID](/1699_ML_Tasks_Image_ReID)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:ReID
+- 2026-12-07 22:27&nbsp;&nbsp; [人脸识别流程](/1698_ML_Tasks_Image_Face_Pipeline)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Face :bookmark:Pipeline
+- 2026-12-07 22:27&nbsp;&nbsp; [FAISS 使用](/1697_Tools_FAISS)&nbsp;&nbsp; :bookmark:Tools :bookmark:FAISS
+- 2026-12-07 22:27&nbsp;&nbsp; [IVF 与乘积量化 PQ](/1696_ML_NNS_ANN_IVFPQ)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:ANN :bookmark:IVFPQ
 - 2026-12-07 22:26&nbsp;&nbsp; [图像抠图](/1695_ML_Tasks_Image_Matting)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Matting
 - 2026-12-07 22:26&nbsp;&nbsp; [SAM 2](/1694_ML_Tasks_Image_Segmentation_SAM2)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Segmentation :bookmark:SAM2
 - 2026-12-07 22:26&nbsp;&nbsp; [Mask2Former 与全景分割](/1693_ML_Tasks_Image_Segmentation_Mask2Former)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Segmentation :bookmark:Mask2Former
@@ -1665,6 +1669,10 @@
 
 #### **Updated**
 
+- 2026-12-07 22:28&nbsp;&nbsp; [行人重识别 ReID](/1699_ML_Tasks_Image_ReID)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:ReID
+- 2026-12-07 22:27&nbsp;&nbsp; [人脸识别流程](/1698_ML_Tasks_Image_Face_Pipeline)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Face :bookmark:Pipeline
+- 2026-12-07 22:27&nbsp;&nbsp; [FAISS 使用](/1697_Tools_FAISS)&nbsp;&nbsp; :bookmark:Tools :bookmark:FAISS
+- 2026-12-07 22:27&nbsp;&nbsp; [IVF 与乘积量化 PQ](/1696_ML_NNS_ANN_IVFPQ)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:ANN :bookmark:IVFPQ
 - 2026-12-07 22:26&nbsp;&nbsp; [图像抠图](/1695_ML_Tasks_Image_Matting)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Matting
 - 2026-12-07 22:26&nbsp;&nbsp; [SAM 2](/1694_ML_Tasks_Image_Segmentation_SAM2)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Segmentation :bookmark:SAM2
 - 2026-12-07 22:26&nbsp;&nbsp; [Mask2Former 与全景分割](/1693_ML_Tasks_Image_Segmentation_Mask2Former)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Segmentation :bookmark:Mask2Former

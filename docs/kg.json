@@ -1846,6 +1846,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools FAISS",
+      "group": 2,
+      "title": "FAISS 使用",
+      "url": "https://junxnone.github.io/aiwiki/#/1697_Tools_FAISS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution",
       "group": 3,
       "title": "ML Op Convolution",
@@ -9424,6 +9433,24 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML NNS ANN IVFPQ",
+      "group": 4,
+      "title": "IVF 与乘积量化 PQ",
+      "url": "https://junxnone.github.io/aiwiki/#/1696_ML_NNS_ANN_IVFPQ",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image ReID",
+      "group": 4,
+      "title": "行人重识别 ReID",
+      "url": "https://junxnone.github.io/aiwiki/#/1699_ML_Tasks_Image_ReID",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification LeNet",
       "group": 5,
       "title": "LeNet",
@@ -14770,6 +14797,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks Image Face Pipeline",
+      "group": 5,
+      "title": "人脸识别流程",
+      "url": "https://junxnone.github.io/aiwiki/#/1698_ML_Tasks_Image_Face_Pipeline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -16112,6 +16148,13 @@
     {
       "source": "aiwiki Tools",
       "target": "aiwiki Tools Ultralytics",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools",
+      "target": "aiwiki Tools FAISS",
       "value": 2,
       "visible": true,
       "expand": true
@@ -19722,6 +19765,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML NNS ANN",
+      "target": "aiwiki ML NNS ANN IVFPQ",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML NNS KDTree",
       "target": "aiwiki ML NNS KDTree FLANN",
       "value": 4,
@@ -20445,6 +20495,13 @@
     {
       "source": "aiwiki ML Tasks Image",
       "target": "aiwiki ML Tasks Image Matting",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image ReID",
       "value": 4,
       "visible": true,
       "expand": true

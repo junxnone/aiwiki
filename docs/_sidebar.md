@@ -70,6 +70,7 @@
     - [ANN 近似最近邻](/0103_ML_NNS_ANN)
       - [Annoy](/0333_ML_NNS_ANN_Annoy)
       - [Hierarchical Navigable Small World](/0334_ML_NNS_ANN_HNSW)
+      - [IVF 与乘积量化 PQ](/1696_ML_NNS_ANN_IVFPQ)
   - Transfer
     - [视觉迁移学习与微调](/1676_ML_Transfer_Finetune)
 - 深度学习组件
@@ -482,7 +483,10 @@
   - [Metric Learning](/0157_ML_Tasks_MetricLearning)
   - [Motion Detection 运动侦测](/0243_ML_Tasks_MD)
   - [Specular Highlight Removal](/0540_ML_Tasks_Image_SHR)
+  - Face
+    - [人脸识别流程](/1698_ML_Tasks_Image_Face_Pipeline)
   - [图像抠图](/1695_ML_Tasks_Image_Matting)
+  - [行人重识别 ReID](/1699_ML_Tasks_Image_ReID)
   - [视觉任务对照与选型](/1628_ML_Tasks_Image_TaskTable)
   - Vision
     - [状态空间模型用于视觉](/1675_ML_Tasks_Image_Vision_Mamba)
@@ -1724,6 +1728,7 @@
   - [Isaac Gym - Nvidia](/0452_Tools_IsaacGym)
   - [论文阅读相关](/0072_Tools_ReadPapers)
   - [Training & Inference Tools History](/0005_Tools_TIHistory)
+  - [FAISS 使用](/1697_Tools_FAISS)
   - [Ultralytics 训练流程](/1681_Tools_Ultralytics)
   - [timm 与 torchvision 模型库](/1680_Tools_timm)
 - [论文 Papers](/0386_paper)
@@ -1783,4 +1788,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2227301207</sub></kbd>
+<kbd><sub>@2229011207</sub></kbd>
