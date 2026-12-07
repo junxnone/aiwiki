@@ -485,6 +485,9 @@
   - [Specular Highlight Removal](/0540_ML_Tasks_Image_SHR)
   - Face
     - [人脸识别流程](/1698_ML_Tasks_Image_Face_Pipeline)
+  - [少样本学习：原型网络与 CLIP](/1702_ML_Tasks_Image_FewShot)
+  - [细粒度图像识别](/1700_ML_Tasks_Image_FineGrained)
+  - [长尾识别](/1701_ML_Tasks_Image_LongTail)
   - [图像抠图](/1695_ML_Tasks_Image_Matting)
   - [行人重识别 ReID](/1699_ML_Tasks_Image_ReID)
   - [视觉任务对照与选型](/1628_ML_Tasks_Image_TaskTable)
@@ -1788,4 +1791,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2229011207</sub></kbd>
+<kbd><sub>@2230161207</sub></kbd>

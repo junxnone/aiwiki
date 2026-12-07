@@ -9451,6 +9451,33 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks Image FineGrained",
+      "group": 4,
+      "title": "细粒度图像识别",
+      "url": "https://junxnone.github.io/aiwiki/#/1700_ML_Tasks_Image_FineGrained",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image LongTail",
+      "group": 4,
+      "title": "长尾识别",
+      "url": "https://junxnone.github.io/aiwiki/#/1701_ML_Tasks_Image_LongTail",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image FewShot",
+      "group": 4,
+      "title": "少样本学习：原型网络与 CLIP",
+      "url": "https://junxnone.github.io/aiwiki/#/1702_ML_Tasks_Image_FewShot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification LeNet",
       "group": 5,
       "title": "LeNet",
@@ -20502,6 +20529,27 @@
     {
       "source": "aiwiki ML Tasks Image",
       "target": "aiwiki ML Tasks Image ReID",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image FineGrained",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image LongTail",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image FewShot",
       "value": 4,
       "visible": true,
       "expand": true

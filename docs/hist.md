@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-07 22:29&nbsp;&nbsp; [少样本学习：原型网络与 CLIP](/1702_ML_Tasks_Image_FewShot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:FewShot
+- 2026-12-07 22:29&nbsp;&nbsp; [长尾识别](/1701_ML_Tasks_Image_LongTail)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:LongTail
+- 2026-12-07 22:29&nbsp;&nbsp; [细粒度图像识别](/1700_ML_Tasks_Image_FineGrained)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:FineGrained
 - 2026-12-07 22:28&nbsp;&nbsp; [行人重识别 ReID](/1699_ML_Tasks_Image_ReID)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:ReID
 - 2026-12-07 22:27&nbsp;&nbsp; [人脸识别流程](/1698_ML_Tasks_Image_Face_Pipeline)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Face :bookmark:Pipeline
 - 2026-12-07 22:27&nbsp;&nbsp; [FAISS 使用](/1697_Tools_FAISS)&nbsp;&nbsp; :bookmark:Tools :bookmark:FAISS
@@ -1669,6 +1672,9 @@
 
 #### **Updated**
 
+- 2026-12-07 22:29&nbsp;&nbsp; [少样本学习：原型网络与 CLIP](/1702_ML_Tasks_Image_FewShot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:FewShot
+- 2026-12-07 22:29&nbsp;&nbsp; [长尾识别](/1701_ML_Tasks_Image_LongTail)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:LongTail
+- 2026-12-07 22:29&nbsp;&nbsp; [细粒度图像识别](/1700_ML_Tasks_Image_FineGrained)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:FineGrained
 - 2026-12-07 22:28&nbsp;&nbsp; [行人重识别 ReID](/1699_ML_Tasks_Image_ReID)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:ReID
 - 2026-12-07 22:27&nbsp;&nbsp; [人脸识别流程](/1698_ML_Tasks_Image_Face_Pipeline)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Face :bookmark:Pipeline
 - 2026-12-07 22:27&nbsp;&nbsp; [FAISS 使用](/1697_Tools_FAISS)&nbsp;&nbsp; :bookmark:Tools :bookmark:FAISS
