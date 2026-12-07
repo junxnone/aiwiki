@@ -3,7 +3,7 @@
 | Title     | ML Op Convolution ReceptiveField                       |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:19:06Z`                                 |
-| Updated @ | `2026-12-07T14:19:06Z`                                 |
+| Updated @ | `2026-12-07T14:55:48Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1666) |
 
@@ -27,7 +27,7 @@ $$ r\_{l}=r\_{l-1}+(k\_l-1),j\_{l-1},\\qquad j\_l=j\_{l-1},s\_l $$
   - $r\_l$：第 $l$ 层输出的感受野；$j\_l$：第 $l$ 层输出的累积步长
   - 初始值 $r\_0=1,\\ j\_0=1$（输入像素本身）
   - 若有空洞率 $d$，则有效核大小为 $k\_{eff}=d(k-1)+1$，见
-    [空洞卷积](ML_Op_Convolution_Dilated)
+    [空洞卷积](1667_ML_Op_Convolution_Dilated.md)
 
 例：三层 3×3 卷积、步长 1：$r=1\\to3\\to5\\to7$，等价于一个 7×7
 卷积的视野，但参数更少（$3\\times9=27$ 对比 49），这是
