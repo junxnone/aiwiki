@@ -2,7 +2,7 @@
 Title | MO Quantization Edge
 -- | --
 Created @ | `2026-12-07T14:48:39Z`
-Updated @| `2026-12-07T14:48:39Z`
+Updated @| `2026-12-07T15:02:28Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1754)
 
@@ -17,8 +17,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1754)
 |---|---|
 | 模型体积 | INT8 约为 FP32 的 1/4，INT4 约 1/8，便于放入有限存储与内存 |
 | 速度 | 整数乘加比浮点更快；NPU 的峰值算力主要给 INT8 |
-| 功耗 | 访存与计算能耗显著下降，见 [边缘功耗约束](Hardware_Edge_PowerBudget) |
-| 兼容性 | 许多 NPU / DSP / MCU 只支持整数运算，见 [手机 NPU](Tools_Mobile_NPU) |
+| 功耗 | 访存与计算能耗显著下降，见 [边缘功耗约束](1752_Hardware_Edge_PowerBudget.md) |
+| 兼容性 | 许多 NPU / DSP / MCU 只支持整数运算，见 [手机 NPU](1753_Tools_Mobile_NPU.md) |
 
 表中四点即端侧量化的动机。
 
@@ -96,7 +96,7 @@ open("model_int8.tflite", "wb").write(conv.convert())
 3. 掉点超过容忍度（如 1%）：逐层敏感度分析，找到敏感层设为 FP16，或换校准方法；
 4. 仍不行：QAT 微调若干 epoch（学习率取原来的 1/10–1/100）；
 5. 在真机上测速度/功耗/精度；注意模拟量化（fake quant）精度与真机整数内核可能略有差异；
-6. 最终以部署硬件上的下游指标为准，见 [验收指标](x_Industrial_Acceptance)。
+6. 最终以部署硬件上的下游指标为准，见 [验收指标](1720_x_Industrial_Acceptance.md)。
 
 ## Reference
 
@@ -104,4 +104,5 @@ open("model_int8.tflite", "wb").write(conv.convert())
 - [Nagel et al., A White Paper on Neural Network Quantization](https://arxiv.org/abs/2106.08295)
 - [TensorFlow Lite - Post-training quantization](https://www.tensorflow.org/lite/performance/post_training_quantization)
 - [Nagel et al., Up or Down? Adaptive Rounding for Post-Training Quantization (AdaRound)](https://arxiv.org/abs/2004.10568)
+
 
