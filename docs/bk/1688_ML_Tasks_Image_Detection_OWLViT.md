@@ -3,7 +3,7 @@
 | Title     | ML Tasks Image Detection OWLViT                        |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:24:20Z`                                 |
-| Updated @ | `2026-12-07T14:24:20Z`                                 |
+| Updated @ | `2026-12-07T14:57:44Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1688) |
 
@@ -83,7 +83,8 @@ outputs = model(**inputs)
 
   - 对细粒度、罕见类别表现不稳定，文本提示措辞影响大（提示工程）。
   - 小目标和密集场景效果有限。
-  - 工业场景中常用开放词汇检测做自动预标注，再人工校正，见 [SAM 辅助标注](Tools_Label_SAMAssist)。
+  - 工业场景中常用开放词汇检测做自动预标注，再人工校正，见 [SAM
+    辅助标注](1740_Tools_Label_SAMAssist.md)。
 
 ## Reference
 
