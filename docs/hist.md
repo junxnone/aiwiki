@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-07 22:45&nbsp;&nbsp; [合成数据、域随机化与域适应](/1747_ML_PreP_DataAug_Synthetic)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:Synthetic
+- 2026-12-07 22:45&nbsp;&nbsp; [Mixup、CutMix 与 Mosaic](/1746_ML_PreP_DataAug_MixMosaic)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:MixMosaic
+- 2026-12-07 22:45&nbsp;&nbsp; [基础数据增强：几何、色彩与标注同步变换](/1745_ML_PreP_DataAug_Geometric)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:Geometric
+- 2026-12-07 22:45&nbsp;&nbsp; [图像质量指标：PSNR、SSIM、LPIPS 与 FID](/1744_ML_Metrics_Image_Quality)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Image :bookmark:Quality
 - 2026-12-07 22:43&nbsp;&nbsp; [多目标跟踪指标：MOTA、MOTP、IDF1 与 HOTA](/1743_ML_Metrics_Tracking)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Tracking
 - 2026-12-07 22:43&nbsp;&nbsp; [检测数据集格式：COCO、VOC、YOLO 对比与转换](/1742_Datasets_Image2D_Format)&nbsp;&nbsp; :bookmark:Datasets :bookmark:Image2D :bookmark:Format
 - 2026-12-07 22:43&nbsp;&nbsp; [标注规范、审核与一致性度量](/1741_Datasets_Label_Guideline)&nbsp;&nbsp; :bookmark:Datasets :bookmark:Label :bookmark:Guideline
@@ -1713,6 +1717,10 @@
 
 #### **Updated**
 
+- 2026-12-07 22:45&nbsp;&nbsp; [合成数据、域随机化与域适应](/1747_ML_PreP_DataAug_Synthetic)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:Synthetic
+- 2026-12-07 22:45&nbsp;&nbsp; [Mixup、CutMix 与 Mosaic](/1746_ML_PreP_DataAug_MixMosaic)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:MixMosaic
+- 2026-12-07 22:45&nbsp;&nbsp; [基础数据增强：几何、色彩与标注同步变换](/1745_ML_PreP_DataAug_Geometric)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:Geometric
+- 2026-12-07 22:45&nbsp;&nbsp; [图像质量指标：PSNR、SSIM、LPIPS 与 FID](/1744_ML_Metrics_Image_Quality)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Image :bookmark:Quality
 - 2026-12-07 22:43&nbsp;&nbsp; [多目标跟踪指标：MOTA、MOTP、IDF1 与 HOTA](/1743_ML_Metrics_Tracking)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Tracking
 - 2026-12-07 22:43&nbsp;&nbsp; [检测数据集格式：COCO、VOC、YOLO 对比与转换](/1742_Datasets_Image2D_Format)&nbsp;&nbsp; :bookmark:Datasets :bookmark:Image2D :bookmark:Format
 - 2026-12-07 22:43&nbsp;&nbsp; [标注规范、审核与一致性度量](/1741_Datasets_Label_Guideline)&nbsp;&nbsp; :bookmark:Datasets :bookmark:Label :bookmark:Guideline

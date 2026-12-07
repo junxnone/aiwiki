@@ -61,6 +61,8 @@
     - [Efficiency Metrics 模型效率指标](/0721_ML_Metrics_Efficiency)
     - [Cross Validation 交叉验证](/0249_ML_Metrics_CrossValidation)
     - [Statistical Significance 统计显著性](/0720_ML_Metrics_Statistics)
+    - Image
+      - [图像质量指标：PSNR、SSIM、LPIPS 与 FID](/1744_ML_Metrics_Image_Quality)
     - [多目标跟踪指标：MOTA、MOTP、IDF1 与 HOTA](/1743_ML_Metrics_Tracking)
   - [NNS 最近邻搜索](/0102_ML_NNS)
     - [BSTree 二叉排序树](/0332_ML_NNS_BSTree)
@@ -182,6 +184,9 @@
       - [Cutout](/0257_ML_PreP_DataAug_Cutout)
       - [AutoAugment](/0256_ML_PreP_DataAug_AutoAugment)
       - [Copy-Pasting](/0269_ML_PreP_DataAug_CP)
+      - [基础数据增强：几何、色彩与标注同步变换](/1745_ML_PreP_DataAug_Geometric)
+      - [Mixup、CutMix 与 Mosaic](/1746_ML_PreP_DataAug_MixMosaic)
+      - [合成数据、域随机化与域适应](/1747_ML_PreP_DataAug_Synthetic)
     - [Data Normalization 数据标准化](/0251_ML_PreP_DataNorm)
   - [PostProcessing](/0370_ML_PostP)
 - 学习范式
@@ -1839,4 +1844,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2244351207</sub></kbd>
+<kbd><sub>@2246181207</sub></kbd>

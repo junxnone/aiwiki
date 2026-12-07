@@ -9793,6 +9793,42 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Metrics Image Quality",
+      "group": 4,
+      "title": "图像质量指标：PSNR、SSIM、LPIPS 与 FID",
+      "url": "https://junxnone.github.io/aiwiki/#/1744_ML_Metrics_Image_Quality",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML PreP DataAug Geometric",
+      "group": 4,
+      "title": "基础数据增强：几何、色彩与标注同步变换",
+      "url": "https://junxnone.github.io/aiwiki/#/1745_ML_PreP_DataAug_Geometric",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML PreP DataAug MixMosaic",
+      "group": 4,
+      "title": "Mixup、CutMix 与 Mosaic",
+      "url": "https://junxnone.github.io/aiwiki/#/1746_ML_PreP_DataAug_MixMosaic",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML PreP DataAug Synthetic",
+      "group": 4,
+      "title": "合成数据、域随机化与域适应",
+      "url": "https://junxnone.github.io/aiwiki/#/1747_ML_PreP_DataAug_Synthetic",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification LeNet",
       "group": 5,
       "title": "LeNet",
@@ -20751,6 +20787,27 @@
     {
       "source": "aiwiki ML PreP DataAug",
       "target": "aiwiki ML PreP DataAug CP",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML PreP DataAug",
+      "target": "aiwiki ML PreP DataAug Geometric",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML PreP DataAug",
+      "target": "aiwiki ML PreP DataAug MixMosaic",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML PreP DataAug",
+      "target": "aiwiki ML PreP DataAug Synthetic",
       "value": 4,
       "visible": true,
       "expand": true
