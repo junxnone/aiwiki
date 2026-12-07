@@ -1727,6 +1727,27 @@
 
 #### **Updated**
 
+- 2026-12-07 22:57&nbsp;&nbsp; [CenterNet](/1686_ML_Tasks_Image_Detection_CenterNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:CenterNet
+- 2026-12-07 22:57&nbsp;&nbsp; [FCOS](/1685_ML_Tasks_Image_Detection_FCOS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:FCOS
+- 2026-12-07 22:57&nbsp;&nbsp; [YOLO11](/1684_ML_Tasks_Image_Detection_YOLO_V11)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:YOLO :bookmark:V11
+- 2026-12-07 22:57&nbsp;&nbsp; [YOLOv9 与 YOLOv10](/1683_ML_Tasks_Image_Detection_YOLO_V9V10)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:YOLO :bookmark:V9V10
+- 2026-12-07 22:56&nbsp;&nbsp; [解耦头与 Anchor-Free](/1682_ML_Tasks_Image_Detection_Decoupled)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:Decoupled
+- 2026-12-07 22:56&nbsp;&nbsp; [Ultralytics 训练流程](/1681_Tools_Ultralytics)&nbsp;&nbsp; :bookmark:Tools :bookmark:Ultralytics
+- 2026-12-07 22:56&nbsp;&nbsp; [timm 与 torchvision 模型库](/1680_Tools_timm)&nbsp;&nbsp; :bookmark:Tools :bookmark:timm
+- 2026-12-07 22:56&nbsp;&nbsp; [DINO 与 DINOv2](/1679_ML_SSL_DINOv2)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:DINOv2
+- 2026-12-07 22:56&nbsp;&nbsp; [MAE 掩码自编码器](/1678_ML_SSL_MAE)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:MAE
+- 2026-12-07 22:56&nbsp;&nbsp; [对比学习：SimCLR 与 MoCo](/1677_ML_SSL_Contrastive)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:Contrastive
+- 2026-12-07 22:56&nbsp;&nbsp; [视觉迁移学习与微调](/1676_ML_Transfer_Finetune)&nbsp;&nbsp; :bookmark:ML :bookmark:Transfer :bookmark:Finetune
+- 2026-12-07 22:56&nbsp;&nbsp; [状态空间模型用于视觉](/1675_ML_Tasks_Image_Vision_Mamba)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Vision :bookmark:Mamba
+- 2026-12-07 22:56&nbsp;&nbsp; [Swin Transformer](/1674_ML_Transformer_Swin)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:Swin
+- 2026-12-07 22:56&nbsp;&nbsp; [GhostNet](/1673_ML_Tasks_Image_Classification_GhostNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:GhostNet
+- 2026-12-07 22:56&nbsp;&nbsp; [分组卷积与通道混洗](/1672_ML_Op_Convolution_Group)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Group
+- 2026-12-07 22:56&nbsp;&nbsp; [ConvNeXt](/1671_ML_Tasks_Image_Classification_ConvNeXt)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:ConvNeXt
+- 2026-12-07 22:56&nbsp;&nbsp; [转置卷积与上采样](/1669_ML_Op_Convolution_Transposed)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Transposed
+- 2026-12-07 22:55&nbsp;&nbsp; [深度可分离卷积](/1668_ML_Op_Convolution_Depthwise)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Depthwise
+- 2026-12-07 22:55&nbsp;&nbsp; [空洞卷积](/1667_ML_Op_Convolution_Dilated)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Dilated
+- 2026-12-07 22:55&nbsp;&nbsp; [感受野与有效感受野](/1666_ML_Op_Convolution_ReceptiveField)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:ReceptiveField
+- 2026-12-07 22:55&nbsp;&nbsp; [视觉词袋 BoW](/1664_CV_BoW)&nbsp;&nbsp; :bookmark:CV :bookmark:BoW
 - 2026-12-07 22:55&nbsp;&nbsp; [GrabCut 与图割](/1663_CV_Segmentation_GrabCut)&nbsp;&nbsp; :bookmark:CV :bookmark:Segmentation :bookmark:GrabCut
 - 2026-12-07 22:55&nbsp;&nbsp; [相关滤波跟踪：KCF、CSRT 与 OTB 评测](/1661_CV_Tracking_Correlation)&nbsp;&nbsp; :bookmark:CV :bookmark:Tracking :bookmark:Correlation
 - 2026-12-07 22:55&nbsp;&nbsp; [运动检测：帧差法、背景建模与后处理](/1660_CV_Motion_Background)&nbsp;&nbsp; :bookmark:CV :bookmark:Motion :bookmark:Background
@@ -1820,29 +1841,8 @@
 - 2026-12-07 22:25&nbsp;&nbsp; [小目标检测：SAHI、高分辨率与特征金字塔](/1689_ML_Tasks_Image_Detection_SAHI)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:SAHI
 - 2026-12-07 22:24&nbsp;&nbsp; [OWL-ViT](/1688_ML_Tasks_Image_Detection_OWLViT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:OWLViT
 - 2026-12-07 22:24&nbsp;&nbsp; [RT-DETR](/1687_ML_Tasks_Image_Detection_RTDETR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:RTDETR
-- 2026-12-07 22:24&nbsp;&nbsp; [CenterNet](/1686_ML_Tasks_Image_Detection_CenterNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:CenterNet
-- 2026-12-07 22:24&nbsp;&nbsp; [FCOS](/1685_ML_Tasks_Image_Detection_FCOS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:FCOS
-- 2026-12-07 22:23&nbsp;&nbsp; [YOLO11](/1684_ML_Tasks_Image_Detection_YOLO_V11)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:YOLO :bookmark:V11
-- 2026-12-07 22:23&nbsp;&nbsp; [YOLOv9 与 YOLOv10](/1683_ML_Tasks_Image_Detection_YOLO_V9V10)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:YOLO :bookmark:V9V10
-- 2026-12-07 22:22&nbsp;&nbsp; [解耦头与 Anchor-Free](/1682_ML_Tasks_Image_Detection_Decoupled)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:Decoupled
-- 2026-12-07 22:22&nbsp;&nbsp; [Ultralytics 训练流程](/1681_Tools_Ultralytics)&nbsp;&nbsp; :bookmark:Tools :bookmark:Ultralytics
-- 2026-12-07 22:22&nbsp;&nbsp; [timm 与 torchvision 模型库](/1680_Tools_timm)&nbsp;&nbsp; :bookmark:Tools :bookmark:timm
-- 2026-12-07 22:21&nbsp;&nbsp; [DINO 与 DINOv2](/1679_ML_SSL_DINOv2)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:DINOv2
-- 2026-12-07 22:21&nbsp;&nbsp; [MAE 掩码自编码器](/1678_ML_SSL_MAE)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:MAE
-- 2026-12-07 22:21&nbsp;&nbsp; [对比学习：SimCLR 与 MoCo](/1677_ML_SSL_Contrastive)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:Contrastive
-- 2026-12-07 22:21&nbsp;&nbsp; [视觉迁移学习与微调](/1676_ML_Transfer_Finetune)&nbsp;&nbsp; :bookmark:ML :bookmark:Transfer :bookmark:Finetune
-- 2026-12-07 22:20&nbsp;&nbsp; [状态空间模型用于视觉](/1675_ML_Tasks_Image_Vision_Mamba)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Vision :bookmark:Mamba
-- 2026-12-07 22:20&nbsp;&nbsp; [Swin Transformer](/1674_ML_Transformer_Swin)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:Swin
-- 2026-12-07 22:20&nbsp;&nbsp; [GhostNet](/1673_ML_Tasks_Image_Classification_GhostNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:GhostNet
-- 2026-12-07 22:20&nbsp;&nbsp; [分组卷积与通道混洗](/1672_ML_Op_Convolution_Group)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Group
-- 2026-12-07 22:20&nbsp;&nbsp; [ConvNeXt](/1671_ML_Tasks_Image_Classification_ConvNeXt)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:ConvNeXt
 - 2026-12-07 22:19&nbsp;&nbsp; [可变形卷积](/1670_ML_Op_Convolution_Deformable)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Deformable
-- 2026-12-07 22:19&nbsp;&nbsp; [转置卷积与上采样](/1669_ML_Op_Convolution_Transposed)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Transposed
-- 2026-12-07 22:19&nbsp;&nbsp; [深度可分离卷积](/1668_ML_Op_Convolution_Depthwise)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Depthwise
-- 2026-12-07 22:19&nbsp;&nbsp; [空洞卷积](/1667_ML_Op_Convolution_Dilated)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Dilated
-- 2026-12-07 22:19&nbsp;&nbsp; [感受野与有效感受野](/1666_ML_Op_Convolution_ReceptiveField)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:ReceptiveField
 - 2026-12-07 22:18&nbsp;&nbsp; [OpenCV Python：Mat 与 ndarray、BGR 与 RGB](/1665_OpenCV_Python_NumPy)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Python :bookmark:NumPy
-- 2026-12-07 22:17&nbsp;&nbsp; [视觉词袋 BoW](/1664_CV_BoW)&nbsp;&nbsp; :bookmark:CV :bookmark:BoW
 - 2026-12-07 22:17&nbsp;&nbsp; [分水岭算法](/1662_CV_Segmentation_Watershed)&nbsp;&nbsp; :bookmark:CV :bookmark:Segmentation :bookmark:Watershed
 - 2026-12-07 22:14&nbsp;&nbsp; [连通域分析](/1650_CV_ConnectedComponents)&nbsp;&nbsp; :bookmark:CV :bookmark:ConnectedComponents
 - 2026-12-07 22:14&nbsp;&nbsp; [对比度拉伸、自动曝光与白平衡](/1647_CV_Enhance_Contrast)&nbsp;&nbsp; :bookmark:CV :bookmark:Enhance :bookmark:Contrast
