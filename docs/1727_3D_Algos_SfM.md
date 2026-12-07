@@ -2,14 +2,14 @@
 Title | 3D Algos SfM
 -- | --
 Created @ | `2026-12-07T14:39:06Z`
-Updated @| `2026-12-07T14:39:06Z`
+Updated @| `2026-12-07T15:00:23Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1727)
 
 ---
 # SfM 与 COLMAP
 
-SfM（Structure from Motion，运动恢复结构）从一组无序的二维图像同时恢复相机位姿和稀疏三维点云。它是三维重建、NeRF / 3DGS 的前置步骤。两视图几何见 [对极几何](CV_Geometry_Epipolar)。
+SfM（Structure from Motion，运动恢复结构）从一组无序的二维图像同时恢复相机位姿和稀疏三维点云。它是三维重建、NeRF / 3DGS 的前置步骤。两视图几何见 [对极几何](1658_CV_Geometry_Epipolar.md)。
 
 ## 增量式 SfM 流程
 
@@ -30,7 +30,7 @@ flowchart TD
 
 ### 关键步骤
 
-1. **特征与匹配**：提取 SIFT（见 [SIFT](0069_CV_Feature_SIFT.md)），用 ratio test 与几何验证（见 [特征匹配](CV_Matching)）。图像多时用词汇树/顺序匹配避免 $O(n^2)$ 全匹配。
+1. **特征与匹配**：提取 SIFT（见 [SIFT](0069_CV_Feature_SIFT.md)），用 ratio test 与几何验证（见 [特征匹配](1656_CV_Matching.md)）。图像多时用词汇树/顺序匹配避免 $O(n^2)$ 全匹配。
 2. **初始化**：选择特征匹配多且基线适中的图像对，估计本质矩阵并恢复相对位姿，三角化初始点。基线过小则深度不稳，过大则匹配少。
 3. **增量注册**：对新图像，用已有三维点与它的 2D–3D 对应求解 PnP（`cv2.solvePnPRansac`）得到位姿。
 4. **三角化**：对被多视图观察到的新特征点三角化。
@@ -84,15 +84,16 @@ colmap stereo_fusion --workspace_path ws/dense --output_path ws/dense/fused.ply
 - 相机模型：未知内参时用 `SIMPLE_RADIAL`（单个焦距 + 径向畸变）；同一相机拍摄使用 `single_camera=1`；有标定参数则固定。
 - 数据量大：使用顺序匹配（视频）或词汇树匹配；限制图像最大边长（如 3200）以加速。
 - 失败排查：看注册图像数、重投影误差（< 1 px 较好）、点数；模型分裂成多个子模型说明图像连通不足。
-- 导出：NeRF/3DGS 训练需要把 COLMAP 位姿转成对应格式（如 `nerfstudio` 的 `ns-process-data`，3DGS 官方代码直接读取 COLMAP 目录），见 [NeRF](3D_Algos_NeRF)、[3DGS](3D_Algos_3DGS)。
+- 导出：NeRF/3DGS 训练需要把 COLMAP 位姿转成对应格式（如 `nerfstudio` 的 `ns-process-data`，3DGS 官方代码直接读取 COLMAP 目录），见 [NeRF](1729_3D_Algos_NeRF.md)、[3DGS](1730_3D_Algos_3DGS.md)。
 
 ## 与 SLAM 的区别
 
-SfM 离线处理无序图像、追求全局最优；SLAM 在线、按时序处理并实时输出位姿，见 [SLAM](3D_Algos_SLAM)。
+SfM 离线处理无序图像、追求全局最优；SLAM 在线、按时序处理并实时输出位姿，见 [SLAM](1728_3D_Algos_SLAM.md)。
 
 ## Reference
 
 - [Schönberger & Frahm, Structure-from-Motion Revisited](https://openaccess.thecvf.com/content_cvpr_2016/papers/Schonberger_Structure-From-Motion_Revisited_CVPR_2016_paper.pdf)
 - [COLMAP Documentation](https://colmap.github.io/)
 - [Triggs et al., Bundle Adjustment — A Modern Synthesis](https://link.springer.com/chapter/10.1007/3-540-44480-7_21)
+
 
