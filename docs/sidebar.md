@@ -37,6 +37,8 @@ mode: tree
     - @0732  # t-SNE 非线性降维
     - @0733  # Isolation Forest 孤立森林
   - @0138  # Metrics 评价指标
+    - @1743  # 多目标跟踪指标
+    - @1744  # 图像质量指标
     - @0137  # Metrics for Classification
     - @0710  # Regression Metrics 回归指标
     - @0719  # Clustering Metrics 聚类指标
@@ -69,12 +71,19 @@ mode: tree
         - @0130  # UseCase
       - @0123  # nanoflann
     - @0103  # Approximate Nearest Neighbor 近似最近邻
+      - @1696  # IVF 与乘积量化 PQ
       - @0333  # Annoy
       - @0334  # Hierarchical Navigable Small World
 - 深度学习组件
   - @0366  # Op
     - @0612  # ML Op Linear
     - @0009  # ML Op Convolution
+      - @1666  # 感受野与有效感受野
+      - @1667  # 空洞卷积
+      - @1668  # 深度可分离卷积
+      - @1669  # 转置卷积与上采样
+      - @1670  # 可变形卷积
+      - @1672  # 分组卷积与通道混洗
       - @0010  # 卷积 数学定义
       - @0011  # 卷积在 DL 中的应用
       - @0396  # Convolution Flops
@@ -107,6 +116,7 @@ mode: tree
   - @0229  # Transformer
     - @0664  # Transformer History
     - @0226  # Vision
+      - @1674  # Swin Transformer
     - @0223  # ViT
     - @0253  # DeiT
     - @0227  # T2T-ViT
@@ -117,6 +127,8 @@ mode: tree
 - 数据与标注
   - @0017  # Datasets 数据集
     - @0018  # 图像数据集
+      - @1741  # 标注规范审核与一致性
+      - @1742  # 检测数据集格式 COCO VOC YOLO
       - @0028  # 图像分类数据集
         - @0030  # MNIST
         - @0032  # CIFAR
@@ -155,6 +167,7 @@ mode: tree
     - @0623  # 时间序列数据集
     - @0544  # BOP
   - @0006  # 标注工具
+    - @1740  # SAM 辅助标注
     - @0250  # LabelImg
     - @0074  # Labelme
     - @0073  # CVAT
@@ -163,10 +176,17 @@ mode: tree
     - @0255  # Data Augmentation 数据增强
       - @0257  # Cutout
       - @0256  # AutoAugment
+        - @1745  # 几何与色彩增强
+        - @1746  # Mixup CutMix Mosaic
+        - @1747  # 合成数据与域随机化
       - @0269  # Copy-Pasting
     - @0251  # Data Normalization 数据标准化
   - @0370  # PostProcessing
 - 学习范式
+  - @1676  # 迁移学习与微调
+  - @1677  # 对比学习 SimCLR 与 MoCo
+  - @1678  # MAE 掩码自编码器
+  - @1679  # DINO 与 DINOv2
   - @0271  # Semi-Supervised Learning 半监督学习
   - @0118  # Active Learning
     - @0276  # Query Strategy 查询/抽样 策略
@@ -222,9 +242,19 @@ mode: tree
     - @0454  # RL Tools
 - @0417  # Media
   - @0325  # Image 图像
+    - @1637  # JPEG 压缩
+    - @1638  # PNG 压缩
+    - @1639  # 位深 动态范围与 HDR
+    - @1640  # 图像插值
+    - @1641  # 图像金字塔
     - @0035  # 2D 图像
     - @0039  # 3D 图像
     - @0107  # Camera
+      - @1642  # 镜头选型
+      - @1643  # 光源与照明
+      - @1644  # 镜头畸变与去畸变
+      - @1645  # 手眼标定
+      - @1646  # 标定精度评估
       - @0788  # Sensor
       - @0789  # Exposure
       - @0119  # 像素格式
@@ -252,6 +282,8 @@ mode: tree
     - @0786  # Affine
     - @0345  # Perspective Transformation - 透视变换
   - @0036  # Video 视频
+    - @1733  # RTSP 与 RTP
+    - @1734  # WebRTC
     - @0776  # Video Container
     - @0770  # Video Codec
     - @0772  # Video HWCodec
@@ -260,6 +292,7 @@ mode: tree
     - @0775  # Audio Basics
     - @0769  # Audio Codec
   - @0421  # 多媒体处理工具
+    - @1735  # DeepStream 与 DL Streamer
     - @0109  # GStreamer 流媒体应用框架
       - @0117  # Install
       - @0144  # Concepts
@@ -270,6 +303,31 @@ mode: tree
     - @0774  # FFmpeg
     - @0773  # MediaInfo
 - @0371  # CV 计算机视觉
+  - @1629  # CV 技术演进史
+  - @1630  # 入门项目 手写数字与猫狗分类
+  - @1631  # 进阶项目 目标检测落地
+  - @1632  # 工业项目 缺陷检测
+  - @1633  # 论文复现与消融实验
+  - @1634  # 卷积与互相关
+  - @1635  # 二维 DFT 与频域滤波
+  - @1636  # 射影几何
+  - @1647  # 对比度拉伸 自动曝光与白平衡
+  - @1648  # 图像噪声模型
+  - @1649  # NLM 与 BM3D 去噪
+  - @1650  # 连通域分析
+  - @1651  # 频域滤波器
+  - @1652  # 小波分解与去噪
+  - @1656  # 特征匹配
+  - @1657  # 单应性估计与分解
+  - @1658  # 对极几何与三角化
+  - @1659  # 图像拼接
+  - @1660  # 背景建模与运动检测
+  - @1661  # 相关滤波跟踪
+  - @1662  # 分水岭算法
+  - @1663  # GrabCut 与图割
+  - @1664  # 视觉词袋 BoW
+  - @1721  # 亚像素边缘与角点
+  - @1722  # 视觉测量与不确定度
   - @0857  # CV RoadMap
   - @0099  # Thresholding 二值化
     - @0331  # scikit-image 二值化
@@ -280,15 +338,21 @@ mode: tree
   - @0071  # Hough Transform 霍夫变换
   - @0068  # Blob Detection
   - @0064  # 图像特征
+    - @1653  # SURF
+    - @1654  # FAST BRIEF 与 ORB
+    - @1655  # HOG
     - @0066  # Moravec Corner
     - @0067  # Harris Corner
     - @0069  # SIFT 尺度不变特征变换
   - @0070  # Structure Tensor 结构张量
   - @0559  # 光流 Optical Flow
+    - @1712  # 深度光流 FlowNet RAFT
   - @0158  # Traditional Image Segmentation 传统图像分割
   - @0199  # Traditional OCR 传统字符识别
   - @0063  # CV Tools
   - @0105  # OpenCV
+    - @1665  # Mat 与 ndarray BGR 与 RGB
+    - @1755  # OpenCV DNN
     - @0364  # OpenCV 数据结构
     - @0426  # OpenCV 读写
       - @0361  # Image
@@ -333,7 +397,25 @@ mode: tree
     - @0434  # Debug OpenCV
     - @0339  # OpenCV js
 - @0420 视觉任务 Image Tasks
+  - @1628  # 视觉任务对照与选型
+  - @1675  # 状态空间模型 Mamba 用于视觉
+  - @1698  # 人脸识别流程
+  - @1699  # 行人重识别 ReID
+  - @1700  # 细粒度识别
+  - @1701  # 长尾识别
+  - @1702  # 少样本学习
+  - @1703  # 多目标跟踪 SORT ByteTrack
+  - @1704  # 单目标跟踪 SiamFC Transformer
+  - @1705  # 视频理解 动作识别与定位
+  - @1706  # 姿态估计与关键点
+  - @1707  # 图像超分辨率
+  - @1708  # 深度图像去噪
+  - @1709  # 运动模糊与去模糊
+  - @1710  # 低光增强
+  - @1711  # 单目深度估计
   - @0061  # Classification
+    - @1671  # ConvNeXt
+    - @1673  # GhostNet
     - @0166  # History
     - @0024  # LeNet
     - @0027  # AlexNet
@@ -352,12 +434,24 @@ mode: tree
     - @0800  # SENet
     - @0801  # EfficientNet
   - @0152  # Detection
+    - @1685  # FCOS
+    - @1686  # CenterNet
+    - @1687  # RT-DETR
+    - @1688  # OWL-ViT
+    - @1689  # 小目标检测 SAHI
+    - @1690  # 旋转框检测
+    - @1691  # Anchor 设计与聚类
+    - @1692  # NMS Soft-NMS WBF
     - @0057  # RCNN
     - @0058  # FastRCNN
     - @0059  # FasterRCNN
     - @0060  # RCNN VS Fast RCNN VS Faster RCNN
     - @0803  # FPN
     - @0053  # YOLO 系列
+      - @1681  # Ultralytics 训练流程
+      - @1682  # 解耦头与 Anchor-Free
+      - @1683  # YOLOv9 与 YOLOv10
+      - @1684  # YOLO11
       - @0054  # YOLO V1
       - @0055  # YOLO V2
       - @0056  # YOLO V3
@@ -367,6 +461,9 @@ mode: tree
     - @0804  # RetinaNet
     - @0805  # Loss
   - @0159  # Segmentation
+    - @1693  # Mask2Former 与全景分割
+    - @1694  # SAM 2
+    - @1695  # 图像抠图
     - @0160  # FCN
     - @0161  # UNet
     - @0162  # Deeplab
@@ -375,12 +472,17 @@ mode: tree
     - @0163  # MaskRCNN
     - @0164  # Mask Scoring RCNN
   - @0278  # Image Retrieval
+    - @1697  # FAISS 使用
     - @0155  # CBIR
       - @0154  # VLAD
       - @0153  # Siamese Network
       - @0156  # Triplet Network
     - @0807  # ArcFace
   - @0200  # OCR
+    - @1713  # 版面检测
+    - @1714  # 表格结构识别
+    - @1715  # 公式识别
+    - @1716  # 文档解析流水线
     - @0197  # CTPN
     - @0193  # EAST
     - @0778  # DBNet
@@ -411,12 +513,16 @@ mode: tree
   - @0540  # Specular Highlight Removal
 - @0076  # 3D
   - @0040  # 3D Camera
+    - @1724  # ToF 相机
+    - @1725  # 双目视差与 SGM
     - @0307  # 双目
     - @0308  # 结构光3D Camera
       - @0309  # 相移法重建
     - @0354  # Reference
   - @0423  # 3D Cloud 点云
+    - @1726  # 点云法向量估计
     - @0234  # Rotation Matrix 旋转矩阵
+      - @1723  # 旋转表示 欧拉角与四元数
     - @0285  # 降采样 (Point Cloud Downsampling)
     - @0287  # 离群点移除
     - @0424  # 3D Cloud Features 点云特征描述子
@@ -433,6 +539,10 @@ mode: tree
       - @0584  # RIFT - Rotation Invariant Feature Transform
     - @0286  # 3D 点云拼接
   - @0422  # 3D 算法
+    - @1727  # SfM 与 COLMAP
+    - @1728  # 视觉 SLAM
+    - @1729  # NeRF
+    - @1730  # 3D Gaussian Splatting
     - @0235  # Registration 配准
       - @0595  # RANSAC - Random Sample Consensus
       - @0300  # SAC-IA
@@ -451,7 +561,9 @@ mode: tree
       - @0306  # KinectFusion
     - @0399  # GreedyProjectionTriangulation
   - @0233  # 3D 深度学习技术综述
+    - @1731  # PointPillars 与 BEV 检测
   - @0419  # 3D Tools
+    - @1732  # Open3D
     - @0077  # Point Cloud Library
       - @0337  # Install PCL
         - @0079  # Build PCL with Linux
@@ -1016,6 +1128,8 @@ mode: tree
     - @1127  # 语音合成 TTS
     - @1128  # 全模态与实时语音
   - @0506  # VLM
+    - @1736  # VLM 架构
+    - @1737  # 文档 VQA 与图表理解
     - @0429  # DragGAN
     - @0463  # GLIP
     - @0413  # Imagen
@@ -1193,7 +1307,9 @@ mode: tree
     - @1190  # 金融与法律大模型
     - @1191  # 大模型与知识图谱
 - 生成模型
+  - @1738  # GAN 基础
   - @0512  # Diffusion Model
+    - @1739  # 视频扩散模型
     - @0514  # BLDM
     - @1129  # ControlNet
     - @1130  # DiT 与 Flux
@@ -1216,10 +1332,16 @@ mode: tree
     - @1144  # 生成内容检测
   - @0566  # 世界模型（World Model）
 - 模型优化与部署
+  - @1756  # 延迟预算分解与流水线并行
+  - @1757  # 服务化推理与动态批处理
   - @0026  # FLOPs Parameters 计算
   - @0471  # 模型性能优化技术
+    - @1748  # CNN 结构化剪枝
+    - @1749  # NMS 实现与后处理融合
+    - @1752  # 边缘设备功耗约束
     - @0450  # Model Precision
     - @0312  # 量化
+      - @1754  # 端侧量化与精度
       - @0688  # 量化发展历史
       - @0699  # 量化基础原理
       - @0700  # 量化数据类型（FP8/MX/NF4）
@@ -1278,6 +1400,7 @@ mode: tree
     - @1040  # 算子融合与 Triton
     - @1041  # 推理图优化
   - @0185  # OpenVINO
+    - @1750  # 同步与异步推理
     - @0859  # OpenVINO RoadMap
     - @0933  # 安装与环境配置
     - @0935  # 第一个推理程序
@@ -1324,6 +1447,9 @@ mode: tree
     - @0179  # DevCloud
     - @0177  # ~~POT~~
 - @0415 工具与框架
+  - @1680  # timm 与 torchvision
+  - @1751  # Jetson 与 TensorRT
+  - @1753  # 手机 NPU 端侧算子
   - @0328  # Numpy
   - @0303  # Eigen
   - @0168  # Pytorch
@@ -1392,6 +1518,11 @@ mode: tree
     - @0407  # ControlNet
     - @0622  # TimesNet
 - 专题与应用
+  - 工业视觉
+    - @1717  # 工业视觉需求分析
+    - @1718  # 相机镜头光源选型流程
+    - @1719  # 数据采集与标注规范
+    - @1720  # 验收指标与漂移监控
   - @0375  # AI 热点
     - @0496  # DeepSeek
     - @0551  # Agent Harness
