@@ -3,7 +3,7 @@
 | Title     | CV Geometry Epipolar                                   |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:16:27Z`                                 |
-| Updated @ | `2026-12-07T14:16:27Z`                                 |
+| Updated @ | `2026-12-07T14:55:22Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1658) |
 
@@ -87,7 +87,7 @@ $$ \\mathbf{x}\\times(P\\mathbf{X})=0 $$
     [GreedyProjectionTriangulation](0399_3D_Algos_triangulation.md)
     同名但不是一回事。
 
-后续在多视图上联合优化见 [SfM](3D_Algos_SfM)。
+后续在多视图上联合优化见 [SfM](1727_3D_Algos_SfM.md)。
 
 ## Reference
 

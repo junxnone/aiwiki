@@ -2,7 +2,7 @@
 Title | CV Geometry Epipolar
 -- | --
 Created @ | `2026-12-07T14:16:27Z`
-Updated @| `2026-12-07T14:16:27Z`
+Updated @| `2026-12-07T14:55:22Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1658)
 
@@ -80,11 +80,12 @@ $$
 - 线性解不是最优，一般用重投影误差做非线性优化（后续 BA 中统一优化）。
 - 此处的三角化是几何求点，与 PCL 里网格化的 [GreedyProjectionTriangulation](0399_3D_Algos_triangulation.md) 同名但不是一回事。
 
-后续在多视图上联合优化见 [SfM](3D_Algos_SfM)。
+后续在多视图上联合优化见 [SfM](1727_3D_Algos_SfM.md)。
 
 ## Reference
 
 - [OpenCV Epipolar Geometry](https://docs.opencv.org/4.x/da/de9/tutorial_py_epipolar_geometry.html)
 - [Hartley, In Defense of the Eight-Point Algorithm](https://www.cs.ucf.edu/~dmarino/ucf/cap6411/papers/Hartley-8pt.pdf)
 - [Nistér, An efficient solution to the five-point relative pose problem](https://ieeexplore.ieee.org/document/1288525)
+
 
