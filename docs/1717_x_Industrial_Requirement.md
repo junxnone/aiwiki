@@ -2,14 +2,14 @@
 Title | x Industrial Requirement
 -- | --
 Created @ | `2026-12-07T14:35:29Z`
-Updated @| `2026-12-07T14:35:29Z`
+Updated @| `2026-12-07T14:59:52Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1717)
 
 ---
 # 工业视觉需求分析：节拍、视野与精度
 
-工业视觉项目的失败多数源于需求不清。动手选型之前，要把“检什么、多快、多准”量化成可验证的指标。整体项目流程见 [工业项目：缺陷检测](CV_Practice_Defect)。
+工业视觉项目的失败多数源于需求不清。动手选型之前，要把“检什么、多快、多准”量化成可验证的指标。整体项目流程见 [工业项目：缺陷检测](1632_CV_Practice_Defect.md)。
 
 ## 需求清单
 
@@ -65,24 +65,25 @@ $$
 
 测量精度：
 
-- 像素分辨率 = $R$；用亚像素算法（见 [亚像素边缘](CV_Subpixel)）可达 $R/10$ 量级的重复精度。
+- 像素分辨率 = $R$；用亚像素算法（见 [亚像素边缘](1721_CV_Subpixel.md)）可达 $R/10$ 量级的重复精度。
 - 经验：测量精度要求为公差的 1/10（量具与被测公差之比），所以公差 ±0.05 mm 时需要 0.01 mm 的测量精度。
-- 精度不仅来自像素：镜头畸变（见 [畸变](Media_Image_Camera_Distortion)）、标定误差、温漂、机械振动都会影响，需要预留裕量。
+- 精度不仅来自像素：镜头畸变（见 [畸变](1644_Media_Image_Camera_Distortion.md)）、标定误差、温漂、机械振动都会影响，需要预留裕量。
 
 ## 检测率与可行性判断
 
 在可行性阶段，用样品拍摄小样验证：
 
-1. 缺陷在图像上是否可见、对比度如何（光源是否合适，见 [光源与照明](Media_Image_Camera_Lighting)）。
+1. 缺陷在图像上是否可见、对比度如何（光源是否合适，见 [光源与照明](1643_Media_Image_Camera_Lighting.md)）。
 2. 良品的自然波动（纹理、颜色）是否足够小，缺陷能否与之区分。
 3. 大致估计检出率与误检率，再确定是传统算法还是深度学习、是否需要多工位多角度。
 
 ## 输出
 
-形成需求规格书：缺陷/测量清单与判定标准、节拍、视野与分辨率、相机镜头光源初选、验收方法（见 [验收指标](x_Industrial_Acceptance)）。
+形成需求规格书：缺陷/测量清单与判定标准、节拍、视野与分辨率、相机镜头光源初选、验收方法（见 [验收指标](1720_x_Industrial_Acceptance.md)）。
 
 ## Reference
 
 - [Machine Vision Resolution - Edmund Optics](https://www.edmundoptics.com/knowledge-center/application-notes/imaging/resolution/)
 - [Basler - Selecting a Camera](https://www.baslerweb.com/en/learning/)
+
 
