@@ -2,7 +2,7 @@
 Title | CV BoW
 -- | --
 Created @ | `2026-12-07T14:17:56Z`
-Updated @| `2026-12-07T14:17:56Z`
+Updated @| `2026-12-07T14:55:44Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1664)
 
@@ -57,7 +57,7 @@ $$
 
 ## 检索中的应用
 
-BoW 同样用于图像检索：以倒排索引存储“视觉单词 → 图片列表”，查询时仅比较共享单词的图片，非常高效；这也是 SLAM 中回环检测（DBoW2）的基础，见 [回环检测](3D_Algos_SLAM)。更现代的检索见 [CBIR](0155_ML_Tasks_Image_Retrieval_CBIR.md)。
+BoW 同样用于图像检索：以倒排索引存储“视觉单词 → 图片列表”，查询时仅比较共享单词的图片，非常高效；这也是 SLAM 中回环检测（DBoW2）的基础，见 [回环检测](1728_3D_Algos_SLAM.md)。更现代的检索见 [CBIR](0155_ML_Tasks_Image_Retrieval_CBIR.md)。
 
 深度学习之后，BoW + SVM 的分类精度被 CNN 超越，但这种“局部特征聚合成全局描述”的思路仍然延续在 NetVLAD 等方法中。
 
@@ -66,4 +66,5 @@ BoW 同样用于图像检索：以倒排索引存储“视觉单词 → 图片�
 - [Csurka et al., Visual Categorization with Bags of Keypoints](https://www.xrce.xerox.com/Publications/Attachments/2004-010/2004_010.pdf)
 - [Sivic & Zisserman, Video Google](https://www.robots.ox.ac.uk/~vgg/publications/papers/sivic03.pdf)
 - [OpenCV BOWKMeansTrainer](https://docs.opencv.org/4.x/d2/d6e/classcv_1_1BOWKMeansTrainer.html)
+
 
