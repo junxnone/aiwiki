@@ -1597,6 +1597,7 @@
 
 #### **Updated**
 
+- 2026-12-07 22:07&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
 - 2026-12-06 11:33&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-05 20:07&nbsp;&nbsp; [Calamari](/0201_ML_Tasks_Image_OCR_Calamari)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Calamari
 - 2026-12-05 13:44&nbsp;&nbsp; [DCdetector 对比检测](/1527_ML_Tasks_TimeSeries_Anomaly_DCdetector)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DCdetector
@@ -2299,7 +2300,6 @@
 - 2026-12-02 19:18&nbsp;&nbsp; [GGUF 与 llama.cpp](/1024_MO_Quantization_LLM_GGUF)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:GGUF
 - 2026-12-02 19:18&nbsp;&nbsp; [SmoothQuant](/1023_MO_Quantization_LLM_SmoothQuant)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:SmoothQuant
 - 2026-12-02 19:18&nbsp;&nbsp; [GPTQ 与 AWQ](/1022_MO_Quantization_LLM_GPTQAWQ)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:GPTQAWQ
-- 2026-12-02 19:13&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
 - 2026-12-02 19:13&nbsp;&nbsp; [[AI RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0855_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0855_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-02 19:13&nbsp;&nbsp; [推理引擎选型](/1021_LM_Infer_EngineSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:EngineSelection
 - 2026-12-02 19:13&nbsp;&nbsp; [模型性能优化技术](/0471_MO)&nbsp;&nbsp; :bookmark:MO
