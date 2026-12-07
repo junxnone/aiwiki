@@ -2,7 +2,7 @@
 Title | Media Image Pyramid
 -- | --
 Created @ | `2026-12-07T14:11:35Z`
-Updated @| `2026-12-07T14:11:35Z`
+Updated @| `2026-12-07T14:54:29Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1641)
 
@@ -25,7 +25,7 @@ $$
 - $g$：高斯核（OpenCV `pyrDown` 使用 5×5 核）
 - $\mathrm{Down}$：丢弃偶数行和偶数列，尺寸缩为一半
 
-先模糊再降采样是为了避免混叠（见 [插值与抗混叠](Media_Image_Interpolation)）。OpenCV 中用 `cv2.pyrDown` / `cv2.pyrUp`。
+先模糊再降采样是为了避免混叠（见 [插值与抗混叠](1640_Media_Image_Interpolation.md)）。OpenCV 中用 `cv2.pyrDown` / `cv2.pyrUp`。
 
 ## 拉普拉斯金字塔
 
@@ -53,7 +53,7 @@ flowchart LR
 
 应用：
 
-- 图像融合：Burt-Adelson 多分辨率融合，在各层分别按掩码混合，再重建，消除接缝（见 [图像拼接](CV_Stitching)）。
+- 图像融合：Burt-Adelson 多分辨率融合，在各层分别按掩码混合，再重建，消除接缝（见 [图像拼接](1659_CV_Stitching.md)）。
 - 压缩与去噪：不同层采用不同量化或阈值。
 - 细节增强：放大特定层的 $L_i$。
 
@@ -73,4 +73,5 @@ SIFT 的尺度空间（见 [SIFT](0069_CV_Feature_SIFT.md)）本质也是高斯�
 
 - [OpenCV Image Pyramids](https://docs.opencv.org/4.x/dc/dff/tutorial_py_pyramids.html)
 - [Burt & Adelson, The Laplacian Pyramid as a Compact Image Code](https://persci.mit.edu/pub_pdfs/pyramid83.pdf)
+
 
