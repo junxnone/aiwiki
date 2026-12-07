@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-12-07 22:18&nbsp;&nbsp; [OpenCV Python：Mat 与 ndarray、BGR 与 RGB](/1665_OpenCV_Python_NumPy)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Python :bookmark:NumPy
+- 2026-12-07 22:17&nbsp;&nbsp; [视觉词袋 BoW](/1664_CV_BoW)&nbsp;&nbsp; :bookmark:CV :bookmark:BoW
+- 2026-12-07 22:17&nbsp;&nbsp; [GrabCut 与图割](/1663_CV_Segmentation_GrabCut)&nbsp;&nbsp; :bookmark:CV :bookmark:Segmentation :bookmark:GrabCut
+- 2026-12-07 22:17&nbsp;&nbsp; [分水岭算法](/1662_CV_Segmentation_Watershed)&nbsp;&nbsp; :bookmark:CV :bookmark:Segmentation :bookmark:Watershed
+- 2026-12-07 22:17&nbsp;&nbsp; [相关滤波跟踪：KCF、CSRT 与 OTB 评测](/1661_CV_Tracking_Correlation)&nbsp;&nbsp; :bookmark:CV :bookmark:Tracking :bookmark:Correlation
 - 2026-12-07 22:16&nbsp;&nbsp; [运动检测：帧差法、背景建模与后处理](/1660_CV_Motion_Background)&nbsp;&nbsp; :bookmark:CV :bookmark:Motion :bookmark:Background
 - 2026-12-07 22:16&nbsp;&nbsp; [图像拼接](/1659_CV_Stitching)&nbsp;&nbsp; :bookmark:CV :bookmark:Stitching
 - 2026-12-07 22:16&nbsp;&nbsp; [对极几何与三角化](/1658_CV_Geometry_Epipolar)&nbsp;&nbsp; :bookmark:CV :bookmark:Geometry :bookmark:Epipolar
@@ -1630,6 +1635,11 @@
 
 #### **Updated**
 
+- 2026-12-07 22:18&nbsp;&nbsp; [OpenCV Python：Mat 与 ndarray、BGR 与 RGB](/1665_OpenCV_Python_NumPy)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Python :bookmark:NumPy
+- 2026-12-07 22:17&nbsp;&nbsp; [视觉词袋 BoW](/1664_CV_BoW)&nbsp;&nbsp; :bookmark:CV :bookmark:BoW
+- 2026-12-07 22:17&nbsp;&nbsp; [GrabCut 与图割](/1663_CV_Segmentation_GrabCut)&nbsp;&nbsp; :bookmark:CV :bookmark:Segmentation :bookmark:GrabCut
+- 2026-12-07 22:17&nbsp;&nbsp; [分水岭算法](/1662_CV_Segmentation_Watershed)&nbsp;&nbsp; :bookmark:CV :bookmark:Segmentation :bookmark:Watershed
+- 2026-12-07 22:17&nbsp;&nbsp; [相关滤波跟踪：KCF、CSRT 与 OTB 评测](/1661_CV_Tracking_Correlation)&nbsp;&nbsp; :bookmark:CV :bookmark:Tracking :bookmark:Correlation
 - 2026-12-07 22:16&nbsp;&nbsp; [运动检测：帧差法、背景建模与后处理](/1660_CV_Motion_Background)&nbsp;&nbsp; :bookmark:CV :bookmark:Motion :bookmark:Background
 - 2026-12-07 22:16&nbsp;&nbsp; [图像拼接](/1659_CV_Stitching)&nbsp;&nbsp; :bookmark:CV :bookmark:Stitching
 - 2026-12-07 22:16&nbsp;&nbsp; [对极几何与三角化](/1658_CV_Geometry_Epipolar)&nbsp;&nbsp; :bookmark:CV :bookmark:Geometry :bookmark:Epipolar

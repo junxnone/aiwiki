@@ -1819,6 +1819,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki CV BoW",
+      "group": 2,
+      "title": "视觉词袋 BoW",
+      "url": "https://junxnone.github.io/aiwiki/#/1664_CV_BoW",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution",
       "group": 3,
       "title": "ML Op Convolution",
@@ -7457,6 +7466,42 @@
       "group": 3,
       "title": "运动检测：帧差法、背景建模与后处理",
       "url": "https://junxnone.github.io/aiwiki/#/1660_CV_Motion_Background",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Tracking Correlation",
+      "group": 3,
+      "title": "相关滤波跟踪：KCF、CSRT 与 OTB 评测",
+      "url": "https://junxnone.github.io/aiwiki/#/1661_CV_Tracking_Correlation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Segmentation Watershed",
+      "group": 3,
+      "title": "分水岭算法",
+      "url": "https://junxnone.github.io/aiwiki/#/1662_CV_Segmentation_Watershed",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Segmentation GrabCut",
+      "group": 3,
+      "title": "GrabCut 与图割",
+      "url": "https://junxnone.github.io/aiwiki/#/1663_CV_Segmentation_GrabCut",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Python NumPy",
+      "group": 3,
+      "title": "OpenCV Python：Mat 与 ndarray、BGR 与 RGB",
+      "url": "https://junxnone.github.io/aiwiki/#/1665_OpenCV_Python_NumPy",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -15111,6 +15156,13 @@
     {
       "source": "aiwiki CV",
       "target": "aiwiki CV Stitching",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV",
+      "target": "aiwiki CV BoW",
       "value": 2,
       "visible": true,
       "expand": true

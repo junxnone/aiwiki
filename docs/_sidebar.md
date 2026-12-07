@@ -345,6 +345,9 @@
       - [OpenCV Performance Test](/0431_OpenCV_PerfTest)
     - [Debug OpenCV](/0434_OpenCV_Debug)
     - [OpenCV js](/0339_OpenCV_js)
+    - Python
+      - [OpenCV Python：Mat 与 ndarray、BGR 与 RGB](/1665_OpenCV_Python_NumPy)
+  - [视觉词袋 BoW](/1664_CV_BoW)
   - [连通域分析](/1650_CV_ConnectedComponents)
   - Denoise
     - [非局部均值（NLM）与 BM3D](/1649_CV_Denoise_NLMBM3D)
@@ -368,7 +371,12 @@
     - [工业项目：缺陷检测](/1632_CV_Practice_Defect)
     - [进阶项目：目标检测落地](/1631_CV_Practice_Detection)
     - [论文复现与消融实验方法](/1633_CV_Practice_Reproduce)
+  - Segmentation
+    - [GrabCut 与图割](/1663_CV_Segmentation_GrabCut)
+    - [分水岭算法](/1662_CV_Segmentation_Watershed)
   - [图像拼接](/1659_CV_Stitching)
+  - Tracking
+    - [相关滤波跟踪：KCF、CSRT 与 OTB 评测](/1661_CV_Tracking_Correlation)
   - [小波分解与去噪](/1652_CV_Wavelet)
 - [视觉任务 Image Tasks](/0420_ML_Tasks_Image)
   - [Classification](/0061_ML_Tasks_Image_Classification)
@@ -1743,4 +1751,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2217291207</sub></kbd>
+<kbd><sub>@2218521207</sub></kbd>
