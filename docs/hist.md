@@ -1727,6 +1727,33 @@
 
 #### **Updated**
 
+- 2026-12-07 22:59&nbsp;&nbsp; [数学公式识别](/1715_ML_Tasks_Image_OCR_Formula)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Formula
+- 2026-12-07 22:59&nbsp;&nbsp; [表格结构识别](/1714_ML_Tasks_Image_OCR_Table)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Table
+- 2026-12-07 22:59&nbsp;&nbsp; [版面分析与检测](/1713_ML_Tasks_Image_OCR_Layout)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Layout
+- 2026-12-07 22:59&nbsp;&nbsp; [深度光流：FlowNet 与 RAFT](/1712_ML_Tasks_Image_OpticalFlow)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OpticalFlow
+- 2026-12-07 22:59&nbsp;&nbsp; [单目深度估计](/1711_ML_Tasks_Image_Depth)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Depth
+- 2026-12-07 22:59&nbsp;&nbsp; [低光图像增强：Retinex 与深度方法](/1710_ML_Tasks_Image_LowLight)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:LowLight
+- 2026-12-07 22:59&nbsp;&nbsp; [运动模糊与去模糊](/1709_ML_Tasks_Image_Deblur)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Deblur
+- 2026-12-07 22:59&nbsp;&nbsp; [深度图像去噪](/1708_ML_Tasks_Image_Denoise)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Denoise
+- 2026-12-07 22:59&nbsp;&nbsp; [图像超分辨率](/1707_ML_Tasks_Image_SuperResolution)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:SuperResolution
+- 2026-12-07 22:59&nbsp;&nbsp; [人体姿态与关键点检测](/1706_ML_Tasks_Image_Pose)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Pose
+- 2026-12-07 22:58&nbsp;&nbsp; [视频理解：动作识别与定位](/1705_ML_Tasks_Video_Action)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Video :bookmark:Action
+- 2026-12-07 22:58&nbsp;&nbsp; [单目标跟踪：孪生网络与 Transformer](/1704_ML_Tasks_Image_Tracking_SOT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Tracking :bookmark:SOT
+- 2026-12-07 22:58&nbsp;&nbsp; [多目标跟踪：SORT、DeepSORT 与 ByteTrack](/1703_ML_Tasks_Image_Tracking_SORT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Tracking :bookmark:SORT
+- 2026-12-07 22:58&nbsp;&nbsp; [少样本学习：原型网络与 CLIP](/1702_ML_Tasks_Image_FewShot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:FewShot
+- 2026-12-07 22:58&nbsp;&nbsp; [长尾识别](/1701_ML_Tasks_Image_LongTail)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:LongTail
+- 2026-12-07 22:58&nbsp;&nbsp; [细粒度图像识别](/1700_ML_Tasks_Image_FineGrained)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:FineGrained
+- 2026-12-07 22:58&nbsp;&nbsp; [行人重识别 ReID](/1699_ML_Tasks_Image_ReID)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:ReID
+- 2026-12-07 22:58&nbsp;&nbsp; [人脸识别流程](/1698_ML_Tasks_Image_Face_Pipeline)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Face :bookmark:Pipeline
+- 2026-12-07 22:58&nbsp;&nbsp; [FAISS 使用](/1697_Tools_FAISS)&nbsp;&nbsp; :bookmark:Tools :bookmark:FAISS
+- 2026-12-07 22:58&nbsp;&nbsp; [IVF 与乘积量化 PQ](/1696_ML_NNS_ANN_IVFPQ)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:ANN :bookmark:IVFPQ
+- 2026-12-07 22:58&nbsp;&nbsp; [图像抠图](/1695_ML_Tasks_Image_Matting)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Matting
+- 2026-12-07 22:58&nbsp;&nbsp; [SAM 2](/1694_ML_Tasks_Image_Segmentation_SAM2)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Segmentation :bookmark:SAM2
+- 2026-12-07 22:58&nbsp;&nbsp; [Mask2Former 与全景分割](/1693_ML_Tasks_Image_Segmentation_Mask2Former)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Segmentation :bookmark:Mask2Former
+- 2026-12-07 22:58&nbsp;&nbsp; [NMS、Soft-NMS 与 WBF](/1692_ML_Tasks_Image_Detection_NMS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:NMS
+- 2026-12-07 22:57&nbsp;&nbsp; [Anchor 设计与聚类](/1691_ML_Tasks_Image_Detection_Anchor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:Anchor
+- 2026-12-07 22:57&nbsp;&nbsp; [旋转框检测](/1690_ML_Tasks_Image_Detection_OBB)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:OBB
+- 2026-12-07 22:57&nbsp;&nbsp; [小目标检测：SAHI、高分辨率与特征金字塔](/1689_ML_Tasks_Image_Detection_SAHI)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:SAHI
 - 2026-12-07 22:57&nbsp;&nbsp; [OWL-ViT](/1688_ML_Tasks_Image_Detection_OWLViT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:OWLViT
 - 2026-12-07 22:57&nbsp;&nbsp; [RT-DETR](/1687_ML_Tasks_Image_Detection_RTDETR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:RTDETR
 - 2026-12-07 22:57&nbsp;&nbsp; [CenterNet](/1686_ML_Tasks_Image_Detection_CenterNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:CenterNet
@@ -1814,33 +1841,6 @@
 - 2026-12-07 22:35&nbsp;&nbsp; [相机、镜头、光源选型流程](/1718_x_Industrial_Selection)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Selection
 - 2026-12-07 22:35&nbsp;&nbsp; [工业视觉需求分析：节拍、视野与精度](/1717_x_Industrial_Requirement)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Requirement
 - 2026-12-07 22:33&nbsp;&nbsp; [文档解析流水线](/1716_ML_Tasks_Image_OCR_DocParsing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:DocParsing
-- 2026-12-07 22:33&nbsp;&nbsp; [数学公式识别](/1715_ML_Tasks_Image_OCR_Formula)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Formula
-- 2026-12-07 22:33&nbsp;&nbsp; [表格结构识别](/1714_ML_Tasks_Image_OCR_Table)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Table
-- 2026-12-07 22:32&nbsp;&nbsp; [版面分析与检测](/1713_ML_Tasks_Image_OCR_Layout)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Layout
-- 2026-12-07 22:32&nbsp;&nbsp; [深度光流：FlowNet 与 RAFT](/1712_ML_Tasks_Image_OpticalFlow)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OpticalFlow
-- 2026-12-07 22:32&nbsp;&nbsp; [单目深度估计](/1711_ML_Tasks_Image_Depth)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Depth
-- 2026-12-07 22:31&nbsp;&nbsp; [低光图像增强：Retinex 与深度方法](/1710_ML_Tasks_Image_LowLight)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:LowLight
-- 2026-12-07 22:31&nbsp;&nbsp; [运动模糊与去模糊](/1709_ML_Tasks_Image_Deblur)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Deblur
-- 2026-12-07 22:31&nbsp;&nbsp; [深度图像去噪](/1708_ML_Tasks_Image_Denoise)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Denoise
-- 2026-12-07 22:31&nbsp;&nbsp; [图像超分辨率](/1707_ML_Tasks_Image_SuperResolution)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:SuperResolution
-- 2026-12-07 22:30&nbsp;&nbsp; [人体姿态与关键点检测](/1706_ML_Tasks_Image_Pose)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Pose
-- 2026-12-07 22:30&nbsp;&nbsp; [视频理解：动作识别与定位](/1705_ML_Tasks_Video_Action)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Video :bookmark:Action
-- 2026-12-07 22:30&nbsp;&nbsp; [单目标跟踪：孪生网络与 Transformer](/1704_ML_Tasks_Image_Tracking_SOT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Tracking :bookmark:SOT
-- 2026-12-07 22:30&nbsp;&nbsp; [多目标跟踪：SORT、DeepSORT 与 ByteTrack](/1703_ML_Tasks_Image_Tracking_SORT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Tracking :bookmark:SORT
-- 2026-12-07 22:29&nbsp;&nbsp; [少样本学习：原型网络与 CLIP](/1702_ML_Tasks_Image_FewShot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:FewShot
-- 2026-12-07 22:29&nbsp;&nbsp; [长尾识别](/1701_ML_Tasks_Image_LongTail)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:LongTail
-- 2026-12-07 22:29&nbsp;&nbsp; [细粒度图像识别](/1700_ML_Tasks_Image_FineGrained)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:FineGrained
-- 2026-12-07 22:28&nbsp;&nbsp; [行人重识别 ReID](/1699_ML_Tasks_Image_ReID)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:ReID
-- 2026-12-07 22:27&nbsp;&nbsp; [人脸识别流程](/1698_ML_Tasks_Image_Face_Pipeline)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Face :bookmark:Pipeline
-- 2026-12-07 22:27&nbsp;&nbsp; [FAISS 使用](/1697_Tools_FAISS)&nbsp;&nbsp; :bookmark:Tools :bookmark:FAISS
-- 2026-12-07 22:27&nbsp;&nbsp; [IVF 与乘积量化 PQ](/1696_ML_NNS_ANN_IVFPQ)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:ANN :bookmark:IVFPQ
-- 2026-12-07 22:26&nbsp;&nbsp; [图像抠图](/1695_ML_Tasks_Image_Matting)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Matting
-- 2026-12-07 22:26&nbsp;&nbsp; [SAM 2](/1694_ML_Tasks_Image_Segmentation_SAM2)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Segmentation :bookmark:SAM2
-- 2026-12-07 22:26&nbsp;&nbsp; [Mask2Former 与全景分割](/1693_ML_Tasks_Image_Segmentation_Mask2Former)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Segmentation :bookmark:Mask2Former
-- 2026-12-07 22:25&nbsp;&nbsp; [NMS、Soft-NMS 与 WBF](/1692_ML_Tasks_Image_Detection_NMS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:NMS
-- 2026-12-07 22:25&nbsp;&nbsp; [Anchor 设计与聚类](/1691_ML_Tasks_Image_Detection_Anchor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:Anchor
-- 2026-12-07 22:25&nbsp;&nbsp; [旋转框检测](/1690_ML_Tasks_Image_Detection_OBB)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:OBB
-- 2026-12-07 22:25&nbsp;&nbsp; [小目标检测：SAHI、高分辨率与特征金字塔](/1689_ML_Tasks_Image_Detection_SAHI)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:SAHI
 - 2026-12-07 22:19&nbsp;&nbsp; [可变形卷积](/1670_ML_Op_Convolution_Deformable)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Deformable
 - 2026-12-07 22:18&nbsp;&nbsp; [OpenCV Python：Mat 与 ndarray、BGR 与 RGB](/1665_OpenCV_Python_NumPy)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Python :bookmark:NumPy
 - 2026-12-07 22:17&nbsp;&nbsp; [分水岭算法](/1662_CV_Segmentation_Watershed)&nbsp;&nbsp; :bookmark:CV :bookmark:Segmentation :bookmark:Watershed
