@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-07 22:23&nbsp;&nbsp; [YOLO11](/1684_ML_Tasks_Image_Detection_YOLO_V11)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:YOLO :bookmark:V11
+- 2026-12-07 22:23&nbsp;&nbsp; [YOLOv9 与 YOLOv10](/1683_ML_Tasks_Image_Detection_YOLO_V9V10)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:YOLO :bookmark:V9V10
+- 2026-12-07 22:22&nbsp;&nbsp; [解耦头与 Anchor-Free](/1682_ML_Tasks_Image_Detection_Decoupled)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:Decoupled
+- 2026-12-07 22:22&nbsp;&nbsp; [Ultralytics 训练流程](/1681_Tools_Ultralytics)&nbsp;&nbsp; :bookmark:Tools :bookmark:Ultralytics
 - 2026-12-07 22:22&nbsp;&nbsp; [timm 与 torchvision 模型库](/1680_Tools_timm)&nbsp;&nbsp; :bookmark:Tools :bookmark:timm
 - 2026-12-07 22:21&nbsp;&nbsp; [DINO 与 DINOv2](/1679_ML_SSL_DINOv2)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:DINOv2
 - 2026-12-07 22:21&nbsp;&nbsp; [MAE 掩码自编码器](/1678_ML_SSL_MAE)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:MAE
@@ -1650,6 +1654,10 @@
 
 #### **Updated**
 
+- 2026-12-07 22:23&nbsp;&nbsp; [YOLO11](/1684_ML_Tasks_Image_Detection_YOLO_V11)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:YOLO :bookmark:V11
+- 2026-12-07 22:23&nbsp;&nbsp; [YOLOv9 与 YOLOv10](/1683_ML_Tasks_Image_Detection_YOLO_V9V10)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:YOLO :bookmark:V9V10
+- 2026-12-07 22:22&nbsp;&nbsp; [解耦头与 Anchor-Free](/1682_ML_Tasks_Image_Detection_Decoupled)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:Decoupled
+- 2026-12-07 22:22&nbsp;&nbsp; [Ultralytics 训练流程](/1681_Tools_Ultralytics)&nbsp;&nbsp; :bookmark:Tools :bookmark:Ultralytics
 - 2026-12-07 22:22&nbsp;&nbsp; [timm 与 torchvision 模型库](/1680_Tools_timm)&nbsp;&nbsp; :bookmark:Tools :bookmark:timm
 - 2026-12-07 22:21&nbsp;&nbsp; [DINO 与 DINOv2](/1679_ML_SSL_DINOv2)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:DINOv2
 - 2026-12-07 22:21&nbsp;&nbsp; [MAE 掩码自编码器](/1678_ML_SSL_MAE)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:MAE

@@ -423,9 +423,12 @@
       - [YOLO V3](/0056_ML_Tasks_Image_Detection_YOLO_V3)
       - [YOLO V5](/0379_ML_Tasks_Image_Detection_YOLO_V5)
       - [YOLO tiny](/0052_ML_Tasks_Image_Detection_YOLO_tiny)
+      - [YOLO11](/1684_ML_Tasks_Image_Detection_YOLO_V11)
+      - [YOLOv9 与 YOLOv10](/1683_ML_Tasks_Image_Detection_YOLO_V9V10)
     - [SSD](/0802_ML_Tasks_Image_Detection_SSD)
     - [RetinaNet](/0804_ML_Tasks_Image_Detection_RetinaNet)
     - [Loss](/0805_ML_Tasks_Image_Detection_Loss)
+    - [解耦头与 Anchor-Free](/1682_ML_Tasks_Image_Detection_Decoupled)
   - [Segmentation](/0159_ML_Tasks_Image_Segmentation)
     - [FCN](/0160_ML_Tasks_Image_Segmentation_FCN)
     - [UNet](/0161_ML_Tasks_Image_Segmentation_UNet)
@@ -1710,6 +1713,7 @@
   - [Isaac Gym - Nvidia](/0452_Tools_IsaacGym)
   - [论文阅读相关](/0072_Tools_ReadPapers)
   - [Training & Inference Tools History](/0005_Tools_TIHistory)
+  - [Ultralytics 训练流程](/1681_Tools_Ultralytics)
   - [timm 与 torchvision 模型库](/1680_Tools_timm)
 - [论文 Papers](/0386_paper)
   - 多模态与提示微调
@@ -1768,4 +1772,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2223031207</sub></kbd>
+<kbd><sub>@2224091207</sub></kbd>

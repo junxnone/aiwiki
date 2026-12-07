@@ -1837,6 +1837,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools Ultralytics",
+      "group": 2,
+      "title": "Ultralytics 训练流程",
+      "url": "https://junxnone.github.io/aiwiki/#/1681_Tools_Ultralytics",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution",
       "group": 3,
       "title": "ML Op Convolution",
@@ -14653,6 +14662,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks Image Detection Decoupled",
+      "group": 5,
+      "title": "解耦头与 Anchor-Free",
+      "url": "https://junxnone.github.io/aiwiki/#/1682_ML_Tasks_Image_Detection_Decoupled",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -14792,6 +14810,24 @@
       "group": 6,
       "title": "YOLO V5",
       "url": "https://junxnone.github.io/aiwiki/#/0379_ML_Tasks_Image_Detection_YOLO_V5",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Detection YOLO V9V10",
+      "group": 6,
+      "title": "YOLOv9 与 YOLOv10",
+      "url": "https://junxnone.github.io/aiwiki/#/1683_ML_Tasks_Image_Detection_YOLO_V9V10",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Detection YOLO V11",
+      "group": 6,
+      "title": "YOLO11",
+      "url": "https://junxnone.github.io/aiwiki/#/1684_ML_Tasks_Image_Detection_YOLO_V11",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -15970,6 +16006,13 @@
     {
       "source": "aiwiki Tools",
       "target": "aiwiki Tools timm",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools",
+      "target": "aiwiki Tools Ultralytics",
       "value": 2,
       "visible": true,
       "expand": true
@@ -20854,6 +20897,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks Image Detection",
+      "target": "aiwiki ML Tasks Image Detection Decoupled",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML Tasks Image Segmentation",
       "target": "aiwiki ML Tasks Image Segmentation FCN",
       "value": 5,
@@ -23229,6 +23279,20 @@
     {
       "source": "aiwiki ML Tasks Image Detection YOLO",
       "target": "aiwiki ML Tasks Image Detection YOLO V5",
+      "value": 6,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Detection YOLO",
+      "target": "aiwiki ML Tasks Image Detection YOLO V9V10",
+      "value": 6,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Detection YOLO",
+      "target": "aiwiki ML Tasks Image Detection YOLO V11",
       "value": 6,
       "visible": true,
       "expand": true
