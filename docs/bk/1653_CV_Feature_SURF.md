@@ -3,7 +3,7 @@
 | Title     | CV Feature SURF                                        |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:15:20Z`                                 |
-| Updated @ | `2026-12-07T14:15:20Z`                                 |
+| Updated @ | `2026-12-07T14:55:00Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1653) |
 
@@ -63,7 +63,8 @@ surf = cv2.xfeatures2d.SURF_create(hessianThreshold=400)
 kp, des = surf.detectAndCompute(gray, None)
 ```
 
-SIFT 专利已于 2020 年过期，现在直接在主库提供；对于需要速度的场景更常用二进制特征（见 [ORB](CV_Feature_ORB)）。
+SIFT 专利已于 2020 年过期，现在直接在主库提供；对于需要速度的场景更常用二进制特征（见
+[ORB](1654_CV_Feature_ORB.md)）。
 
 ## Reference
 
