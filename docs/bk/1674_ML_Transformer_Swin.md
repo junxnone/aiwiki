@@ -3,7 +3,7 @@
 | Title     | ML Transformer Swin                                    |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:20:42Z`                                 |
-| Updated @ | `2026-12-07T14:20:42Z`                                 |
+| Updated @ | `2026-12-07T14:56:23Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1674) |
 
@@ -76,7 +76,7 @@ flowchart LR
 
 表中说明 Swin 的核心价值：把 CNN 的层级先验（局部性、多尺度）带回 Transformer。变体：Swin-T/S/B/L，Swin
 V2 解决大分辨率训练的稳定性问题。与卷积对应的
-[ConvNeXt](ML_Tasks_Image_Classification_ConvNeXt)
+[ConvNeXt](1671_ML_Tasks_Image_Classification_ConvNeXt.md)
 则显示：这些设计带来的收益相当一部分可以由纯卷积获得。
 
 ## Reference

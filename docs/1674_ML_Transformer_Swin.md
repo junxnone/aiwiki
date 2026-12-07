@@ -2,7 +2,7 @@
 Title | ML Transformer Swin
 -- | --
 Created @ | `2026-12-07T14:20:42Z`
-Updated @| `2026-12-07T14:20:42Z`
+Updated @| `2026-12-07T14:56:23Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1674)
 
@@ -67,11 +67,12 @@ flowchart LR
 | DeiT | 同 ViT，改进训练 | 同上，见 [DeiT](0253_ML_Transformer_DeiT.md) |
 | Swin | 多尺度、窗口注意力 | 开箱即用，COCO / ADE20K 刷新当时记录 |
 
-表中说明 Swin 的核心价值：把 CNN 的层级先验（局部性、多尺度）带回 Transformer。变体：Swin-T/S/B/L，Swin V2 解决大分辨率训练的稳定性问题。与卷积对应的 [ConvNeXt](ML_Tasks_Image_Classification_ConvNeXt) 则显示：这些设计带来的收益相当一部分可以由纯卷积获得。
+表中说明 Swin 的核心价值：把 CNN 的层级先验（局部性、多尺度）带回 Transformer。变体：Swin-T/S/B/L，Swin V2 解决大分辨率训练的稳定性问题。与卷积对应的 [ConvNeXt](1671_ML_Tasks_Image_Classification_ConvNeXt.md) 则显示：这些设计带来的收益相当一部分可以由纯卷积获得。
 
 ## Reference
 
 - [Liu et al., Swin Transformer](https://arxiv.org/abs/2103.14030)
 - [Liu et al., Swin Transformer V2](https://arxiv.org/abs/2111.09883)
 - [Vision Transformer 总览](0226_ML_Transformer_Vision.md)
+
 
