@@ -7750,6 +7750,33 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki LM VLM DocVQA",
+      "group": 3,
+      "title": "文档 VQA 与图表理解",
+      "url": "https://junxnone.github.io/aiwiki/#/1737_LM_VLM_DocVQA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Generative GAN",
+      "group": 3,
+      "title": "GAN 基础",
+      "url": "https://junxnone.github.io/aiwiki/#/1738_ML_Generative_GAN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion Video",
+      "group": 3,
+      "title": "视频扩散模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1739_LM_Diffusion_Video",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -18952,6 +18979,13 @@
     {
       "source": "aiwiki LM VLM",
       "target": "aiwiki LM VLM Architecture",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM DocVQA",
       "value": 3,
       "visible": true,
       "expand": true

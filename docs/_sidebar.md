@@ -73,6 +73,8 @@
       - [Annoy](/0333_ML_NNS_ANN_Annoy)
       - [Hierarchical Navigable Small World](/0334_ML_NNS_ANN_HNSW)
       - [IVF 与乘积量化 PQ](/1696_ML_NNS_ANN_IVFPQ)
+  - Generative
+    - [GAN 基础](/1738_ML_Generative_GAN)
   - Transfer
     - [视觉迁移学习与微调](/1676_ML_Transfer_Finetune)
 - 深度学习组件
@@ -1443,6 +1445,7 @@
     - [GUI 与屏幕理解](/1124_LM_VLM_GUIUnderstanding)
     - [多模态评测](/1125_LM_VLM_Benchmarks)
     - [VLM 架构：视觉编码器与投影层](/1736_LM_VLM_Architecture)
+    - [文档 VQA 与图表理解](/1737_LM_VLM_DocVQA)
   - [大模型相关工具](/0497_LM_Tools)
     - [OPEA](/0501_LM_Tools_OPEA)
   - 入门与全局
@@ -1599,6 +1602,8 @@
     - [生物医药大模型](/1189_LM_Frontier_Biomedical)
     - [金融与法律大模型](/1190_LM_Frontier_FinanceLegal)
     - [大模型与知识图谱](/1191_LM_Frontier_KnowledgeGraph)
+  - Diffusion
+    - [视频扩散模型](/1739_LM_Diffusion_Video)
 - 生成模型
   - [Diffusion Model](/0512_x_DM)
     - [BLDM](/0514_x_DM_BLDM)
@@ -1829,4 +1834,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2242121207</sub></kbd>
+<kbd><sub>@2242531207</sub></kbd>

@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-07 22:42&nbsp;&nbsp; [视频扩散模型](/1739_LM_Diffusion_Video)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:Video
+- 2026-12-07 22:42&nbsp;&nbsp; [GAN 基础](/1738_ML_Generative_GAN)&nbsp;&nbsp; :bookmark:ML :bookmark:Generative :bookmark:GAN
+- 2026-12-07 22:42&nbsp;&nbsp; [文档 VQA 与图表理解](/1737_LM_VLM_DocVQA)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:DocVQA
 - 2026-12-07 22:41&nbsp;&nbsp; [VLM 架构：视觉编码器与投影层](/1736_LM_VLM_Architecture)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:Architecture
 - 2026-12-07 22:41&nbsp;&nbsp; [DeepStream 与 DL Streamer：视频分析流水线](/1735_Media_Tools_DeepStream)&nbsp;&nbsp; :bookmark:Media :bookmark:Tools :bookmark:DeepStream
 - 2026-12-07 22:40&nbsp;&nbsp; [WebRTC 低延迟传输](/1734_Media_Video_WebRTC)&nbsp;&nbsp; :bookmark:Media :bookmark:Video :bookmark:WebRTC
@@ -1706,6 +1709,9 @@
 
 #### **Updated**
 
+- 2026-12-07 22:42&nbsp;&nbsp; [视频扩散模型](/1739_LM_Diffusion_Video)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:Video
+- 2026-12-07 22:42&nbsp;&nbsp; [GAN 基础](/1738_ML_Generative_GAN)&nbsp;&nbsp; :bookmark:ML :bookmark:Generative :bookmark:GAN
+- 2026-12-07 22:42&nbsp;&nbsp; [文档 VQA 与图表理解](/1737_LM_VLM_DocVQA)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:DocVQA
 - 2026-12-07 22:41&nbsp;&nbsp; [VLM 架构：视觉编码器与投影层](/1736_LM_VLM_Architecture)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:Architecture
 - 2026-12-07 22:41&nbsp;&nbsp; [DeepStream 与 DL Streamer：视频分析流水线](/1735_Media_Tools_DeepStream)&nbsp;&nbsp; :bookmark:Media :bookmark:Tools :bookmark:DeepStream
 - 2026-12-07 22:40&nbsp;&nbsp; [WebRTC 低延迟传输](/1734_Media_Video_WebRTC)&nbsp;&nbsp; :bookmark:Media :bookmark:Video :bookmark:WebRTC
