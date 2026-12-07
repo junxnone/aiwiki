@@ -3,7 +3,7 @@
 | Title     | ML Tasks Image Matting                                 |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:26:33Z`                                 |
-| Updated @ | `2026-12-07T14:26:33Z`                                 |
+| Updated @ | `2026-12-07T14:58:15Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1695) |
 
@@ -55,7 +55,7 @@ F+(1-\\hat\\alpha)B-I\\rVert\_1 $$
 
 Trimap 的获得：人工绘制代价高，常用方式是先做分割，再对分割边界做膨胀与腐蚀得到未知区域（可结合
 [形态学](0344_OpenCV_IP_Filter_morphology.md) 与
-[GrabCut](CV_Segmentation_GrabCut) 等）。
+[GrabCut](1663_CV_Segmentation_GrabCut.md) 等）。
 
 ## 无 Trimap 抠图
 

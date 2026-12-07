@@ -2,7 +2,7 @@
 Title | ML Tasks Image Matting
 -- | --
 Created @ | `2026-12-07T14:26:33Z`
-Updated @| `2026-12-07T14:26:33Z`
+Updated @| `2026-12-07T14:58:15Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1695)
 
@@ -49,7 +49,7 @@ $$
 
 其中 $\hat\alpha$ 为预测的 alpha，第二项约束合成结果与输入图像一致。
 
-Trimap 的获得：人工绘制代价高，常用方式是先做分割，再对分割边界做膨胀与腐蚀得到未知区域（可结合 [形态学](0344_OpenCV_IP_Filter_morphology.md) 与 [GrabCut](CV_Segmentation_GrabCut) 等）。
+Trimap 的获得：人工绘制代价高，常用方式是先做分割，再对分割边界做膨胀与腐蚀得到未知区域（可结合 [形态学](0344_OpenCV_IP_Filter_morphology.md) 与 [GrabCut](1663_CV_Segmentation_GrabCut.md) 等）。
 
 ## 无 Trimap 抠图
 
@@ -81,4 +81,5 @@ Trimap 的获得：人工绘制代价高，常用方式是先做分割，再对�
 - [Ke et al., MODNet: Real-Time Trimap-Free Portrait Matting](https://arxiv.org/abs/2011.11961)
 - [Lin et al., Robust High-Resolution Video Matting with Temporal Guidance](https://arxiv.org/abs/2108.11515)
 - [Levin et al., A Closed-Form Solution to Natural Image Matting](https://ieeexplore.ieee.org/document/4359322)
+
 
