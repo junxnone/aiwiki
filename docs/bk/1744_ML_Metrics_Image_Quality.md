@@ -3,7 +3,7 @@
 | Title     | ML Metrics Image Quality                               |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:45:06Z`                                 |
-| Updated @ | `2026-12-07T14:45:06Z`                                 |
+| Updated @ | `2026-12-07T15:01:34Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1744) |
 
@@ -12,7 +12,7 @@
 # 图像质量指标：PSNR、SSIM、LPIPS 与 FID
 
 超分、去噪、去模糊、压缩、生成等任务需要量化输出图像的质量。指标分两类：逐像素/结构保真（PSNR、SSIM），以及更接近人眼的感知指标（LPIPS、FID）。使用场景见
-[图像超分](ML_Tasks_Image_SuperResolution)、[深度去噪](ML_Tasks_Image_Denoise)。
+[图像超分](1707_ML_Tasks_Image_SuperResolution.md)、[深度去噪](1708_ML_Tasks_Image_Denoise.md)。
 
 ## PSNR
 
@@ -109,7 +109,7 @@ $$
 | NIQE / BRISQUE / MUSIQ | 否（无参考）   | 自然图像统计或学习质量分 | 中–高    | 无真值时的质量评价      |
 
 表中从上到下由保真到感知。感知-失真权衡（见
-[图像超分](ML_Tasks_Image_SuperResolution)）意味着：同一个模型很难同时在
+[图像超分](1707_ML_Tasks_Image_SuperResolution.md)）意味着：同一个模型很难同时在
 PSNR 与 LPIPS
 上最好，应按应用选择指标：测量、医学重保真（PSNR/SSIM），娱乐与观感重感知（LPIPS/FID），并配合人工主观评测。
 
