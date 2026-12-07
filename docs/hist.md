@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-12-07 22:22&nbsp;&nbsp; [timm 与 torchvision 模型库](/1680_Tools_timm)&nbsp;&nbsp; :bookmark:Tools :bookmark:timm
+- 2026-12-07 22:21&nbsp;&nbsp; [DINO 与 DINOv2](/1679_ML_SSL_DINOv2)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:DINOv2
+- 2026-12-07 22:21&nbsp;&nbsp; [MAE 掩码自编码器](/1678_ML_SSL_MAE)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:MAE
+- 2026-12-07 22:21&nbsp;&nbsp; [对比学习：SimCLR 与 MoCo](/1677_ML_SSL_Contrastive)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:Contrastive
+- 2026-12-07 22:21&nbsp;&nbsp; [视觉迁移学习与微调](/1676_ML_Transfer_Finetune)&nbsp;&nbsp; :bookmark:ML :bookmark:Transfer :bookmark:Finetune
 - 2026-12-07 22:20&nbsp;&nbsp; [状态空间模型用于视觉](/1675_ML_Tasks_Image_Vision_Mamba)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Vision :bookmark:Mamba
 - 2026-12-07 22:20&nbsp;&nbsp; [Swin Transformer](/1674_ML_Transformer_Swin)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:Swin
 - 2026-12-07 22:20&nbsp;&nbsp; [GhostNet](/1673_ML_Tasks_Image_Classification_GhostNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:GhostNet
@@ -1645,6 +1650,11 @@
 
 #### **Updated**
 
+- 2026-12-07 22:22&nbsp;&nbsp; [timm 与 torchvision 模型库](/1680_Tools_timm)&nbsp;&nbsp; :bookmark:Tools :bookmark:timm
+- 2026-12-07 22:21&nbsp;&nbsp; [DINO 与 DINOv2](/1679_ML_SSL_DINOv2)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:DINOv2
+- 2026-12-07 22:21&nbsp;&nbsp; [MAE 掩码自编码器](/1678_ML_SSL_MAE)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:MAE
+- 2026-12-07 22:21&nbsp;&nbsp; [对比学习：SimCLR 与 MoCo](/1677_ML_SSL_Contrastive)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:Contrastive
+- 2026-12-07 22:21&nbsp;&nbsp; [视觉迁移学习与微调](/1676_ML_Transfer_Finetune)&nbsp;&nbsp; :bookmark:ML :bookmark:Transfer :bookmark:Finetune
 - 2026-12-07 22:20&nbsp;&nbsp; [状态空间模型用于视觉](/1675_ML_Tasks_Image_Vision_Mamba)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Vision :bookmark:Mamba
 - 2026-12-07 22:20&nbsp;&nbsp; [Swin Transformer](/1674_ML_Transformer_Swin)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:Swin
 - 2026-12-07 22:20&nbsp;&nbsp; [GhostNet](/1673_ML_Tasks_Image_Classification_GhostNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:GhostNet

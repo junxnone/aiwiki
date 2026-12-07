@@ -70,6 +70,8 @@
     - [ANN 近似最近邻](/0103_ML_NNS_ANN)
       - [Annoy](/0333_ML_NNS_ANN_Annoy)
       - [Hierarchical Navigable Small World](/0334_ML_NNS_ANN_HNSW)
+  - Transfer
+    - [视觉迁移学习与微调](/1676_ML_Transfer_Finetune)
 - 深度学习组件
   - [Op](/0366_ML_Op)
     - [ML Op Linear](/0612_ML_Op_Linear)
@@ -174,6 +176,9 @@
   - [PostProcessing](/0370_ML_PostP)
 - 学习范式
   - [Semi-Supervised Learning](/0271_ML_SSL)
+    - [对比学习：SimCLR 与 MoCo](/1677_ML_SSL_Contrastive)
+    - [DINO 与 DINOv2](/1679_ML_SSL_DINOv2)
+    - [MAE 掩码自编码器](/1678_ML_SSL_MAE)
   - [Active Learning](/0118_ML_AL)
     - [Query Strategy 查询/抽样 策略](/0276_ML_AL_QS)
       - [Pool-Based Sampling](/0274_ML_AL_QS_PoolBasedSampling)
@@ -1705,6 +1710,7 @@
   - [Isaac Gym - Nvidia](/0452_Tools_IsaacGym)
   - [论文阅读相关](/0072_Tools_ReadPapers)
   - [Training & Inference Tools History](/0005_Tools_TIHistory)
+  - [timm 与 torchvision 模型库](/1680_Tools_timm)
 - [论文 Papers](/0386_paper)
   - 多模态与提示微调
     - [CLIP](/0448_paper_CLIP)
@@ -1762,4 +1768,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2221461207</sub></kbd>
+<kbd><sub>@2223031207</sub></kbd>

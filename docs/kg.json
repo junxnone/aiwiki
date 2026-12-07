@@ -1828,6 +1828,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools timm",
+      "group": 2,
+      "title": "timm 与 torchvision 模型库",
+      "url": "https://junxnone.github.io/aiwiki/#/1680_Tools_timm",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution",
       "group": 3,
       "title": "ML Op Convolution",
@@ -7511,6 +7520,42 @@
       "group": 3,
       "title": "Swin Transformer",
       "url": "https://junxnone.github.io/aiwiki/#/1674_ML_Transformer_Swin",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Transfer Finetune",
+      "group": 3,
+      "title": "视觉迁移学习与微调",
+      "url": "https://junxnone.github.io/aiwiki/#/1676_ML_Transfer_Finetune",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML SSL Contrastive",
+      "group": 3,
+      "title": "对比学习：SimCLR 与 MoCo",
+      "url": "https://junxnone.github.io/aiwiki/#/1677_ML_SSL_Contrastive",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML SSL MAE",
+      "group": 3,
+      "title": "MAE 掩码自编码器",
+      "url": "https://junxnone.github.io/aiwiki/#/1678_ML_SSL_MAE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML SSL DINOv2",
+      "group": 3,
+      "title": "DINO 与 DINOv2",
+      "url": "https://junxnone.github.io/aiwiki/#/1679_ML_SSL_DINOv2",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -15923,6 +15968,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki Tools",
+      "target": "aiwiki Tools timm",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML",
       "target": "aiwiki ML Tasks",
       "value": 2,
@@ -17038,6 +17090,27 @@
     {
       "source": "aiwiki Tools Darknet",
       "target": "aiwiki Tools Darknet cfgFiles",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML SSL",
+      "target": "aiwiki ML SSL Contrastive",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML SSL",
+      "target": "aiwiki ML SSL MAE",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML SSL",
+      "target": "aiwiki ML SSL DINOv2",
       "value": 3,
       "visible": true,
       "expand": true
