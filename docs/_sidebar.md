@@ -517,6 +517,9 @@
     - [结构光3D Camera](/0308_3D_Camera_结构光)
       - [相移法重建](/0309_3D_Camera_结构光_相移法重建)
     - [Reference](/0354_3D_Camera_激光测量)
+    - Stereo
+      - [双目视差、深度与 SGM](/1725_3D_Camera_Stereo_Disparity)
+    - [ToF 相机原理与多径干扰](/1724_3D_Camera_ToF)
   - [3D Cloud 点云](/0423_3D_Cloud)
     - [Rotation Matrix 旋转矩阵](/0234_3D_Cloud_RM)
     - [降采样 (Point Cloud Downsampling)](/0285_3D_Cloud_Sampling)
@@ -534,6 +537,7 @@
       - [NARF - Normal Aligned Radial Feature](/0586_3D_Cloud_Features_NARF)
       - [RIFT - Rotation Invariant Feature Transform](/0584_3D_Cloud_Features_RIFT)
     - [3D 点云拼接](/0286_3D_Cloud_Merge)
+    - [点云法向量估计](/1726_3D_Cloud_Normal)
   - [3D 算法](/0422_3D_Algos)
     - [Registration 配准](/0235_3D_Algos_Registration)
       - [RANSAC - Random Sample Consensus](/0595_3D_Algos_Registration_RANSAC)
@@ -567,6 +571,7 @@
       - [AABB OBB](/0315_3D_Tools_PCL_Bbox)
       - [SAC](/0314_3D_Tools_PCL_SAC)
       - [PPF](/0083_3D_Tools_PCL_PPF)
+  - [旋转表示：欧拉角、万向锁与四元数](/1723_3D_Rotation)
 - 异常检测 Anomaly Detection
   - [Image Anomaly Detection](/0277_ML_Tasks_Image_Anomaly)
     - [MVTec](/0323_ML_Tasks_Image_Anomaly_MVTec)
@@ -1814,4 +1819,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2236461207</sub></kbd>
+<kbd><sub>@2238161207</sub></kbd>

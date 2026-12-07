@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-07 22:37&nbsp;&nbsp; [点云法向量估计](/1726_3D_Cloud_Normal)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Normal
+- 2026-12-07 22:37&nbsp;&nbsp; [双目视差、深度与 SGM](/1725_3D_Camera_Stereo_Disparity)&nbsp;&nbsp; :bookmark:3D :bookmark:Camera :bookmark:Stereo :bookmark:Disparity
+- 2026-12-07 22:37&nbsp;&nbsp; [ToF 相机原理与多径干扰](/1724_3D_Camera_ToF)&nbsp;&nbsp; :bookmark:3D :bookmark:Camera :bookmark:ToF
+- 2026-12-07 22:37&nbsp;&nbsp; [旋转表示：欧拉角、万向锁与四元数](/1723_3D_Rotation)&nbsp;&nbsp; :bookmark:3D :bookmark:Rotation
 - 2026-12-07 22:35&nbsp;&nbsp; [视觉测量：像素当量与测量不确定度](/1722_CV_Measurement)&nbsp;&nbsp; :bookmark:CV :bookmark:Measurement
 - 2026-12-07 22:35&nbsp;&nbsp; [亚像素边缘与角点](/1721_CV_Subpixel)&nbsp;&nbsp; :bookmark:CV :bookmark:Subpixel
 - 2026-12-07 22:35&nbsp;&nbsp; [工业视觉验收指标与上线后漂移监控](/1720_x_Industrial_Acceptance)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Acceptance
@@ -1692,6 +1696,10 @@
 
 #### **Updated**
 
+- 2026-12-07 22:37&nbsp;&nbsp; [点云法向量估计](/1726_3D_Cloud_Normal)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Normal
+- 2026-12-07 22:37&nbsp;&nbsp; [双目视差、深度与 SGM](/1725_3D_Camera_Stereo_Disparity)&nbsp;&nbsp; :bookmark:3D :bookmark:Camera :bookmark:Stereo :bookmark:Disparity
+- 2026-12-07 22:37&nbsp;&nbsp; [ToF 相机原理与多径干扰](/1724_3D_Camera_ToF)&nbsp;&nbsp; :bookmark:3D :bookmark:Camera :bookmark:ToF
+- 2026-12-07 22:37&nbsp;&nbsp; [旋转表示：欧拉角、万向锁与四元数](/1723_3D_Rotation)&nbsp;&nbsp; :bookmark:3D :bookmark:Rotation
 - 2026-12-07 22:35&nbsp;&nbsp; [视觉测量：像素当量与测量不确定度](/1722_CV_Measurement)&nbsp;&nbsp; :bookmark:CV :bookmark:Measurement
 - 2026-12-07 22:35&nbsp;&nbsp; [亚像素边缘与角点](/1721_CV_Subpixel)&nbsp;&nbsp; :bookmark:CV :bookmark:Subpixel
 - 2026-12-07 22:35&nbsp;&nbsp; [工业视觉验收指标与上线后漂移监控](/1720_x_Industrial_Acceptance)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Acceptance

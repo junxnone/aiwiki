@@ -1873,6 +1873,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki 3D Rotation",
+      "group": 2,
+      "title": "旋转表示：欧拉角、万向锁与四元数",
+      "url": "https://junxnone.github.io/aiwiki/#/1723_3D_Rotation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution",
       "group": 3,
       "title": "ML Op Convolution",
@@ -7633,6 +7642,24 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki 3D Camera ToF",
+      "group": 3,
+      "title": "ToF 相机原理与多径干扰",
+      "url": "https://junxnone.github.io/aiwiki/#/1724_3D_Camera_ToF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki 3D Cloud Normal",
+      "group": 3,
+      "title": "点云法向量估计",
+      "url": "https://junxnone.github.io/aiwiki/#/1726_3D_Cloud_Normal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -9599,6 +9626,15 @@
       "group": 4,
       "title": "深度光流：FlowNet 与 RAFT",
       "url": "https://junxnone.github.io/aiwiki/#/1712_ML_Tasks_Image_OpticalFlow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki 3D Camera Stereo Disparity",
+      "group": 4,
+      "title": "双目视差、深度与 SGM",
+      "url": "https://junxnone.github.io/aiwiki/#/1725_3D_Camera_Stereo_Disparity",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -15380,6 +15416,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki 3D",
+      "target": "aiwiki 3D Rotation",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki OpenCV",
       "target": "aiwiki OpenCV IP",
       "value": 2,
@@ -16817,6 +16860,13 @@
     {
       "source": "aiwiki 3D Camera",
       "target": "aiwiki 3D Camera 激光测量",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki 3D Camera",
+      "target": "aiwiki 3D Camera ToF",
       "value": 3,
       "visible": true,
       "expand": true
@@ -18385,6 +18435,13 @@
     {
       "source": "aiwiki 3D Cloud",
       "target": "aiwiki 3D Cloud Features",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki 3D Cloud",
+      "target": "aiwiki 3D Cloud Normal",
       "value": 3,
       "visible": true,
       "expand": true
