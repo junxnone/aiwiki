@@ -1855,6 +1855,24 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki CV Subpixel",
+      "group": 2,
+      "title": "亚像素边缘与角点",
+      "url": "https://junxnone.github.io/aiwiki/#/1721_CV_Subpixel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Measurement",
+      "group": 2,
+      "title": "视觉测量：像素当量与测量不确定度",
+      "url": "https://junxnone.github.io/aiwiki/#/1722_CV_Measurement",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution",
       "group": 3,
       "title": "ML Op Convolution",
@@ -7574,6 +7592,42 @@
       "group": 3,
       "title": "DINO 与 DINOv2",
       "url": "https://junxnone.github.io/aiwiki/#/1679_ML_SSL_DINOv2",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki x Industrial Requirement",
+      "group": 3,
+      "title": "工业视觉需求分析：节拍、视野与精度",
+      "url": "https://junxnone.github.io/aiwiki/#/1717_x_Industrial_Requirement",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki x Industrial Selection",
+      "group": 3,
+      "title": "相机、镜头、光源选型流程",
+      "url": "https://junxnone.github.io/aiwiki/#/1718_x_Industrial_Selection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki x Industrial Data",
+      "group": 3,
+      "title": "工业视觉数据采集与标注规范",
+      "url": "https://junxnone.github.io/aiwiki/#/1719_x_Industrial_Data",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki x Industrial Acceptance",
+      "group": 3,
+      "title": "工业视觉验收指标与上线后漂移监控",
+      "url": "https://junxnone.github.io/aiwiki/#/1720_x_Industrial_Acceptance",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -15622,6 +15676,20 @@
     {
       "source": "aiwiki CV",
       "target": "aiwiki CV BoW",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV",
+      "target": "aiwiki CV Subpixel",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV",
+      "target": "aiwiki CV Measurement",
       "value": 2,
       "visible": true,
       "expand": true

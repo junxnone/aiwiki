@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-07 22:35&nbsp;&nbsp; [视觉测量：像素当量与测量不确定度](/1722_CV_Measurement)&nbsp;&nbsp; :bookmark:CV :bookmark:Measurement
+- 2026-12-07 22:35&nbsp;&nbsp; [亚像素边缘与角点](/1721_CV_Subpixel)&nbsp;&nbsp; :bookmark:CV :bookmark:Subpixel
+- 2026-12-07 22:35&nbsp;&nbsp; [工业视觉验收指标与上线后漂移监控](/1720_x_Industrial_Acceptance)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Acceptance
+- 2026-12-07 22:35&nbsp;&nbsp; [工业视觉数据采集与标注规范](/1719_x_Industrial_Data)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Data
+- 2026-12-07 22:35&nbsp;&nbsp; [相机、镜头、光源选型流程](/1718_x_Industrial_Selection)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Selection
+- 2026-12-07 22:35&nbsp;&nbsp; [工业视觉需求分析：节拍、视野与精度](/1717_x_Industrial_Requirement)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Requirement
 - 2026-12-07 22:33&nbsp;&nbsp; [文档解析流水线](/1716_ML_Tasks_Image_OCR_DocParsing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:DocParsing
 - 2026-12-07 22:33&nbsp;&nbsp; [数学公式识别](/1715_ML_Tasks_Image_OCR_Formula)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Formula
 - 2026-12-07 22:33&nbsp;&nbsp; [表格结构识别](/1714_ML_Tasks_Image_OCR_Table)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Table
@@ -1686,6 +1692,12 @@
 
 #### **Updated**
 
+- 2026-12-07 22:35&nbsp;&nbsp; [视觉测量：像素当量与测量不确定度](/1722_CV_Measurement)&nbsp;&nbsp; :bookmark:CV :bookmark:Measurement
+- 2026-12-07 22:35&nbsp;&nbsp; [亚像素边缘与角点](/1721_CV_Subpixel)&nbsp;&nbsp; :bookmark:CV :bookmark:Subpixel
+- 2026-12-07 22:35&nbsp;&nbsp; [工业视觉验收指标与上线后漂移监控](/1720_x_Industrial_Acceptance)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Acceptance
+- 2026-12-07 22:35&nbsp;&nbsp; [工业视觉数据采集与标注规范](/1719_x_Industrial_Data)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Data
+- 2026-12-07 22:35&nbsp;&nbsp; [相机、镜头、光源选型流程](/1718_x_Industrial_Selection)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Selection
+- 2026-12-07 22:35&nbsp;&nbsp; [工业视觉需求分析：节拍、视野与精度](/1717_x_Industrial_Requirement)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Requirement
 - 2026-12-07 22:33&nbsp;&nbsp; [文档解析流水线](/1716_ML_Tasks_Image_OCR_DocParsing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:DocParsing
 - 2026-12-07 22:33&nbsp;&nbsp; [数学公式识别](/1715_ML_Tasks_Image_OCR_Formula)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Formula
 - 2026-12-07 22:33&nbsp;&nbsp; [表格结构识别](/1714_ML_Tasks_Image_OCR_Table)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Table

@@ -378,6 +378,7 @@
     - [卷积与互相关](/1634_CV_Math_Convolution)
     - [二维 DFT 与频域滤波](/1635_CV_Math_DFT2D)
     - [射影几何：齐次坐标与消失点](/1636_CV_Math_Projective)
+  - [视觉测量：像素当量与测量不确定度](/1722_CV_Measurement)
   - Motion
     - [运动检测：帧差法、背景建模与后处理](/1660_CV_Motion_Background)
   - [图像噪声模型](/1648_CV_Noise)
@@ -390,6 +391,7 @@
     - [GrabCut 与图割](/1663_CV_Segmentation_GrabCut)
     - [分水岭算法](/1662_CV_Segmentation_Watershed)
   - [图像拼接](/1659_CV_Stitching)
+  - [亚像素边缘与角点](/1721_CV_Subpixel)
   - Tracking
     - [相关滤波跟踪：KCF、CSRT 与 OTB 评测](/1661_CV_Tracking_Correlation)
   - [小波分解与去噪](/1652_CV_Wavelet)
@@ -1802,9 +1804,14 @@
     - [Cool Demo](/0409_x_Demo)
     - [Question](/0447_x_Q)
     - [Needle](/0665_x_needle)
+    - Industrial
+      - [工业视觉验收指标与上线后漂移监控](/1720_x_Industrial_Acceptance)
+      - [工业视觉数据采集与标注规范](/1719_x_Industrial_Data)
+      - [工业视觉需求分析：节拍、视野与精度](/1717_x_Industrial_Requirement)
+      - [相机、镜头、光源选型流程](/1718_x_Industrial_Selection)
 - [Knowledge Graph](/0329_KnowledgeGraph)
 - [资源参考](/0380_Reference)
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2234561207</sub></kbd>
+<kbd><sub>@2236461207</sub></kbd>
