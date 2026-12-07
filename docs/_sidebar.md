@@ -80,6 +80,7 @@
       - [可变形卷积](/1670_ML_Op_Convolution_Deformable)
       - [深度可分离卷积](/1668_ML_Op_Convolution_Depthwise)
       - [空洞卷积](/1667_ML_Op_Convolution_Dilated)
+      - [分组卷积与通道混洗](/1672_ML_Op_Convolution_Group)
       - [感受野与有效感受野](/1666_ML_Op_Convolution_ReceptiveField)
       - [转置卷积与上采样](/1669_ML_Op_Convolution_Transposed)
     - [Pooling 池化](/0268_ML_Op_Pooling)
@@ -118,6 +119,7 @@
     - [Bottleneck Transformers](/0228_ML_Transformer_BT)
     - [Efficient Attention](/0225_ML_Transformer_EfficientAttention)
     - [Linformer](/0224_ML_Transformer_Linformer)
+    - [Swin Transformer](/1674_ML_Transformer_Swin)
 - 数据与标注
   - [Datasets 数据集](/0017_Datasets)
     - [图像数据集](/0018_Datasets_Image2D)
@@ -402,6 +404,8 @@
     - [DenseNet](/0799_ML_Tasks_Image_Classification_DenseNet)
     - [SENet](/0800_ML_Tasks_Image_Classification_SENet)
     - [EfficientNet](/0801_ML_Tasks_Image_Classification_EfficientNet)
+    - [ConvNeXt](/1671_ML_Tasks_Image_Classification_ConvNeXt)
+    - [GhostNet](/1673_ML_Tasks_Image_Classification_GhostNet)
   - [Detection](/0152_ML_Tasks_Image_Detection)
     - [RCNN](/0057_ML_Tasks_Image_Detection_RCNN)
     - [FastRCNN](/0058_ML_Tasks_Image_Detection_FastRCNN)
@@ -461,6 +465,8 @@
   - [Motion Detection 运动侦测](/0243_ML_Tasks_MD)
   - [Specular Highlight Removal](/0540_ML_Tasks_Image_SHR)
   - [视觉任务对照与选型](/1628_ML_Tasks_Image_TaskTable)
+  - Vision
+    - [状态空间模型用于视觉](/1675_ML_Tasks_Image_Vision_Mamba)
 - [3D](/0076_3D)
   - [3D Camera](/0040_3D_Camera)
     - [双目](/0307_3D_Camera_双目)
@@ -1756,4 +1762,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2220221207</sub></kbd>
+<kbd><sub>@2221461207</sub></kbd>

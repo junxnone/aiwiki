@@ -7507,6 +7507,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Transformer Swin",
+      "group": 3,
+      "title": "Swin Transformer",
+      "url": "https://junxnone.github.io/aiwiki/#/1674_ML_Transformer_Swin",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -9338,6 +9347,15 @@
       "group": 4,
       "title": "可变形卷积",
       "url": "https://junxnone.github.io/aiwiki/#/1670_ML_Op_Convolution_Deformable",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Op Convolution Group",
+      "group": 4,
+      "title": "分组卷积与通道混洗",
+      "url": "https://junxnone.github.io/aiwiki/#/1672_ML_Op_Convolution_Group",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -14563,6 +14581,33 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks Image Classification ConvNeXt",
+      "group": 5,
+      "title": "ConvNeXt",
+      "url": "https://junxnone.github.io/aiwiki/#/1671_ML_Tasks_Image_Classification_ConvNeXt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Classification GhostNet",
+      "group": 5,
+      "title": "GhostNet",
+      "url": "https://junxnone.github.io/aiwiki/#/1673_ML_Tasks_Image_Classification_GhostNet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Vision Mamba",
+      "group": 5,
+      "title": "状态空间模型用于视觉",
+      "url": "https://junxnone.github.io/aiwiki/#/1675_ML_Tasks_Image_Vision_Mamba",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -16977,6 +17022,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Transformer",
+      "target": "aiwiki ML Transformer Swin",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki Tools Darknet",
       "target": "aiwiki Tools Darknet AlexeyAB",
       "value": 3,
@@ -19210,6 +19262,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Op Convolution",
+      "target": "aiwiki ML Op Convolution Group",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML AutoML HPO",
       "target": "aiwiki ML AutoML HPO BO",
       "value": 4,
@@ -20563,6 +20622,20 @@
     {
       "source": "aiwiki ML Tasks Image Classification",
       "target": "aiwiki ML Tasks Image Classification EfficientNet",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Classification",
+      "target": "aiwiki ML Tasks Image Classification ConvNeXt",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Classification",
+      "target": "aiwiki ML Tasks Image Classification GhostNet",
       "value": 5,
       "visible": true,
       "expand": true

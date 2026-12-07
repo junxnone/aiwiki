@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-12-07 22:20&nbsp;&nbsp; [状态空间模型用于视觉](/1675_ML_Tasks_Image_Vision_Mamba)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Vision :bookmark:Mamba
+- 2026-12-07 22:20&nbsp;&nbsp; [Swin Transformer](/1674_ML_Transformer_Swin)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:Swin
+- 2026-12-07 22:20&nbsp;&nbsp; [GhostNet](/1673_ML_Tasks_Image_Classification_GhostNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:GhostNet
+- 2026-12-07 22:20&nbsp;&nbsp; [分组卷积与通道混洗](/1672_ML_Op_Convolution_Group)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Group
+- 2026-12-07 22:20&nbsp;&nbsp; [ConvNeXt](/1671_ML_Tasks_Image_Classification_ConvNeXt)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:ConvNeXt
 - 2026-12-07 22:19&nbsp;&nbsp; [可变形卷积](/1670_ML_Op_Convolution_Deformable)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Deformable
 - 2026-12-07 22:19&nbsp;&nbsp; [转置卷积与上采样](/1669_ML_Op_Convolution_Transposed)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Transposed
 - 2026-12-07 22:19&nbsp;&nbsp; [深度可分离卷积](/1668_ML_Op_Convolution_Depthwise)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Depthwise
@@ -1640,6 +1645,11 @@
 
 #### **Updated**
 
+- 2026-12-07 22:20&nbsp;&nbsp; [状态空间模型用于视觉](/1675_ML_Tasks_Image_Vision_Mamba)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Vision :bookmark:Mamba
+- 2026-12-07 22:20&nbsp;&nbsp; [Swin Transformer](/1674_ML_Transformer_Swin)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:Swin
+- 2026-12-07 22:20&nbsp;&nbsp; [GhostNet](/1673_ML_Tasks_Image_Classification_GhostNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:GhostNet
+- 2026-12-07 22:20&nbsp;&nbsp; [分组卷积与通道混洗](/1672_ML_Op_Convolution_Group)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Group
+- 2026-12-07 22:20&nbsp;&nbsp; [ConvNeXt](/1671_ML_Tasks_Image_Classification_ConvNeXt)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:ConvNeXt
 - 2026-12-07 22:19&nbsp;&nbsp; [可变形卷积](/1670_ML_Op_Convolution_Deformable)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Deformable
 - 2026-12-07 22:19&nbsp;&nbsp; [转置卷积与上采样](/1669_ML_Op_Convolution_Transposed)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Transposed
 - 2026-12-07 22:19&nbsp;&nbsp; [深度可分离卷积](/1668_ML_Op_Convolution_Depthwise)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Depthwise
