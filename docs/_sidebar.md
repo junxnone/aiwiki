@@ -1,6 +1,8 @@
 - [AI RoadMap](/0855_RoadMap)
 - [机器学习基础](/0416_ML)
   - [ML/DL 常见任务](/0003_ML_Tasks)
+    - Video
+      - [视频理解：动作识别与定位](/1705_ML_Tasks_Video_Action)
   - [ML 架构](/0376_ML_Arch)
     - [损失代价目标函数](/0378_ML_Arch_Func)
       - [Cost Function 代价函数](/0282_ML_Arch_Func_CostFunction)
@@ -489,8 +491,12 @@
   - [细粒度图像识别](/1700_ML_Tasks_Image_FineGrained)
   - [长尾识别](/1701_ML_Tasks_Image_LongTail)
   - [图像抠图](/1695_ML_Tasks_Image_Matting)
+  - [人体姿态与关键点检测](/1706_ML_Tasks_Image_Pose)
   - [行人重识别 ReID](/1699_ML_Tasks_Image_ReID)
   - [视觉任务对照与选型](/1628_ML_Tasks_Image_TaskTable)
+  - Tracking
+    - [多目标跟踪：SORT、DeepSORT 与 ByteTrack](/1703_ML_Tasks_Image_Tracking_SORT)
+    - [单目标跟踪：孪生网络与 Transformer](/1704_ML_Tasks_Image_Tracking_SOT)
   - Vision
     - [状态空间模型用于视觉](/1675_ML_Tasks_Image_Vision_Mamba)
 - [3D](/0076_3D)
@@ -1791,4 +1797,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2230161207</sub></kbd>
+<kbd><sub>@2231261207</sub></kbd>

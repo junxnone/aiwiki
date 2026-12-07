@@ -9478,6 +9478,24 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks Video Action",
+      "group": 4,
+      "title": "视频理解：动作识别与定位",
+      "url": "https://junxnone.github.io/aiwiki/#/1705_ML_Tasks_Video_Action",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Pose",
+      "group": 4,
+      "title": "人体姿态与关键点检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1706_ML_Tasks_Image_Pose",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification LeNet",
       "group": 5,
       "title": "LeNet",
@@ -14828,6 +14846,24 @@
       "group": 5,
       "title": "人脸识别流程",
       "url": "https://junxnone.github.io/aiwiki/#/1698_ML_Tasks_Image_Face_Pipeline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Tracking SORT",
+      "group": 5,
+      "title": "多目标跟踪：SORT、DeepSORT 与 ByteTrack",
+      "url": "https://junxnone.github.io/aiwiki/#/1703_ML_Tasks_Image_Tracking_SORT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Tracking SOT",
+      "group": 5,
+      "title": "单目标跟踪：孪生网络与 Transformer",
+      "url": "https://junxnone.github.io/aiwiki/#/1704_ML_Tasks_Image_Tracking_SOT",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -20550,6 +20586,13 @@
     {
       "source": "aiwiki ML Tasks Image",
       "target": "aiwiki ML Tasks Image FewShot",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image Pose",
       "value": 4,
       "visible": true,
       "expand": true

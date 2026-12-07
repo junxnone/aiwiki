@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-07 22:30&nbsp;&nbsp; [人体姿态与关键点检测](/1706_ML_Tasks_Image_Pose)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Pose
+- 2026-12-07 22:30&nbsp;&nbsp; [视频理解：动作识别与定位](/1705_ML_Tasks_Video_Action)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Video :bookmark:Action
+- 2026-12-07 22:30&nbsp;&nbsp; [单目标跟踪：孪生网络与 Transformer](/1704_ML_Tasks_Image_Tracking_SOT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Tracking :bookmark:SOT
+- 2026-12-07 22:30&nbsp;&nbsp; [多目标跟踪：SORT、DeepSORT 与 ByteTrack](/1703_ML_Tasks_Image_Tracking_SORT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Tracking :bookmark:SORT
 - 2026-12-07 22:29&nbsp;&nbsp; [少样本学习：原型网络与 CLIP](/1702_ML_Tasks_Image_FewShot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:FewShot
 - 2026-12-07 22:29&nbsp;&nbsp; [长尾识别](/1701_ML_Tasks_Image_LongTail)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:LongTail
 - 2026-12-07 22:29&nbsp;&nbsp; [细粒度图像识别](/1700_ML_Tasks_Image_FineGrained)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:FineGrained
@@ -1672,6 +1676,10 @@
 
 #### **Updated**
 
+- 2026-12-07 22:30&nbsp;&nbsp; [人体姿态与关键点检测](/1706_ML_Tasks_Image_Pose)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Pose
+- 2026-12-07 22:30&nbsp;&nbsp; [视频理解：动作识别与定位](/1705_ML_Tasks_Video_Action)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Video :bookmark:Action
+- 2026-12-07 22:30&nbsp;&nbsp; [单目标跟踪：孪生网络与 Transformer](/1704_ML_Tasks_Image_Tracking_SOT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Tracking :bookmark:SOT
+- 2026-12-07 22:30&nbsp;&nbsp; [多目标跟踪：SORT、DeepSORT 与 ByteTrack](/1703_ML_Tasks_Image_Tracking_SORT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Tracking :bookmark:SORT
 - 2026-12-07 22:29&nbsp;&nbsp; [少样本学习：原型网络与 CLIP](/1702_ML_Tasks_Image_FewShot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:FewShot
 - 2026-12-07 22:29&nbsp;&nbsp; [长尾识别](/1701_ML_Tasks_Image_LongTail)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:LongTail
 - 2026-12-07 22:29&nbsp;&nbsp; [细粒度图像识别](/1700_ML_Tasks_Image_FineGrained)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:FineGrained
