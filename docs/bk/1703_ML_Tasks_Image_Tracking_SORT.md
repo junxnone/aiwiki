@@ -3,7 +3,7 @@
 | Title     | ML Tasks Image Tracking SORT                           |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:30:16Z`                                 |
-| Updated @ | `2026-12-07T14:30:16Z`                                 |
+| Updated @ | `2026-12-07T14:58:49Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1703) |
 
@@ -55,7 +55,7 @@ $$ \\mathbf{x}=\[u,v,s,r,\\dot u,\\dot v,\\dot s\]^{\\top} $$
 
 在 SORT 上加入外观特征，降低遮挡后的 ID 切换：
 
-  - 用一个 ReID 网络（见 [ReID](ML_Tasks_Image_ReID)）提取每个检测框的 128
+  - 用一个 ReID 网络（见 [ReID](1699_ML_Tasks_Image_ReID.md)）提取每个检测框的 128
     维外观特征，轨迹保存最近若干帧特征。
   - 关联代价综合运动与外观：
 
@@ -103,9 +103,9 @@ model = YOLO("yolo11n.pt")
 results = model.track("video.mp4", tracker="bytetrack.yaml", persist=True)
 ```
 
-评价指标见 [MOT 指标](ML_Metrics_Tracking)。单目标跟踪方法见
-[相关滤波跟踪](CV_Tracking_Correlation) 与
-[孪生网络跟踪](ML_Tasks_Image_Tracking_SOT)。
+评价指标见 [MOT 指标](1743_ML_Metrics_Tracking.md)。单目标跟踪方法见
+[相关滤波跟踪](1661_CV_Tracking_Correlation.md) 与
+[孪生网络跟踪](1704_ML_Tasks_Image_Tracking_SOT.md)。
 
 ## Reference
 
