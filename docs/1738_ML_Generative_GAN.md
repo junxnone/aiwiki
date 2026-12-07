@@ -2,7 +2,7 @@
 Title | ML Generative GAN
 -- | --
 Created @ | `2026-12-07T14:42:08Z`
-Updated @| `2026-12-07T14:42:08Z`
+Updated @| `2026-12-07T15:01:12Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1738)
 
@@ -61,7 +61,7 @@ $$
 | LSGAN | 最小二乘损失 |
 | ProGAN / StyleGAN 系列 | 渐进式生长；StyleGAN 用风格调制与映射网络，实现高质量人脸生成与属性解耦 |
 | BigGAN | 大规模类别条件生成 |
-| SRGAN / ESRGAN | 超分辨率，见 [图像超分](ML_Tasks_Image_SuperResolution) |
+| SRGAN / ESRGAN | 超分辨率，见 [图像超分](1707_ML_Tasks_Image_SuperResolution.md) |
 
 WGAN 的目标：
 
@@ -80,7 +80,7 @@ $$
 \mathrm{FID}=\lVert\mu_r-\mu_g\rVert^2+\mathrm{Tr}\big(\Sigma_r+\Sigma_g-2(\Sigma_r\Sigma_g)^{1/2}\big)
 $$
 
-其中 $\mu_r,\Sigma_r$ 与 $\mu_g,\Sigma_g$ 分别为真实、生成图像特征的均值与协方差；样本数要足够（通常 5 万），否则估计有偏。更多见 [图像质量指标](ML_Metrics_Image_Quality)。
+其中 $\mu_r,\Sigma_r$ 与 $\mu_g,\Sigma_g$ 分别为真实、生成图像特征的均值与协方差；样本数要足够（通常 5 万），否则估计有偏。更多见 [图像质量指标](1744_ML_Metrics_Image_Quality.md)。
 
 ## 在视觉任务中的应用
 
@@ -108,4 +108,5 @@ for real in loader:
 - [Radford et al., DCGAN](https://arxiv.org/abs/1511.06434)
 - [Arjovsky et al., Wasserstein GAN](https://arxiv.org/abs/1701.07875)
 - [Karras et al., A Style-Based Generator Architecture for GANs (StyleGAN)](https://arxiv.org/abs/1812.04948)
+
 

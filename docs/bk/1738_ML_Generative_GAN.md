@@ -3,7 +3,7 @@
 | Title     | ML Generative GAN                                      |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:42:08Z`                                 |
-| Updated @ | `2026-12-07T14:42:08Z`                                 |
+| Updated @ | `2026-12-07T15:01:12Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1738) |
 
@@ -65,7 +65,7 @@ $p\_{data}$ 与生成分布 $p\_g$ 之间的 JS 散度，达到全局最优时 $
 | LSGAN                     | 最小二乘损失                                                              |
 | ProGAN / StyleGAN 系列      | 渐进式生长；StyleGAN 用风格调制与映射网络，实现高质量人脸生成与属性解耦                            |
 | BigGAN                    | 大规模类别条件生成                                                           |
-| SRGAN / ESRGAN            | 超分辨率，见 [图像超分](ML_Tasks_Image_SuperResolution)                       |
+| SRGAN / ESRGAN            | 超分辨率，见 [图像超分](1707_ML_Tasks_Image_SuperResolution.md)               |
 
 WGAN 的目标：
 
@@ -87,7 +87,7 @@ $$
 
 其中 $\\mu\_r,\\Sigma\_r$ 与 $\\mu\_g,\\Sigma\_g$
 分别为真实、生成图像特征的均值与协方差；样本数要足够（通常
-5 万），否则估计有偏。更多见 [图像质量指标](ML_Metrics_Image_Quality)。
+5 万），否则估计有偏。更多见 [图像质量指标](1744_ML_Metrics_Image_Quality.md)。
 
 ## 在视觉任务中的应用
 
