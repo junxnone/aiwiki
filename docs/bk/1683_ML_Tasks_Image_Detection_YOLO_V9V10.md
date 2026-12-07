@@ -3,7 +3,7 @@
 | Title     | ML Tasks Image Detection YOLO V9V10                    |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:23:03Z`                                 |
-| Updated @ | `2026-12-07T14:23:03Z`                                 |
+| Updated @ | `2026-12-07T14:57:12Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1683) |
 
@@ -58,16 +58,16 @@ b,b)^{\\beta} $$
 | 推理开销 | PGI 推理时移除             | 去掉 NMS，端到端延迟更低         |
 | 框架   | 原作者仓库，已集成 Ultralytics | 清华大学，已集成 Ultralytics   |
 
-表中对比两者；两者思路互补，后续 [YOLO11](ML_Tasks_Image_Detection_YOLO_V11) 在
+表中对比两者；两者思路互补，后续 [YOLO11](1684_ML_Tasks_Image_Detection_YOLO_V11.md) 在
 Ultralytics 框架中整合改进。
 
 ## 选择建议
 
   - 要精度与成熟生态：YOLOv9 / YOLO11。
   - 追求端到端低延迟、简化部署：YOLOv10（导出时没有 NMS 算子，在 NPU 等对后处理支持不好的硬件上更方便，见
-    [NMS](ML_Tasks_Image_Detection_NMS)）。
+    [NMS](1692_ML_Tasks_Image_Detection_NMS.md)）。
   - 实测对比：同输入尺寸下在目标硬件上测延迟，不要只看论文中的 T4 数据。训练流程见
-    [Ultralytics](Tools_Ultralytics)。
+    [Ultralytics](1681_Tools_Ultralytics.md)。
 
 ## Reference
 
