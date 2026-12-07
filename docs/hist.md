@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-07 22:16&nbsp;&nbsp; [运动检测：帧差法、背景建模与后处理](/1660_CV_Motion_Background)&nbsp;&nbsp; :bookmark:CV :bookmark:Motion :bookmark:Background
+- 2026-12-07 22:16&nbsp;&nbsp; [图像拼接](/1659_CV_Stitching)&nbsp;&nbsp; :bookmark:CV :bookmark:Stitching
+- 2026-12-07 22:16&nbsp;&nbsp; [对极几何与三角化](/1658_CV_Geometry_Epipolar)&nbsp;&nbsp; :bookmark:CV :bookmark:Geometry :bookmark:Epipolar
+- 2026-12-07 22:16&nbsp;&nbsp; [单应性估计与分解](/1657_CV_Geometry_Homography)&nbsp;&nbsp; :bookmark:CV :bookmark:Geometry :bookmark:Homography
 - 2026-12-07 22:15&nbsp;&nbsp; [特征匹配：暴力匹配与 Lowe ratio test](/1656_CV_Matching)&nbsp;&nbsp; :bookmark:CV :bookmark:Matching
 - 2026-12-07 22:15&nbsp;&nbsp; [HOG 特征与行人检测](/1655_CV_Feature_HOG)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:HOG
 - 2026-12-07 22:15&nbsp;&nbsp; [FAST、BRIEF 与 ORB](/1654_CV_Feature_ORB)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:ORB
@@ -1626,6 +1630,10 @@
 
 #### **Updated**
 
+- 2026-12-07 22:16&nbsp;&nbsp; [运动检测：帧差法、背景建模与后处理](/1660_CV_Motion_Background)&nbsp;&nbsp; :bookmark:CV :bookmark:Motion :bookmark:Background
+- 2026-12-07 22:16&nbsp;&nbsp; [图像拼接](/1659_CV_Stitching)&nbsp;&nbsp; :bookmark:CV :bookmark:Stitching
+- 2026-12-07 22:16&nbsp;&nbsp; [对极几何与三角化](/1658_CV_Geometry_Epipolar)&nbsp;&nbsp; :bookmark:CV :bookmark:Geometry :bookmark:Epipolar
+- 2026-12-07 22:16&nbsp;&nbsp; [单应性估计与分解](/1657_CV_Geometry_Homography)&nbsp;&nbsp; :bookmark:CV :bookmark:Geometry :bookmark:Homography
 - 2026-12-07 22:15&nbsp;&nbsp; [特征匹配：暴力匹配与 Lowe ratio test](/1656_CV_Matching)&nbsp;&nbsp; :bookmark:CV :bookmark:Matching
 - 2026-12-07 22:15&nbsp;&nbsp; [HOG 特征与行人检测](/1655_CV_Feature_HOG)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:HOG
 - 2026-12-07 22:15&nbsp;&nbsp; [FAST、BRIEF 与 ORB](/1654_CV_Feature_ORB)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:ORB

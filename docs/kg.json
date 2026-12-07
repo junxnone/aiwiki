@@ -1810,6 +1810,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki CV Stitching",
+      "group": 2,
+      "title": "图像拼接",
+      "url": "https://junxnone.github.io/aiwiki/#/1659_CV_Stitching",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution",
       "group": 3,
       "title": "ML Op Convolution",
@@ -7421,6 +7430,33 @@
       "group": 3,
       "title": "HOG 特征与行人检测",
       "url": "https://junxnone.github.io/aiwiki/#/1655_CV_Feature_HOG",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Geometry Homography",
+      "group": 3,
+      "title": "单应性估计与分解",
+      "url": "https://junxnone.github.io/aiwiki/#/1657_CV_Geometry_Homography",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Geometry Epipolar",
+      "group": 3,
+      "title": "对极几何与三角化",
+      "url": "https://junxnone.github.io/aiwiki/#/1658_CV_Geometry_Epipolar",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Motion Background",
+      "group": 3,
+      "title": "运动检测：帧差法、背景建模与后处理",
+      "url": "https://junxnone.github.io/aiwiki/#/1660_CV_Motion_Background",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -15068,6 +15104,13 @@
     {
       "source": "aiwiki CV",
       "target": "aiwiki CV Matching",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV",
+      "target": "aiwiki CV Stitching",
       "value": 2,
       "visible": true,
       "expand": true

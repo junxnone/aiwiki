@@ -351,18 +351,24 @@
   - Enhance
     - [对比度拉伸、自动曝光与白平衡](/1647_CV_Enhance_Contrast)
   - [频域滤波器](/1651_CV_FrequencyFilter)
+  - Geometry
+    - [对极几何与三角化](/1658_CV_Geometry_Epipolar)
+    - [单应性估计与分解](/1657_CV_Geometry_Homography)
   - [CV 技术演进史](/1629_CV_History)
   - [特征匹配：暴力匹配与 Lowe ratio test](/1656_CV_Matching)
   - Math
     - [卷积与互相关](/1634_CV_Math_Convolution)
     - [二维 DFT 与频域滤波](/1635_CV_Math_DFT2D)
     - [射影几何：齐次坐标与消失点](/1636_CV_Math_Projective)
+  - Motion
+    - [运动检测：帧差法、背景建模与后处理](/1660_CV_Motion_Background)
   - [图像噪声模型](/1648_CV_Noise)
   - Practice
     - [入门项目：手写数字与猫狗分类](/1630_CV_Practice_Classification)
     - [工业项目：缺陷检测](/1632_CV_Practice_Defect)
     - [进阶项目：目标检测落地](/1631_CV_Practice_Detection)
     - [论文复现与消融实验方法](/1633_CV_Practice_Reproduce)
+  - [图像拼接](/1659_CV_Stitching)
   - [小波分解与去噪](/1652_CV_Wavelet)
 - [视觉任务 Image Tasks](/0420_ML_Tasks_Image)
   - [Classification](/0061_ML_Tasks_Image_Classification)
@@ -1737,4 +1743,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2216271207</sub></kbd>
+<kbd><sub>@2217291207</sub></kbd>
