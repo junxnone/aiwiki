@@ -1727,6 +1727,25 @@
 
 #### **Updated**
 
+- 2026-12-07 23:01&nbsp;&nbsp; [视频扩散模型](/1739_LM_Diffusion_Video)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:Video
+- 2026-12-07 23:01&nbsp;&nbsp; [GAN 基础](/1738_ML_Generative_GAN)&nbsp;&nbsp; :bookmark:ML :bookmark:Generative :bookmark:GAN
+- 2026-12-07 23:01&nbsp;&nbsp; [文档 VQA 与图表理解](/1737_LM_VLM_DocVQA)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:DocVQA
+- 2026-12-07 23:01&nbsp;&nbsp; [VLM 架构：视觉编码器与投影层](/1736_LM_VLM_Architecture)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:Architecture
+- 2026-12-07 23:00&nbsp;&nbsp; [DeepStream 与 DL Streamer：视频分析流水线](/1735_Media_Tools_DeepStream)&nbsp;&nbsp; :bookmark:Media :bookmark:Tools :bookmark:DeepStream
+- 2026-12-07 23:00&nbsp;&nbsp; [WebRTC 低延迟传输](/1734_Media_Video_WebRTC)&nbsp;&nbsp; :bookmark:Media :bookmark:Video :bookmark:WebRTC
+- 2026-12-07 23:00&nbsp;&nbsp; [RTSP 与 RTP 协议](/1733_Media_Video_RTSP)&nbsp;&nbsp; :bookmark:Media :bookmark:Video :bookmark:RTSP
+- 2026-12-07 23:00&nbsp;&nbsp; [Open3D：基础操作、配准与重建](/1732_3D_Tools_Open3D)&nbsp;&nbsp; :bookmark:3D :bookmark:Tools :bookmark:Open3D
+- 2026-12-07 23:00&nbsp;&nbsp; [3D 目标检测：体素、PointPillars 与 BEV](/1731_3D_DL_PointPillars)&nbsp;&nbsp; :bookmark:3D :bookmark:DL :bookmark:PointPillars
+- 2026-12-07 23:00&nbsp;&nbsp; [3D Gaussian Splatting](/1730_3D_Algos_3DGS)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:3DGS
+- 2026-12-07 23:00&nbsp;&nbsp; [NeRF：体渲染原理与加速](/1729_3D_Algos_NeRF)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:NeRF
+- 2026-12-07 23:00&nbsp;&nbsp; [视觉 SLAM：视觉里程计、回环检测与 ORB-SLAM](/1728_3D_Algos_SLAM)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:SLAM
+- 2026-12-07 23:00&nbsp;&nbsp; [SfM 与 COLMAP](/1727_3D_Algos_SfM)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:SfM
+- 2026-12-07 23:00&nbsp;&nbsp; [双目视差、深度与 SGM](/1725_3D_Camera_Stereo_Disparity)&nbsp;&nbsp; :bookmark:3D :bookmark:Camera :bookmark:Stereo :bookmark:Disparity
+- 2026-12-07 23:00&nbsp;&nbsp; [ToF 相机原理与多径干扰](/1724_3D_Camera_ToF)&nbsp;&nbsp; :bookmark:3D :bookmark:Camera :bookmark:ToF
+- 2026-12-07 23:00&nbsp;&nbsp; [视觉测量：像素当量与测量不确定度](/1722_CV_Measurement)&nbsp;&nbsp; :bookmark:CV :bookmark:Measurement
+- 2026-12-07 23:00&nbsp;&nbsp; [亚像素边缘与角点](/1721_CV_Subpixel)&nbsp;&nbsp; :bookmark:CV :bookmark:Subpixel
+- 2026-12-07 23:00&nbsp;&nbsp; [工业视觉数据采集与标注规范](/1719_x_Industrial_Data)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Data
+- 2026-12-07 22:59&nbsp;&nbsp; [相机、镜头、光源选型流程](/1718_x_Industrial_Selection)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Selection
 - 2026-12-07 22:59&nbsp;&nbsp; [工业视觉需求分析：节拍、视野与精度](/1717_x_Industrial_Requirement)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Requirement
 - 2026-12-07 22:59&nbsp;&nbsp; [文档解析流水线](/1716_ML_Tasks_Image_OCR_DocParsing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:DocParsing
 - 2026-12-07 22:59&nbsp;&nbsp; [数学公式识别](/1715_ML_Tasks_Image_OCR_Formula)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Formula
@@ -1819,28 +1838,9 @@
 - 2026-12-07 22:43&nbsp;&nbsp; [检测数据集格式：COCO、VOC、YOLO 对比与转换](/1742_Datasets_Image2D_Format)&nbsp;&nbsp; :bookmark:Datasets :bookmark:Image2D :bookmark:Format
 - 2026-12-07 22:43&nbsp;&nbsp; [标注规范、审核与一致性度量](/1741_Datasets_Label_Guideline)&nbsp;&nbsp; :bookmark:Datasets :bookmark:Label :bookmark:Guideline
 - 2026-12-07 22:43&nbsp;&nbsp; [SAM 辅助标注与模型预标注](/1740_Tools_Label_SAMAssist)&nbsp;&nbsp; :bookmark:Tools :bookmark:Label :bookmark:SAMAssist
-- 2026-12-07 22:42&nbsp;&nbsp; [视频扩散模型](/1739_LM_Diffusion_Video)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:Video
-- 2026-12-07 22:42&nbsp;&nbsp; [GAN 基础](/1738_ML_Generative_GAN)&nbsp;&nbsp; :bookmark:ML :bookmark:Generative :bookmark:GAN
-- 2026-12-07 22:42&nbsp;&nbsp; [文档 VQA 与图表理解](/1737_LM_VLM_DocVQA)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:DocVQA
-- 2026-12-07 22:41&nbsp;&nbsp; [VLM 架构：视觉编码器与投影层](/1736_LM_VLM_Architecture)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:Architecture
-- 2026-12-07 22:41&nbsp;&nbsp; [DeepStream 与 DL Streamer：视频分析流水线](/1735_Media_Tools_DeepStream)&nbsp;&nbsp; :bookmark:Media :bookmark:Tools :bookmark:DeepStream
-- 2026-12-07 22:40&nbsp;&nbsp; [WebRTC 低延迟传输](/1734_Media_Video_WebRTC)&nbsp;&nbsp; :bookmark:Media :bookmark:Video :bookmark:WebRTC
-- 2026-12-07 22:40&nbsp;&nbsp; [RTSP 与 RTP 协议](/1733_Media_Video_RTSP)&nbsp;&nbsp; :bookmark:Media :bookmark:Video :bookmark:RTSP
-- 2026-12-07 22:39&nbsp;&nbsp; [Open3D：基础操作、配准与重建](/1732_3D_Tools_Open3D)&nbsp;&nbsp; :bookmark:3D :bookmark:Tools :bookmark:Open3D
-- 2026-12-07 22:39&nbsp;&nbsp; [3D 目标检测：体素、PointPillars 与 BEV](/1731_3D_DL_PointPillars)&nbsp;&nbsp; :bookmark:3D :bookmark:DL :bookmark:PointPillars
-- 2026-12-07 22:39&nbsp;&nbsp; [3D Gaussian Splatting](/1730_3D_Algos_3DGS)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:3DGS
-- 2026-12-07 22:39&nbsp;&nbsp; [NeRF：体渲染原理与加速](/1729_3D_Algos_NeRF)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:NeRF
-- 2026-12-07 22:39&nbsp;&nbsp; [视觉 SLAM：视觉里程计、回环检测与 ORB-SLAM](/1728_3D_Algos_SLAM)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:SLAM
-- 2026-12-07 22:39&nbsp;&nbsp; [SfM 与 COLMAP](/1727_3D_Algos_SfM)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:SfM
 - 2026-12-07 22:37&nbsp;&nbsp; [点云法向量估计](/1726_3D_Cloud_Normal)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Normal
-- 2026-12-07 22:37&nbsp;&nbsp; [双目视差、深度与 SGM](/1725_3D_Camera_Stereo_Disparity)&nbsp;&nbsp; :bookmark:3D :bookmark:Camera :bookmark:Stereo :bookmark:Disparity
-- 2026-12-07 22:37&nbsp;&nbsp; [ToF 相机原理与多径干扰](/1724_3D_Camera_ToF)&nbsp;&nbsp; :bookmark:3D :bookmark:Camera :bookmark:ToF
 - 2026-12-07 22:37&nbsp;&nbsp; [旋转表示：欧拉角、万向锁与四元数](/1723_3D_Rotation)&nbsp;&nbsp; :bookmark:3D :bookmark:Rotation
-- 2026-12-07 22:35&nbsp;&nbsp; [视觉测量：像素当量与测量不确定度](/1722_CV_Measurement)&nbsp;&nbsp; :bookmark:CV :bookmark:Measurement
-- 2026-12-07 22:35&nbsp;&nbsp; [亚像素边缘与角点](/1721_CV_Subpixel)&nbsp;&nbsp; :bookmark:CV :bookmark:Subpixel
 - 2026-12-07 22:35&nbsp;&nbsp; [工业视觉验收指标与上线后漂移监控](/1720_x_Industrial_Acceptance)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Acceptance
-- 2026-12-07 22:35&nbsp;&nbsp; [工业视觉数据采集与标注规范](/1719_x_Industrial_Data)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Data
-- 2026-12-07 22:35&nbsp;&nbsp; [相机、镜头、光源选型流程](/1718_x_Industrial_Selection)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Selection
 - 2026-12-07 22:19&nbsp;&nbsp; [可变形卷积](/1670_ML_Op_Convolution_Deformable)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Deformable
 - 2026-12-07 22:18&nbsp;&nbsp; [OpenCV Python：Mat 与 ndarray、BGR 与 RGB](/1665_OpenCV_Python_NumPy)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Python :bookmark:NumPy
 - 2026-12-07 22:17&nbsp;&nbsp; [分水岭算法](/1662_CV_Segmentation_Watershed)&nbsp;&nbsp; :bookmark:CV :bookmark:Segmentation :bookmark:Watershed
