@@ -2,14 +2,14 @@
 Title | CV Matching
 -- | --
 Created @ | `2026-12-07T14:15:33Z`
-Updated @| `2026-12-07T14:15:33Z`
+Updated @| `2026-12-07T14:55:14Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1656)
 
 ---
 # 特征匹配：暴力匹配与 Lowe ratio test
 
-检测并描述两幅图的关键点后（见 [SIFT](0069_CV_Feature_SIFT.md)、[ORB](CV_Feature_ORB)），下一步是找出对应关系。匹配质量直接决定后续单应性、三维重建的成败。
+检测并描述两幅图的关键点后（见 [SIFT](0069_CV_Feature_SIFT.md)、[ORB](1654_CV_Feature_ORB.md)），下一步是找出对应关系。匹配质量直接决定后续单应性、三维重建的成败。
 
 ## 暴力匹配（Brute-Force）
 
@@ -57,7 +57,7 @@ good = [m for m, n in matches if m.distance < 0.75 * n.distance]
 | 几何验证 | [RANSAC](0595_3D_Algos_Registration_RANSAC.md) 拟合单应性或基础矩阵，保留内点 |
 | 精化 | 用内点重新估计模型，可再做重投影误差筛选 |
 
-表中描述三道过滤：先用描述子过滤，再用几何约束过滤，最后精化。具体见 [单应性估计](CV_Geometry_Homography) 与 [对极几何](CV_Geometry_Epipolar)。
+表中描述三道过滤：先用描述子过滤，再用几何约束过滤，最后精化。具体见 [单应性估计](1657_CV_Geometry_Homography.md) 与 [对极几何](1658_CV_Geometry_Epipolar.md)。
 
 ## 可视化与评估
 
@@ -67,4 +67,5 @@ good = [m for m, n in matches if m.distance < 0.75 * n.distance]
 
 - [Lowe, Distinctive Image Features from Scale-Invariant Keypoints](https://www.cs.ubc.ca/~lowe/papers/ijcv04.pdf)
 - [OpenCV Feature Matching](https://docs.opencv.org/4.x/dc/dc3/tutorial_py_matcher.html)
+
 
