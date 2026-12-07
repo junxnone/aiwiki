@@ -2,14 +2,14 @@
 Title | Datasets Label Guideline
 -- | --
 Created @ | `2026-12-07T14:43:36Z`
-Updated @| `2026-12-07T14:43:36Z`
+Updated @| `2026-12-07T15:01:25Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1741)
 
 ---
 # 标注规范、审核与一致性度量
 
-标注质量决定模型上限。没有明确规范，不同标注员对同一张图的理解会不同；没有审核，错误会被模型“学会”。本文说明规范编写、审核流程和一致性度量方法。工业场景的补充见 [数据采集与标注规范](x_Industrial_Data)。
+标注质量决定模型上限。没有明确规范，不同标注员对同一张图的理解会不同；没有审核，错误会被模型“学会”。本文说明规范编写、审核流程和一致性度量方法。工业场景的补充见 [数据采集与标注规范](1719_x_Industrial_Data.md)。
 
 ## 标注规范的内容
 
@@ -104,4 +104,5 @@ CVAT、Label Studio 支持任务分配、审核、共识标注（consensus）与
 - [Northcutt et al., Confident Learning](https://arxiv.org/abs/1911.00068)
 - [Cohen's kappa - Wikipedia](https://en.wikipedia.org/wiki/Cohen%27s_kappa)
 - [Label Studio - Quality Control](https://labelstud.io/guide/quality)
+
 
