@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-12-07 22:11&nbsp;&nbsp; [图像金字塔](/1641_Media_Image_Pyramid)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Pyramid
+- 2026-12-07 22:11&nbsp;&nbsp; [图像插值：双线性、双三次与抗混叠](/1640_Media_Image_Interpolation)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Interpolation
 - 2026-12-07 22:11&nbsp;&nbsp; [位深、动态范围与 HDR](/1639_Media_Image_HDR)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:HDR
 - 2026-12-07 22:10&nbsp;&nbsp; [PNG 无损压缩](/1638_Media_Image_Compression_PNG)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Compression :bookmark:PNG
 - 2026-12-07 22:10&nbsp;&nbsp; [JPEG 压缩](/1637_Media_Image_Compression_JPEG)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Compression :bookmark:JPEG
@@ -1609,6 +1611,8 @@
 
 #### **Updated**
 
+- 2026-12-07 22:11&nbsp;&nbsp; [图像金字塔](/1641_Media_Image_Pyramid)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Pyramid
+- 2026-12-07 22:11&nbsp;&nbsp; [图像插值：双线性、双三次与抗混叠](/1640_Media_Image_Interpolation)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Interpolation
 - 2026-12-07 22:11&nbsp;&nbsp; [位深、动态范围与 HDR](/1639_Media_Image_HDR)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:HDR
 - 2026-12-07 22:10&nbsp;&nbsp; [PNG 无损压缩](/1638_Media_Image_Compression_PNG)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Compression :bookmark:PNG
 - 2026-12-07 22:10&nbsp;&nbsp; [JPEG 压缩](/1637_Media_Image_Compression_JPEG)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Compression :bookmark:JPEG

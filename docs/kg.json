@@ -7318,6 +7318,24 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Media Image Interpolation",
+      "group": 3,
+      "title": "图像插值：双线性、双三次与抗混叠",
+      "url": "https://junxnone.github.io/aiwiki/#/1640_Media_Image_Interpolation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Media Image Pyramid",
+      "group": 3,
+      "title": "图像金字塔",
+      "url": "https://junxnone.github.io/aiwiki/#/1641_Media_Image_Pyramid",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -16812,6 +16830,20 @@
     {
       "source": "aiwiki Media Image",
       "target": "aiwiki Media Image HDR",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Media Image",
+      "target": "aiwiki Media Image Interpolation",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Media Image",
+      "target": "aiwiki Media Image Pyramid",
       "value": 3,
       "visible": true,
       "expand": true

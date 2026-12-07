@@ -254,6 +254,8 @@
       - [JPEG 压缩](/1637_Media_Image_Compression_JPEG)
       - [PNG 无损压缩](/1638_Media_Image_Compression_PNG)
     - [位深、动态范围与 HDR](/1639_Media_Image_HDR)
+    - [图像插值：双线性、双三次与抗混叠](/1640_Media_Image_Interpolation)
+    - [图像金字塔](/1641_Media_Image_Pyramid)
   - [Video 视频](/0036_Media_Video)
     - [Video Container](/0776_Media_Video_Container)
     - [Video Codec](/0770_Media_Video_Codec)
@@ -1718,4 +1720,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2211501207</sub></kbd>
+<kbd><sub>@2212301207</sub></kbd>
