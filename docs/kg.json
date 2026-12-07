@@ -7714,6 +7714,42 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Media Video RTSP",
+      "group": 3,
+      "title": "RTSP 与 RTP 协议",
+      "url": "https://junxnone.github.io/aiwiki/#/1733_Media_Video_RTSP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Media Video WebRTC",
+      "group": 3,
+      "title": "WebRTC 低延迟传输",
+      "url": "https://junxnone.github.io/aiwiki/#/1734_Media_Video_WebRTC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Media Tools DeepStream",
+      "group": 3,
+      "title": "DeepStream 与 DL Streamer：视频分析流水线",
+      "url": "https://junxnone.github.io/aiwiki/#/1735_Media_Tools_DeepStream",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM Architecture",
+      "group": 3,
+      "title": "VLM 架构：视觉编码器与投影层",
+      "url": "https://junxnone.github.io/aiwiki/#/1736_LM_VLM_Architecture",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -16898,6 +16934,20 @@
       "expand": true
     },
     {
+      "source": "aiwiki Media Video",
+      "target": "aiwiki Media Video RTSP",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Media Video",
+      "target": "aiwiki Media Video WebRTC",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki 3D Camera",
       "target": "aiwiki 3D Camera 双目",
       "value": 3,
@@ -18452,6 +18502,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki Media Tools",
+      "target": "aiwiki Media Tools DeepStream",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki 3D Algos",
       "target": "aiwiki 3D Algos Registration",
       "value": 3,
@@ -18888,6 +18945,13 @@
     {
       "source": "aiwiki LM VLM",
       "target": "aiwiki LM VLM Benchmarks",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM Architecture",
       "value": 3,
       "visible": true,
       "expand": true
