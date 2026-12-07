@@ -3,7 +3,7 @@
 | Title     | ML NNS ANN IVFPQ                                       |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:27:47Z`                                 |
-| Updated @ | `2026-12-07T14:27:47Z`                                 |
+| Updated @ | `2026-12-07T14:58:19Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1696) |
 
@@ -87,7 +87,7 @@ D, I = index.search(xq, 10)
 | HNSW     | 大（图开销） | 最快 | 高     | 内存充足、追求低延迟 |
 
 表中对比不同索引的权衡；PQ 有损，常在检索后用原始向量对候选重排序（re-ranking）补回精度。用法见
-[FAISS](Tools_FAISS)。
+[FAISS](1697_Tools_FAISS.md)。
 
 ## Reference
 
