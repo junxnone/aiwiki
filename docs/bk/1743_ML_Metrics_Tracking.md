@@ -3,7 +3,7 @@
 | Title     | ML Metrics Tracking                                    |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:43:45Z`                                 |
-| Updated @ | `2026-12-07T14:43:45Z`                                 |
+| Updated @ | `2026-12-07T15:01:29Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1743) |
 
@@ -12,7 +12,7 @@
 # 多目标跟踪指标：MOTA、MOTP、IDF1 与 HOTA
 
 多目标跟踪（MOT）同时涉及检测、定位和身份保持，没有单一指标能全面反映。不同指标侧重点不同，需组合解读。跟踪方法见
-[多目标跟踪](ML_Tasks_Image_Tracking_SORT)，检测指标见 [检测指标 AP
+[多目标跟踪](1703_ML_Tasks_Image_Tracking_SORT.md)，检测指标见 [检测指标 AP
 mAP](0382_ML_Metrics_Detection_APmAPAR.md)。
 
 ## 基础概念
@@ -105,8 +105,8 @@ print(mm.metrics.create().compute(acc, metrics=["mota", "motp", "idf1", "num_swi
 
   - MOTA 低、DetA 低：先提升检测器；
   - IDF1/AssA 低而检测好：改进关联（引入外观特征、运动模型、低分框，见
-    [ByteTrack](ML_Tasks_Image_Tracking_SORT)）；
-  - IDSW 集中在遮挡/交叉处：加强 ReID（见 [ReID](ML_Tasks_Image_ReID)）与轨迹找回。
+    [ByteTrack](1703_ML_Tasks_Image_Tracking_SORT.md)）；
+  - IDSW 集中在遮挡/交叉处：加强 ReID（见 [ReID](1699_ML_Tasks_Image_ReID.md)）与轨迹找回。
 
 ## Reference
 
