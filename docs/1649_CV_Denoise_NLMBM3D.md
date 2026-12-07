@@ -2,14 +2,14 @@
 Title | CV Denoise NLMBM3D
 -- | --
 Created @ | `2026-12-07T14:14:24Z`
-Updated @| `2026-12-07T14:14:24Z`
+Updated @| `2026-12-07T14:54:47Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1649)
 
 ---
 # 非局部均值（NLM）与 BM3D
 
-局部滤波（高斯、双边）只用邻域像素，边缘和纹理容易被抹平。非局部方法利用图像的自相似性：在整幅图中寻找相似的块来共同去噪。噪声背景见 [图像噪声模型](CV_Noise)，局部方法见 [双边滤波](0317_OpenCV_IP_Filter_bilateralFilter.md)。
+局部滤波（高斯、双边）只用邻域像素，边缘和纹理容易被抹平。非局部方法利用图像的自相似性：在整幅图中寻找相似的块来共同去噪。噪声背景见 [图像噪声模型](1648_CV_Noise.md)，局部方法见 [双边滤波](0317_OpenCV_IP_Filter_bilateralFilter.md)。
 
 ## 非局部均值 NLM
 
@@ -59,11 +59,12 @@ flowchart LR
 | BM3D | 相似块 + 变换域稀疏 | 很高（传统方法最佳） | 更慢 |
 | 深度网络 | 数据驱动 | 最高 | GPU 下快 |
 
-表中从上到下去噪质量和计算量逐步增加；深度学习方法见 [深度去噪](ML_Tasks_Image_Denoise)。BM3D 常作为深度去噪方法的对照基线。
+表中从上到下去噪质量和计算量逐步增加；深度学习方法见 [深度去噪](1708_ML_Tasks_Image_Denoise.md)。BM3D 常作为深度去噪方法的对照基线。
 
 ## Reference
 
 - [Buades et al., A non-local algorithm for image denoising](https://www.iro.umontreal.ca/~mignotte/IFT6150/Articles/Buades-NonLocal.pdf)
 - [Dabov et al., Image denoising by sparse 3-D transform-domain collaborative filtering](https://webpages.tuni.fi/foi/GCF-BM3D/)
 - [OpenCV Image Denoising](https://docs.opencv.org/4.x/d5/d69/tutorial_py_non_local_means.html)
+
 
