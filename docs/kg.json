@@ -9496,6 +9496,42 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks Image SuperResolution",
+      "group": 4,
+      "title": "图像超分辨率",
+      "url": "https://junxnone.github.io/aiwiki/#/1707_ML_Tasks_Image_SuperResolution",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Denoise",
+      "group": 4,
+      "title": "深度图像去噪",
+      "url": "https://junxnone.github.io/aiwiki/#/1708_ML_Tasks_Image_Denoise",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Deblur",
+      "group": 4,
+      "title": "运动模糊与去模糊",
+      "url": "https://junxnone.github.io/aiwiki/#/1709_ML_Tasks_Image_Deblur",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image LowLight",
+      "group": 4,
+      "title": "低光图像增强：Retinex 与深度方法",
+      "url": "https://junxnone.github.io/aiwiki/#/1710_ML_Tasks_Image_LowLight",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification LeNet",
       "group": 5,
       "title": "LeNet",
@@ -20593,6 +20629,34 @@
     {
       "source": "aiwiki ML Tasks Image",
       "target": "aiwiki ML Tasks Image Pose",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image SuperResolution",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image Denoise",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image Deblur",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image LowLight",
       "value": 4,
       "visible": true,
       "expand": true
