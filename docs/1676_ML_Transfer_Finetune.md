@@ -2,7 +2,7 @@
 Title | ML Transfer Finetune
 -- | --
 Created @ | `2026-12-07T14:21:47Z`
-Updated @| `2026-12-07T14:21:47Z`
+Updated @| `2026-12-07T14:56:32Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1676)
 
@@ -33,7 +33,7 @@ for p in m.fc.parameters(): p.requires_grad = True      # 只训练头
 
 要点：
 
-- 预处理必须与预训练一致：输入尺寸、均值/方差、通道顺序（见 [BGR 与 RGB](OpenCV_Python_NumPy)）。
+- 预处理必须与预训练一致：输入尺寸、均值/方差、通道顺序（见 [BGR 与 RGB](1665_OpenCV_Python_NumPy.md)）。
 - 替换分类头时随机初始化新层，其余载入预训练权重（`strict=False` 加载时注意打印缺失/多余键）。
 - BatchNorm：冻结主干时仍需 `model.eval()` 固定 BN 统计量，否则小批次下统计量漂移；微调时若 batch 很小，建议冻结 BN 或使用 GroupNorm。
 - 常用策略是两阶段：先训练头若干个 epoch，再解冻全部或后几层以更低学习率微调，见 [BatchNorm](0614_ML_Op_Norm_BatchNorm.md)。
@@ -65,7 +65,7 @@ opt = torch.optim.AdamW([
 - 数据增强：翻转、裁剪、颜色抖动，必要时用 Mixup / CutMix（见 [AutoAugment](0256_ML_PreP_DataAug_AutoAugment.md)）。
 - 早停与验证：用验证集监控，避免过拟合。
 - 目标域差异大（医学、遥感、工业）：解冻更多层；差异小：仅训练头。
-- 数据极少（每类几张）：使用线性探测、k-NN 或基于 CLIP 的少样本方法（见 [少样本](ML_Tasks_Image_FewShot)）。
+- 数据极少（每类几张）：使用线性探测、k-NN 或基于 CLIP 的少样本方法（见 [少样本](1702_ML_Tasks_Image_FewShot.md)）。
 - 更省资源：参数高效微调（LoRA、Adapter、VPT），冻结主干仅训练少量参数。
 
 ## 选择流程
@@ -86,4 +86,5 @@ flowchart TD
 - [Kornblith et al., Do Better ImageNet Models Transfer Better?](https://arxiv.org/abs/1805.08974)
 - [PyTorch Transfer Learning Tutorial](https://pytorch.org/tutorials/beginner/transfer_learning_tutorial.html)
 - [LoRA](0406_LM_FT_LoRA.md)
+
 
