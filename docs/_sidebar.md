@@ -293,6 +293,9 @@
     - [Moravec Corner](/0066_CV_Feature_Moravec)
     - [Harris Corner](/0067_CV_Feature_Harris)
     - [SIFT 尺度不变特征变换](/0069_CV_Feature_SIFT)
+    - [HOG 特征与行人检测](/1655_CV_Feature_HOG)
+    - [FAST、BRIEF 与 ORB](/1654_CV_Feature_ORB)
+    - [SURF 加速稳健特征](/1653_CV_Feature_SURF)
   - [Structure Tensor 结构张量](/0070_CV_StructureTensor)
   - [光流 Optical Flow](/0559_CV_OpticalFlow)
   - [Traditional Image Segmentation 传统图像分割](/0158_CV_TIS)
@@ -349,6 +352,7 @@
     - [对比度拉伸、自动曝光与白平衡](/1647_CV_Enhance_Contrast)
   - [频域滤波器](/1651_CV_FrequencyFilter)
   - [CV 技术演进史](/1629_CV_History)
+  - [特征匹配：暴力匹配与 Lowe ratio test](/1656_CV_Matching)
   - Math
     - [卷积与互相关](/1634_CV_Math_Convolution)
     - [二维 DFT 与频域滤波](/1635_CV_Math_DFT2D)
@@ -1733,4 +1737,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2215331207</sub></kbd>
+<kbd><sub>@2216271207</sub></kbd>

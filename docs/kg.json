@@ -1801,6 +1801,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki CV Matching",
+      "group": 2,
+      "title": "特征匹配：暴力匹配与 Lowe ratio test",
+      "url": "https://junxnone.github.io/aiwiki/#/1656_CV_Matching",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution",
       "group": 3,
       "title": "ML Op Convolution",
@@ -7385,6 +7394,33 @@
       "group": 3,
       "title": "非局部均值（NLM）与 BM3D",
       "url": "https://junxnone.github.io/aiwiki/#/1649_CV_Denoise_NLMBM3D",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Feature SURF",
+      "group": 3,
+      "title": "SURF 加速稳健特征",
+      "url": "https://junxnone.github.io/aiwiki/#/1653_CV_Feature_SURF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Feature ORB",
+      "group": 3,
+      "title": "FAST、BRIEF 与 ORB",
+      "url": "https://junxnone.github.io/aiwiki/#/1654_CV_Feature_ORB",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Feature HOG",
+      "group": 3,
+      "title": "HOG 特征与行人检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1655_CV_Feature_HOG",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -15030,6 +15066,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki CV",
+      "target": "aiwiki CV Matching",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki paper",
       "target": "aiwiki paper DETR",
       "value": 2,
@@ -16152,6 +16195,27 @@
     {
       "source": "aiwiki CV Feature",
       "target": "aiwiki CV Feature SIFT",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV Feature",
+      "target": "aiwiki CV Feature SURF",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV Feature",
+      "target": "aiwiki CV Feature ORB",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV Feature",
+      "target": "aiwiki CV Feature HOG",
       "value": 3,
       "visible": true,
       "expand": true

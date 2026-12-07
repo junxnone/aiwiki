@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-07 22:15&nbsp;&nbsp; [特征匹配：暴力匹配与 Lowe ratio test](/1656_CV_Matching)&nbsp;&nbsp; :bookmark:CV :bookmark:Matching
+- 2026-12-07 22:15&nbsp;&nbsp; [HOG 特征与行人检测](/1655_CV_Feature_HOG)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:HOG
+- 2026-12-07 22:15&nbsp;&nbsp; [FAST、BRIEF 与 ORB](/1654_CV_Feature_ORB)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:ORB
+- 2026-12-07 22:15&nbsp;&nbsp; [SURF 加速稳健特征](/1653_CV_Feature_SURF)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:SURF
 - 2026-12-07 22:14&nbsp;&nbsp; [小波分解与去噪](/1652_CV_Wavelet)&nbsp;&nbsp; :bookmark:CV :bookmark:Wavelet
 - 2026-12-07 22:14&nbsp;&nbsp; [频域滤波器](/1651_CV_FrequencyFilter)&nbsp;&nbsp; :bookmark:CV :bookmark:FrequencyFilter
 - 2026-12-07 22:14&nbsp;&nbsp; [连通域分析](/1650_CV_ConnectedComponents)&nbsp;&nbsp; :bookmark:CV :bookmark:ConnectedComponents
@@ -1622,6 +1626,10 @@
 
 #### **Updated**
 
+- 2026-12-07 22:15&nbsp;&nbsp; [特征匹配：暴力匹配与 Lowe ratio test](/1656_CV_Matching)&nbsp;&nbsp; :bookmark:CV :bookmark:Matching
+- 2026-12-07 22:15&nbsp;&nbsp; [HOG 特征与行人检测](/1655_CV_Feature_HOG)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:HOG
+- 2026-12-07 22:15&nbsp;&nbsp; [FAST、BRIEF 与 ORB](/1654_CV_Feature_ORB)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:ORB
+- 2026-12-07 22:15&nbsp;&nbsp; [SURF 加速稳健特征](/1653_CV_Feature_SURF)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:SURF
 - 2026-12-07 22:14&nbsp;&nbsp; [小波分解与去噪](/1652_CV_Wavelet)&nbsp;&nbsp; :bookmark:CV :bookmark:Wavelet
 - 2026-12-07 22:14&nbsp;&nbsp; [频域滤波器](/1651_CV_FrequencyFilter)&nbsp;&nbsp; :bookmark:CV :bookmark:FrequencyFilter
 - 2026-12-07 22:14&nbsp;&nbsp; [连通域分析](/1650_CV_ConnectedComponents)&nbsp;&nbsp; :bookmark:CV :bookmark:ConnectedComponents
