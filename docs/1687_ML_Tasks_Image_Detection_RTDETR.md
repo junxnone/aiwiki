@@ -2,7 +2,7 @@
 Title | ML Tasks Image Detection RTDETR
 -- | --
 Created @ | `2026-12-07T14:24:16Z`
-Updated @| `2026-12-07T14:24:16Z`
+Updated @| `2026-12-07T14:57:39Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1687)
 
@@ -79,10 +79,11 @@ from ultralytics import RTDETR
 model = RTDETR("rtdetr-l.pt"); model.predict("img.jpg")
 ```
 
-对比同类设计：[Deformable DETR](0484_paper_DeformableDETR.md)、[DINO](0483_paper_DINO.md)、[YOLO11](ML_Tasks_Image_Detection_YOLO_V11)。
+对比同类设计：[Deformable DETR](0484_paper_DeformableDETR.md)、[DINO](0483_paper_DINO.md)、[YOLO11](1684_ML_Tasks_Image_Detection_YOLO_V11.md)。
 
 ## Reference
 
 - [Zhao et al., DETRs Beat YOLOs on Real-time Object Detection](https://arxiv.org/abs/2304.08069)
 - [lyuwenyu/RT-DETR](https://github.com/lyuwenyu/RT-DETR)
+
 
