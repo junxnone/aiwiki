@@ -2,7 +2,7 @@
 Title | CV Segmentation GrabCut
 -- | --
 Created @ | `2026-12-07T14:17:52Z`
-Updated @| `2026-12-07T14:17:52Z`
+Updated @| `2026-12-07T14:55:40Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1663)
 
@@ -67,11 +67,12 @@ fg = np.where((mask == 1) | (mask == 3), 255, 0).astype(np.uint8)
 | 边界贴合边缘 | 每次需迭代，较慢（几百毫秒到秒级） |
 | 可用笔刷逐步修正 | 非语义，不知道物体是什么 |
 
-表中说明利弊。现在交互式分割多使用 [SAM](0414_LM_VLM_SAM.md) 这类基础模型，但 GrabCut 因无需训练、可解释，仍用于快速标注与抠图预处理，也和 [抠图](ML_Tasks_Image_Matting) 中的 Trimap 生成相关。
+表中说明利弊。现在交互式分割多使用 [SAM](0414_LM_VLM_SAM.md) 这类基础模型，但 GrabCut 因无需训练、可解释，仍用于快速标注与抠图预处理，也和 [抠图](1695_ML_Tasks_Image_Matting.md) 中的 Trimap 生成相关。
 
 ## Reference
 
 - [Rother et al., GrabCut: Interactive Foreground Extraction using Iterated Graph Cuts](https://www.microsoft.com/en-us/research/publication/grabcut-interactive-foreground-extraction-using-iterated-graph-cuts/)
 - [Boykov & Jolly, Interactive Graph Cuts](https://www.csd.uwo.ca/~yuri/Papers/iccv01.pdf)
 - [OpenCV GrabCut](https://docs.opencv.org/4.x/d8/d83/tutorial_py_grabcut.html)
+
 

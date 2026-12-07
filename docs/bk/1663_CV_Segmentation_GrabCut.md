@@ -3,7 +3,7 @@
 | Title     | CV Segmentation GrabCut                                |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:17:52Z`                                 |
-| Updated @ | `2026-12-07T14:17:52Z`                                 |
+| Updated @ | `2026-12-07T14:55:40Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1663) |
 
@@ -78,7 +78,7 @@ fg = np.where((mask == 1) | (mask == 3), 255, 0).astype(np.uint8)
 
 表中说明利弊。现在交互式分割多使用 [SAM](0414_LM_VLM_SAM.md) 这类基础模型，但 GrabCut
 因无需训练、可解释，仍用于快速标注与抠图预处理，也和
-[抠图](ML_Tasks_Image_Matting) 中的 Trimap 生成相关。
+[抠图](1695_ML_Tasks_Image_Matting.md) 中的 Trimap 生成相关。
 
 ## Reference
 
