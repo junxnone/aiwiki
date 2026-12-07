@@ -3,7 +3,7 @@
 | Title     | Tools Mobile NPU                                       |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:48:34Z`                                 |
-| Updated @ | `2026-12-07T14:48:34Z`                                 |
+| Updated @ | `2026-12-07T15:02:23Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1753) |
 
@@ -66,11 +66,11 @@ flowchart LR
     softmax（或使用厂商优化的 Transformer 实现）；
 2.  **替换算子**：SiLU → Hardswish / ReLU；GELU → 近似或 ReLU；`Resize`
     用最近邻/双线性（避免 `align_corners` 变体）；
-3.  **后处理拆出**：NMS、TopK、排序放到 CPU，模型只输出原始张量（与 [NMS 融合](MO_Postprocess_NMS)
-    相反：端侧 NPU 通常不支持，应拆出）；
+3.  **后处理拆出**：NMS、TopK、排序放到 CPU，模型只输出原始张量（与 [NMS
+    融合](1749_MO_Postprocess_NMS.md) 相反：端侧 NPU 通常不支持，应拆出）；
 4.  **固定形状**：固定输入分辨率与 batch=1；需要多种尺寸时导出多个模型；
 5.  **量化友好**：激活用 ReLU6 限制范围，减少离群值；QAT 比 PTQ 更稳，见
-    [端侧量化](MO_Quantization_Edge)；
+    [端侧量化](1754_MO_Quantization_Edge.md)；
 6.  **减少激活内存**：降低分辨率与通道数，使特征图尽量在片上 SRAM 内；
 7.  **用厂商模型库**：优先参考厂商已优化的模型（如 Qualcomm AI Hub 提供针对骁龙调优的模型与云端真机测试）。
 
@@ -79,7 +79,7 @@ flowchart LR
   - 查看转换日志中的“回退”算子列表和子图数量，目标是单一子图；
   - 逐层对比 NPU 输出与 CPU FP32 的误差（余弦相似度、SQNR），找出精度崩溃的层；
   - 在真机上测：首次推理（编译/加载）延迟、稳态延迟、功耗和温度（见
-    [边缘功耗约束](Hardware_Edge_PowerBudget)）；
+    [边缘功耗约束](1752_Hardware_Edge_PowerBudget.md)）；
   - 注意不同 SoC 型号、驱动版本结果可能不同，需覆盖目标机型清单；
   - 端侧大模型（LLM）：权重量化（INT4）、KV Cache 优化，高通/苹果/联发科均提供专用工具链。
 
