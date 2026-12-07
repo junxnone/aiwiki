@@ -3,7 +3,7 @@
 | Title     | CV Feature HOG                                         |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:15:29Z`                                 |
-| Updated @ | `2026-12-07T14:15:29Z`                                 |
+| Updated @ | `2026-12-07T14:55:09Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1655) |
 
@@ -53,9 +53,8 @@ $$ v\\leftarrow \\frac{v}{\\sqrt{\\lVert v\\rVert\_2^2+\\epsilon^2}} $$
 
   - 训练：以行人窗口为正样本、不含行人的随机窗口为负样本，训练线性 [SVM](0115_ML_OML_SVM.md)。
   - 难例挖掘（bootstrapping）：用初步训练的模型扫描负样本图，把误检窗口加回负样本，再训练一轮，可显著降低误检。
-  - 检测：在多尺度图像金字塔（见 [图像金字塔](Media_Image_Pyramid)）上滑动窗口，对每个窗口的 HOG
-    打分，超过阈值则保留，再用 [NMS](ML_Tasks_Image_Detection_NMS)
-    去重。
+  - 检测：在多尺度图像金字塔（见 [图像金字塔](1641_Media_Image_Pyramid.md)）上滑动窗口，对每个窗口的 HOG
+    打分，超过阈值则保留，再用 [NMS](1692_ML_Tasks_Image_Detection_NMS.md) 去重。
 
 OpenCV 内置行人检测器：
 
