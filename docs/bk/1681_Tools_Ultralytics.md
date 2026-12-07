@@ -3,7 +3,7 @@
 | Title     | Tools Ultralytics                                      |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:22:55Z`                                 |
-| Updated @ | `2026-12-07T14:22:55Z`                                 |
+| Updated @ | `2026-12-07T14:56:54Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1681) |
 
@@ -62,7 +62,7 @@ names: {0: person, 1: car}
   - 分割任务每行为 `class_id x1 y1 x2 y2 ...` 多边形顶点。
   - 其他格式（COCO、VOC）的转换见 [BBox
     Format](0488_Datasets_Image2D_Detection_BBox.md) 与
-    [格式转换](Datasets_Image2D_Format)。
+    [格式转换](1742_Datasets_Image2D_Format.md)。
 
 ## 关键训练参数
 
@@ -98,8 +98,9 @@ model.export(format="openvino", half=True)       # OpenVINO，见 OpenVINO 总�
 model.export(format="engine")                    # TensorRT
 ```
 
-导出时注意是否把 NMS 一并导出（`nms=True`），见 [NMS](ML_Tasks_Image_Detection_NMS) 与
-[OpenVINO 总览](0185_Tools_OV.md)。
+导出时注意是否把 NMS 一并导出（`nms=True`），见
+[NMS](1692_ML_Tasks_Image_Detection_NMS.md) 与 [OpenVINO
+总览](0185_Tools_OV.md)。
 
 ## Reference
 
