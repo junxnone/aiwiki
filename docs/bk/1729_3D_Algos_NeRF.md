@@ -3,7 +3,7 @@
 | Title     | 3D Algos NeRF                                          |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:39:15Z`                                 |
-| Updated @ | `2026-12-07T14:39:15Z`                                 |
+| Updated @ | `2026-12-07T15:00:32Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1729) |
 
@@ -13,7 +13,7 @@
 
 NeRF（Neural Radiance Fields，Mildenhall 等 2020）用一个 MLP
 隐式表示一个三维场景：输入空间位置和视角方向，输出该点的颜色和体密度。通过可微体渲染，只用带位姿的多视角图像训练，就能合成新视角。位姿通常由
-[SfM](3D_Algos_SfM)（COLMAP）提供。
+[SfM](1727_3D_Algos_SfM.md)（COLMAP）提供。
 
 ## 场景表示
 
@@ -104,7 +104,7 @@ MLP；因为特征表承担了存储，MLP 可以很小，所以速度极快。
 
   - 新视角合成、三维重建（用 SDF 的 NeuS、VolSDF 提取表面）、数字人、机器人场景表示。
   - 局限：需要准确位姿，动态场景困难，反光/透明物体难，训练与渲染较慢（相对于
-    [3DGS](3D_Algos_3DGS)），表面质量不如显式重建。
+    [3DGS](1730_3D_Algos_3DGS.md)），表面质量不如显式重建。
 
 ## Reference
 
