@@ -2,14 +2,14 @@
 Title | CV FrequencyFilter
 -- | --
 Created @ | `2026-12-07T14:14:32Z`
-Updated @| `2026-12-07T14:14:32Z`
+Updated @| `2026-12-07T14:54:51Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1651)
 
 ---
 # 频域滤波器
 
-在频域中直接设计传递函数，可以精确地保留或抑制某些频率。基础见 [二维 DFT 与频域滤波](CV_Math_DFT2D)，滤波器理论见 [滤波器](https://junxnone.github.io/math/#/0104_信号与傅里叶变换_滤波器)。
+在频域中直接设计传递函数，可以精确地保留或抑制某些频率。基础见 [二维 DFT 与频域滤波](1635_CV_Math_DFT2D.md)，滤波器理论见 [滤波器](https://junxnone.github.io/math/#/0104_信号与傅里叶变换_滤波器)。
 
 ## 基本流程
 
@@ -71,4 +71,5 @@ $$
 
 - [OpenCV Discrete Fourier Transform](https://docs.opencv.org/4.x/d8/d01/tutorial_discrete_fourier_transform.html)
 - [Gonzalez & Woods, Digital Image Processing, Ch.4](https://www.imageprocessingplace.com/)
+
 
