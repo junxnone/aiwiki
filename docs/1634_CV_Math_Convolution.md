@@ -2,7 +2,7 @@
 Title | CV Math Convolution
 -- | --
 Created @ | `2026-12-07T14:10:08Z`
-Updated @| `2026-12-07T14:10:08Z`
+Updated @| `2026-12-07T14:54:16Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1634)
 
@@ -67,10 +67,11 @@ $$
 - 高斯核可分离，所以 [GaussianBlur](0320_OpenCV_IP_Filter_GaussianBlur.md) 实现为两次一维滤波。
 - Sobel 核也可分离：平滑向量与差分向量的外积。
 - 判断是否可分离：对核矩阵做 SVD，若秩为 1 则可分离；近似可分离时可保留前几个奇异值。
-- 深度学习中的 [深度可分离卷积](ML_Op_Convolution_Depthwise) 沿用了类似“分解以省算力”的思路，但分解的是通道维度。
+- 深度学习中的 [深度可分离卷积](1668_ML_Op_Convolution_Depthwise.md) 沿用了类似“分解以省算力”的思路，但分解的是通道维度。
 
 ## Reference
 
 - [Convolution - Wikipedia](https://en.wikipedia.org/wiki/Convolution)
 - [OpenCV filter2D](https://docs.opencv.org/4.x/d4/d86/group__imgproc__filter.html)
+
 
