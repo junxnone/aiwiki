@@ -3,7 +3,7 @@
 | Title     | ML Op Convolution Group                                |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-07T14:20:33Z`                                 |
-| Updated @ | `2026-12-07T14:20:33Z`                                 |
+| Updated @ | `2026-12-07T14:56:13Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1672) |
 
@@ -24,7 +24,8 @@ $$ \\text{Params}=K^2\\cdot\\frac{C\_{in}}{g}\\cdot C\_{out} $$
 
   - $K$：核大小；$C\_{in},C\_{out}$：输入输出通道数；$g$：分组数
   - $g=1$ 为标准卷积；$g=C\_{in}$ 时每个通道单独卷积，即
-    [深度可分离卷积](ML_Op_Convolution_Depthwise) 中的 Depthwise 卷积
+    [深度可分离卷积](1668_ML_Op_Convolution_Depthwise.md) 中的
+    Depthwise 卷积
 
 历史：AlexNet 为了在两块 GPU 上放下模型而使用分组卷积；ResNeXt
 把它作为“基数（cardinality）”这一新维度，在相同计算量下提升精度；MobileNet、ShuffleNet
