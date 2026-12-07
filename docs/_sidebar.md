@@ -61,6 +61,7 @@
     - [Efficiency Metrics 模型效率指标](/0721_ML_Metrics_Efficiency)
     - [Cross Validation 交叉验证](/0249_ML_Metrics_CrossValidation)
     - [Statistical Significance 统计显著性](/0720_ML_Metrics_Statistics)
+    - [多目标跟踪指标：MOTA、MOTP、IDF1 与 HOTA](/1743_ML_Metrics_Tracking)
   - [NNS 最近邻搜索](/0102_ML_NNS)
     - [BSTree 二叉排序树](/0332_ML_NNS_BSTree)
     - [KDTree](/0104_ML_NNS_KDTree)
@@ -161,17 +162,21 @@
       - [DTD-Synthetic](/0482_Datasets_Image2D_DTDSynthetic)
       - [AutoML 基准数据集](/0244_Datasets_Image2D_AutoML)
       - [Edge Detection](/0098_Datasets_Image2D_EdgeDetection)
+      - [检测数据集格式：COCO、VOC、YOLO 对比与转换](/1742_Datasets_Image2D_Format)
     - [3D 数据集](/0087_Datasets_3D)
     - [Video](/0019_Datasets_Video)
     - [Audio](/0020_Datasets_Audio)
     - [NLP](/0021_Datasets_NLP)
     - [时间序列数据集](/0623_Datasets_TS)
     - [BOP](/0544_Datasets_BOP)
+    - Label
+      - [标注规范、审核与一致性度量](/1741_Datasets_Label_Guideline)
   - [标注工具](/0006_Tools_Label)
     - [LabelImg](/0250_Tools_Label_LabelImg)
     - [Labelme](/0074_Tools_Label_Labelme)
     - [CVAT](/0073_Tools_Label_CVAT)
     - [VIA - VGG Image Annotator](/0075_Tools_Label_VGG)
+    - [SAM 辅助标注与模型预标注](/1740_Tools_Label_SAMAssist)
   - [PreProcessing](/0369_ML_PreP)
     - [Data Augmentation 数据增强](/0255_ML_PreP_DataAug)
       - [Cutout](/0257_ML_PreP_DataAug_Cutout)
@@ -1834,4 +1839,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2242531207</sub></kbd>
+<kbd><sub>@2244351207</sub></kbd>

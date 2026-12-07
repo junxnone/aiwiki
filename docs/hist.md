@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-07 22:43&nbsp;&nbsp; [多目标跟踪指标：MOTA、MOTP、IDF1 与 HOTA](/1743_ML_Metrics_Tracking)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Tracking
+- 2026-12-07 22:43&nbsp;&nbsp; [检测数据集格式：COCO、VOC、YOLO 对比与转换](/1742_Datasets_Image2D_Format)&nbsp;&nbsp; :bookmark:Datasets :bookmark:Image2D :bookmark:Format
+- 2026-12-07 22:43&nbsp;&nbsp; [标注规范、审核与一致性度量](/1741_Datasets_Label_Guideline)&nbsp;&nbsp; :bookmark:Datasets :bookmark:Label :bookmark:Guideline
+- 2026-12-07 22:43&nbsp;&nbsp; [SAM 辅助标注与模型预标注](/1740_Tools_Label_SAMAssist)&nbsp;&nbsp; :bookmark:Tools :bookmark:Label :bookmark:SAMAssist
 - 2026-12-07 22:42&nbsp;&nbsp; [视频扩散模型](/1739_LM_Diffusion_Video)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:Video
 - 2026-12-07 22:42&nbsp;&nbsp; [GAN 基础](/1738_ML_Generative_GAN)&nbsp;&nbsp; :bookmark:ML :bookmark:Generative :bookmark:GAN
 - 2026-12-07 22:42&nbsp;&nbsp; [文档 VQA 与图表理解](/1737_LM_VLM_DocVQA)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:DocVQA
@@ -1709,6 +1713,10 @@
 
 #### **Updated**
 
+- 2026-12-07 22:43&nbsp;&nbsp; [多目标跟踪指标：MOTA、MOTP、IDF1 与 HOTA](/1743_ML_Metrics_Tracking)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Tracking
+- 2026-12-07 22:43&nbsp;&nbsp; [检测数据集格式：COCO、VOC、YOLO 对比与转换](/1742_Datasets_Image2D_Format)&nbsp;&nbsp; :bookmark:Datasets :bookmark:Image2D :bookmark:Format
+- 2026-12-07 22:43&nbsp;&nbsp; [标注规范、审核与一致性度量](/1741_Datasets_Label_Guideline)&nbsp;&nbsp; :bookmark:Datasets :bookmark:Label :bookmark:Guideline
+- 2026-12-07 22:43&nbsp;&nbsp; [SAM 辅助标注与模型预标注](/1740_Tools_Label_SAMAssist)&nbsp;&nbsp; :bookmark:Tools :bookmark:Label :bookmark:SAMAssist
 - 2026-12-07 22:42&nbsp;&nbsp; [视频扩散模型](/1739_LM_Diffusion_Video)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:Video
 - 2026-12-07 22:42&nbsp;&nbsp; [GAN 基础](/1738_ML_Generative_GAN)&nbsp;&nbsp; :bookmark:ML :bookmark:Generative :bookmark:GAN
 - 2026-12-07 22:42&nbsp;&nbsp; [文档 VQA 与图表理解](/1737_LM_VLM_DocVQA)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:DocVQA

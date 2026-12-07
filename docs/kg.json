@@ -7777,6 +7777,42 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools Label SAMAssist",
+      "group": 3,
+      "title": "SAM 辅助标注与模型预标注",
+      "url": "https://junxnone.github.io/aiwiki/#/1740_Tools_Label_SAMAssist",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Datasets Label Guideline",
+      "group": 3,
+      "title": "标注规范、审核与一致性度量",
+      "url": "https://junxnone.github.io/aiwiki/#/1741_Datasets_Label_Guideline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Datasets Image2D Format",
+      "group": 3,
+      "title": "检测数据集格式：COCO、VOC、YOLO 对比与转换",
+      "url": "https://junxnone.github.io/aiwiki/#/1742_Datasets_Image2D_Format",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Metrics Tracking",
+      "group": 3,
+      "title": "多目标跟踪指标：MOTA、MOTP、IDF1 与 HOTA",
+      "url": "https://junxnone.github.io/aiwiki/#/1743_ML_Metrics_Tracking",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -16800,6 +16836,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki Tools Label",
+      "target": "aiwiki Tools Label SAMAssist",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML AutoML",
       "target": "aiwiki ML AutoML HPO",
       "value": 3,
@@ -16928,6 +16971,13 @@
     {
       "source": "aiwiki Datasets Image2D",
       "target": "aiwiki Datasets Image2D DTDSynthetic",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Datasets Image2D",
+      "target": "aiwiki Datasets Image2D Format",
       "value": 3,
       "visible": true,
       "expand": true
@@ -17201,6 +17251,13 @@
     {
       "source": "aiwiki ML Metrics",
       "target": "aiwiki ML Metrics Efficiency",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Metrics",
+      "target": "aiwiki ML Metrics Tracking",
       "value": 3,
       "visible": true,
       "expand": true
