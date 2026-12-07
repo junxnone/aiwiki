@@ -2,7 +2,7 @@
 Title | ML SSL DINOv2
 -- | --
 Created @ | `2026-12-07T14:21:59Z`
-Updated @| `2026-12-07T14:21:59Z`
+Updated @| `2026-12-07T14:56:45Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1679)
 
@@ -69,16 +69,17 @@ patch = model.forward_features(img)["x_norm_patchtokens"]   # patch 特征
 
 - 图像检索 / 相似度（直接用 CLS 特征，见 [图像检索](0278_ML_Tasks_Image_Retrieval.md)）。
 - 语义分割、深度估计（冻结骨干 + 线性/DPT 头）。
-- 异常检测中作为特征提取器；[Depth Anything](ML_Tasks_Image_Depth) 的编码器也是 DINOv2。
-- 少样本分类与检索，见 [线性探测](ML_Transfer_Finetune)。
+- 异常检测中作为特征提取器；[Depth Anything](1711_ML_Tasks_Image_Depth.md) 的编码器也是 DINOv2。
+- 少样本分类与检索，见 [线性探测](1676_ML_Transfer_Finetune.md)。
 
 ## 与其他自监督方法
 
-对比学习见 [SimCLR 与 MoCo](ML_SSL_Contrastive)，掩码重建见 [MAE](ML_SSL_MAE)。DINOv2 的特点：不依赖负样本、线性可分性好、密集特征质量高，而 MAE 更适合微调。
+对比学习见 [SimCLR 与 MoCo](1677_ML_SSL_Contrastive.md)，掩码重建见 [MAE](1678_ML_SSL_MAE.md)。DINOv2 的特点：不依赖负样本、线性可分性好、密集特征质量高，而 MAE 更适合微调。
 
 ## Reference
 
 - [Caron et al., Emerging Properties in Self-Supervised Vision Transformers (DINO)](https://arxiv.org/abs/2104.14294)
 - [Oquab et al., DINOv2: Learning Robust Visual Features without Supervision](https://arxiv.org/abs/2304.07193)
 - [facebookresearch/dinov2](https://github.com/facebookresearch/dinov2)
+
 
