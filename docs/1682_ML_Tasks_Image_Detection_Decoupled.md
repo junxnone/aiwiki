@@ -2,7 +2,7 @@
 Title | ML Tasks Image Detection Decoupled
 -- | --
 Created @ | `2026-12-07T14:22:59Z`
-Updated @| `2026-12-07T14:22:59Z`
+Updated @| `2026-12-07T14:56:58Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1682)
 
@@ -33,11 +33,11 @@ flowchart LR
 
 Anchor-Based 方法需要预设一组先验框，缺点：
 
-- 需要对数据集聚类调参（见 [Anchor 设计](ML_Tasks_Image_Detection_Anchor)）。
+- 需要对数据集聚类调参（见 [Anchor 设计](1691_ML_Tasks_Image_Detection_Anchor.md)）。
 - 每个位置有多个 anchor，预测数量多，增加后处理压力。
 - 对形状极端的目标泛化差。
 
-Anchor-Free 直接回归每个位置到目标框四条边的距离（或框中心偏移和宽高），不再依赖 anchor 形状，例如 [FCOS](ML_Tasks_Image_Detection_FCOS)、[CenterNet](ML_Tasks_Image_Detection_CenterNet)。YOLOX 每个位置只预测一个框，预测量减少为原来的 1/3，且无需调整 anchor。
+Anchor-Free 直接回归每个位置到目标框四条边的距离（或框中心偏移和宽高），不再依赖 anchor 形状，例如 [FCOS](1685_ML_Tasks_Image_Detection_FCOS.md)、[CenterNet](1686_ML_Tasks_Image_Detection_CenterNet.md)。YOLOX 每个位置只预测一个框，预测量减少为原来的 1/3，且无需调整 anchor。
 
 ## 标签分配：SimOTA
 
@@ -79,4 +79,5 @@ $$
 
 - [Ge et al., YOLOX: Exceeding YOLO Series in 2021](https://arxiv.org/abs/2107.08430)
 - [Feng et al., TOOD: Task-aligned One-stage Object Detection](https://arxiv.org/abs/2108.07755)
+
 
