@@ -2,14 +2,14 @@
 Title | OpenCV Test MultiBackend
 -- | --
 Created @ | `2026-12-08T08:08:33Z`
-Updated @| `2026-12-08T08:08:33Z`
+Updated @| `2026-12-08T08:12:04Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1784)
 
 ---
 # 多后端测试
 
-一个算子往往有多条实现路径：标量、SIMD 各 ISA 版本、HAL（IPP/Carotene/KleidiCV/RVV…）、OpenCL、CUDA、DNN 的不同后端。同一份精度/性能测试要在每条路径上运行，才能保证“换后端结果一致”。本文汇总 OpenCV 里各后端的测试写法与运行方式。前置：[测试体系总览](OpenCV_Test_Overview)、[ts 框架](OpenCV_Test_TSFramework)。
+一个算子往往有多条实现路径：标量、SIMD 各 ISA 版本、HAL（IPP/Carotene/KleidiCV/RVV…）、OpenCL、CUDA、DNN 的不同后端。同一份精度/性能测试要在每条路径上运行，才能保证“换后端结果一致”。本文汇总 OpenCV 里各后端的测试写法与运行方式。前置：[测试体系总览](1780_OpenCV_Test_Overview.md)、[ts 框架](1781_OpenCV_Test_TSFramework.md)。
 
 ## 路径与开关
 
@@ -17,7 +17,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1784)
 |---|---|---|
 | SIMD 多 ISA | `OPENCV_CPU_DISABLE=AVX2,…` 逐级禁用；`setUseOptimized(false)` | `ts.hpp` |
 | IPP | `OPENCV_IPP=disabled\|sse42\|avx2`；`ipp::setUseIPP(false)` | — |
-| HAL | 编译期绑定，需要重新构建（见 [HAL](OpenCV_HAL_Replacement)，CI 有 “no-HAL” 构建） | — |
+| HAL | 编译期绑定，需要重新构建（见 [HAL](1770_OpenCV_HAL_Replacement.md)，CI 有 “no-HAL” 构建） | — |
 | OpenCL | `ocl::setUseOpenCL(false)`；输入输出用 `UMat` | `ocl_test.hpp`、`ocl_perf.hpp` |
 | CUDA | `cuda::GpuMat`、`--cuda_device` | `cuda_test.hpp`、`cuda_perf.hpp` |
 | DNN 后端 | `setPreferableBackend/Target` | dnn 模块的 `test_common.hpp` |
@@ -44,7 +44,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1784)
 #define OCL_RNG_SEED 123456
 ```
 
-范式（`imgproc/test/ocl/test_filters.cpp`，详见 [OpenCL 验证](OpenCV_OpenCL_DebugVerify)）：
+范式（`imgproc/test/ocl/test_filters.cpp`，详见 [OpenCL 验证](1778_OpenCV_OpenCL_DebugVerify.md)）：
 
 ```cpp
 OCL_TEST_P(LaplacianTest, Accuracy)
@@ -76,7 +76,7 @@ OCL_TEST_P(LaplacianTest, Accuracy)
 
 `safeFinish()` 在每次计时前后 `finish` 队列，保证测到的是 kernel 的**完成**时间而不是入队时间。`checkDeviceMaxMemoryAllocSize(size, type)` 用于在设备显存不足时跳过大用例。目录：`modules/<m>/perf/opencl/*.cpp`；示例见 `imgproc/perf/opencl/perf_filters.cpp`：`UMat src(srcSize, type), dst(...); declare.in(src, WARMUP_RNG).out(dst); OCL_TEST_CYCLE() cv::blur(src, dst, ...); SANITY_CHECK(dst, eps);`。
 
-新增算子的完整流程见 [把 CPU 算子改写成 OpenCL 算子](OpenCV_OpenCL_PortOperator)。
+新增算子的完整流程见 [把 CPU 算子改写成 OpenCL 算子](1779_OpenCV_OpenCL_PortOperator.md)。
 
 ## CUDA 测试
 
@@ -98,10 +98,10 @@ dnn 模块的测试用“后端 × 目标”参数化：公共辅助在 `modules
 
 ## SIMD 与 HAL 的一致性
 
-- **SIMD**：用 `OPENCV_CPU_DISABLE` 逐级禁用 ISA 各跑一次测试（见 [多 ISA 验证](OpenCV_SIMD_Verification)）；内部指令测试 `hal_intrin*` 已按 ISA 分派；
+- **SIMD**：用 `OPENCV_CPU_DISABLE` 逐级禁用 ISA 各跑一次测试（见 [多 ISA 验证](1765_OpenCV_SIMD_Verification.md)）；内部指令测试 `hal_intrin*` 已按 ISA 分派；
 - **IPP**：`OPENCV_IPP=disabled` 与默认各跑一次；整数算子逐位比较，浮点算子允许容差；`perf_ipp_check`（仅 HAVE_IPP 构建）检查 IPP 调用是否失败；
 - **HAL**：构建时启用/禁用该 HAL 各一次；CI 里有 “Linux-no-HAL” 任务（`.github/workflows/PR-4.x.yaml`）专门验证无 HAL 时的行为；
-- **并行**：`--test_threads=1` 与默认线程数各一次；`OPENCV_PARALLEL_BACKEND` 切换后端（见 [并行配置](OpenCV_ParallelFor_Config)）；
+- **并行**：`--test_threads=1` 与默认线程数各一次；`OPENCV_PARALLEL_BACKEND` 切换后端（见 [并行配置](1767_OpenCV_ParallelFor_Config.md)）；
 - 一个脚本化的一致性矩阵示例：
 
 ```bash
