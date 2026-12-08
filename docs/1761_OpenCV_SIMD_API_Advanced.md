@@ -2,14 +2,14 @@
 Title | OpenCV SIMD API Advanced
 -- | --
 Created @ | `2026-12-08T08:05:20Z`
-Updated @| `2026-12-08T08:05:20Z`
+Updated @| `2026-12-08T08:09:26Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1761)
 
 ---
 # 进阶 API：转换、重排、点积与查表
 
-承接 [基础 API](OpenCV_SIMD_API_Basic)：本文覆盖实际算子里频繁出现、也最容易写错的部分——类型扩宽与打包、重排、点积、取整与转换、查表。规格以 `intrin_cpp.hpp` 文档为准。
+承接 [基础 API](1760_OpenCV_SIMD_API_Basic.md)：本文覆盖实际算子里频繁出现、也最容易写错的部分——类型扩宽与打包、重排、点积、取整与转换、查表。规格以 `intrin_cpp.hpp` 文档为准。
 
 ## 扩宽与打包
 
