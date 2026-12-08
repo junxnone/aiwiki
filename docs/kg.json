@@ -8065,6 +8065,51 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki OpenCV OpenCL DebugVerify",
+      "group": 3,
+      "title": "性能剖析、调试与精度对齐",
+      "url": "https://junxnone.github.io/aiwiki/#/1778_OpenCV_OpenCL_DebugVerify",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV OpenCL PortOperator",
+      "group": 3,
+      "title": "把 CPU 算子改写成 OpenCL 算子",
+      "url": "https://junxnone.github.io/aiwiki/#/1779_OpenCV_OpenCL_PortOperator",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Test Overview",
+      "group": 3,
+      "title": "测试体系总览",
+      "url": "https://junxnone.github.io/aiwiki/#/1780_OpenCV_Test_Overview",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Test TSFramework",
+      "group": 3,
+      "title": "ts 测试框架",
+      "url": "https://junxnone.github.io/aiwiki/#/1781_OpenCV_Test_TSFramework",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Test Accuracy",
+      "group": 3,
+      "title": "精度测试写法",
+      "url": "https://junxnone.github.io/aiwiki/#/1782_OpenCV_Test_Accuracy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -19111,6 +19156,20 @@
     {
       "source": "aiwiki OpenCV OpenCL",
       "target": "aiwiki OpenCV OpenCL KernelTuning",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV OpenCL",
+      "target": "aiwiki OpenCV OpenCL DebugVerify",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV OpenCL",
+      "target": "aiwiki OpenCV OpenCL PortOperator",
       "value": 3,
       "visible": true,
       "expand": true

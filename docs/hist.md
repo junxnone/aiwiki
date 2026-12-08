@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-12-08 16:08&nbsp;&nbsp; [精度测试写法](/1782_OpenCV_Test_Accuracy)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Accuracy
+- 2026-12-08 16:08&nbsp;&nbsp; [ts 测试框架](/1781_OpenCV_Test_TSFramework)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:TSFramework
+- 2026-12-08 16:07&nbsp;&nbsp; [测试体系总览](/1780_OpenCV_Test_Overview)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Overview
+- 2026-12-08 16:07&nbsp;&nbsp; [把 CPU 算子改写成 OpenCL 算子](/1779_OpenCV_OpenCL_PortOperator)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:PortOperator
+- 2026-12-08 16:07&nbsp;&nbsp; [性能剖析、调试与精度对齐](/1778_OpenCV_OpenCL_DebugVerify)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:DebugVerify
 - 2026-12-08 16:07&nbsp;&nbsp; [kernel 调优](/1777_OpenCV_OpenCL_KernelTuning)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelTuning
 - 2026-12-08 16:07&nbsp;&nbsp; [kernel 解析](/1776_OpenCV_OpenCL_KernelWalkthrough)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelWalkthrough
 - 2026-12-08 16:07&nbsp;&nbsp; [kernel 的嵌入、编译与缓存](/1775_OpenCV_OpenCL_KernelBuild)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelBuild
@@ -1747,6 +1752,11 @@
 
 #### **Updated**
 
+- 2026-12-08 16:08&nbsp;&nbsp; [精度测试写法](/1782_OpenCV_Test_Accuracy)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Accuracy
+- 2026-12-08 16:08&nbsp;&nbsp; [ts 测试框架](/1781_OpenCV_Test_TSFramework)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:TSFramework
+- 2026-12-08 16:07&nbsp;&nbsp; [测试体系总览](/1780_OpenCV_Test_Overview)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Overview
+- 2026-12-08 16:07&nbsp;&nbsp; [把 CPU 算子改写成 OpenCL 算子](/1779_OpenCV_OpenCL_PortOperator)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:PortOperator
+- 2026-12-08 16:07&nbsp;&nbsp; [性能剖析、调试与精度对齐](/1778_OpenCV_OpenCL_DebugVerify)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:DebugVerify
 - 2026-12-08 16:07&nbsp;&nbsp; [kernel 调优](/1777_OpenCV_OpenCL_KernelTuning)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelTuning
 - 2026-12-08 16:07&nbsp;&nbsp; [kernel 解析](/1776_OpenCV_OpenCL_KernelWalkthrough)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelWalkthrough
 - 2026-12-08 16:07&nbsp;&nbsp; [kernel 的嵌入、编译与缓存](/1775_OpenCV_OpenCL_KernelBuild)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelBuild

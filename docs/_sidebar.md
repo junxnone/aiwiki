@@ -398,10 +398,12 @@
         - [IPP 的接入方式与开关](/1769_OpenCV_IPP_Integration)
       - [OpenCV with OpenCL](/0432_OpenCV_OpenCL)
         - [OpenCL 加速架构](/1772_OpenCV_OpenCL_Architecture)
+        - [性能剖析、调试与精度对齐](/1778_OpenCV_OpenCL_DebugVerify)
         - [算子如何走到 OpenCL](/1774_OpenCV_OpenCL_Dispatch)
         - [kernel 的嵌入、编译与缓存](/1775_OpenCV_OpenCL_KernelBuild)
         - [kernel 调优](/1777_OpenCV_OpenCL_KernelTuning)
         - [kernel 解析](/1776_OpenCV_OpenCL_KernelWalkthrough)
+        - [把 CPU 算子改写成 OpenCL 算子](/1779_OpenCV_OpenCL_PortOperator)
         - [UMat 内存模型](/1773_OpenCV_OpenCL_UMat)
       - [TAPI - Transparent API](/0436_OpenCV_TAPI)
       - [G-API - Graph API](/0439_OpenCV_GAPI)
@@ -417,6 +419,10 @@
       - [Universal Intrinsics 设计与文件组织](/1759_OpenCV_SIMD_Overview)
       - [从标量到 SIMD 的算子改写](/1764_OpenCV_SIMD_Practice)
       - [多 ISA 一致性验证](/1765_OpenCV_SIMD_Verification)
+    - Test
+      - [精度测试写法](/1782_OpenCV_Test_Accuracy)
+      - [测试体系总览](/1780_OpenCV_Test_Overview)
+      - [ts 测试框架](/1781_OpenCV_Test_TSFramework)
 - [视觉任务 Image Tasks](/0420_ML_Tasks_Image)
   - [视觉任务对照与选型](/1628_ML_Tasks_Image_TaskTable)
   - [状态空间模型用于视觉](/1675_ML_Tasks_Image_Vision_Mamba)
@@ -1856,4 +1862,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1608121208</sub></kbd>
+<kbd><sub>@1608501208</sub></kbd>
