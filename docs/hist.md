@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-08 18:44&nbsp;&nbsp; [API 边界、ABI 与弃用策略](/1791_OpenCV_Architecture_API)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Architecture :bookmark:API
+- 2026-12-08 18:44&nbsp;&nbsp; [模块依赖与源码目录](/1790_OpenCV_Architecture_Modules)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Architecture :bookmark:Modules
+- 2026-12-08 18:44&nbsp;&nbsp; [版本演进与仓库分工](/1789_OpenCV_Overview_Versions)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Overview :bookmark:Versions
+- 2026-12-08 18:44&nbsp;&nbsp; [工程工具：CMake、Git 与调试入门](/1788_OpenCV_Prerequisite_Tools)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Tools
+- 2026-12-08 18:44&nbsp;&nbsp; [数值与精度：浮点、定点、饱和与 bit-exact](/1787_OpenCV_Prerequisite_Numeric)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Numeric
+- 2026-12-08 18:44&nbsp;&nbsp; [体系结构：cache、对齐、伪共享与多线程可见性](/1786_OpenCV_Prerequisite_Arch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Arch
 - 2026-12-08 16:08&nbsp;&nbsp; [质量保障：Sanitizer、覆盖率、fuzz 与 CI](/1785_OpenCV_Test_Quality)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Quality
 - 2026-12-08 16:08&nbsp;&nbsp; [多后端测试](/1784_OpenCV_Test_MultiBackend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:MultiBackend
 - 2026-12-08 16:08&nbsp;&nbsp; [性能测试写法](/1783_OpenCV_PerfTest_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:PerfTest :bookmark:Writing
@@ -1755,6 +1761,12 @@
 
 #### **Updated**
 
+- 2026-12-08 18:44&nbsp;&nbsp; [API 边界、ABI 与弃用策略](/1791_OpenCV_Architecture_API)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Architecture :bookmark:API
+- 2026-12-08 18:44&nbsp;&nbsp; [模块依赖与源码目录](/1790_OpenCV_Architecture_Modules)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Architecture :bookmark:Modules
+- 2026-12-08 18:44&nbsp;&nbsp; [版本演进与仓库分工](/1789_OpenCV_Overview_Versions)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Overview :bookmark:Versions
+- 2026-12-08 18:44&nbsp;&nbsp; [工程工具：CMake、Git 与调试入门](/1788_OpenCV_Prerequisite_Tools)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Tools
+- 2026-12-08 18:44&nbsp;&nbsp; [数值与精度：浮点、定点、饱和与 bit-exact](/1787_OpenCV_Prerequisite_Numeric)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Numeric
+- 2026-12-08 18:44&nbsp;&nbsp; [体系结构：cache、对齐、伪共享与多线程可见性](/1786_OpenCV_Prerequisite_Arch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Arch
 - 2026-12-08 16:12&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
 - 2026-12-08 16:12&nbsp;&nbsp; [质量保障：Sanitizer、覆盖率、fuzz 与 CI](/1785_OpenCV_Test_Quality)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Quality
 - 2026-12-08 16:12&nbsp;&nbsp; [多后端测试](/1784_OpenCV_Test_MultiBackend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:MultiBackend

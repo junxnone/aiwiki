@@ -423,6 +423,15 @@
         - [质量保障：Sanitizer、覆盖率、fuzz 与 CI](/1785_OpenCV_Test_Quality)
     - [Debug OpenCV](/0434_OpenCV_Debug)
     - [OpenCV js](/0339_OpenCV_js)
+    - Architecture
+      - [API 边界、ABI 与弃用策略](/1791_OpenCV_Architecture_API)
+      - [模块依赖与源码目录](/1790_OpenCV_Architecture_Modules)
+    - Overview
+      - [版本演进与仓库分工](/1789_OpenCV_Overview_Versions)
+    - Prerequisite
+      - [体系结构：cache、对齐、伪共享与多线程可见性](/1786_OpenCV_Prerequisite_Arch)
+      - [数值与精度：浮点、定点、饱和与 bit-exact](/1787_OpenCV_Prerequisite_Numeric)
+      - [工程工具：CMake、Git 与调试入门](/1788_OpenCV_Prerequisite_Tools)
 - [视觉任务 Image Tasks](/0420_ML_Tasks_Image)
   - [视觉任务对照与选型](/1628_ML_Tasks_Image_TaskTable)
   - [状态空间模型用于视觉](/1675_ML_Tasks_Image_Vision_Mamba)
@@ -1862,4 +1871,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1613371208</sub></kbd>
+<kbd><sub>@1845271208</sub></kbd>

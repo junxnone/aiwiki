@@ -8137,6 +8137,60 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki OpenCV Prerequisite Arch",
+      "group": 3,
+      "title": "体系结构：cache、对齐、伪共享与多线程可见性",
+      "url": "https://junxnone.github.io/aiwiki/#/1786_OpenCV_Prerequisite_Arch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Prerequisite Numeric",
+      "group": 3,
+      "title": "数值与精度：浮点、定点、饱和与 bit-exact",
+      "url": "https://junxnone.github.io/aiwiki/#/1787_OpenCV_Prerequisite_Numeric",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Prerequisite Tools",
+      "group": 3,
+      "title": "工程工具：CMake、Git 与调试入门",
+      "url": "https://junxnone.github.io/aiwiki/#/1788_OpenCV_Prerequisite_Tools",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Overview Versions",
+      "group": 3,
+      "title": "版本演进与仓库分工",
+      "url": "https://junxnone.github.io/aiwiki/#/1789_OpenCV_Overview_Versions",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Architecture Modules",
+      "group": 3,
+      "title": "模块依赖与源码目录",
+      "url": "https://junxnone.github.io/aiwiki/#/1790_OpenCV_Architecture_Modules",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Architecture API",
+      "group": 3,
+      "title": "API 边界、ABI 与弃用策略",
+      "url": "https://junxnone.github.io/aiwiki/#/1791_OpenCV_Architecture_API",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
