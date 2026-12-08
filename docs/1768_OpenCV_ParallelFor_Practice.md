@@ -2,14 +2,14 @@
 Title | OpenCV ParallelFor Practice
 -- | --
 Created @ | `2026-12-08T08:06:18Z`
-Updated @| `2026-12-08T08:06:18Z`
+Updated @| `2026-12-08T08:10:21Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1768)
 
 ---
 # 为串行算子加并行
 
-把一个串行算子变成并行，本身只是把循环套进 `parallel_for_`；难的是粒度、数据竞争、嵌套与与 SIMD 的配合。本文给出流程与检查清单。机制见 [实现篇](OpenCV_ParallelFor_Framework)、[配置篇](OpenCV_ParallelFor_Config)。
+把一个串行算子变成并行，本身只是把循环套进 `parallel_for_`；难的是粒度、数据竞争、嵌套与与 SIMD 的配合。本文给出流程与检查清单。机制见 [实现篇](1766_OpenCV_ParallelFor_Framework.md)、[配置篇](1767_OpenCV_ParallelFor_Config.md)。
 
 ## 流程
 
@@ -18,7 +18,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1768)
 3. **写循环体**：处理 `Range(r.start, r.end)` 内的行；
 4. **选 `nstripes`**：见下；
 5. **去掉共享可变状态**：每个条带用自己的局部变量或 `AutoBuffer`，最后合并；
-6. **与 SIMD 配合**：并行在**外层**（行），向量化在**内层**（列），见 [基础 API](OpenCV_SIMD_API_Basic)；
+6. **与 SIMD 配合**：并行在**外层**（行），向量化在**内层**（列），见 [基础 API](1760_OpenCV_SIMD_API_Basic.md)；
 7. **测试**：单线程（`setNumThreads(1)`）与多线程结果一致；多次运行、不同线程数、TSAN。
 
 ## 骨架
@@ -46,7 +46,7 @@ OpenCV 源码里的常用写法是同样的模式：定义一个继承 `Parallel
 
 ## 选 nstripes
 
-- 默认（-1）按每行一个条带，行数大（几千）时调度器会按引导式切块（见 [实现篇](OpenCV_ParallelFor_Framework)），一般没问题；
+- 默认（-1）按每行一个条带，行数大（几千）时调度器会按引导式切块（见 [实现篇](1766_OpenCV_ParallelFor_Framework.md)），一般没问题；
 - 每行很短（几十像素）或每行计算很轻：显式传大一点的粒度，如 `nstripes = rows / 4` 或按字节数估算；
 - 每行开销很大（大核卷积）：默认即可，条带多利于负载均衡；
 - 工作量不均匀（如按内容变化的算法）：条带数设为线程数的 4 倍以上。
@@ -62,7 +62,7 @@ OpenCV 源码里的常用写法是同样的模式：定义一个继承 `Parallel
 | 写 `std::vector<bool>` | 位压缩导致相邻元素写共享一个字节 | 改用 `std::vector<uchar>` |
 | 伪共享 | 多个线程写同一缓存行（如每线程一个计数器放在相邻位置） | 对齐到 64 字节/填充（OpenCV 的线程池计数器就用 `int64 dummy[8]` 隔开） |
 
-排查工具：ThreadSanitizer（`-fsanitize=thread`，见 [质量保障](OpenCV_Test_Quality)）；固定 `setNumThreads(1)` 对比结果；用不同线程数（2、3、7）跑，奇数线程数更容易暴露切分边界 bug。
+排查工具：ThreadSanitizer（`-fsanitize=thread`，见 [质量保障](1785_OpenCV_Test_Quality.md)）；固定 `setNumThreads(1)` 对比结果；用不同线程数（2、3、7）跑，奇数线程数更容易暴露切分边界 bug。
 
 ## 嵌套并行
 
@@ -91,7 +91,7 @@ OpenCV 的 `parallel_for_` **嵌套时内层串行**（全局原子标志），�
 - [ ] 串行与并行（线程数 1/2/N）逐位或在容差内一致
 - [ ] 小图像（比如 8×8）不崩溃，且没有明显变慢（必要时增加最小工作量阈值）
 - [ ] TSAN 无报告
-- [ ] 性能测试覆盖线程数 1 与默认线程数，对比并行效率，见 [性能测试](OpenCV_PerfTest_Writing)
+- [ ] 性能测试覆盖线程数 1 与默认线程数，对比并行效率，见 [性能测试](1783_OpenCV_PerfTest_Writing.md)
 - [ ] 与 `cv::setNumThreads(1)` 和嵌套调用下行为正确
 
 ## Reference
