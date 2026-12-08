@@ -8038,6 +8038,33 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki OpenCV OpenCL KernelBuild",
+      "group": 3,
+      "title": "kernel 的嵌入、编译与缓存",
+      "url": "https://junxnone.github.io/aiwiki/#/1775_OpenCV_OpenCL_KernelBuild",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV OpenCL KernelWalkthrough",
+      "group": 3,
+      "title": "kernel 解析",
+      "url": "https://junxnone.github.io/aiwiki/#/1776_OpenCV_OpenCL_KernelWalkthrough",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV OpenCL KernelTuning",
+      "group": 3,
+      "title": "kernel 调优",
+      "url": "https://junxnone.github.io/aiwiki/#/1777_OpenCV_OpenCL_KernelTuning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -19063,6 +19090,27 @@
     {
       "source": "aiwiki OpenCV OpenCL",
       "target": "aiwiki OpenCV OpenCL Dispatch",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV OpenCL",
+      "target": "aiwiki OpenCV OpenCL KernelBuild",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV OpenCL",
+      "target": "aiwiki OpenCV OpenCL KernelWalkthrough",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV OpenCL",
+      "target": "aiwiki OpenCV OpenCL KernelTuning",
       "value": 3,
       "visible": true,
       "expand": true

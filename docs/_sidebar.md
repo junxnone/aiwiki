@@ -399,6 +399,9 @@
       - [OpenCV with OpenCL](/0432_OpenCV_OpenCL)
         - [OpenCL 加速架构](/1772_OpenCV_OpenCL_Architecture)
         - [算子如何走到 OpenCL](/1774_OpenCV_OpenCL_Dispatch)
+        - [kernel 的嵌入、编译与缓存](/1775_OpenCV_OpenCL_KernelBuild)
+        - [kernel 调优](/1777_OpenCV_OpenCL_KernelTuning)
+        - [kernel 解析](/1776_OpenCV_OpenCL_KernelWalkthrough)
         - [UMat 内存模型](/1773_OpenCV_OpenCL_UMat)
       - [TAPI - Transparent API](/0436_OpenCV_TAPI)
       - [G-API - Graph API](/0439_OpenCV_GAPI)
@@ -1853,4 +1856,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1607461208</sub></kbd>
+<kbd><sub>@1608121208</sub></kbd>

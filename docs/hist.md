@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-08 16:07&nbsp;&nbsp; [kernel 调优](/1777_OpenCV_OpenCL_KernelTuning)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelTuning
+- 2026-12-08 16:07&nbsp;&nbsp; [kernel 解析](/1776_OpenCV_OpenCL_KernelWalkthrough)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelWalkthrough
+- 2026-12-08 16:07&nbsp;&nbsp; [kernel 的嵌入、编译与缓存](/1775_OpenCV_OpenCL_KernelBuild)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelBuild
 - 2026-12-08 16:07&nbsp;&nbsp; [算子如何走到 OpenCL](/1774_OpenCV_OpenCL_Dispatch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:Dispatch
 - 2026-12-08 16:07&nbsp;&nbsp; [UMat 内存模型](/1773_OpenCV_OpenCL_UMat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:UMat
 - 2026-12-08 16:06&nbsp;&nbsp; [OpenCL 加速架构](/1772_OpenCV_OpenCL_Architecture)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:Architecture
@@ -1744,6 +1747,9 @@
 
 #### **Updated**
 
+- 2026-12-08 16:07&nbsp;&nbsp; [kernel 调优](/1777_OpenCV_OpenCL_KernelTuning)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelTuning
+- 2026-12-08 16:07&nbsp;&nbsp; [kernel 解析](/1776_OpenCV_OpenCL_KernelWalkthrough)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelWalkthrough
+- 2026-12-08 16:07&nbsp;&nbsp; [kernel 的嵌入、编译与缓存](/1775_OpenCV_OpenCL_KernelBuild)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelBuild
 - 2026-12-08 16:07&nbsp;&nbsp; [算子如何走到 OpenCL](/1774_OpenCV_OpenCL_Dispatch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:Dispatch
 - 2026-12-08 16:07&nbsp;&nbsp; [UMat 内存模型](/1773_OpenCV_OpenCL_UMat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:UMat
 - 2026-12-08 16:06&nbsp;&nbsp; [OpenCL 加速架构](/1772_OpenCV_OpenCL_Architecture)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:Architecture
