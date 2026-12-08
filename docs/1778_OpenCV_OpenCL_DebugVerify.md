@@ -2,14 +2,14 @@
 Title | OpenCV OpenCL DebugVerify
 -- | --
 Created @ | `2026-12-08T08:07:41Z`
-Updated @| `2026-12-08T08:07:41Z`
+Updated @| `2026-12-08T08:11:26Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1778)
 
 ---
 # 性能剖析、调试与精度对齐
 
-OpenCL 路径出问题时往往“静默回退”或“结果略有不同”，需要一套专门的排查办法。本文覆盖三件事：怎么测 kernel 耗时、怎么调试 kernel、怎么验证与 CPU 结果一致。前置：[分派](OpenCV_OpenCL_Dispatch)、[kernel 构建](OpenCV_OpenCL_KernelBuild)。
+OpenCL 路径出问题时往往“静默回退”或“结果略有不同”，需要一套专门的排查办法。本文覆盖三件事：怎么测 kernel 耗时、怎么调试 kernel、怎么验证与 CPU 结果一致。前置：[分派](1774_OpenCV_OpenCL_Dispatch.md)、[kernel 构建](1775_OpenCV_OpenCL_KernelBuild.md)。
 
 ## 性能剖析
 
@@ -35,7 +35,7 @@ tm.stop();
 
 | 误区 | 说明 |
 |---|---|
-| 把第一次调用算进来 | 第一次包含在线编译 kernel（见 [kernel 构建](OpenCV_OpenCL_KernelBuild)）与设备预热，要先预热几次再测 |
+| 把第一次调用算进来 | 第一次包含在线编译 kernel（见 [kernel 构建](1775_OpenCV_OpenCL_KernelBuild.md)）与设备预热，要先预热几次再测 |
 | 忘记 `finish` | kernel 异步执行，计时偏小得多 |
 | 把上传/下载算进 kernel | `getMat()`、`copyTo(Mat)` 的开销要单独统计；独显上往往大于 kernel 本身 |
 | 小图结论外推到大图 | 小图受 launch 开销限制，大图才受带宽限制，两者结论不同 |
@@ -45,10 +45,10 @@ tm.stop();
 
 - 日志级别：`OPENCV_LOG_LEVEL=INFO`（或 `DEBUG`、`VERBOSE`）会输出 OpenCL 初始化、设备选择（`OpenCL: reuse context@... for configuration`）、program 编译与缓存命中等信息；
 - 编译时打开 `CV_OPENCL_SHOW_BUILD_OPTIONS`（源码里 `CV_LOG_INFO "OpenCL program 'module/name' options:..."`）可看每个 kernel 的完整 `-D` 选项；
-- `CV_OPENCL_RUN_VERBOSE`：每次调用打印走的是 OpenCL 还是 plain（见 [分派](OpenCV_OpenCL_Dispatch)）；
+- `CV_OPENCL_RUN_VERBOSE`：每次调用打印走的是 OpenCL 还是 plain（见 [分派](1774_OpenCV_OpenCL_Dispatch.md)）；
 - `OPENCV_OPENCL_RAISE_ERROR=1`：OpenCL API 出错时抛异常而不是静默；
 - 厂商工具抓 trace：Intel GPA、NVIDIA Nsight Systems、AMD RGP，可以看到每个 kernel 的耗时、占用率、内存吞吐，并确认有没有多余的上传/下载；
-- `opencv_perf_*` 中以 `OCL_PERF_TEST_P` 写的测试已包含 `finish` 与预热，见 [性能测试](OpenCV_PerfTest_Writing)。
+- `opencv_perf_*` 中以 `OCL_PERF_TEST_P` 写的测试已包含 `finish` 与预热，见 [性能测试](1783_OpenCV_PerfTest_Writing.md)。
 
 ## 调试 kernel
 
@@ -59,7 +59,7 @@ OpenCL 调试比 CPU 困难得多。OpenCV 开发里常用的手段：
 3. **printf**：OpenCL 1.2 的 `printf` 可在 kernel 里用，输出到主机 stdout；用 `if (get_global_id(0) == 0 && get_global_id(1) == 0)` 限制只有一个线程打印；
 4. **缩小范围**：写一个最小的 `UMat` 输入（如 8×8 渐变图），逐步检查输出；用 `Mat` 的 CPU 结果做对照，逐像素找第一个不一致的位置，通常能暴露越界、边界处理或偏移的错误；
 5. **覆盖 ROI 与偏移**：很多 bug 只在 UMat 是子矩阵（`offset != 0`、`step != cols*elemSize`）时出现。OpenCV 测试用 `randomSubMat` 随机生成带边框的 ROI（见下一节）专门覆盖这类错误；
-6. **模拟器**：Oclgrind 之类的 OpenCL 设备模拟器（独立开源工具，通过 ICD 作为一个 OpenCL 平台加载），可以检测越界访问、数据竞争、未初始化读取，适合排查“只在某些设备上出错”的 bug。用法：安装后设置 `OPENCV_OPENCL_DEVICE=` 指向该平台名（注意默认只选 GPU，需要显式指定设备类型，见 [架构篇](OpenCV_OpenCL_Architecture)）；
+6. **模拟器**：Oclgrind 之类的 OpenCL 设备模拟器（独立开源工具，通过 ICD 作为一个 OpenCL 平台加载），可以检测越界访问、数据竞争、未初始化读取，适合排查“只在某些设备上出错”的 bug。用法：安装后设置 `OPENCV_OPENCL_DEVICE=` 指向该平台名（注意默认只选 GPU，需要显式指定设备类型，见 [架构篇](1772_OpenCV_OpenCL_Architecture.md)）；
 7. **换设备交叉验证**：同一份 kernel 在 Intel、NVIDIA、AMD 上跑，结果不一致通常说明有未定义行为（未同步的局部内存、依赖 warp 大小、越界读）；
 8. **强制回退对照**：`cv::ocl::setUseOpenCL(false)` 得到 CPU 结果，与 OpenCL 结果比较（下一节的测试范式）。
 

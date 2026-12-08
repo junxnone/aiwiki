@@ -3,7 +3,7 @@
 | Title     | OpenCV OpenCL DebugVerify                              |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T08:07:41Z`                                 |
-| Updated @ | `2026-12-08T08:07:41Z`                                 |
+| Updated @ | `2026-12-08T08:11:26Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1778) |
 
@@ -12,8 +12,8 @@
 # 性能剖析、调试与精度对齐
 
 OpenCL 路径出问题时往往“静默回退”或“结果略有不同”，需要一套专门的排查办法。本文覆盖三件事：怎么测 kernel 耗时、怎么调试
-kernel、怎么验证与 CPU 结果一致。前置：[分派](OpenCV_OpenCL_Dispatch)、[kernel
-构建](OpenCV_OpenCL_KernelBuild)。
+kernel、怎么验证与 CPU 结果一致。前置：[分派](1774_OpenCV_OpenCL_Dispatch.md)、[kernel
+构建](1775_OpenCV_OpenCL_KernelBuild.md)。
 
 ## 性能剖析
 
@@ -40,13 +40,13 @@ tm.stop();
 
 ### 常见误区
 
-| 误区              | 说明                                                                       |
-| --------------- | ------------------------------------------------------------------------ |
-| 把第一次调用算进来       | 第一次包含在线编译 kernel（见 [kernel 构建](OpenCV_OpenCL_KernelBuild)）与设备预热，要先预热几次再测 |
-| 忘记 `finish`     | kernel 异步执行，计时偏小得多                                                       |
-| 把上传/下载算进 kernel | `getMat()`、`copyTo(Mat)` 的开销要单独统计；独显上往往大于 kernel 本身                      |
-| 小图结论外推到大图       | 小图受 launch 开销限制，大图才受带宽限制，两者结论不同                                          |
-| 忽略频率与功耗状态       | 笔记本核显/独显在省电状态下频率低；固定性能模式后测                                               |
+| 误区              | 说明                                                                               |
+| --------------- | -------------------------------------------------------------------------------- |
+| 把第一次调用算进来       | 第一次包含在线编译 kernel（见 [kernel 构建](1775_OpenCV_OpenCL_KernelBuild.md)）与设备预热，要先预热几次再测 |
+| 忘记 `finish`     | kernel 异步执行，计时偏小得多                                                               |
+| 把上传/下载算进 kernel | `getMat()`、`copyTo(Mat)` 的开销要单独统计；独显上往往大于 kernel 本身                              |
+| 小图结论外推到大图       | 小图受 launch 开销限制，大图才受带宽限制，两者结论不同                                                  |
+| 忽略频率与功耗状态       | 笔记本核显/独显在省电状态下频率低；固定性能模式后测                                                       |
 
 ### 看清 OpenCV 内部做了什么
 
@@ -56,12 +56,12 @@ tm.stop();
   - 编译时打开 `CV_OPENCL_SHOW_BUILD_OPTIONS`（源码里 `CV_LOG_INFO "OpenCL
     program 'module/name' options:..."`）可看每个 kernel 的完整 `-D` 选项；
   - `CV_OPENCL_RUN_VERBOSE`：每次调用打印走的是 OpenCL 还是 plain（见
-    [分派](OpenCV_OpenCL_Dispatch)）；
+    [分派](1774_OpenCV_OpenCL_Dispatch.md)）；
   - `OPENCV_OPENCL_RAISE_ERROR=1`：OpenCL API 出错时抛异常而不是静默；
   - 厂商工具抓 trace：Intel GPA、NVIDIA Nsight Systems、AMD RGP，可以看到每个 kernel
     的耗时、占用率、内存吞吐，并确认有没有多余的上传/下载；
   - `opencv_perf_*` 中以 `OCL_PERF_TEST_P` 写的测试已包含 `finish` 与预热，见
-    [性能测试](OpenCV_PerfTest_Writing)。
+    [性能测试](1783_OpenCV_PerfTest_Writing.md)。
 
 ## 调试 kernel
 
@@ -83,7 +83,8 @@ OpenCL 调试比 CPU 困难得多。OpenCV 开发里常用的手段：
 6.  **模拟器**：Oclgrind 之类的 OpenCL 设备模拟器（独立开源工具，通过 ICD 作为一个 OpenCL
     平台加载），可以检测越界访问、数据竞争、未初始化读取，适合排查“只在某些设备上出错”的
     bug。用法：安装后设置 `OPENCV_OPENCL_DEVICE=` 指向该平台名（注意默认只选
-    GPU，需要显式指定设备类型，见 [架构篇](OpenCV_OpenCL_Architecture)）；
+    GPU，需要显式指定设备类型，见
+    [架构篇](1772_OpenCV_OpenCL_Architecture.md)）；
 7.  **换设备交叉验证**：同一份 kernel 在 Intel、NVIDIA、AMD
     上跑，结果不一致通常说明有未定义行为（未同步的局部内存、依赖
     warp 大小、越界读）；
