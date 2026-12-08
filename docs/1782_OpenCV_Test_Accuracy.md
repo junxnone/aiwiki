@@ -2,14 +2,14 @@
 Title | OpenCV Test Accuracy
 -- | --
 Created @ | `2026-12-08T08:08:15Z`
-Updated @| `2026-12-08T08:08:15Z`
+Updated @| `2026-12-08T08:11:51Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1782)
 
 ---
 # 精度测试写法
 
-accuracy 测试回答一个问题：**这个函数的结果对不对**。好的精度测试有三个要素：可信的参考结果、合适的误差判定、足够的输入覆盖。本文用 OpenCV 自己的 `core/test/test_arithm.cpp` 作范例，讲写法与取舍。框架见 [ts 框架](OpenCV_Test_TSFramework)。
+accuracy 测试回答一个问题：**这个函数的结果对不对**。好的精度测试有三个要素：可信的参考结果、合适的误差判定、足够的输入覆盖。本文用 OpenCV 自己的 `core/test/test_arithm.cpp` 作范例，讲写法与取舍。框架见 [ts 框架](1781_OpenCV_Test_TSFramework.md)。
 
 ## 三种“参考”
 
@@ -19,7 +19,7 @@ accuracy 测试回答一个问题：**这个函数的结果对不对**。好的�
 | 数学恒等式/性质 | `A * inv(A) ≈ I`、变换再反变换回到原图、`sum(a)+sum(b)==sum(a+b)` | 没有现成参考时 |
 | 记录的“金标准”输出 | `opencv_extra` 里的参考图/数据，或测试里硬编码的小期望值 | 算法复杂（检测、标定）且结果稳定的场景 |
 
-**不要拿被测函数自己（的另一条路径）当唯一参考**；唯一例外是跨后端一致性测试（CPU vs OpenCL、SIMD vs 标量），那是在比较“两个实现”，见 [多后端测试](OpenCV_Test_MultiBackend)。
+**不要拿被测函数自己（的另一条路径）当唯一参考**；唯一例外是跨后端一致性测试（CPU vs OpenCL、SIMD vs 标量），那是在比较“两个实现”，见 [多后端测试](1784_OpenCV_Test_MultiBackend.md)。
 
 ## 范例：ElemWiseTest 的结构
 
@@ -94,7 +94,7 @@ INSTANTIATE_TEST_CASE_P(Core_Sub, ElemWiseTest, ::testing::Values(ElemWiseOpPtr(
 - `CV_32F` 常用 `1e-5`（相对约 100 ULP 以内），`CV_64F` 常用 `1e-12`；范例里的 `getMaxErr(depth)` 就是这三档；
 - **不要为了让测试通过而放宽容差**：差异出现时，先看**差异的分布**——只在边界？只在某些类型？集中在某个值域？这决定是舍入差异还是逻辑错误；
 - ULP（最后一位单位）判断：对数值敏感的算法，用“相对 ULP 数”比绝对误差合理；OpenCV 的 `cmpEps` 没有 ULP 接口，需要自己写比较器；
-- 不能逐位相同的原因：FMA、求和顺序（并行/SIMD）、`float` 与 `double` 中间精度、IPP 的近似实现（见 [IPP 集成](OpenCV_IPP_Integration)）；
+- 不能逐位相同的原因：FMA、求和顺序（并行/SIMD）、`float` 与 `double` 中间精度、IPP 的近似实现（见 [IPP 集成](1769_OpenCV_IPP_Integration.md)）；
 - 对 NaN/Inf：明确测试它们的行为（保持/饱和），不要让随机数据偶然产生它们。
 
 ## 覆盖：该测哪些输入
@@ -179,7 +179,7 @@ TEST(Core_Foo, emptyThrows) { EXPECT_THROW(cv::foo(Mat(), noArray(), 1, 0), cv::
 3. 覆盖深度 × 通道 × ROI/非 ROI × 尺寸；
 4. 单独的用例覆盖就地、空输入、非法参数；
 5. 误差阈值按类型分档，说明理由；
-6. 若算子有 SIMD/OpenCL/HAL 分支，**在每个后端各跑一遍**（`OPENCV_CPU_DISABLE`、`OCL_OFF/OCL_ON`，见 [多后端测试](OpenCV_Test_MultiBackend)）；
+6. 若算子有 SIMD/OpenCL/HAL 分支，**在每个后端各跑一遍**（`OPENCV_CPU_DISABLE`、`OCL_OFF/OCL_ON`，见 [多后端测试](1784_OpenCV_Test_MultiBackend.md)）；
 7. 运行时间要短（大多 < 数秒）；耗时用例加标签（`CV_TEST_TAG_LONG`）。
 
 ## 旧式测试：BaseTest / ArrayTest
