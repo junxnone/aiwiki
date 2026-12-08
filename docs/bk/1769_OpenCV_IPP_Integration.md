@@ -3,7 +3,7 @@
 | Title     | OpenCV IPP Integration                                 |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T08:06:26Z`                                 |
-| Updated @ | `2026-12-08T08:06:26Z`                                 |
+| Updated @ | `2026-12-08T08:10:27Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1769) |
 
@@ -63,7 +63,8 @@ ksize, sigma1, sigma2, borderType));`。调用的 `ipp_xxx` 函数返回 `bool`�
 ### B. HAL：hal/ipp
 
 新代码趋向于把 IPP 作为一个 **HAL 库**接入：`hal/ipp/` 提供 `cv_hal_xxx` 函数的 IPP 实现，由
-CMake 在 `HAVE_IPP` 时自动注册（见 [OpenCV HAL](OpenCV_HAL_Replacement)）：
+CMake 在 `HAVE_IPP` 时自动注册（见 [OpenCV
+HAL](1770_OpenCV_HAL_Replacement.md)）：
 
 ``` cpp
 // hal/ipp/include/ipp_hal_imgproc.hpp
@@ -107,20 +108,20 @@ flowchart TD
 
   - 定义 `CV_IPP_RUN_VERBOSE` / `CV_OPENCL_RUN_VERBOSE` 重新编译；
   - 用 `perf_collect_impl`、`--perf_instrument` 等选项（见
-    [性能测试](OpenCV_PerfTest_Writing)）统计实现；
+    [性能测试](1783_OpenCV_PerfTest_Writing.md)）统计实现；
   - 用 perf/VTune 看调用栈里是否出现 `ippi*`、`ipp_hal_*`。
 
 ## 开关与优先级
 
-| 开关                                     | 作用                                                                                                           |
-| -------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| `cv::ipp::setUseIPP(false)`            | 关闭 IPP；**状态是线程局部的**（存在 TLS 数据里，`data.useIPP`），只影响调用它的线程，其他线程不受影响；若 IPP 初始化失败则始终为 false                       |
-| `cv::ipp::useIPP()`                    | 查询当前线程                                                                                                       |
-| `cv::setUseOptimized(false)`           | 同时调用 `ipp::setUseIPP(false)` 与 `ocl::setUseOpenCL(false)`，并关闭 SIMD 分派（见 [CPU 特性分派](OpenCV_SIMD_CPUDispatch)） |
-| `OPENCV_IPP=disabled`                  | 环境变量，完全禁用                                                                                                    |
-| `OPENCV_IPP=sse42` / `avx2` / `avx512` | 限制 IPP 使用的指令集上限（只能比真实 CPU 低，会与真实特性取交集）；`avx512` 仅 Intel64；值错误会在日志里提示可选值                                      |
-| `OPENCV_IPP=ne,avx2`（以 `ne` 开头）        | 启用“NE（non-exact，非精确）”路径：允许 IPP 使用结果与 OpenCV 纯 C++ 不逐位一致的快速实现                                                 |
-| `cv::ipp::getIppVersion()`             | 查询 IPP 版本字符串                                                                                                 |
+| 开关                                     | 作用                                                                                                                   |
+| -------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| `cv::ipp::setUseIPP(false)`            | 关闭 IPP；**状态是线程局部的**（存在 TLS 数据里，`data.useIPP`），只影响调用它的线程，其他线程不受影响；若 IPP 初始化失败则始终为 false                               |
+| `cv::ipp::useIPP()`                    | 查询当前线程                                                                                                               |
+| `cv::setUseOptimized(false)`           | 同时调用 `ipp::setUseIPP(false)` 与 `ocl::setUseOpenCL(false)`，并关闭 SIMD 分派（见 [CPU 特性分派](1762_OpenCV_SIMD_CPUDispatch.md)） |
+| `OPENCV_IPP=disabled`                  | 环境变量，完全禁用                                                                                                            |
+| `OPENCV_IPP=sse42` / `avx2` / `avx512` | 限制 IPP 使用的指令集上限（只能比真实 CPU 低，会与真实特性取交集）；`avx512` 仅 Intel64；值错误会在日志里提示可选值                                              |
+| `OPENCV_IPP=ne,avx2`（以 `ne` 开头）        | 启用“NE（non-exact，非精确）”路径：允许 IPP 使用结果与 OpenCV 纯 C++ 不逐位一致的快速实现                                                         |
+| `cv::ipp::getIppVersion()`             | 查询 IPP 版本字符串                                                                                                         |
 
 CPU 要求：OpenCV 对 IPP 的集成只支持 **SSE4.2、AVX2、AVX-512**；若 CPU
 这三者都不具备，`useIPP` 被置为 false；只有 AVX 的 CPU 上，AVX 位被屏蔽，退回
@@ -144,7 +145,7 @@ IPP 与 OpenCV 自己的实现可能在**取整方式、定点精度、边界处
 1.  发布时固定构建配置（`WITH_IPP`、`CPU_BASELINE`）；
 2.  在测试中分别用 `OPENCV_IPP=disabled` 与默认各跑一次，比较输出；
 3.  用 `cv::setUseOptimized(false)` 得到纯 C++ 基准，把它当作“参考”，见 [多 ISA
-    验证](OpenCV_SIMD_Verification)。
+    验证](1765_OpenCV_SIMD_Verification.md)。
 
 ## 动态加载
 
