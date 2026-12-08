@@ -2,7 +2,7 @@
 Title | OpenCV ParallelFor Framework
 -- | --
 Created @ | `2026-12-08T08:06:01Z`
-Updated @| `2026-12-08T08:06:01Z`
+Updated @| `2026-12-08T08:09:58Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1766)
 
@@ -59,7 +59,7 @@ else { CV_UNUSED(nstripes); body(range); }   // 嵌套调用：不并行，直�
 两个重要事实：
 
 1. **嵌套的 `parallel_for_` 不并行**：用一个**全局** `static std::atomic<bool>` 标志。已经在某个并行区域里时，内层调用直接在当前线程串行执行；
-2. 因为标志是全局的，**多个用户线程同时调用 OpenCV 并行函数时，只有第一个进入的是并行的，其余在同一时刻自动退化为串行**。多线程应用里要用 `cv::setNumThreads(1)` 加自己的线程池，或者让一个线程独占并行区域，见 [并行配置](OpenCV_ParallelFor_Config)。
+2. 因为标志是全局的，**多个用户线程同时调用 OpenCV 并行函数时，只有第一个进入的是并行的，其余在同一时刻自动退化为串行**。多线程应用里要用 `cv::setNumThreads(1)` 加自己的线程池，或者让一个线程独占并行区域，见 [并行配置](1767_OpenCV_ParallelFor_Config.md)。
 
 `parallel_for_impl` 再决定实际执行方式：
 
@@ -103,7 +103,7 @@ class CV_EXPORTS ParallelForAPI {
 };
 ```
 
-后端可以静态链入（`DECLARE_STATIC_BACKEND("TBB", createParallelBackendTBB)`），也可以作为动态插件（`DECLARE_DYNAMIC_BACKEND("ONETBB")`，见 `parallel/registry_parallel.impl.hpp`）。若存在这种后端（`getCurrentParallelForAPI()` 非空），优先走它；否则才走上面的编译期框架。切换方式见 [并行配置](OpenCV_ParallelFor_Config)。
+后端可以静态链入（`DECLARE_STATIC_BACKEND("TBB", createParallelBackendTBB)`），也可以作为动态插件（`DECLARE_DYNAMIC_BACKEND("ONETBB")`，见 `parallel/registry_parallel.impl.hpp`）。若存在这种后端（`getCurrentParallelForAPI()` 非空），优先走它；否则才走上面的编译期框架。切换方式见 [并行配置](1767_OpenCV_ParallelFor_Config.md)。
 
 ## 内置 pthreads 线程池
 
