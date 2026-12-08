@@ -3,7 +3,7 @@
 | Title     | OpenCV OpenCL Dispatch                                 |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T08:07:08Z`                                 |
-| Updated @ | `2026-12-08T08:07:08Z`                                 |
+| Updated @ | `2026-12-08T08:11:00Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1774) |
 
@@ -13,7 +13,8 @@
 
 调用 `cv::blur(umat_src, umat_dst, ...)` 时，OpenCV 如何决定走
 OpenCL？为什么有时没走？本文拆开分派逻辑、回退条件与源码组织。架构见 [OpenCL
-架构](OpenCV_OpenCL_Architecture)，内存模型见 [UMat 内存](OpenCV_OpenCL_UMat)。
+架构](1772_OpenCV_OpenCL_Architecture.md)，内存模型见 [UMat
+内存](1773_OpenCV_OpenCL_UMat.md)。
 
 ## 分派模式：T-API 是“输入类型驱动”
 
@@ -37,7 +38,7 @@ void boxFilter(InputArray _src, OutputArray _dst, int ddepth, Size ksize, Point 
 
 这就是 **T-API**：同一个函数名，传 `Mat` 走 CPU，传 `UMat` 走 OpenCL，用户代码不变。这段取自
 `imgproc/src/box_filter.dispatch.cpp`，注意它的优先顺序：OpenCL → HAL（`CALL_HAL`）→
-SIMD 分派（见 [IPP 集成](OpenCV_IPP_Integration)）。
+SIMD 分派（见 [IPP 集成](1769_OpenCV_IPP_Integration.md)）。
 
 ## CV\_OCL\_RUN 宏
 
@@ -108,8 +109,9 @@ catch (const cv::Exception& e) { CV_UNUSED(e); /* TODO: Add some logging here */
     profiler）看 kernel 是否被提交；
 4.  在 perf 测试里：`--perf_list_impls` 列出可用的实现变体（默认只有 `plain`，模块的 perf main
     用 `CV_PERF_TEST_MAIN_WITH_IMPLS` 声明更多），`--perf_collect_impl`
-    收集实际执行的实现（见 [性能测试](OpenCV_PerfTest_Writing)）；OpenCL 版本的
-    perf 测试单独写在 `perf/opencl/` 下并用 UMat；
+    收集实际执行的实现（见
+    [性能测试](1783_OpenCV_PerfTest_Writing.md)）；OpenCL 版本的 perf
+    测试单独写在 `perf/opencl/` 下并用 UMat；
 5.  对 imgproc 之类的算子，直接读 `xxx.dispatch.cpp` 里的 `CV_OCL_RUN`
     条件，通常就能看出缺少哪个条件。
 
@@ -119,7 +121,7 @@ catch (const cv::Exception& e) { CV_UNUSED(e); /* TODO: Add some logging here */
 | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | `modules/<m>/src/opencl/*.cl`       | OpenCL C kernel 源码，如 `core/src/opencl/arithm.cl`、`imgproc/src/opencl/boxFilter.cl`、`resize.cl`、`warp_affine.cl`、`pyr_down.cl`…… |
 | `modules/<m>/src/<op>.cpp`          | 公共 API 与 `ocl_xxx` 函数（`#ifdef HAVE_OPENCL` 包住）：构造 build 选项，创建 `ocl::Kernel`，设置参数，`run`                                          |
-| 构建生成的 `opencl_kernels_<m>.hpp/.cpp` | 由 `cmake/cl2cpp.cmake` 把 `.cl` 文件嵌入成 C 字符串，见 [kernel 构建](OpenCV_OpenCL_KernelBuild)                                             |
+| 构建生成的 `opencl_kernels_<m>.hpp/.cpp` | 由 `cmake/cl2cpp.cmake` 把 `.cl` 文件嵌入成 C 字符串，见 [kernel 构建](1775_OpenCV_OpenCL_KernelBuild.md)                                     |
 | 引用方式                                | `#include "opencl_kernels_imgproc.hpp"` 后使用 `ocl::imgproc::boxFilter_oclsrc` 之类的 `ProgramSource` 对象                             |
 
 `imgproc/src/opencl/` 下有约 50 个 kernel
@@ -137,10 +139,10 @@ catch (const cv::Exception& e) { CV_UNUSED(e); /* TODO: Add some logging here */
 
   - **输入与输出类型一致性**：混用 `Mat` 输入、`UMat` 输出，内部会按需要上传/映射，但可能不走 OpenCL；
   - **线程**：`CV_OCL_RUN` 内部使用当前线程的 `OpenCLExecutionContext`（见
-    [架构篇](OpenCV_OpenCL_Architecture)）；
+    [架构篇](1772_OpenCV_OpenCL_Architecture.md)）；
   - **精度差异**：OpenCL 的浮点（尤其 `-cl-mad-enable`、fast-math）与 CPU
     不完全一致，测试需要容差，见
-    [验证](OpenCV_OpenCL_DebugVerify)。
+    [验证](1778_OpenCV_OpenCL_DebugVerify.md)。
 
 ## Reference
 
