@@ -2,14 +2,14 @@
 Title | OpenCV HAL Replacement
 -- | --
 Created @ | `2026-12-08T08:06:35Z`
-Updated @| `2026-12-08T08:06:35Z`
+Updated @| `2026-12-08T08:10:34Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1770)
 
 ---
 # HAL 函数级替换接口
 
-HAL（Hardware Acceleration Layer，在 OpenCV 里常被称为 Hardware Abstraction Layer）是 OpenCV 给**第三方实现**留的函数级替换接口：芯片厂商或库作者可以只实现一部分函数（如 `resize`、`boxFilter`），OpenCV 在调用自己的实现之前先问 HAL“你能不能做”。它与 [Universal Intrinsics](OpenCV_SIMD_Overview)（`core/hal/intrin*.hpp`）名字相近但是两回事：后者是 SIMD 抽象，前者是函数级替换。本文基于 4.15-dev / 5.2-dev 源码。入门见 [HAL Universal Intrinsics](0435_OpenCV_HAL.md)。
+HAL（Hardware Acceleration Layer，在 OpenCV 里常被称为 Hardware Abstraction Layer）是 OpenCV 给**第三方实现**留的函数级替换接口：芯片厂商或库作者可以只实现一部分函数（如 `resize`、`boxFilter`），OpenCV 在调用自己的实现之前先问 HAL“你能不能做”。它与 [Universal Intrinsics](1759_OpenCV_SIMD_Overview.md)（`core/hal/intrin*.hpp`）名字相近但是两回事：后者是 SIMD 抽象，前者是函数级替换。本文基于 4.15-dev / 5.2-dev 源码。入门见 [HAL Universal Intrinsics](0435_OpenCV_HAL.md)。
 
 ## 工作方式
 
@@ -77,7 +77,7 @@ int merge8u(const uchar** src, uchar* dst, int len, int cn);
 
 | 目录 | 厂商/平台 | CMake 开关 | 条件 |
 |---|---|---|---|
-| `hal/ipp` | Intel IPP | 随 `HAVE_IPP`（`WITH_IPP`）自动加入 | 见 [IPP 集成](OpenCV_IPP_Integration) |
+| `hal/ipp` | Intel IPP | 随 `HAVE_IPP`（`WITH_IPP`）自动加入 | 见 [IPP 集成](1769_OpenCV_IPP_Integration.md) |
 | `hal/carotene` | NVIDIA Carotene（ARM NEON） | `WITH_CAROTENE` | 要求基线含 NEON |
 | `hal/kleidicv` | Arm KleidiCV | `WITH_KLEIDICV` | ARM 平台；构建时从 Arm 的 GitLab 下载指定版本（`kleidicv.cmake`，可通过 `OPENCV_KLEIDICV_URL` 换源） |
 | `hal/fastcv` | Qualcomm FastCV | `WITH_FASTCV`（默认 OFF） | ARM/AArch64 的 Android 或 Linux |
@@ -95,9 +95,9 @@ int merge8u(const uchar** src, uchar* dst, int len, int cn);
 ## ARM：Carotene 与 KleidiCV
 
 - **Carotene**：NVIDIA 为 Tegra（ARM NEON）写的函数库，早期随 OpenCV 发布，覆盖算术、色彩转换、滤波、缩放等；通过 `hal/carotene/hal/tegra_hal.hpp` 暴露成 `cv_hal_xxx`。要求基线启用 NEON（`CPU_BASELINE_FINAL` 含 `NEON`）。
-- **KleidiCV**：Arm 的计算机视觉内核库，针对 NEON/SVE/SME，通过 HAL 提供；这正是 [UI 设计篇](OpenCV_SIMD_Overview) 里说 SVE 通过 KleidiCV 集成的原因。启用后构建系统自动下载对应版本的源码（`hal/kleidicv/kleidicv.cmake` 里固定了 `KLEIDICV_SRC_COMMIT` 与哈希）。
+- **KleidiCV**：Arm 的计算机视觉内核库，针对 NEON/SVE/SME，通过 HAL 提供；这正是 [UI 设计篇](1759_OpenCV_SIMD_Overview.md) 里说 SVE 通过 KleidiCV 集成的原因。启用后构建系统自动下载对应版本的源码（`hal/kleidicv/kleidicv.cmake` 里固定了 `KLEIDICV_SRC_COMMIT` 与哈希）。
 - 其他 ARM 路线：Qualcomm 的 FastCV（需要 Qualcomm SDK）、Arm Performance Libraries（`WITH_ARMPL`）。
-- 选择：ARM 通用设备优先 KleidiCV；老 Tegra/NEON 设备可用 Carotene；同时开启时留意覆盖关系，并用性能测试验证（见 [性能测试](OpenCV_PerfTest_Writing)）。
+- 选择：ARM 通用设备优先 KleidiCV；老 Tegra/NEON 设备可用 Carotene；同时开启时留意覆盖关系，并用性能测试验证（见 [性能测试](1783_OpenCV_PerfTest_Writing.md)）。
 
 ## 平台数学库：不是 HAL
 
