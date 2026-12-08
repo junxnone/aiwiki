@@ -8560,6 +8560,60 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki OpenCV Binding Python",
+      "group": 3,
+      "title": "Python 绑定：架构、gen2、hdr_parser 与 numpy 共享内存",
+      "url": "https://junxnone.github.io/aiwiki/#/1833_OpenCV_Binding_Python",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Binding PythonDev",
+      "group": 3,
+      "title": "Python 绑定开发：暴露新 API、GIL 与引用语义、类型存根",
+      "url": "https://junxnone.github.io/aiwiki/#/1834_OpenCV_Binding_PythonDev",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Binding Others",
+      "group": 3,
+      "title": "其他语言绑定：Java 与 Android JNI、JavaScript 与 WebAssembly、C API",
+      "url": "https://junxnone.github.io/aiwiki/#/1835_OpenCV_Binding_Others",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Doc Writing",
+      "group": 3,
+      "title": "文档开发：Doxygen 注释规范与教程示例编写",
+      "url": "https://junxnone.github.io/aiwiki/#/1836_OpenCV_Doc_Writing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Contrib Process",
+      "group": 3,
+      "title": "贡献流程：issue、PR、性能优化 PR 与许可证",
+      "url": "https://junxnone.github.io/aiwiki/#/1837_OpenCV_Contrib_Process",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Contrib Roadmap",
+      "group": 3,
+      "title": "社区路线：5.x 方向、跟踪上游与入门贡献点",
+      "url": "https://junxnone.github.io/aiwiki/#/1838_OpenCV_Contrib_Roadmap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",

@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-08 18:50&nbsp;&nbsp; [社区路线：5.x 方向、跟踪上游与入门贡献点](/1838_OpenCV_Contrib_Roadmap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Roadmap
+- 2026-12-08 18:50&nbsp;&nbsp; [贡献流程：issue、PR、性能优化 PR 与许可证](/1837_OpenCV_Contrib_Process)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Process
+- 2026-12-08 18:50&nbsp;&nbsp; [文档开发：Doxygen 注释规范与教程示例编写](/1836_OpenCV_Doc_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Doc :bookmark:Writing
+- 2026-12-08 18:50&nbsp;&nbsp; [其他语言绑定：Java 与 Android JNI、JavaScript 与 WebAssembly、C API](/1835_OpenCV_Binding_Others)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:Others
+- 2026-12-08 18:50&nbsp;&nbsp; [Python 绑定开发：暴露新 API、GIL 与引用语义、类型存根](/1834_OpenCV_Binding_PythonDev)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:PythonDev
+- 2026-12-08 18:50&nbsp;&nbsp; [Python 绑定：架构、gen2、hdr_parser 与 numpy 共享内存](/1833_OpenCV_Binding_Python)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:Python
 - 2026-12-08 18:49&nbsp;&nbsp; [DNN 后端接入：OpenCV CPU OpenCL CUDA、OpenVINO 子图与 INT8 量化](/1832_OpenCV_DNN_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Backend
 - 2026-12-08 18:49&nbsp;&nbsp; [DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状](/1831_OpenCV_DNN_Layer)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Layer
 - 2026-12-08 18:49&nbsp;&nbsp; [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](/1830_OpenCV_DNN_Architecture)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Architecture
@@ -1802,6 +1808,12 @@
 
 #### **Updated**
 
+- 2026-12-08 18:50&nbsp;&nbsp; [社区路线：5.x 方向、跟踪上游与入门贡献点](/1838_OpenCV_Contrib_Roadmap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Roadmap
+- 2026-12-08 18:50&nbsp;&nbsp; [贡献流程：issue、PR、性能优化 PR 与许可证](/1837_OpenCV_Contrib_Process)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Process
+- 2026-12-08 18:50&nbsp;&nbsp; [文档开发：Doxygen 注释规范与教程示例编写](/1836_OpenCV_Doc_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Doc :bookmark:Writing
+- 2026-12-08 18:50&nbsp;&nbsp; [其他语言绑定：Java 与 Android JNI、JavaScript 与 WebAssembly、C API](/1835_OpenCV_Binding_Others)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:Others
+- 2026-12-08 18:50&nbsp;&nbsp; [Python 绑定开发：暴露新 API、GIL 与引用语义、类型存根](/1834_OpenCV_Binding_PythonDev)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:PythonDev
+- 2026-12-08 18:50&nbsp;&nbsp; [Python 绑定：架构、gen2、hdr_parser 与 numpy 共享内存](/1833_OpenCV_Binding_Python)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:Python
 - 2026-12-08 18:49&nbsp;&nbsp; [DNN 后端接入：OpenCV CPU OpenCL CUDA、OpenVINO 子图与 INT8 量化](/1832_OpenCV_DNN_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Backend
 - 2026-12-08 18:49&nbsp;&nbsp; [DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状](/1831_OpenCV_DNN_Layer)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Layer
 - 2026-12-08 18:49&nbsp;&nbsp; [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](/1830_OpenCV_DNN_Architecture)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Architecture

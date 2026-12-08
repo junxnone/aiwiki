@@ -438,6 +438,10 @@
     - Architecture
       - [API 边界、ABI 与弃用策略](/1791_OpenCV_Architecture_API)
       - [模块依赖与源码目录](/1790_OpenCV_Architecture_Modules)
+    - Binding
+      - [其他语言绑定：Java 与 Android JNI、JavaScript 与 WebAssembly、C API](/1835_OpenCV_Binding_Others)
+      - [Python 绑定：架构、gen2、hdr_parser 与 numpy 共享内存](/1833_OpenCV_Binding_Python)
+      - [Python 绑定开发：暴露新 API、GIL 与引用语义、类型存根](/1834_OpenCV_Binding_PythonDev)
     - Build
       - [后端编译：CUDA、IPP MKL OpenVINO、OpenCL Vulkan](/1795_OpenCV_Build_Backend)
       - [CMake 构建：流程、选项、依赖与排查](/1793_OpenCV_Build_CMake)
@@ -454,6 +458,11 @@
       - [立体视觉内部：StereoBM、StereoSGBM 与 stereoRectify](/1816_OpenCV_Calib_Stereo)
     - Config
       - [运行时配置、日志与构建信息](/1792_OpenCV_Config_Runtime)
+    - Contrib
+      - [贡献流程：issue、PR、性能优化 PR 与许可证](/1837_OpenCV_Contrib_Process)
+      - [社区路线：5.x 方向、跟踪上游与入门贡献点](/1838_OpenCV_Contrib_Roadmap)
+    - Doc
+      - [文档开发：Doxygen 注释规范与教程示例编写](/1836_OpenCV_Doc_Writing)
     - Features
       - [特征点内部：FAST、ORB、SIFT 与 Feature2D 接口](/1811_OpenCV_Features_Detector)
       - [匹配内部：BFMatcher、FLANN 与 matchTemplate 的 FFT 实现](/1812_OpenCV_Features_Matcher)
@@ -1927,4 +1936,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1850331208</sub></kbd>
+<kbd><sub>@1851181208</sub></kbd>
