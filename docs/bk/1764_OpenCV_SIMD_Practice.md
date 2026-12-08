@@ -3,7 +3,7 @@
 | Title     | OpenCV SIMD Practice                                   |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T08:05:44Z`                                 |
-| Updated @ | `2026-12-08T08:05:44Z`                                 |
+| Updated @ | `2026-12-08T08:09:45Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1764) |
 
@@ -12,8 +12,9 @@
 # 从标量到 SIMD 的算子改写
 
 本文用一个真实算子 `hasNonZero`（判断数组是否全零）和一个自拟的小例子，走一遍“标量 → UI → 验证”的流程，再讨论如何把已有的
-SSE 手写代码迁移到 UI，以及什么时候该让编译器自动向量化。前置：[基础 API](OpenCV_SIMD_API_Basic)、[CPU
-特性分派](OpenCV_SIMD_CPUDispatch)。
+SSE 手写代码迁移到 UI，以及什么时候该让编译器自动向量化。前置：[基础
+API](1760_OpenCV_SIMD_API_Basic.md)、[CPU
+特性分派](1762_OpenCV_SIMD_CPUDispatch.md)。
 
 ## 真实例子：hasNonZero8u
 
@@ -54,7 +55,7 @@ static bool hasNonZero8u( const uchar* src, size_t len )
 4.  **宽度无关**：步长来自 `VTraits<v_type>::vlanes()`，同一份代码在 SSE（16 字节）、AVX2（32
     字节）、AVX512（64 字节）上都对。
 5.  在 `has_non_zero.dispatch.cpp` 里通过 `CV_CPU_DISPATCH` 选择 ISA 版本（见
-    [分派篇](OpenCV_SIMD_CPUDispatch)）。
+    [分派篇](1762_OpenCV_SIMD_CPUDispatch.md)）。
 
 ## 自拟例子：y = a·x + b（float）
 
@@ -76,7 +77,7 @@ void axpy(const float* x, float* y, int n, float a, float b)
 
 写 UI 算子的步骤：
 
-1.  **先写正确的标量版本**，并写测试（见 [测试](OpenCV_Test_Accuracy)），作为基准；
+1.  **先写正确的标量版本**，并写测试（见 [测试](1782_OpenCV_Test_Accuracy.md)），作为基准；
 2.  确定数据类型和**宽度关系**（输入输出元素宽度是否相同；要不要扩宽）；
 3.  用 `VTraits<T>::vlanes()` 写循环，循环条件 `i <= n - vl`；
 4.  向量循环后 `v_cleanup()`，再接标量尾部；
@@ -108,7 +109,8 @@ void axpy(const float* x, float* y, int n, float a, float b)
   - **语义差异**：`v_pack` 家族的饱和语义、`v_dotprod` 的成对相加、`v_extract` 与
     `_mm_alignr_epi8` 的参数顺序不同，需要对照文档；
   - **寄存器中间数组**：原代码把向量放到局部数组再按元素读，在 VLA 平台上数组大小未知，要改写；
-  - **单元测试**：迁移前后用同样的随机输入比较输出（见 [验证篇](OpenCV_SIMD_Verification)）。
+  - **单元测试**：迁移前后用同样的随机输入比较输出（见
+    [验证篇](1765_OpenCV_SIMD_Verification.md)）。
 
 ## 什么时候用自动向量化
 
