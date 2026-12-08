@@ -2,19 +2,19 @@
 Title | OpenCV OpenCL KernelTuning
 -- | --
 Created @ | `2026-12-08T08:07:33Z`
-Updated @| `2026-12-08T08:07:33Z`
+Updated @| `2026-12-08T08:11:19Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1777)
 
 ---
 # kernel 调优
 
-kernel 写对只是第一步。GPU 上性能差异常达数倍，取决于工作组划分、访存模式、局部内存使用与设备特性。本文结合 OpenCV 的做法梳理调优手段。先读 [Kernel 解析](OpenCV_OpenCL_KernelWalkthrough)。
+kernel 写对只是第一步。GPU 上性能差异常达数倍，取决于工作组划分、访存模式、局部内存使用与设备特性。本文结合 OpenCV 的做法梳理调优手段。先读 [Kernel 解析](1776_OpenCV_OpenCL_KernelWalkthrough.md)。
 
 ## 先测量
 
 - `ocl::Kernel::runProfiling(dims, global, local)`：同步运行并返回执行时间（纳秒），内部基于 OpenCL 事件；`ocl::Timer` 也可用；
-- 整体计时前后调用 `cv::ocl::finish()`（OpenCV 的 OCL 测试宏就是这样做的，见 [多后端测试](OpenCV_Test_MultiBackend)）；
+- 整体计时前后调用 `cv::ocl::finish()`（OpenCV 的 OCL 测试宏就是这样做的，见 [多后端测试](1784_OpenCV_Test_MultiBackend.md)）；
 - 厂商工具：Intel GPA/VTune GPU Profiling、NVIDIA Nsight、AMD Radeon GPU Profiler；
 - 对照 Roofline：先判断 kernel 是带宽受限还是计算受限（见 [Roofline](https://junxnone.github.io/xwiki/#/0406_Hardware_Perf_Roofline)），多数图像 kernel 是带宽受限。
 
@@ -24,7 +24,7 @@ kernel 写对只是第一步。GPU 上性能差异常达数倍，取决于工作
 - 规约的 `WGS` 来自 `dev.maxWorkGroupSize()`，并取不超过它的 2 的幂 `WGS2_ALIGNED`；gemm 则根据最大工作组大小选 `block_size`（32/16/8/1）；
 - 选择原则：大小为设备 SIMD 宽度（warp/wavefront/子组：NVIDIA 32、AMD 32 或 64、Intel 8/16/32）的整数倍；太小浪费硬件，太大使每个线程可用寄存器/局部内存变少，**occupancy（同时驻留的线程数）下降**；
 - 可用 `kernel.workGroupSize()`、`kernel.preferedWorkGroupSizeMultiple()`（API 名字里确实少一个 r）、`compileWorkGroupSize()`、`localMemSize()` 查询 kernel 在该设备上的属性（对应 `clGetKernelWorkGroupInfo`）；`OPENCV_OPENCL_DEVICE_MAX_WORK_GROUP_SIZE` 可强制限制；
-- 工作项总数要足够多以隐藏延迟：数千以上；图像很小时，kernel 启动开销（几十微秒）会盖过计算，这也是 `OCL_PERFORMANCE_CHECK` 存在的原因，见 [分派](OpenCV_OpenCL_Dispatch)。
+- 工作项总数要足够多以隐藏延迟：数千以上；图像很小时，kernel 启动开销（几十微秒）会盖过计算，这也是 `OCL_PERFORMANCE_CHECK` 存在的原因，见 [分派](1774_OpenCV_OpenCL_Dispatch.md)。
 
 ## 向量化加载与访存合并
 
@@ -71,7 +71,7 @@ if (vectorWidths[0] == 1) {              // 设备声称不用向量
 - `if (x < cols)` 这样的越界检查是不可避免的，但发散只发生在最后一个工作组；
 - **循环展开**：对编译期已知的小循环（核大小、`rowsPerWI`），用 `#pragma unroll` 或把核大小作为 `-D KERNEL_SIZE_X=`，让编译器完全展开，减少地址计算和分支；
 - 提前计算（预计算坐标表、权重表）把整数运算从内循环移走，见 `resizeLN`；
-- **浮点**：`mad()`（融合乘加）、`native_*` 快速函数在精度可接受时更快；注意它们会改变结果，见 [验证](OpenCV_OpenCL_DebugVerify)。
+- **浮点**：`mad()`（融合乘加）、`native_*` 快速函数在精度可接受时更快；注意它们会改变结果，见 [验证](1778_OpenCV_OpenCL_DebugVerify.md)。
 
 ## 设备差异
 
@@ -83,7 +83,7 @@ OpenCV 通过 `Device` 的属性与 `-D` 宏对设备做适配：
 | AMD | 自动加 `-D AMD_DEVICE`；浮点 64 位扩展是 `cl_amd_fp64`（`arithm.cl` 里 `#ifdef cl_amd_fp64`）；有 `clBLAS`/`clFFT` 的运行时封装（`opencl_clblas.cpp`、`opencl_clfft.cpp`），见 `ocl_gemm_amdblas` |
 | NVIDIA | 使用 `cl_khr_fp64`；独显，UMat 默认走拷贝（`COPY_ON_MAP`），所以要避免主机/设备往返 |
 | ARM Mali、移动 GPU | 许多设备的 `preferredVectorWidth` 报告为 1，OpenCV 用启发式（8 位取 4、16 位取 2）；注意不对齐访问、局部内存很小/慢（某些移动 GPU 把局部内存映射到全局内存，用它反而更慢）；`OPENCV_OPENCL_DEVICE_MAX_WORK_GROUP_SIZE` 可用于规避驱动问题 |
-| CPU 型 OpenCL（PoCL、Intel CPU runtime） | 向量宽度与 SIMD 对应；GPU 优化手段（局部内存）未必有利；默认不被选中，见 [架构篇](OpenCV_OpenCL_Architecture) |
+| CPU 型 OpenCL（PoCL、Intel CPU runtime） | 向量宽度与 SIMD 对应；GPU 优化手段（局部内存）未必有利；默认不被选中，见 [架构篇](1772_OpenCV_OpenCL_Architecture.md) |
 
 设备相关的代码分支原则：优先用 **能力检测**（`isExtensionSupported`、`doubleFPConfig()`）而不是厂商判断；厂商判断（`isIntel()`）用于参数与策略（如 `rowsPerWI`），不用于正确性。
 
@@ -111,7 +111,7 @@ flowchart TD
 | `barrier` 放在条件分支里 | 死锁或结果错误 |
 | 假设 warp 大小为 32 并省略同步 | 在 AMD/Intel 上出错 |
 | 局部内存数组大小用运行期变量 | 不合法；用 `-D` 常量 |
-| 越界检查遗漏 | 向上取整的 global size 导致越界写，尤其是 ROI 子矩阵（测试里要覆盖，见 [验证](OpenCV_OpenCL_DebugVerify)） |
+| 越界检查遗漏 | 向上取整的 global size 导致越界写，尤其是 ROI 子矩阵（测试里要覆盖，见 [验证](1778_OpenCV_OpenCL_DebugVerify.md)） |
 | 在一个 kernel 里写入多种类型的指针别名 | 对齐/严格别名问题 |
 
 ## Reference
