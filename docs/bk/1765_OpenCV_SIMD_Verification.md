@@ -3,7 +3,7 @@
 | Title     | OpenCV SIMD Verification                               |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T08:05:53Z`                                 |
-| Updated @ | `2026-12-08T08:05:53Z`                                 |
+| Updated @ | `2026-12-08T08:09:52Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1765) |
 
@@ -27,7 +27,7 @@ ocv_add_dispatched_file_force_all(test_intrin512 TEST AVX512_SKX)
 
   - `TEST`：生成到 `test/` 目录；
   - `_force_all`：无论 `CPU_DISPATCH_FINAL` 里有没有，都强制生成列出的所有 ISA 版本（见
-    [分派篇](OpenCV_SIMD_CPUDispatch)），保证每个指令集的测试代码都被编译。
+    [分派篇](1762_OpenCV_SIMD_CPUDispatch.md)），保证每个指令集的测试代码都被编译。
 
 `test_intrin128.simd.hpp` 在包含 UI 前定义 `CV__SIMD_FORCE_WIDTH 128`，强制只使用
 128 位寄存器（`#if CV_SIMD && CV_SIMD_WIDTH != 16 #error`），256/512 位同理，这样即使在
@@ -81,13 +81,13 @@ DEFINE_SIMD_TESTS(128, AVX2)
 
 ## 在没有硬件的平台上验证
 
-| 办法                   | 说明                                                                                                                                                |
-| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `OPENCV_CPU_DISABLE` | 环境变量，禁用 AVX2/AVX512 等，让同一台机器走低一档的路径；注意只对**分派**特性有效，对基线特性几乎无效                                                                                      |
-| Intel SDE            | 软件模拟器，可以模拟尚不存在于本机的 x86 指令集（如 AVX512 变体），在没有 AVX512 硬件的机器上跑 `opencv_test_core --gtest_filter=hal_intrin*`                                          |
-| QEMU user mode       | 模拟 ARM64（含 SVE/NEON\_DOTPROD）、RISC-V（RVV）；`modules/ts/misc/run.py` 提供 `--qemu` 参数，指定 qemu 可执行文件和参数后包装执行测试                                         |
-| 交叉编译                 | 结合 CMake toolchain 文件（`platforms/linux/` 下有 ARM、RISC-V 等 toolchain），在 x86 主机上构建目标平台的测试                                                            |
-| CI 矩阵                | OpenCV 的 PR 工作流（`.github/workflows/PR-4.x.yaml`）包含 Linux x64、ARM64、Windows、macOS ARM64/x86\_64、RISC-V、Android 等任务，见 [测试质量保障](OpenCV_Test_Quality) |
+| 办法                   | 说明                                                                                                                                                        |
+| -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `OPENCV_CPU_DISABLE` | 环境变量，禁用 AVX2/AVX512 等，让同一台机器走低一档的路径；注意只对**分派**特性有效，对基线特性几乎无效                                                                                              |
+| Intel SDE            | 软件模拟器，可以模拟尚不存在于本机的 x86 指令集（如 AVX512 变体），在没有 AVX512 硬件的机器上跑 `opencv_test_core --gtest_filter=hal_intrin*`                                                  |
+| QEMU user mode       | 模拟 ARM64（含 SVE/NEON\_DOTPROD）、RISC-V（RVV）；`modules/ts/misc/run.py` 提供 `--qemu` 参数，指定 qemu 可执行文件和参数后包装执行测试                                                 |
+| 交叉编译                 | 结合 CMake toolchain 文件（`platforms/linux/` 下有 ARM、RISC-V 等 toolchain），在 x86 主机上构建目标平台的测试                                                                    |
+| CI 矩阵                | OpenCV 的 PR 工作流（`.github/workflows/PR-4.x.yaml`）包含 Linux x64、ARM64、Windows、macOS ARM64/x86\_64、RISC-V、Android 等任务，见 [测试质量保障](1785_OpenCV_Test_Quality.md) |
 
 运行示例：
 
@@ -109,18 +109,18 @@ UI 本身通过了不代表算子正确。对算子本身：
     SSE4_2 SSE4_1; do OPENCV_CPU_DISABLE=$f ...;
     done`，注意禁用某个高级特性时，会落到下一个可用版本）；
 3.  允许的差异：整数/位精确算子必须逐位一致；浮点算子在 FMA 与非 FMA 版本间可有 1–2 ulp 的差异，测试里用带阈值的比较（见
-    [精度测试](OpenCV_Test_Accuracy)）；
-4.  在 `perf` 里同样可以指定实现对比，见 [性能测试](OpenCV_PerfTest_Writing)。
+    [精度测试](1782_OpenCV_Test_Accuracy.md)）；
+4.  在 `perf` 里同样可以指定实现对比，见 [性能测试](1783_OpenCV_PerfTest_Writing.md)。
 
 ## 常见故障与定位
 
-| 现象              | 可能原因                                                                        |
-| --------------- | --------------------------------------------------------------------------- |
-| 仅在 AVX2 机器上结果错  | 跨 lane 洗牌/打包顺序没处理（见 [ISA 差异](OpenCV_SIMD_ISA)）；`v_extract<n>` 在 256 位下的语义差异 |
-| 仅在 AVX512 机器上崩溃 | 对齐加载了不对齐地址（64 字节对齐要求）；掩码类型（int vs int64）使用错误                                |
-| 仅在 ARM 上结果不同    | 浮点舍入差异、`v_dotprod_fast` 的求和次序、`v_round` 的实现差异                               |
-| 仅尾部元素错          | 标量收尾逻辑错误；`n - vl` 越界                                                        |
-| 测试全被跳过          | CPU 不支持或被 `OPENCV_CPU_DISABLE` 禁用；或者编译时 `CPU_DISPATCH` 未包含该 ISA             |
+| 现象              | 可能原因                                                                                |
+| --------------- | ----------------------------------------------------------------------------------- |
+| 仅在 AVX2 机器上结果错  | 跨 lane 洗牌/打包顺序没处理（见 [ISA 差异](1763_OpenCV_SIMD_ISA.md)）；`v_extract<n>` 在 256 位下的语义差异 |
+| 仅在 AVX512 机器上崩溃 | 对齐加载了不对齐地址（64 字节对齐要求）；掩码类型（int vs int64）使用错误                                        |
+| 仅在 ARM 上结果不同    | 浮点舍入差异、`v_dotprod_fast` 的求和次序、`v_round` 的实现差异                                       |
+| 仅尾部元素错          | 标量收尾逻辑错误；`n - vl` 越界                                                                |
+| 测试全被跳过          | CPU 不支持或被 `OPENCV_CPU_DISABLE` 禁用；或者编译时 `CPU_DISPATCH` 未包含该 ISA                     |
 
 ## Reference
 
