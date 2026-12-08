@@ -1728,6 +1728,7 @@
 
 #### **Updated**
 
+- 2026-12-08 12:48&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
 - 2026-12-08 10:06&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
 - 2026-12-07 23:02&nbsp;&nbsp; [服务化推理：框架、动态批处理与 GPU 利用率](/1757_x_Pipeline_Serving)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:Serving
 - 2026-12-07 23:02&nbsp;&nbsp; [延迟预算分解、流水线并行与零拷贝](/1756_x_Pipeline_LatencyBudget)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:LatencyBudget
@@ -1831,7 +1832,6 @@
 - 2026-12-07 22:54&nbsp;&nbsp; [非局部均值（NLM）与 BM3D](/1649_CV_Denoise_NLMBM3D)&nbsp;&nbsp; :bookmark:CV :bookmark:Denoise :bookmark:NLMBM3D
 - 2026-12-07 22:54&nbsp;&nbsp; [图像噪声模型](/1648_CV_Noise)&nbsp;&nbsp; :bookmark:CV :bookmark:Noise
 - 2026-12-07 22:54&nbsp;&nbsp; [标定精度评估](/1646_Media_Image_Camera_Calibration_Accuracy)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:Calibration :bookmark:Accuracy
-- 2026-12-07 22:54&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
 - 2026-12-07 22:54&nbsp;&nbsp; [镜头畸变与去畸变](/1644_Media_Image_Camera_Distortion)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:Distortion
 - 2026-12-07 22:54&nbsp;&nbsp; [图像金字塔](/1641_Media_Image_Pyramid)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Pyramid
 - 2026-12-07 22:54&nbsp;&nbsp; [PNG 无损压缩](/1638_Media_Image_Compression_PNG)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Compression :bookmark:PNG
