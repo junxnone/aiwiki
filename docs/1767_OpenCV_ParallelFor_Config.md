@@ -2,14 +2,14 @@
 Title | OpenCV ParallelFor Config
 -- | --
 Created @ | `2026-12-08T08:06:10Z`
-Updated @| `2026-12-08T08:06:10Z`
+Updated @| `2026-12-08T08:10:14Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1767)
 
 ---
 # 并行后端与线程数配置
 
-线上问题里“OpenCV 占满 CPU”“多路视频互相抢线程”“容器里线程数不对”，大多与并行配置有关。本文列出所有可配置项及其行为。实现原理见 [parallel_for_ 的实现](OpenCV_ParallelFor_Framework)。
+线上问题里“OpenCV 占满 CPU”“多路视频互相抢线程”“容器里线程数不对”，大多与并行配置有关。本文列出所有可配置项及其行为。实现原理见 [parallel_for_ 的实现](1766_OpenCV_ParallelFor_Framework.md)。
 
 ## 选择并行后端
 
@@ -47,7 +47,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1767)
 ## 多线程应用的最佳实践
 
 1. **应用自己有线程池**（每路视频一个线程）：对 OpenCV 调用 `cv::setNumThreads(1)`，让并行度由应用控制，避免“N 个线程各自启动 N 个并行区域”的过订阅；
-2. 回忆 [实现篇](OpenCV_ParallelFor_Framework)：全局嵌套标志意味着多用户线程同时进入时只有一个是并行的，其余自动串行——这既是保护，也意味着吞吐可能不如预期；
+2. 回忆 [实现篇](1766_OpenCV_ParallelFor_Framework.md)：全局嵌套标志意味着多用户线程同时进入时只有一个是并行的，其余自动串行——这既是保护，也意味着吞吐可能不如预期；
 3. 对延迟敏感的单路处理，才允许 OpenCV 用满所有核；
 4. 在 Python 绑定中，调用 OpenCV 函数时通常会释放 GIL（以绑定实现为准），可与 Python 线程并用，但同样要避免过订阅。
 
