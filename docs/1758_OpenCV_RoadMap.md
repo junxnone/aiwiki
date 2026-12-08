@@ -2,7 +2,7 @@
 Title | OpenCV RoadMap
 -- | --
 Created @ | `2026-12-08T02:06:29Z`
-Updated @| `2026-12-08T02:06:29Z`
+Updated @| `2026-12-08T08:12:42Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1758)
 
@@ -109,71 +109,34 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1758)
 - 设计与分层
   - [x] [SIMD 原理](https://junxnone.github.io/xwiki/#/0007_Hardware_SIMD)
   - [x] [HAL Universal Intrinsics](/0435_OpenCV_HAL)
-  - [ ] Universal Intrinsics 的设计目标 与 一份代码多 ISA（待补充）
-  - [ ] 固定宽度 128 256 512 与 可扩展向量类型的两套抽象（待补充）
-  - [ ] intrin.hpp 的文件组织 与 各 ISA 后端 SSE AVX NEON VSX RVV 的头文件（待补充）
-  - [ ] intrin_cpp.hpp 标量参考实现 与 作为接口文档（待补充）
+  - [x] [Universal Intrinsics 设计与文件组织](/1759_OpenCV_SIMD_Overview)
 - 指令抽象
-  - [ ] 向量类型 v_uint8x16 v_float32x4 与 通道数 nlanes（待补充）
-  - [ ] 加载 存储 对齐 v_load v_load_aligned v_store（待补充）
-  - [ ] 算术 逻辑 比较 与 饱和运算（待补充）
-  - [ ] 类型转换 扩宽 与 打包 v_expand v_pack（待补充）
-  - [ ] 重排 洗牌 交织 v_interleave v_rotate v_extract（待补充）
-  - [ ] 规约 与 掩码 v_reduce_sum v_check_any（待补充）
-  - [ ] 点积 与 融合乘加 v_dotprod v_fma（待补充）
-  - [ ] 浮点取整 舍入 与 浮点整数转换（待补充）
-  - [ ] 尾部处理 与 不足一个向量的剩余元素（待补充）
+  - [x] [基础 API：类型、加载存储、运算与规约](/1760_OpenCV_SIMD_API_Basic)
+  - [x] [进阶 API：转换、重排、点积与查表](/1761_OpenCV_SIMD_API_Advanced)
 - CPU 特性与分派
-  - [ ] CPU 特性检测 checkHardwareSupport 与 CV_CPU_ 常量（待补充）
-  - [ ] CPU_BASELINE 与 CPU_DISPATCH 的 CMake 配置（待补充）
-  - [ ] .simd.hpp 文件与 CV_CPU_DISPATCH 宏的展开机制（待补充）
-  - [ ] 多版本函数的符号命名空间 CV_CPU_OPTIMIZATION_NAMESPACE（待补充）
-  - [ ] 运行时开关 setUseOptimized 与 OPENCV_CPU_DISABLE（待补充）
+  - [x] [CPU 特性检测与多版本分派](/1762_OpenCV_SIMD_CPUDispatch)
 - 各 ISA 的特性与坑
   - [x] [AVX 编译](https://junxnone.github.io/xwiki/#/0150_Hardware_SIMD_AVX_CodeCompile)
-  - [ ] SSE 到 AVX2 AVX512 的演进 与 跨 lane 洗牌（待补充）
-  - [ ] AVX 与 SSE 混用的转换惩罚 vzeroupper 与 降频（待补充）
-  - [ ] AVX512 掩码寄存器 与 子集差异（待补充）
-  - [ ] NEON 与 SVE 的向量长度无关编程（待补充）
-  - [ ] RVV 与 VSX 的后端实现（待补充）
+  - [x] [各指令集的特性与坑](/1763_OpenCV_SIMD_ISA)
 - 实战
-  - [ ] 手写一个 Universal Intrinsics 算子 从标量到 SIMD（待补充）
-  - [ ] 把一个 SSE 手写算子迁移到 Universal Intrinsics（待补充）
-  - [ ] 多 ISA 一致性测试 与 SDE QEMU 模拟验证（待补充）
-  - [ ] 反汇编检查 编译器自动向量化 与 手写 intrinsics 的取舍（待补充）
+  - [x] [从标量到 SIMD 的算子改写](/1764_OpenCV_SIMD_Practice)
+  - [x] [多 ISA 一致性验证](/1765_OpenCV_SIMD_Verification)
 ## 6 并行 框架 第三方加速与访存优化
 
 - 并行框架
   - [x] [CPU Optimizations](/0438_OpenCV_CPUOpt)
   - [x] [parallel_for_](/0437_OpenCV_ParallelFor)
-  - [ ] parallel_for_ 与 ParallelLoopBody 接口 nstripes 的含义（待补充）
-  - [ ] 并行后端抽象 与 TBB OpenMP pthreads GCD 的实现（待补充）
-  - [ ] 内置线程池的任务切分 与 调度（待补充）
-  - [ ] 并行后端的插件机制 与 运行时切换（待补充）
-  - [ ] 线程数控制 setNumThreads 与 OPENCV_FOR_THREADS_NUM（待补充）
-  - [ ] 嵌套并行 与 数据竞争的排查（待补充）
-  - [ ] 线程亲和性 绑核 与 NUMA 的影响（待补充）
-  - [ ] 给一个串行算子加并行 的完整流程（待补充）
+  - [x] [parallel_for_ 的实现](/1766_OpenCV_ParallelFor_Framework)
+  - [x] [并行后端与线程数配置](/1767_OpenCV_ParallelFor_Config)
+  - [x] [为串行算子加并行](/1768_OpenCV_ParallelFor_Practice)
 - IPP 集成
   - [x] [OpenCV with IPP](/0430_OpenCV_IPP)
-  - [ ] ippicv 的下载 与 动态 IPP 的接入（待补充）
-  - [ ] CV_IPP_RUN 宏 与 IPP 路径的调用顺序（待补充）
-  - [ ] IPP 与 SIMD 与 OpenCL 的优先级和开关（待补充）
-  - [ ] IPP 结果与纯 C++ 的差异 与 位精确问题（待补充）
+  - [x] [IPP 的接入方式与开关](/1769_OpenCV_IPP_Integration)
 - HAL 硬件抽象层
-  - [ ] HAL 接口 hal_replacement 与 函数签名约定（待补充）
-  - [ ] 外部 HAL 的接入方式 与 CMake 配置（待补充）
-  - [ ] Carotene 与 KleidiCV 的 ARM 加速（待补充）
-  - [ ] Apple Accelerate 与 MKL 等平台库接入（待补充）
-  - [ ] 为 HAL 增加一个新函数的流程（待补充）
+  - [x] [HAL 函数级替换接口](/1770_OpenCV_HAL_Replacement)
 - 访存优化
-  - [ ] 访存瓶颈 对齐 与 预取（待补充）
-  - [ ] cache blocking 与 分块算法（待补充）
-  - [ ] 行缓存 滑动窗口 与 就地算法（待补充）
-  - [ ] 中间结果与内存复用 减少分配（待补充）
+  - [x] [访存优化：对齐、分块、滑动窗口与定点](/1771_OpenCV_CPUOpt_Memory)
 - 精度与定点
-  - [ ] 定点 与 位精确实现（待补充）
-  - [ ] LUT 查表优化（待补充）
 ## 7 性能分析方法
 
 - 分析工具
@@ -324,40 +287,20 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1758)
 - 基础与封装
   - [x] [OpenCV with OpenCL](/0432_OpenCV_OpenCL)
   - [x] [TAPI](/0436_OpenCV_TAPI)
-  - [ ] OpenCL 编程模型回顾 platform device context queue（待补充）
-  - [ ] cv::ocl 的封装 Context Device Queue Program Kernel（待补充）
-  - [ ] OpenCL 运行时的动态加载 与 无需链接 libOpenCL（待补充）
-  - [ ] 设备选择 与 OPENCV_OPENCL_DEVICE（待补充）
+  - [x] [OpenCL 加速架构](/1772_OpenCV_OpenCL_Architecture)
 - UMat 与内存
-  - [ ] UMat 的内存模型 UMatData 与 Mat 互转（待补充）
-  - [ ] host device 同步 map unmap 与 零拷贝（待补充）
-  - [ ] 缓冲区池 与 内存分配器（待补充）
-  - [ ] 共享虚拟内存 与 核显统一内存的利用（待补充）
+  - [x] [UMat 内存模型](/1773_OpenCV_OpenCL_UMat)
 - 算子分派
-  - [ ] 一个算子如何走到 OpenCL 实现 CV_OCL_RUN 宏（待补充）
-  - [ ] 失败回退 CPU 的条件 与 常见原因（待补充）
-  - [ ] 算子的 OpenCL 实现位置 与 目录组织（待补充）
+  - [x] [算子如何走到 OpenCL](/1774_OpenCV_OpenCL_Dispatch)
 - kernel 开发
-  - [ ] .cl 源码的组织 嵌入 与 编译缓存（待补充）
-  - [ ] kernel 参数 与 -D 宏模板化（待补充）
-  - [ ] 逐元素算子 kernel 解析（待补充）
-  - [ ] 滤波类 kernel 解析 boxFilter sepFilter（待补充）
-  - [ ] resize 与 warp 类 kernel 解析（待补充）
-  - [ ] cvtColor 与 规约类 kernel 解析（待补充）
-  - [ ] 矩阵乘 gemm kernel 解析（待补充）
+  - [x] [kernel 的嵌入、编译与缓存](/1775_OpenCV_OpenCL_KernelBuild)
+  - [x] [kernel 解析](/1776_OpenCV_OpenCL_KernelWalkthrough)
 - kernel 优化
-  - [ ] work-group 大小选择 与 occupancy（待补充）
-  - [ ] 向量化加载 vload vstore 与 访存合并（待补充）
-  - [ ] local memory 使用 与 bank conflict（待补充）
-  - [ ] 减少分支发散 与 循环展开（待补充）
-  - [ ] Intel NVIDIA AMD Mali 设备的调优差异（待补充）
+  - [x] [kernel 调优](/1777_OpenCV_OpenCL_KernelTuning)
 - 调试与验证
-  - [ ] OpenCL 性能剖析 profiling 与 kernel 耗时（待补充）
-  - [ ] OpenCL kernel 调试 与 模拟器的使用（待补充）
-  - [ ] OpenCL 与 CPU 结果的精度对齐 half 与 fp16（待补充）
+  - [x] [性能剖析、调试与精度对齐](/1778_OpenCV_OpenCL_DebugVerify)
 - 实战
-  - [ ] 把一个 CPU 算子改写成 OpenCL 算子的完整流程（待补充）
-  - [ ] OpenCL 算子的测试与性能对比（待补充）
+  - [x] [把 CPU 算子改写成 OpenCL 算子](/1779_OpenCV_OpenCL_PortOperator)
 ## 14 CUDA 与其他加速后端
 
 - CUDA
@@ -415,38 +358,18 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1758)
 ## 17 测试框架 质量与持续集成
 
 - 测试体系总览
-  - [ ] OpenCV 测试体系 accuracy perf 与 sanity 的分工（待补充）
-  - [ ] 模块测试目录结构 test perf misc 约定（待补充）
-  - [ ] 测试可执行文件 opencv_test_ 与 opencv_perf_ 的构建与运行（待补充）
+  - [x] [测试体系总览](/1780_OpenCV_Test_Overview)
 - ts 测试框架
-  - [ ] ts 模块的结构 与 cvtest 命名空间（待补充）
-  - [ ] GTest 在 OpenCV 中的封装 与 CV_TEST_MAIN（待补充）
-  - [ ] TEST TEST_P 与 参数化 Combine ValuesIn（待补充）
-  - [ ] 测试数据 opencv_extra 与 OPENCV_TEST_DATA_PATH（待补充）
-  - [ ] 测试标签 tag 与 skip 机制 大内存 慢速 测试（待补充）
-  - [ ] 随机测试 与 种子的复现（待补充）
+  - [x] [ts 测试框架](/1781_OpenCV_Test_TSFramework)
 - 精度测试写法
-  - [ ] 参考实现 naive 与 实现对比（待补充）
-  - [ ] 误差度量 norm cmpEps ULP 与 bit-exact 比较（待补充）
-  - [ ] 边界 异常输入 与 类型 通道 组合的覆盖（待补充）
-  - [ ] 为新算子写一个完整精度测试（待补充）
+  - [x] [精度测试写法](/1782_OpenCV_Test_Accuracy)
 - 性能测试写法
   - [x] [Performance Test](/0431_OpenCV_PerfTest)
-  - [ ] PERF_TEST_P SANITY_CHECK 与 TEST_CYCLE 宏（待补充）
-  - [ ] declare 的输入输出 与 样本数 稳定性策略（待补充）
-  - [ ] 性能测试参数 perf_min_samples 与 过滤（待补充）
-  - [ ] XML 结果 与 summary 脚本做对比回归（待补充）
-  - [ ] 为新算子写一个完整 perf 测试（待补充）
+  - [x] [性能测试写法](/1783_OpenCV_PerfTest_Writing)
 - 多后端测试
-  - [ ] OpenCL 测试 OCL_TEST_P 与 OCL_PERF_TEST_P（待补充）
-  - [ ] CUDA 与 DNN 测试 的后端 target 组合（待补充）
-  - [ ] 不同 SIMD 与后端的结果一致性验证（待补充）
-  - [ ] Python 与 Java 绑定的测试（待补充）
+  - [x] [多后端测试](/1784_OpenCV_Test_MultiBackend)
 - 质量保障
-  - [ ] Sanitizer 内存检查 与 Valgrind（待补充）
-  - [ ] 代码覆盖率统计 与 解读（待补充）
-  - [ ] fuzz 与 OSS-Fuzz 的使用（待补充）
-  - [ ] 持续集成 平台矩阵 与 失败排查（待补充）
+  - [x] [质量保障：Sanitizer、覆盖率、fuzz 与 CI](/1785_OpenCV_Test_Quality)
 ## 18 语言绑定与文档
 
 - Python 绑定
@@ -484,4 +407,5 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1758)
   - [x] [C++ RoadMap](https://junxnone.github.io/xwiki/#/0335_Programing_CPP_RoadMap)
   - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
+
 
