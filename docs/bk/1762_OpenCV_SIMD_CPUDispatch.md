@@ -3,7 +3,7 @@
 | Title     | OpenCV SIMD CPUDispatch                                |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T08:05:28Z`                                 |
-| Updated @ | `2026-12-08T08:05:28Z`                                 |
+| Updated @ | `2026-12-08T08:09:32Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1762) |
 
@@ -75,7 +75,7 @@ ocv_add_dispatched_file(matmul SSE2 SSE4_1 AVX2 AVX512_SKX NEON_DOTPROD LASX)
 
 还有 `ocv_add_dispatched_file_force_all`：不管 `CPU_DISPATCH_FINAL`
 里有没有，都生成所有列出的版本——测试里用它保证每个 ISA 的路径都被编译，见 [多 ISA
-验证](OpenCV_SIMD_Verification)。
+验证](1765_OpenCV_SIMD_Verification.md)。
 
 ## 源文件的固定三件套
 
@@ -137,7 +137,7 @@ return cpu_baseline::getHasNonZeroTab(depth);
     `opt_AVX2`），否则是 `cpu_baseline`。
   - 所以同一个函数名在多个翻译单元里对应不同符号，链接时不冲突；同时 UI 的 `hal_<MODE>`
     命名空间保证向量类型的符号也分开（见
-    [设计篇](OpenCV_SIMD_Overview)）。
+    [设计篇](1759_OpenCV_SIMD_Overview.md)）。
   - 辅助头 `cv_cpu_include_simd_declarations.hpp` 通过再次包含 `.simd.hpp` 且定义
     `CV_CPU_OPTIMIZATION_DECLARATIONS_ONLY` 的方式，只把**声明**带进
     `dispatch.cpp`，让它能引用 `opt_AVX2::fn` 而不重复编译实现。

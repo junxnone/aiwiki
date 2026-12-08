@@ -2,7 +2,7 @@
 Title | OpenCV SIMD CPUDispatch
 -- | --
 Created @ | `2026-12-08T08:05:28Z`
-Updated @| `2026-12-08T08:05:28Z`
+Updated @| `2026-12-08T08:09:32Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1762)
 
@@ -49,7 +49,7 @@ ocv_add_dispatched_file(matmul SSE2 SSE4_1 AVX2 AVX512_SKX NEON_DOTPROD LASX)
 2. 这些生成的 `.cpp` 以对应的编译选项（`CPU_DISPATCH_FLAGS_<opt>`）和宏 `CV_CPU_DISPATCH_MODE=<opt>` 编译；`ocv_compiler_optimization_process_sources` 负责按文件名后缀 `.avx2.cpp` 匹配并设置这些属性；
 3. 生成 `arithm.simd_declarations.hpp`，其中定义 `CV_CPU_DISPATCH_MODES_ALL`，形如 `AVX2, SSE4_1, SSE2, BASELINE`（最高优先），并为每个模式包含一次 `.simd.hpp` 的声明部分。
 
-还有 `ocv_add_dispatched_file_force_all`：不管 `CPU_DISPATCH_FINAL` 里有没有，都生成所有列出的版本——测试里用它保证每个 ISA 的路径都被编译，见 [多 ISA 验证](OpenCV_SIMD_Verification)。
+还有 `ocv_add_dispatched_file_force_all`：不管 `CPU_DISPATCH_FINAL` 里有没有，都生成所有列出的版本——测试里用它保证每个 ISA 的路径都被编译，见 [多 ISA 验证](1765_OpenCV_SIMD_Verification.md)。
 
 ## 源文件的固定三件套
 
@@ -104,7 +104,7 @@ return cpu_baseline::getHasNonZeroTab(depth);
 ## 命名空间
 
 - `.simd.hpp` 中的代码在 `CV_CPU_OPTIMIZATION_NAMESPACE_BEGIN/END` 里。`CV_CPU_DISPATCH_MODE` 有定义时命名空间是 `opt_<MODE>`（如 `opt_AVX2`），否则是 `cpu_baseline`。
-- 所以同一个函数名在多个翻译单元里对应不同符号，链接时不冲突；同时 UI 的 `hal_<MODE>` 命名空间保证向量类型的符号也分开（见 [设计篇](OpenCV_SIMD_Overview)）。
+- 所以同一个函数名在多个翻译单元里对应不同符号，链接时不冲突；同时 UI 的 `hal_<MODE>` 命名空间保证向量类型的符号也分开（见 [设计篇](1759_OpenCV_SIMD_Overview.md)）。
 - 辅助头 `cv_cpu_include_simd_declarations.hpp` 通过再次包含 `.simd.hpp` 且定义 `CV_CPU_OPTIMIZATION_DECLARATIONS_ONLY` 的方式，只把**声明**带进 `dispatch.cpp`，让它能引用 `opt_AVX2::fn` 而不重复编译实现。
 
 ## 运行时检测
