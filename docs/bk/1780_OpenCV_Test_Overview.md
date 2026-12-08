@@ -3,7 +3,7 @@
 | Title     | OpenCV Test Overview                                   |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T08:07:58Z`                                 |
-| Updated @ | `2026-12-08T08:07:58Z`                                 |
+| Updated @ | `2026-12-08T08:11:39Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1780) |
 
@@ -75,11 +75,12 @@ modules/imgproc/
     自动收集测试源文件，**新增 `test_*.cpp` 重新运行 CMake 即可生效**；
   - 每个测试可执行文件有各自的
     `test_main.cpp`/`perf_main.cpp`，只有一行：`CV_TEST_MAIN("cv")`
-    或 `CV_PERF_TEST_MAIN(imgproc)`（见 [ts 框架](OpenCV_Test_TSFramework)）；
+    或 `CV_PERF_TEST_MAIN(imgproc)`（见 [ts
+    框架](1781_OpenCV_Test_TSFramework.md)）；
   - 预编译头：`test_precomp.hpp` / `perf_precomp.hpp`，集中 include 被测模块与
     `opencv2/ts.hpp`；
   - 带 SIMD 分派的测试文件：`ocv_add_dispatched_file(<name> TEST <ISA>...)` 生成各
-    ISA 版本，见 [多 ISA 验证](OpenCV_SIMD_Verification)；
+    ISA 版本，见 [多 ISA 验证](1765_OpenCV_SIMD_Verification.md)；
   - 测试依赖 `opencv_ts`、被测模块、`opencv_imgcodecs`（以及 accuracy 里的
     `opencv_videoio`），所以需要先构建这些模块。
 
@@ -130,7 +131,7 @@ passed 很多、skipped 也很多**是常见现象——要看 skip 的原因。
   - 修 bug：写一个**能复现 bug 的回归测试**，先看它失败再修；
   - 性能优化：改前后用同一个 perf 测试对比，并保证 sanity/accuracy 全绿（结果没变）；
   - 多后端（SIMD、OpenCL、CUDA、HAL）：在各后端都跑 accuracy，见
-    [多后端测试](OpenCV_Test_MultiBackend)。
+    [多后端测试](1784_OpenCV_Test_MultiBackend.md)。
 
 ## 阅读与上手顺序
 
@@ -138,7 +139,8 @@ passed 很多、skipped 也很多**是常见现象——要看 skip 的原因。
 2.  读 `modules/ts/include/opencv2/ts.hpp`、`ts_perf.hpp`；
 3.  在本机构建 `core`、`imgproc` 的测试，跑一遍；
 4.  为自己的小改动写一个测试，观察失败与通过；
-5.  阅读 [精度测试写法](OpenCV_Test_Accuracy)、[性能测试写法](OpenCV_PerfTest_Writing)。
+5.  阅读
+    [精度测试写法](1782_OpenCV_Test_Accuracy.md)、[性能测试写法](1783_OpenCV_PerfTest_Writing.md)。
 
 ## Reference
 
