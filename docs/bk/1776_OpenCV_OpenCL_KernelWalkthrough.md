@@ -3,7 +3,7 @@
 | Title     | OpenCV OpenCL KernelWalkthrough                        |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T08:07:24Z`                                 |
-| Updated @ | `2026-12-08T08:07:24Z`                                 |
+| Updated @ | `2026-12-08T08:11:13Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1776) |
 
@@ -12,8 +12,9 @@
 # kernel 解析
 
 读懂几类典型 kernel 是写新 kernel 的捷径。本文按“逐元素、滤波、几何变换、规约、矩阵乘”顺序，讲解 OpenCV 源码里的真实
-kernel 的结构与手法。构建与参数传递见 [Kernel 构建](OpenCV_OpenCL_KernelBuild)，调优见
-[Kernel 调优](OpenCV_OpenCL_KernelTuning)。源码位于各模块的 `src/opencl/*.cl`。
+kernel 的结构与手法。构建与参数传递见 [Kernel
+构建](1775_OpenCV_OpenCL_KernelBuild.md)，调优见 [Kernel
+调优](1777_OpenCV_OpenCL_KernelTuning.md)。源码位于各模块的 `src/opencl/*.cl`。
 
 ## 公共约定
 
@@ -35,7 +36,7 @@ int src_index = mad24(y, src_step, mad24(x, (int)sizeof(srcT_C1) * cn, src_offse
   - **工作项映射**：`get_global_id(0)` 当列、`get_global_id(1)` 当行；`Kernel::run`
     在 `localsize == NULL` 时会把全局大小**向上取整**到默认局部大小的倍数（1 维 64、2 维 256×8、3
     维 8×8×…，见 `Kernel::run`），所以 kernel 开头必须有边界检查 `if (x < cols)`；
-  - 编译期宏 `-D` 提供类型和操作（见 [Kernel 构建](OpenCV_OpenCL_KernelBuild)）。
+  - 编译期宏 `-D` 提供类型和操作（见 [Kernel 构建](1775_OpenCV_OpenCL_KernelBuild.md)）。
 
 ## 逐元素：arithm.cl
 
@@ -132,7 +133,7 @@ if (dx < dst_cols && dy < dst_rows) {
 特点：**坐标表与权重（定点 `short`）由主机预计算**后以 `buffer` 参数传入，kernel
 里没有浮点除法，只有整数乘移位，这与 CPU
 版的定点实现保持一致（便于结果对齐，见
-[验证](OpenCV_OpenCL_DebugVerify)）；`clamp`
+[验证](1778_OpenCV_OpenCL_DebugVerify.md)）；`clamp`
 做边界；`TSIZE`、`WT`、`CONVERT_TO_DT` 由 `-D` 提供。
 
 `warp_affine.cl`、`warp_perspective.cl`、`remap.cl`
@@ -202,8 +203,9 @@ D[0] = mad(alpha, sum, D[0]*beta);                  // 带 C 时：alpha*A*B + b
 5.  `A`、`B` 转置先用 `transpose()` 处理，C 先拷贝/转置进 D。
 
 `LOCAL_SIZE_ODD` 这个名字暗示局部数组的行跨度被设成奇数以避免 bank conflict（见
-[调优](OpenCV_OpenCL_KernelTuning)）。CPU 路径对照：`CALL_HAL(gemm32f, ...)`
-后接 SIMD 分派（见 [HAL](OpenCV_HAL_Replacement)）。
+[调优](1777_OpenCV_OpenCL_KernelTuning.md)）。CPU
+路径对照：`CALL_HAL(gemm32f, ...)` 后接 SIMD 分派（见
+[HAL](1770_OpenCV_HAL_Replacement.md)）。
 
 ## 读 kernel 的方法
 
@@ -211,7 +213,7 @@ D[0] = mad(alpha, sum, D[0]*beta);                  // 带 C 时：alpha*A*B + b
 2.  再读 `.cl`：先找 `get_global_id` 确定工作项映射，再看边界与地址计算；
 3.  搜 `__local` 与 `barrier`：判断是否有局部内存和协作；
 4.  对应 CPU 实现对照算法，确认两者用的同一套定点/舍入；
-5.  用 [性能测试](OpenCV_PerfTest_Writing) 与 GPU profiler 验证你理解的瓶颈。
+5.  用 [性能测试](1783_OpenCV_PerfTest_Writing.md) 与 GPU profiler 验证你理解的瓶颈。
 
 ## Reference
 
