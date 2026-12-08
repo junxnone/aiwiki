@@ -388,13 +388,40 @@ mode: tree
       - @0350  # 计算图片 average brightness
     - 性能优化与加速
       - @0438  # OpenCV CPU Optimizations
+        - @1771  # 访存优化
       - @0435  # HAL - Universal Intrinsics
+        - @1770  # HAL 函数级替换接口
+        - @1759  # Universal Intrinsics 设计与文件组织
+        - @1760  # 基础 API
+        - @1761  # 进阶 API
+        - @1762  # CPU 特性检测与多版本分派
+        - @1763  # 各指令集的特性与坑
+        - @1764  # 从标量到 SIMD 的算子改写
+        - @1765  # 多 ISA 一致性验证
       - @0437  # OpenCV parallel_for_
+        - @1766  # parallel_for_ 的实现
+        - @1767  # 并行后端与线程数配置
+        - @1768  # 为串行算子加并行
       - @0430  # OpenCV With IPP
+        - @1769  # IPP 的接入方式与开关
       - @0432  # OpenCV with OpenCL
+        - @1772  # OpenCL 加速架构
+        - @1773  # UMat 内存模型
+        - @1774  # 算子如何走到 OpenCL
+        - @1775  # kernel 的嵌入、编译与缓存
+        - @1776  # kernel 解析
+        - @1777  # kernel 调优
+        - @1778  # 性能剖析、调试与精度对齐
+        - @1779  # 把 CPU 算子改写成 OpenCL 算子
       - @0436  # TAPI - Transparent API
       - @0439  # G-API - Graph API
       - @0431  # OpenCV Performance Test
+        - @1780  # 测试体系总览
+        - @1781  # ts 测试框架
+        - @1782  # 精度测试写法
+        - @1783  # 性能测试写法
+        - @1784  # 多后端测试
+        - @1785  # 质量保障
     - @0434  # Debug OpenCV
     - @0339  # OpenCV js
 - @0420 视觉任务 Image Tasks
