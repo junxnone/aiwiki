@@ -3,7 +3,7 @@
 | Title     | OpenCV Test TSFramework                                |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T08:08:06Z`                                 |
-| Updated @ | `2026-12-08T08:08:06Z`                                 |
+| Updated @ | `2026-12-08T08:11:45Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1781) |
 
@@ -13,7 +13,7 @@
 
 `modules/ts` 是 OpenCV 的测试基础设施模块（`opencv_ts`），在 GoogleTest 之上提供：统一的
 `main`、测试数据查找、随机数据生成与比较工具、性能测试基类、标签与跳过机制。本文拆解它的结构与用法。总览见
-[测试体系总览](OpenCV_Test_Overview)。
+[测试体系总览](1780_OpenCV_Test_Overview.md)。
 
 ## 目录结构
 
@@ -173,24 +173,25 @@ TEST(Imgproc_Resize, huge)
 `cvtest::`
 命名空间有一套**朴素、易读的参考实现**（`ts_func.cpp`）：`cvtest::add`、`copy`、`convert`、`transpose`、`norm`、`minMaxLoc`、`filter2D`
 等。它们不追求速度，只追求显然正确，是 accuracy 测试里的“标准答案”。写新测试时优先复用，不要拿被测函数自己当参考，见
-[精度测试写法](OpenCV_Test_Accuracy)。
+[精度测试写法](1782_OpenCV_Test_Accuracy.md)。
 
 ## 报告与环境信息
 
 `SystemInfoCollector` 监听器在测试开头输出并记录：OpenCV 版本、VCS 版本、构建类型、编译器、Algorithm
 hint、Custom HAL、并行框架、CPU 特性等；这些会写进 XML 属性，供 `summary.py` 等工具与 CI
 使用。性能测试里 `perf_instrument`、`perf_collect_impl`
-可以额外记录实际用到的实现（见 [性能测试](OpenCV_PerfTest_Writing)）。
+可以额外记录实际用到的实现（见
+[性能测试](1783_OpenCV_PerfTest_Writing.md)）。
 
 ## 常见问题
 
-| 现象                     | 原因                                                         |
-| ---------------------- | ---------------------------------------------------------- |
-| 测试大量 skipped           | 没设置 `OPENCV_TEST_DATA_PATH`；或被标签默认跳过（大内存/超慢）               |
-| 找不到 `test_precomp.hpp` | 没有重新运行 CMake；或缺少该模块的测试目录                                   |
-| 同一测试每次结果不同             | 使用了 `time()` 或未固定种子的 RNG                                   |
-| 结果在不同机器上不同             | 依赖未定义行为或 SIMD/浮点差异；对比阈值设置不当，见 [精度测试](OpenCV_Test_Accuracy) |
-| 并行下测试崩溃                | 全局状态、线程不安全；用 `--test_threads=1` 对照                         |
+| 现象                     | 原因                                                                 |
+| ---------------------- | ------------------------------------------------------------------ |
+| 测试大量 skipped           | 没设置 `OPENCV_TEST_DATA_PATH`；或被标签默认跳过（大内存/超慢）                       |
+| 找不到 `test_precomp.hpp` | 没有重新运行 CMake；或缺少该模块的测试目录                                           |
+| 同一测试每次结果不同             | 使用了 `time()` 或未固定种子的 RNG                                           |
+| 结果在不同机器上不同             | 依赖未定义行为或 SIMD/浮点差异；对比阈值设置不当，见 [精度测试](1782_OpenCV_Test_Accuracy.md) |
+| 并行下测试崩溃                | 全局状态、线程不安全；用 `--test_threads=1` 对照                                 |
 
 ## Reference
 
