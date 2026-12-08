@@ -8263,6 +8263,42 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki OpenCV Core InputArray",
+      "group": 3,
+      "title": "接口抽象：InputArray、类型系统与 MatExpr",
+      "url": "https://junxnone.github.io/aiwiki/#/1800_OpenCV_Core_InputArray",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Core Utility",
+      "group": 3,
+      "title": "通用设施：Algorithm、FileStorage 与 TickMeter",
+      "url": "https://junxnone.github.io/aiwiki/#/1801_OpenCV_Core_Utility",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Core Numeric",
+      "group": 3,
+      "title": "数值算法：矩阵运算、DFT 与 kmeans PCA RNG",
+      "url": "https://junxnone.github.io/aiwiki/#/1802_OpenCV_Core_Numeric",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Core Interop",
+      "group": 3,
+      "title": "与 PyTorch、Eigen 的零拷贝互操作",
+      "url": "https://junxnone.github.io/aiwiki/#/1803_OpenCV_Core_Interop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -19239,6 +19275,34 @@
     {
       "source": "aiwiki OpenCV Core",
       "target": "aiwiki OpenCV Core Mat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV Core",
+      "target": "aiwiki OpenCV Core InputArray",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV Core",
+      "target": "aiwiki OpenCV Core Utility",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV Core",
+      "target": "aiwiki OpenCV Core Numeric",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV Core",
+      "target": "aiwiki OpenCV Core Interop",
       "value": 3,
       "visible": true,
       "expand": true

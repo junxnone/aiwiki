@@ -362,7 +362,11 @@
     - [Core functionality 核心功能函数](/0425_OpenCV_Core)
       - [absdiff 检测物体运动](/0353_OpenCV_Core_absdiff)
       - [bitwise_xxx](/0444_OpenCV_Core_bitwisexxx)
+      - [接口抽象：InputArray、类型系统与 MatExpr](/1800_OpenCV_Core_InputArray)
+      - [与 PyTorch、Eigen 的零拷贝互操作](/1803_OpenCV_Core_Interop)
       - [Mat 内存模型：头与数据分离、step、分配器与 TLS](/1799_OpenCV_Core_Mat)
+      - [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](/1802_OpenCV_Core_Numeric)
+      - [通用设施：Algorithm、FileStorage 与 TickMeter](/1801_OpenCV_Core_Utility)
     - [Image Processing](/0316_OpenCV_IP)
       - [Image Filtering](/0363_OpenCV_IP_Filter)
         - [boxFilter](/0319_OpenCV_IP_Filter_boxFilter)
@@ -1881,4 +1885,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1846241208</sub></kbd>
+<kbd><sub>@1846551208</sub></kbd>

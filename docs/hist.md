@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-08 18:46&nbsp;&nbsp; [与 PyTorch、Eigen 的零拷贝互操作](/1803_OpenCV_Core_Interop)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Interop
+- 2026-12-08 18:46&nbsp;&nbsp; [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](/1802_OpenCV_Core_Numeric)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Numeric
+- 2026-12-08 18:46&nbsp;&nbsp; [通用设施：Algorithm、FileStorage 与 TickMeter](/1801_OpenCV_Core_Utility)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Utility
+- 2026-12-08 18:45&nbsp;&nbsp; [接口抽象：InputArray、类型系统与 MatExpr](/1800_OpenCV_Core_InputArray)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:InputArray
 - 2026-12-08 18:45&nbsp;&nbsp; [Mat 内存模型：头与数据分离、step、分配器与 TLS](/1799_OpenCV_Core_Mat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Mat
 - 2026-12-08 18:45&nbsp;&nbsp; [发行与分发：Python wheel、静态库与许可证](/1798_OpenCV_Build_Release)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Release
 - 2026-12-08 18:45&nbsp;&nbsp; [用 gdb 与 lldb 调试 OpenCV 内部](/1797_OpenCV_Build_Debug)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Debug
@@ -1769,6 +1773,10 @@
 
 #### **Updated**
 
+- 2026-12-08 18:46&nbsp;&nbsp; [与 PyTorch、Eigen 的零拷贝互操作](/1803_OpenCV_Core_Interop)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Interop
+- 2026-12-08 18:46&nbsp;&nbsp; [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](/1802_OpenCV_Core_Numeric)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Numeric
+- 2026-12-08 18:46&nbsp;&nbsp; [通用设施：Algorithm、FileStorage 与 TickMeter](/1801_OpenCV_Core_Utility)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Utility
+- 2026-12-08 18:45&nbsp;&nbsp; [接口抽象：InputArray、类型系统与 MatExpr](/1800_OpenCV_Core_InputArray)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:InputArray
 - 2026-12-08 18:45&nbsp;&nbsp; [Mat 内存模型：头与数据分离、step、分配器与 TLS](/1799_OpenCV_Core_Mat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Mat
 - 2026-12-08 18:45&nbsp;&nbsp; [发行与分发：Python wheel、静态库与许可证](/1798_OpenCV_Build_Release)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Release
 - 2026-12-08 18:45&nbsp;&nbsp; [用 gdb 与 lldb 调试 OpenCV 内部](/1797_OpenCV_Build_Debug)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Debug
