@@ -8443,6 +8443,42 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki OpenCV Photo Stitching",
+      "group": 3,
+      "title": "计算摄影与拼接：photo 模块与 Stitcher 流水线",
+      "url": "https://junxnone.github.io/aiwiki/#/1820_OpenCV_Photo_Stitching",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ImgCodecs Codec",
+      "group": 3,
+      "title": "imgcodecs：编解码器选择、imread 参数、新增格式与安全",
+      "url": "https://junxnone.github.io/aiwiki/#/1821_OpenCV_ImgCodecs_Codec",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV VideoIO Backend",
+      "group": 3,
+      "title": "videoio 后端：选择、优先级、插件与新增后端",
+      "url": "https://junxnone.github.io/aiwiki/#/1822_OpenCV_VideoIO_Backend",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV VideoIO Property",
+      "group": 3,
+      "title": "VideoCapture 与 VideoWriter：属性、编码器与硬件加速",
+      "url": "https://junxnone.github.io/aiwiki/#/1823_OpenCV_VideoIO_Property",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",

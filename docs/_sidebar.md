@@ -449,6 +449,8 @@
       - [匹配内部：BFMatcher、FLANN 与 matchTemplate 的 FFT 实现](/1812_OpenCV_Features_Matcher)
     - Geometry
       - [几何估计内部：RANSAC、USAC 与 Levenberg-Marquardt](/1813_OpenCV_Geometry_RANSAC)
+    - ImgCodecs
+      - [imgcodecs：编解码器选择、imread 参数、新增格式与安全](/1821_OpenCV_ImgCodecs_Codec)
     - ImgProc
       - [颜色与点运算：cvtColor、LUT 与 convertScaleAbs](/1808_OpenCV_ImgProc_ColorLUT)
       - [滤波内部：FilterEngine、filter2D 与边界处理](/1806_OpenCV_ImgProc_Filter)
@@ -460,6 +462,8 @@
       - [标记与人脸：QRCodeDetector、ArUco 与 FaceDetectorYN](/1819_OpenCV_ObjDetect_Marker)
     - Overview
       - [版本演进与仓库分工](/1789_OpenCV_Overview_Versions)
+    - Photo
+      - [计算摄影与拼接：photo 模块与 Stitcher 流水线](/1820_OpenCV_Photo_Stitching)
     - Prerequisite
       - [体系结构：cache、对齐、伪共享与多线程可见性](/1786_OpenCV_Prerequisite_Arch)
       - [数值与精度：浮点、定点、饱和与 bit-exact](/1787_OpenCV_Prerequisite_Numeric)
@@ -469,6 +473,9 @@
       - [性能分析工具：perf、VTune、Valgrind 与 OpenCV trace](/1804_OpenCV_Profile_Tools)
     - Video
       - [光流内部：calcOpticalFlowPyrLK 与 Farneback](/1817_OpenCV_Video_OpticalFlow)
+    - VideoIO
+      - [videoio 后端：选择、优先级、插件与新增后端](/1822_OpenCV_VideoIO_Backend)
+      - [VideoCapture 与 VideoWriter：属性、编码器与硬件加速](/1823_OpenCV_VideoIO_Property)
 - [视觉任务 Image Tasks](/0420_ML_Tasks_Image)
   - [视觉任务对照与选型](/1628_ML_Tasks_Image_TaskTable)
   - [状态空间模型用于视觉](/1675_ML_Tasks_Image_Vision_Mamba)
@@ -1908,4 +1915,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1849081208</sub></kbd>
+<kbd><sub>@1849321208</sub></kbd>

@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-08 18:48&nbsp;&nbsp; [VideoCapture 与 VideoWriter：属性、编码器与硬件加速](/1823_OpenCV_VideoIO_Property)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:VideoIO :bookmark:Property
+- 2026-12-08 18:48&nbsp;&nbsp; [videoio 后端：选择、优先级、插件与新增后端](/1822_OpenCV_VideoIO_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:VideoIO :bookmark:Backend
+- 2026-12-08 18:48&nbsp;&nbsp; [imgcodecs：编解码器选择、imread 参数、新增格式与安全](/1821_OpenCV_ImgCodecs_Codec)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgCodecs :bookmark:Codec
+- 2026-12-08 18:48&nbsp;&nbsp; [计算摄影与拼接：photo 模块与 Stitcher 流水线](/1820_OpenCV_Photo_Stitching)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Photo :bookmark:Stitching
 - 2026-12-08 18:48&nbsp;&nbsp; [标记与人脸：QRCodeDetector、ArUco 与 FaceDetectorYN](/1819_OpenCV_ObjDetect_Marker)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ObjDetect :bookmark:Marker
 - 2026-12-08 18:48&nbsp;&nbsp; [经典检测器：Haar 与 LBP 级联、HOGDescriptor](/1818_OpenCV_ObjDetect_Cascade)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ObjDetect :bookmark:Cascade
 - 2026-12-08 18:48&nbsp;&nbsp; [光流内部：calcOpticalFlowPyrLK 与 Farneback](/1817_OpenCV_Video_OpticalFlow)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Video :bookmark:OpticalFlow
@@ -1789,6 +1793,10 @@
 
 #### **Updated**
 
+- 2026-12-08 18:48&nbsp;&nbsp; [VideoCapture 与 VideoWriter：属性、编码器与硬件加速](/1823_OpenCV_VideoIO_Property)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:VideoIO :bookmark:Property
+- 2026-12-08 18:48&nbsp;&nbsp; [videoio 后端：选择、优先级、插件与新增后端](/1822_OpenCV_VideoIO_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:VideoIO :bookmark:Backend
+- 2026-12-08 18:48&nbsp;&nbsp; [imgcodecs：编解码器选择、imread 参数、新增格式与安全](/1821_OpenCV_ImgCodecs_Codec)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgCodecs :bookmark:Codec
+- 2026-12-08 18:48&nbsp;&nbsp; [计算摄影与拼接：photo 模块与 Stitcher 流水线](/1820_OpenCV_Photo_Stitching)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Photo :bookmark:Stitching
 - 2026-12-08 18:48&nbsp;&nbsp; [标记与人脸：QRCodeDetector、ArUco 与 FaceDetectorYN](/1819_OpenCV_ObjDetect_Marker)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ObjDetect :bookmark:Marker
 - 2026-12-08 18:48&nbsp;&nbsp; [经典检测器：Haar 与 LBP 级联、HOGDescriptor](/1818_OpenCV_ObjDetect_Cascade)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ObjDetect :bookmark:Cascade
 - 2026-12-08 18:48&nbsp;&nbsp; [光流内部：calcOpticalFlowPyrLK 与 Farneback](/1817_OpenCV_Video_OpticalFlow)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Video :bookmark:OpticalFlow
