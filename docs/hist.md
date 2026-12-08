@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-08 18:49&nbsp;&nbsp; [DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状](/1831_OpenCV_DNN_Layer)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Layer
+- 2026-12-08 18:49&nbsp;&nbsp; [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](/1830_OpenCV_DNN_Architecture)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Architecture
+- 2026-12-08 18:49&nbsp;&nbsp; [G-API 扩展：自定义 kernel 与后端、流水线并行](/1829_OpenCV_GAPI_Extend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:GAPI :bookmark:Extend
+- 2026-12-08 18:49&nbsp;&nbsp; [G-API 内部：图表达、图编译、后端与 Fluid](/1828_OpenCV_GAPI_Graph)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:GAPI :bookmark:Graph
 - 2026-12-08 18:49&nbsp;&nbsp; [其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则](/1827_OpenCV_Accel_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Accel :bookmark:Backend
 - 2026-12-08 18:49&nbsp;&nbsp; [CUDA 算子：实现解析、多流与统一内存、优化与 PyTorch 互操作](/1826_OpenCV_CUDA_Kernel)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Kernel
 - 2026-12-08 18:49&nbsp;&nbsp; [CUDA 模块：cv::cuda 组成、GpuMat Stream Event 与 cudev](/1825_OpenCV_CUDA_Module)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Module
@@ -1797,6 +1801,10 @@
 
 #### **Updated**
 
+- 2026-12-08 18:49&nbsp;&nbsp; [DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状](/1831_OpenCV_DNN_Layer)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Layer
+- 2026-12-08 18:49&nbsp;&nbsp; [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](/1830_OpenCV_DNN_Architecture)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Architecture
+- 2026-12-08 18:49&nbsp;&nbsp; [G-API 扩展：自定义 kernel 与后端、流水线并行](/1829_OpenCV_GAPI_Extend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:GAPI :bookmark:Extend
+- 2026-12-08 18:49&nbsp;&nbsp; [G-API 内部：图表达、图编译、后端与 Fluid](/1828_OpenCV_GAPI_Graph)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:GAPI :bookmark:Graph
 - 2026-12-08 18:49&nbsp;&nbsp; [其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则](/1827_OpenCV_Accel_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Accel :bookmark:Backend
 - 2026-12-08 18:49&nbsp;&nbsp; [CUDA 算子：实现解析、多流与统一内存、优化与 PyTorch 互操作](/1826_OpenCV_CUDA_Kernel)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Kernel
 - 2026-12-08 18:49&nbsp;&nbsp; [CUDA 模块：cv::cuda 组成、GpuMat Stream Event 与 cudev](/1825_OpenCV_CUDA_Module)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Module

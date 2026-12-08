@@ -353,6 +353,8 @@
     - [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1758_OpenCV_RoadMap)
     - [OpenCV Python：Mat 与 ndarray、BGR 与 RGB](/1665_OpenCV_Python_NumPy)
     - [OpenCV DNN 模块](/1755_OpenCV_DNN)
+      - [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](/1830_OpenCV_DNN_Architecture)
+      - [DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状](/1831_OpenCV_DNN_Layer)
     - [OpenCV 数据结构](/0364_OpenCV_data)
     - [OpenCV 读写](/0426_OpenCV_IO)
       - [Image](/0361_OpenCV_IO_Image)
@@ -419,6 +421,8 @@
         - [把 CPU 算子改写成 OpenCL 算子](/1779_OpenCV_OpenCL_PortOperator)
       - [TAPI - Transparent API](/0436_OpenCV_TAPI)
       - [G-API - Graph API](/0439_OpenCV_GAPI)
+        - [G-API 扩展：自定义 kernel 与后端、流水线并行](/1829_OpenCV_GAPI_Extend)
+        - [G-API 内部：图表达、图编译、后端与 Fluid](/1828_OpenCV_GAPI_Graph)
       - [OpenCV Performance Test](/0431_OpenCV_PerfTest)
         - [测试体系总览](/1780_OpenCV_Test_Overview)
         - [ts 测试框架](/1781_OpenCV_Test_TSFramework)
@@ -1922,4 +1926,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1850011208</sub></kbd>
+<kbd><sub>@1850221208</sub></kbd>

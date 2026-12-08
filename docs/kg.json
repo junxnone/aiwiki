@@ -8515,6 +8515,42 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki OpenCV GAPI Graph",
+      "group": 3,
+      "title": "G-API 内部：图表达、图编译、后端与 Fluid",
+      "url": "https://junxnone.github.io/aiwiki/#/1828_OpenCV_GAPI_Graph",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV GAPI Extend",
+      "group": 3,
+      "title": "G-API 扩展：自定义 kernel 与后端、流水线并行",
+      "url": "https://junxnone.github.io/aiwiki/#/1829_OpenCV_GAPI_Extend",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV DNN Architecture",
+      "group": 3,
+      "title": "DNN 引擎架构：Net Layer Blob、新旧引擎与 importer",
+      "url": "https://junxnone.github.io/aiwiki/#/1830_OpenCV_DNN_Architecture",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV DNN Layer",
+      "group": 3,
+      "title": "DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状",
+      "url": "https://junxnone.github.io/aiwiki/#/1831_OpenCV_DNN_Layer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -19657,6 +19693,20 @@
       "expand": true
     },
     {
+      "source": "aiwiki OpenCV GAPI",
+      "target": "aiwiki OpenCV GAPI Graph",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV GAPI",
+      "target": "aiwiki OpenCV GAPI Extend",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki LM LLMs",
       "target": "aiwiki LM LLMs Parameters",
       "value": 3,
@@ -20926,6 +20976,20 @@
     {
       "source": "aiwiki LM Deploy",
       "target": "aiwiki LM Deploy AsyncQueue",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV DNN",
+      "target": "aiwiki OpenCV DNN Architecture",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV DNN",
+      "target": "aiwiki OpenCV DNN Layer",
       "value": 3,
       "visible": true,
       "expand": true
