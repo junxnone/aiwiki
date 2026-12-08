@@ -3,7 +3,7 @@
 | Title     | OpenCV OpenCL UMat                                     |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T08:07:00Z`                                 |
-| Updated @ | `2026-12-08T08:07:00Z`                                 |
+| Updated @ | `2026-12-08T08:10:53Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1773) |
 
@@ -15,7 +15,7 @@
 设备内存里，只在需要时才同步到主机。理解它的内存模型，才能避免“用了
 UMat
 反而更慢”的常见陷阱。源码：`modules/core/src/ocl.cpp`（`OpenCLAllocator`）、`umatrix.cpp`、`include/opencv2/core/mat.hpp`（`UMatData`）。架构见
-[OpenCL 架构](OpenCV_OpenCL_Architecture)。
+[OpenCL 架构](1772_OpenCV_OpenCL_Architecture.md)。
 
 ## 结构
 
@@ -128,7 +128,7 @@ else
     立即返回；`UMat::getMat`、`copyTo(Mat)` 等读取主机数据的操作会等待队列完成；
   - 需要显式等待：`cv::ocl::finish()`（等待默认队列），性能测量时必须在计时前后调用（测试框架的
     `OCL_TEST_CYCLE` 内部就是 `safeFinish()`，见
-    [多后端测试](OpenCV_Test_MultiBackend)）；
+    [多后端测试](1784_OpenCV_Test_MultiBackend.md)）；
   - 线程安全：`UMatData` 的访问由 `UMatDataAutoLock` 保护；同一 `UMat`
     同时被多个线程写入仍然是未定义行为。
 
@@ -137,7 +137,7 @@ else
 | 问题          | 原因与对策                                                                                 |
 | ----------- | ------------------------------------------------------------------------------------- |
 | 用了 UMat 反而慢 | 循环里反复 `getMat` / `imshow`；每个操作之间同步；对小图而言 kernel 启动开销大于收益                              |
-| 第一次调用很慢     | 编译 kernel（源码在线编译，毫秒到秒级），见 [kernel 构建](OpenCV_OpenCL_KernelBuild)；预热一次                 |
+| 第一次调用很慢     | 编译 kernel（源码在线编译，毫秒到秒级），见 [kernel 构建](1775_OpenCV_OpenCL_KernelBuild.md)；预热一次         |
 | 显存占用持续增长    | 缓冲池保留；调小 `OPENCV_OPENCL_BUFFERPOOL_LIMIT`，或及时释放 UMat                                  |
 | 结果在主机上读到旧数据 | 直接访问 `UMat` 的主机指针（不通过 `getMat`）；或自己的 kernel 没有 `finish`                               |
 | 互操作         | 与应用自己的 `cl_mem` 之间用 `ocl::convertFromBuffer`、`ocl::convertFromImage`、`UMat::handle()` |
