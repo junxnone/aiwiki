@@ -3,7 +3,7 @@
 | Title     | OpenCV PerfTest Writing                                |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T08:08:24Z`                                 |
-| Updated @ | `2026-12-08T08:08:24Z`                                 |
+| Updated @ | `2026-12-08T08:11:58Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1783) |
 
@@ -13,7 +13,8 @@
 
 OpenCV 的 perf 测试不仅测“多快”，还有一套统计策略保证结果**稳定可比**，并用 sanity
 数据保证“优化没改结果”。本文讲写法、测量策略、参数与对比工具。框架见
-[ts 框架](OpenCV_Test_TSFramework)，总览见 [测试体系总览](OpenCV_Test_Overview)。
+[ts 框架](1781_OpenCV_Test_TSFramework.md)，总览见
+[测试体系总览](1780_OpenCV_Test_Overview.md)。
 
 ## 一个典型的 perf 测试
 
@@ -233,14 +234,14 @@ PERF_TEST_P(Size_Type, foo,
 
 ## 常见问题
 
-| 问题                              | 原因/解决                                                                                         |
-| ------------------------------- | --------------------------------------------------------------------------------------------- |
-| “The test has no sanity checks” | 没有 `SANITY_CHECK`；不想校验用 `SANITY_CHECK_NOTHING()`                                              |
-| “No regression data for ...”    | 没有 sanity 数据；`--perf_write_sanity` 生成，并提交到 `opencv_extra`                                     |
-| 结果抖动很大                          | 频率波动、后台负载、样本不足；用 `--perf_force_samples`、固定频率；改 `PERF_STRATEGY_SIMPLE` 或 `TEST_CYCLE_MULTIRUN` |
-| 用例超时被截断                         | `declare.time(...)` 调大，或减小尺寸                                                                  |
-| 测到的是首次分配的时间                     | 输出没有 `declare.out`；或在循环里 `create`                                                             |
-| OpenCL 测出来快得离谱                  | 没 `finish`：用 `OCL_PERF_TEST_P` + `OCL_TEST_CYCLE`（见 [多后端测试](OpenCV_Test_MultiBackend)）        |
+| 问题                              | 原因/解决                                                                                          |
+| ------------------------------- | ---------------------------------------------------------------------------------------------- |
+| “The test has no sanity checks” | 没有 `SANITY_CHECK`；不想校验用 `SANITY_CHECK_NOTHING()`                                               |
+| “No regression data for ...”    | 没有 sanity 数据；`--perf_write_sanity` 生成，并提交到 `opencv_extra`                                      |
+| 结果抖动很大                          | 频率波动、后台负载、样本不足；用 `--perf_force_samples`、固定频率；改 `PERF_STRATEGY_SIMPLE` 或 `TEST_CYCLE_MULTIRUN`  |
+| 用例超时被截断                         | `declare.time(...)` 调大，或减小尺寸                                                                   |
+| 测到的是首次分配的时间                     | 输出没有 `declare.out`；或在循环里 `create`                                                              |
+| OpenCL 测出来快得离谱                  | 没 `finish`：用 `OCL_PERF_TEST_P` + `OCL_TEST_CYCLE`（见 [多后端测试](1784_OpenCV_Test_MultiBackend.md)） |
 
 ## Reference
 
