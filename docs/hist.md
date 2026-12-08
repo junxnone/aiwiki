@@ -1755,6 +1755,24 @@
 
 #### **Updated**
 
+- 2026-12-08 16:12&nbsp;&nbsp; [质量保障：Sanitizer、覆盖率、fuzz 与 CI](/1785_OpenCV_Test_Quality)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Quality
+- 2026-12-08 16:12&nbsp;&nbsp; [多后端测试](/1784_OpenCV_Test_MultiBackend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:MultiBackend
+- 2026-12-08 16:11&nbsp;&nbsp; [性能测试写法](/1783_OpenCV_PerfTest_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:PerfTest :bookmark:Writing
+- 2026-12-08 16:11&nbsp;&nbsp; [精度测试写法](/1782_OpenCV_Test_Accuracy)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Accuracy
+- 2026-12-08 16:11&nbsp;&nbsp; [ts 测试框架](/1781_OpenCV_Test_TSFramework)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:TSFramework
+- 2026-12-08 16:11&nbsp;&nbsp; [测试体系总览](/1780_OpenCV_Test_Overview)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Overview
+- 2026-12-08 16:11&nbsp;&nbsp; [把 CPU 算子改写成 OpenCL 算子](/1779_OpenCV_OpenCL_PortOperator)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:PortOperator
+- 2026-12-08 16:11&nbsp;&nbsp; [性能剖析、调试与精度对齐](/1778_OpenCV_OpenCL_DebugVerify)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:DebugVerify
+- 2026-12-08 16:11&nbsp;&nbsp; [kernel 调优](/1777_OpenCV_OpenCL_KernelTuning)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelTuning
+- 2026-12-08 16:11&nbsp;&nbsp; [kernel 解析](/1776_OpenCV_OpenCL_KernelWalkthrough)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelWalkthrough
+- 2026-12-08 16:11&nbsp;&nbsp; [kernel 的嵌入、编译与缓存](/1775_OpenCV_OpenCL_KernelBuild)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelBuild
+- 2026-12-08 16:11&nbsp;&nbsp; [算子如何走到 OpenCL](/1774_OpenCV_OpenCL_Dispatch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:Dispatch
+- 2026-12-08 16:10&nbsp;&nbsp; [UMat 内存模型](/1773_OpenCV_OpenCL_UMat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:UMat
+- 2026-12-08 16:10&nbsp;&nbsp; [访存优化：对齐、分块、滑动窗口与定点](/1771_OpenCV_CPUOpt_Memory)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CPUOpt :bookmark:Memory
+- 2026-12-08 16:10&nbsp;&nbsp; [HAL 函数级替换接口](/1770_OpenCV_HAL_Replacement)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:HAL :bookmark:Replacement
+- 2026-12-08 16:10&nbsp;&nbsp; [IPP 的接入方式与开关](/1769_OpenCV_IPP_Integration)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IPP :bookmark:Integration
+- 2026-12-08 16:10&nbsp;&nbsp; [为串行算子加并行](/1768_OpenCV_ParallelFor_Practice)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor :bookmark:Practice
+- 2026-12-08 16:10&nbsp;&nbsp; [并行后端与线程数配置](/1767_OpenCV_ParallelFor_Config)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor :bookmark:Config
 - 2026-12-08 16:09&nbsp;&nbsp; [parallel_for_ 的实现](/1766_OpenCV_ParallelFor_Framework)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor :bookmark:Framework
 - 2026-12-08 16:09&nbsp;&nbsp; [多 ISA 一致性验证](/1765_OpenCV_SIMD_Verification)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:Verification
 - 2026-12-08 16:09&nbsp;&nbsp; [从标量到 SIMD 的算子改写](/1764_OpenCV_SIMD_Practice)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:Practice
@@ -1763,25 +1781,7 @@
 - 2026-12-08 16:09&nbsp;&nbsp; [进阶 API：转换、重排、点积与查表](/1761_OpenCV_SIMD_API_Advanced)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:API :bookmark:Advanced
 - 2026-12-08 16:09&nbsp;&nbsp; [基础 API：类型、加载存储、运算与规约](/1760_OpenCV_SIMD_API_Basic)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:API :bookmark:Basic
 - 2026-12-08 16:09&nbsp;&nbsp; [Universal Intrinsics 设计与文件组织](/1759_OpenCV_SIMD_Overview)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:Overview
-- 2026-12-08 16:08&nbsp;&nbsp; [质量保障：Sanitizer、覆盖率、fuzz 与 CI](/1785_OpenCV_Test_Quality)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Quality
-- 2026-12-08 16:08&nbsp;&nbsp; [多后端测试](/1784_OpenCV_Test_MultiBackend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:MultiBackend
-- 2026-12-08 16:08&nbsp;&nbsp; [性能测试写法](/1783_OpenCV_PerfTest_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:PerfTest :bookmark:Writing
-- 2026-12-08 16:08&nbsp;&nbsp; [精度测试写法](/1782_OpenCV_Test_Accuracy)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Accuracy
-- 2026-12-08 16:08&nbsp;&nbsp; [ts 测试框架](/1781_OpenCV_Test_TSFramework)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:TSFramework
-- 2026-12-08 16:07&nbsp;&nbsp; [测试体系总览](/1780_OpenCV_Test_Overview)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Overview
-- 2026-12-08 16:07&nbsp;&nbsp; [把 CPU 算子改写成 OpenCL 算子](/1779_OpenCV_OpenCL_PortOperator)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:PortOperator
-- 2026-12-08 16:07&nbsp;&nbsp; [性能剖析、调试与精度对齐](/1778_OpenCV_OpenCL_DebugVerify)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:DebugVerify
-- 2026-12-08 16:07&nbsp;&nbsp; [kernel 调优](/1777_OpenCV_OpenCL_KernelTuning)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelTuning
-- 2026-12-08 16:07&nbsp;&nbsp; [kernel 解析](/1776_OpenCV_OpenCL_KernelWalkthrough)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelWalkthrough
-- 2026-12-08 16:07&nbsp;&nbsp; [kernel 的嵌入、编译与缓存](/1775_OpenCV_OpenCL_KernelBuild)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelBuild
-- 2026-12-08 16:07&nbsp;&nbsp; [算子如何走到 OpenCL](/1774_OpenCV_OpenCL_Dispatch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:Dispatch
-- 2026-12-08 16:07&nbsp;&nbsp; [UMat 内存模型](/1773_OpenCV_OpenCL_UMat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:UMat
 - 2026-12-08 16:06&nbsp;&nbsp; [OpenCL 加速架构](/1772_OpenCV_OpenCL_Architecture)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:Architecture
-- 2026-12-08 16:06&nbsp;&nbsp; [访存优化：对齐、分块、滑动窗口与定点](/1771_OpenCV_CPUOpt_Memory)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CPUOpt :bookmark:Memory
-- 2026-12-08 16:06&nbsp;&nbsp; [HAL 函数级替换接口](/1770_OpenCV_HAL_Replacement)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:HAL :bookmark:Replacement
-- 2026-12-08 16:06&nbsp;&nbsp; [IPP 的接入方式与开关](/1769_OpenCV_IPP_Integration)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IPP :bookmark:Integration
-- 2026-12-08 16:06&nbsp;&nbsp; [为串行算子加并行](/1768_OpenCV_ParallelFor_Practice)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor :bookmark:Practice
-- 2026-12-08 16:06&nbsp;&nbsp; [并行后端与线程数配置](/1767_OpenCV_ParallelFor_Config)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor :bookmark:Config
 - 2026-12-08 12:48&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
 - 2026-12-08 10:06&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
 - 2026-12-07 23:02&nbsp;&nbsp; [服务化推理：框架、动态批处理与 GPU 利用率](/1757_x_Pipeline_Serving)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:Serving
