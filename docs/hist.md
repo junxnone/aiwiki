@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-08 18:48&nbsp;&nbsp; [光流内部：calcOpticalFlowPyrLK 与 Farneback](/1817_OpenCV_Video_OpticalFlow)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Video :bookmark:OpticalFlow
 - 2026-12-08 18:47&nbsp;&nbsp; [立体视觉内部：StereoBM、StereoSGBM 与 stereoRectify](/1816_OpenCV_Calib_Stereo)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Stereo
 - 2026-12-08 18:47&nbsp;&nbsp; [位姿估计内部：solvePnP 各算法与 RANSAC 重投影](/1815_OpenCV_Calib_PnP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:PnP
 - 2026-12-08 18:47&nbsp;&nbsp; [相机标定内部：calibrateCamera、棋盘格检测与鱼眼模型](/1814_OpenCV_Calib_Camera)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Camera
@@ -1786,6 +1787,7 @@
 
 #### **Updated**
 
+- 2026-12-08 18:48&nbsp;&nbsp; [光流内部：calcOpticalFlowPyrLK 与 Farneback](/1817_OpenCV_Video_OpticalFlow)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Video :bookmark:OpticalFlow
 - 2026-12-08 18:47&nbsp;&nbsp; [立体视觉内部：StereoBM、StereoSGBM 与 stereoRectify](/1816_OpenCV_Calib_Stereo)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Stereo
 - 2026-12-08 18:47&nbsp;&nbsp; [位姿估计内部：solvePnP 各算法与 RANSAC 重投影](/1815_OpenCV_Calib_PnP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:PnP
 - 2026-12-08 18:47&nbsp;&nbsp; [相机标定内部：calibrateCamera、棋盘格检测与鱼眼模型](/1814_OpenCV_Calib_Camera)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Camera

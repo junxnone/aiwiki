@@ -8416,6 +8416,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki OpenCV Video OpticalFlow",
+      "group": 3,
+      "title": "光流内部：calcOpticalFlowPyrLK 与 Farneback",
+      "url": "https://junxnone.github.io/aiwiki/#/1817_OpenCV_Video_OpticalFlow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",

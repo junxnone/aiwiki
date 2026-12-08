@@ -464,6 +464,8 @@
     - Profile
       - [性能分析方法：Roofline、微基准与收益验证](/1805_OpenCV_Profile_Method)
       - [性能分析工具：perf、VTune、Valgrind 与 OpenCV trace](/1804_OpenCV_Profile_Tools)
+    - Video
+      - [光流内部：calcOpticalFlowPyrLK 与 Farneback](/1817_OpenCV_Video_OpticalFlow)
 - [视觉任务 Image Tasks](/0420_ML_Tasks_Image)
   - [视觉任务对照与选型](/1628_ML_Tasks_Image_TaskTable)
   - [状态空间模型用于视觉](/1675_ML_Tasks_Image_Vision_Mamba)
@@ -1903,4 +1905,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1848361208</sub></kbd>
+<kbd><sub>@1848511208</sub></kbd>
