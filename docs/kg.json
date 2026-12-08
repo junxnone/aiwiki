@@ -8110,6 +8110,33 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki OpenCV PerfTest Writing",
+      "group": 3,
+      "title": "性能测试写法",
+      "url": "https://junxnone.github.io/aiwiki/#/1783_OpenCV_PerfTest_Writing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Test MultiBackend",
+      "group": 3,
+      "title": "多后端测试",
+      "url": "https://junxnone.github.io/aiwiki/#/1784_OpenCV_Test_MultiBackend",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Test Quality",
+      "group": 3,
+      "title": "质量保障：Sanitizer、覆盖率、fuzz 与 CI",
+      "url": "https://junxnone.github.io/aiwiki/#/1785_OpenCV_Test_Quality",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -19114,6 +19141,13 @@
     {
       "source": "aiwiki OpenCV IPP",
       "target": "aiwiki OpenCV IPP Integration",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV PerfTest",
+      "target": "aiwiki OpenCV PerfTest Writing",
       "value": 3,
       "visible": true,
       "expand": true

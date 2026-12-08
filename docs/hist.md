@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-08 16:08&nbsp;&nbsp; [质量保障：Sanitizer、覆盖率、fuzz 与 CI](/1785_OpenCV_Test_Quality)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Quality
+- 2026-12-08 16:08&nbsp;&nbsp; [多后端测试](/1784_OpenCV_Test_MultiBackend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:MultiBackend
+- 2026-12-08 16:08&nbsp;&nbsp; [性能测试写法](/1783_OpenCV_PerfTest_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:PerfTest :bookmark:Writing
 - 2026-12-08 16:08&nbsp;&nbsp; [精度测试写法](/1782_OpenCV_Test_Accuracy)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Accuracy
 - 2026-12-08 16:08&nbsp;&nbsp; [ts 测试框架](/1781_OpenCV_Test_TSFramework)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:TSFramework
 - 2026-12-08 16:07&nbsp;&nbsp; [测试体系总览](/1780_OpenCV_Test_Overview)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Overview
@@ -1752,6 +1755,9 @@
 
 #### **Updated**
 
+- 2026-12-08 16:08&nbsp;&nbsp; [质量保障：Sanitizer、覆盖率、fuzz 与 CI](/1785_OpenCV_Test_Quality)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Quality
+- 2026-12-08 16:08&nbsp;&nbsp; [多后端测试](/1784_OpenCV_Test_MultiBackend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:MultiBackend
+- 2026-12-08 16:08&nbsp;&nbsp; [性能测试写法](/1783_OpenCV_PerfTest_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:PerfTest :bookmark:Writing
 - 2026-12-08 16:08&nbsp;&nbsp; [精度测试写法](/1782_OpenCV_Test_Accuracy)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Accuracy
 - 2026-12-08 16:08&nbsp;&nbsp; [ts 测试框架](/1781_OpenCV_Test_TSFramework)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:TSFramework
 - 2026-12-08 16:07&nbsp;&nbsp; [测试体系总览](/1780_OpenCV_Test_Overview)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Overview

@@ -408,6 +408,7 @@
       - [TAPI - Transparent API](/0436_OpenCV_TAPI)
       - [G-API - Graph API](/0439_OpenCV_GAPI)
       - [OpenCV Performance Test](/0431_OpenCV_PerfTest)
+        - [性能测试写法](/1783_OpenCV_PerfTest_Writing)
     - [Debug OpenCV](/0434_OpenCV_Debug)
     - [OpenCV js](/0339_OpenCV_js)
     - SIMD
@@ -421,7 +422,9 @@
       - [多 ISA 一致性验证](/1765_OpenCV_SIMD_Verification)
     - Test
       - [精度测试写法](/1782_OpenCV_Test_Accuracy)
+      - [多后端测试](/1784_OpenCV_Test_MultiBackend)
       - [测试体系总览](/1780_OpenCV_Test_Overview)
+      - [质量保障：Sanitizer、覆盖率、fuzz 与 CI](/1785_OpenCV_Test_Quality)
       - [ts 测试框架](/1781_OpenCV_Test_TSFramework)
 - [视觉任务 Image Tasks](/0420_ML_Tasks_Image)
   - [视觉任务对照与选型](/1628_ML_Tasks_Image_TaskTable)
@@ -1862,4 +1865,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1608501208</sub></kbd>
+<kbd><sub>@1609151208</sub></kbd>
