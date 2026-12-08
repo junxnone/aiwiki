@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-08 18:49&nbsp;&nbsp; [其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则](/1827_OpenCV_Accel_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Accel :bookmark:Backend
+- 2026-12-08 18:49&nbsp;&nbsp; [CUDA 算子：实现解析、多流与统一内存、优化与 PyTorch 互操作](/1826_OpenCV_CUDA_Kernel)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Kernel
+- 2026-12-08 18:49&nbsp;&nbsp; [CUDA 模块：cv::cuda 组成、GpuMat Stream Event 与 cudev](/1825_OpenCV_CUDA_Module)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Module
+- 2026-12-08 18:49&nbsp;&nbsp; [highgui：窗口后端、GTK Qt Win32 与无头环境](/1824_OpenCV_HighGUI_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:HighGUI :bookmark:Backend
 - 2026-12-08 18:48&nbsp;&nbsp; [VideoCapture 与 VideoWriter：属性、编码器与硬件加速](/1823_OpenCV_VideoIO_Property)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:VideoIO :bookmark:Property
 - 2026-12-08 18:48&nbsp;&nbsp; [videoio 后端：选择、优先级、插件与新增后端](/1822_OpenCV_VideoIO_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:VideoIO :bookmark:Backend
 - 2026-12-08 18:48&nbsp;&nbsp; [imgcodecs：编解码器选择、imread 参数、新增格式与安全](/1821_OpenCV_ImgCodecs_Codec)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgCodecs :bookmark:Codec
@@ -1793,6 +1797,10 @@
 
 #### **Updated**
 
+- 2026-12-08 18:49&nbsp;&nbsp; [其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则](/1827_OpenCV_Accel_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Accel :bookmark:Backend
+- 2026-12-08 18:49&nbsp;&nbsp; [CUDA 算子：实现解析、多流与统一内存、优化与 PyTorch 互操作](/1826_OpenCV_CUDA_Kernel)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Kernel
+- 2026-12-08 18:49&nbsp;&nbsp; [CUDA 模块：cv::cuda 组成、GpuMat Stream Event 与 cudev](/1825_OpenCV_CUDA_Module)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Module
+- 2026-12-08 18:49&nbsp;&nbsp; [highgui：窗口后端、GTK Qt Win32 与无头环境](/1824_OpenCV_HighGUI_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:HighGUI :bookmark:Backend
 - 2026-12-08 18:48&nbsp;&nbsp; [VideoCapture 与 VideoWriter：属性、编码器与硬件加速](/1823_OpenCV_VideoIO_Property)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:VideoIO :bookmark:Property
 - 2026-12-08 18:48&nbsp;&nbsp; [videoio 后端：选择、优先级、插件与新增后端](/1822_OpenCV_VideoIO_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:VideoIO :bookmark:Backend
 - 2026-12-08 18:48&nbsp;&nbsp; [imgcodecs：编解码器选择、imread 参数、新增格式与安全](/1821_OpenCV_ImgCodecs_Codec)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgCodecs :bookmark:Codec

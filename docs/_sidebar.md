@@ -428,6 +428,8 @@
         - [质量保障：Sanitizer、覆盖率、fuzz 与 CI](/1785_OpenCV_Test_Quality)
     - [Debug OpenCV](/0434_OpenCV_Debug)
     - [OpenCV js](/0339_OpenCV_js)
+    - Accel
+      - [其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则](/1827_OpenCV_Accel_Backend)
     - Architecture
       - [API 边界、ABI 与弃用策略](/1791_OpenCV_Architecture_API)
       - [模块依赖与源码目录](/1790_OpenCV_Architecture_Modules)
@@ -438,6 +440,9 @@
       - [模块系统：目录规范、CMake 函数与新增模块](/1794_OpenCV_Build_Module)
       - [跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V](/1796_OpenCV_Build_Platform)
       - [发行与分发：Python wheel、静态库与许可证](/1798_OpenCV_Build_Release)
+    - CUDA
+      - [CUDA 算子：实现解析、多流与统一内存、优化与 PyTorch 互操作](/1826_OpenCV_CUDA_Kernel)
+      - [CUDA 模块：cv::cuda 组成、GpuMat Stream Event 与 cudev](/1825_OpenCV_CUDA_Module)
     - Calib
       - [相机标定内部：calibrateCamera、棋盘格检测与鱼眼模型](/1814_OpenCV_Calib_Camera)
       - [位姿估计内部：solvePnP 各算法与 RANSAC 重投影](/1815_OpenCV_Calib_PnP)
@@ -449,6 +454,8 @@
       - [匹配内部：BFMatcher、FLANN 与 matchTemplate 的 FFT 实现](/1812_OpenCV_Features_Matcher)
     - Geometry
       - [几何估计内部：RANSAC、USAC 与 Levenberg-Marquardt](/1813_OpenCV_Geometry_RANSAC)
+    - HighGUI
+      - [highgui：窗口后端、GTK Qt Win32 与无头环境](/1824_OpenCV_HighGUI_Backend)
     - ImgCodecs
       - [imgcodecs：编解码器选择、imread 参数、新增格式与安全](/1821_OpenCV_ImgCodecs_Codec)
     - ImgProc
@@ -1915,4 +1922,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1849321208</sub></kbd>
+<kbd><sub>@1850011208</sub></kbd>

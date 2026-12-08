@@ -8479,6 +8479,42 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki OpenCV HighGUI Backend",
+      "group": 3,
+      "title": "highgui：窗口后端、GTK Qt Win32 与无头环境",
+      "url": "https://junxnone.github.io/aiwiki/#/1824_OpenCV_HighGUI_Backend",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV CUDA Module",
+      "group": 3,
+      "title": "CUDA 模块：cv::cuda 组成、GpuMat Stream Event 与 cudev",
+      "url": "https://junxnone.github.io/aiwiki/#/1825_OpenCV_CUDA_Module",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV CUDA Kernel",
+      "group": 3,
+      "title": "CUDA 算子：实现解析、多流与统一内存、优化与 PyTorch 互操作",
+      "url": "https://junxnone.github.io/aiwiki/#/1826_OpenCV_CUDA_Kernel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Accel Backend",
+      "group": 3,
+      "title": "其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则",
+      "url": "https://junxnone.github.io/aiwiki/#/1827_OpenCV_Accel_Backend",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
