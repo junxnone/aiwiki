@@ -8002,6 +8002,42 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki OpenCV CPUOpt Memory",
+      "group": 3,
+      "title": "访存优化：对齐、分块、滑动窗口与定点",
+      "url": "https://junxnone.github.io/aiwiki/#/1771_OpenCV_CPUOpt_Memory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV OpenCL Architecture",
+      "group": 3,
+      "title": "OpenCL 加速架构",
+      "url": "https://junxnone.github.io/aiwiki/#/1772_OpenCV_OpenCL_Architecture",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV OpenCL UMat",
+      "group": 3,
+      "title": "UMat 内存模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1773_OpenCV_OpenCL_UMat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV OpenCL Dispatch",
+      "group": 3,
+      "title": "算子如何走到 OpenCL",
+      "url": "https://junxnone.github.io/aiwiki/#/1774_OpenCV_OpenCL_Dispatch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -19011,6 +19047,27 @@
       "expand": true
     },
     {
+      "source": "aiwiki OpenCV OpenCL",
+      "target": "aiwiki OpenCV OpenCL Architecture",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV OpenCL",
+      "target": "aiwiki OpenCV OpenCL UMat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV OpenCL",
+      "target": "aiwiki OpenCV OpenCL Dispatch",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki OpenCV HAL",
       "target": "aiwiki OpenCV HAL Replacement",
       "value": 3,
@@ -19034,6 +19091,13 @@
     {
       "source": "aiwiki OpenCV ParallelFor",
       "target": "aiwiki OpenCV ParallelFor Practice",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV CPUOpt",
+      "target": "aiwiki OpenCV CPUOpt Memory",
       "value": 3,
       "visible": true,
       "expand": true

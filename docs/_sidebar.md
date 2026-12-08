@@ -387,6 +387,7 @@
       - [计算图片 average brightness](/0350_OpenCV_UC_brightness)
     - 性能优化与加速
       - [OpenCV CPU Optimizations](/0438_OpenCV_CPUOpt)
+        - [访存优化：对齐、分块、滑动窗口与定点](/1771_OpenCV_CPUOpt_Memory)
       - [HAL - Universal Intrinsics](/0435_OpenCV_HAL)
         - [HAL 函数级替换接口](/1770_OpenCV_HAL_Replacement)
       - [OpenCV parallel_for_](/0437_OpenCV_ParallelFor)
@@ -396,6 +397,9 @@
       - [OpenCV With IPP](/0430_OpenCV_IPP)
         - [IPP 的接入方式与开关](/1769_OpenCV_IPP_Integration)
       - [OpenCV with OpenCL](/0432_OpenCV_OpenCL)
+        - [OpenCL 加速架构](/1772_OpenCV_OpenCL_Architecture)
+        - [算子如何走到 OpenCL](/1774_OpenCV_OpenCL_Dispatch)
+        - [UMat 内存模型](/1773_OpenCV_OpenCL_UMat)
       - [TAPI - Transparent API](/0436_OpenCV_TAPI)
       - [G-API - Graph API](/0439_OpenCV_GAPI)
       - [OpenCV Performance Test](/0431_OpenCV_PerfTest)
@@ -1849,4 +1853,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1607141208</sub></kbd>
+<kbd><sub>@1607461208</sub></kbd>

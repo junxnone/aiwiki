@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-08 16:07&nbsp;&nbsp; [算子如何走到 OpenCL](/1774_OpenCV_OpenCL_Dispatch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:Dispatch
+- 2026-12-08 16:07&nbsp;&nbsp; [UMat 内存模型](/1773_OpenCV_OpenCL_UMat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:UMat
+- 2026-12-08 16:06&nbsp;&nbsp; [OpenCL 加速架构](/1772_OpenCV_OpenCL_Architecture)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:Architecture
+- 2026-12-08 16:06&nbsp;&nbsp; [访存优化：对齐、分块、滑动窗口与定点](/1771_OpenCV_CPUOpt_Memory)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CPUOpt :bookmark:Memory
 - 2026-12-08 16:06&nbsp;&nbsp; [HAL 函数级替换接口](/1770_OpenCV_HAL_Replacement)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:HAL :bookmark:Replacement
 - 2026-12-08 16:06&nbsp;&nbsp; [IPP 的接入方式与开关](/1769_OpenCV_IPP_Integration)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IPP :bookmark:Integration
 - 2026-12-08 16:06&nbsp;&nbsp; [为串行算子加并行](/1768_OpenCV_ParallelFor_Practice)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor :bookmark:Practice
@@ -1740,6 +1744,10 @@
 
 #### **Updated**
 
+- 2026-12-08 16:07&nbsp;&nbsp; [算子如何走到 OpenCL](/1774_OpenCV_OpenCL_Dispatch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:Dispatch
+- 2026-12-08 16:07&nbsp;&nbsp; [UMat 内存模型](/1773_OpenCV_OpenCL_UMat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:UMat
+- 2026-12-08 16:06&nbsp;&nbsp; [OpenCL 加速架构](/1772_OpenCV_OpenCL_Architecture)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:Architecture
+- 2026-12-08 16:06&nbsp;&nbsp; [访存优化：对齐、分块、滑动窗口与定点](/1771_OpenCV_CPUOpt_Memory)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CPUOpt :bookmark:Memory
 - 2026-12-08 16:06&nbsp;&nbsp; [HAL 函数级替换接口](/1770_OpenCV_HAL_Replacement)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:HAL :bookmark:Replacement
 - 2026-12-08 16:06&nbsp;&nbsp; [IPP 的接入方式与开关](/1769_OpenCV_IPP_Integration)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IPP :bookmark:Integration
 - 2026-12-08 16:06&nbsp;&nbsp; [为串行算子加并行](/1768_OpenCV_ParallelFor_Practice)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor :bookmark:Practice
