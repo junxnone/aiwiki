@@ -2,14 +2,14 @@
 Title | OpenCV SIMD Overview
 -- | --
 Created @ | `2026-12-08T08:05:03Z`
-Updated @| `2026-12-08T08:05:03Z`
+Updated @| `2026-12-08T08:09:04Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1759)
 
 ---
 # Universal Intrinsics 设计与文件组织
 
-Universal Intrinsics（下称 UI）是 OpenCV 自己的跨平台 SIMD 抽象层，位于 `modules/core/include/opencv2/core/hal/`。算子作者只写一份用 `v_` 前缀函数表达的向量代码，编译期由目标平台决定落到 SSE、AVX2、NEON 还是别的指令。本文基于 OpenCV 4.x 与 5.x 当前开发分支（4.15-dev / 5.2-dev）的源码。进入 [CPU 特性分派](OpenCV_SIMD_CPUDispatch) 与 [API](OpenCV_SIMD_API_Basic) 之前，先理解它的结构。
+Universal Intrinsics（下称 UI）是 OpenCV 自己的跨平台 SIMD 抽象层，位于 `modules/core/include/opencv2/core/hal/`。算子作者只写一份用 `v_` 前缀函数表达的向量代码，编译期由目标平台决定落到 SSE、AVX2、NEON 还是别的指令。本文基于 OpenCV 4.x 与 5.x 当前开发分支（4.15-dev / 5.2-dev）的源码。进入 [CPU 特性分派](1762_OpenCV_SIMD_CPUDispatch.md) 与 [API](1760_OpenCV_SIMD_API_Basic.md) 之前，先理解它的结构。
 
 ## 要解决的问题
 
@@ -28,7 +28,7 @@ Universal Intrinsics（下称 UI）是 OpenCV 自己的跨平台 SIMD 抽象层�
 | 512 位 | x86 AVX512 |
 | 向量长度无关（VLA） | RISC-V RVV 1.0；ARM SVE/SVE2（依靠 Arm KleidiCV 集成，OpenCV 4.11 起） |
 
-注意最后一行：SVE 不是 `hal/intrin_*.hpp` 里的一个后端，而是通过 [HAL 外部库](OpenCV_HAL_Replacement) 接入。
+注意最后一行：SVE 不是 `hal/intrin_*.hpp` 里的一个后端，而是通过 [HAL 外部库](1770_OpenCV_HAL_Replacement.md) 接入。
 
 ## 文件组织
 
@@ -80,13 +80,13 @@ RVV 1.0 / SVE 的向量长度要到运行时才知道，所以类型不能当作
 
 - 定义 `CV_SIMD_SCALABLE`（及 `CV_SIMD_SCALABLE_64F`）；这种情况下 `CV_SIMD` 被定义为 **0**，`CV_SIMD_WIDTH` 取一个占位值；
 - 元素个数不能再用 `v_float32::nlanes` 这样的编译期常量，而要用 `VTraits<v_float32>::vlanes()`；
-- 循环的写法因此统一为 `#if (CV_SIMD || CV_SIMD_SCALABLE)`，见 [OpenCV SIMD 实战](OpenCV_SIMD_Practice)。
+- 循环的写法因此统一为 `#if (CV_SIMD || CV_SIMD_SCALABLE)`，见 [OpenCV SIMD 实战](1764_OpenCV_SIMD_Practice.md)。
 
 ## 命名空间与强制宽度
 
-- 代码被包在 `CV_CPU_OPTIMIZATION_HAL_NAMESPACE` 里：基线编译用 `hal_baseline`，分派模式 `CV_CPU_DISPATCH_MODE=AVX2` 时用 `hal_AVX2`，强制 C++ 模拟时用 `hal_EMULATOR_CPP`；同一个函数在不同 ISA 下得到不同符号，不会冲突，机制见 [CPU 特性分派](OpenCV_SIMD_CPUDispatch)。
+- 代码被包在 `CV_CPU_OPTIMIZATION_HAL_NAMESPACE` 里：基线编译用 `hal_baseline`，分派模式 `CV_CPU_DISPATCH_MODE=AVX2` 时用 `hal_AVX2`，强制 C++ 模拟时用 `hal_EMULATOR_CPP`；同一个函数在不同 ISA 下得到不同符号，不会冲突，机制见 [CPU 特性分派](1762_OpenCV_SIMD_CPUDispatch.md)。
 - 宽度别名所在命名空间是 `simd128`/`simd256`/`simd512`。
-- `CV__SIMD_FORCE_WIDTH`：强制只用某个宽度，测试里用它分别验证 128/256/512 路径（见 [多 ISA 验证](OpenCV_SIMD_Verification)）。
+- `CV__SIMD_FORCE_WIDTH`：强制只用某个宽度，测试里用它分别验证 128/256/512 路径（见 [多 ISA 验证](1765_OpenCV_SIMD_Verification.md)）。
 - `CV_FORCE_SIMD128_CPP`：强制使用标量模拟，用于对照与调试。
 
 ## 阅读源码的建议
