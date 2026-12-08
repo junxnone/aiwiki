@@ -3,7 +3,7 @@
 | Title     | OpenCV OpenCL KernelBuild                              |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T08:07:16Z`                                 |
-| Updated @ | `2026-12-08T08:07:16Z`                                 |
+| Updated @ | `2026-12-08T08:11:06Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1775) |
 
@@ -14,8 +14,8 @@
 OpenCV 的 OpenCL kernel
 是**在线编译**的：源码以字符串嵌在库里，第一次使用时由驱动编译；为了避免每次启动都重新编译，有内存与磁盘两级缓存。同一份
 kernel 通过 `-D` 宏被“模板化”成多个类型/通道/操作版本。本文讲这条链路，使用方在 [Kernel
-解析](OpenCV_OpenCL_KernelWalkthrough)、调优见 [Kernel
-调优](OpenCV_OpenCL_KernelTuning)。
+解析](1776_OpenCV_OpenCL_KernelWalkthrough.md)、调优见 [Kernel
+调优](1777_OpenCV_OpenCL_KernelTuning.md)。
 
 ## 从 .cl 到 C 字符串
 
@@ -86,7 +86,7 @@ errmsg)`：先查内存缓存，再查磁盘缓存，最后编译。
     `#ifdef` 选取代码段；`oclop2str[]` 映射操作名到宏；
   - **向量宽度 `kercn` 与通道 `cn`**：`kercn =
     predictOptimalVectorWidth(...)`——每个工作项一次处理 `kercn` 个相邻元素（见
-    [调优](OpenCV_OpenCL_KernelTuning)）；
+    [调优](1777_OpenCV_OpenCL_KernelTuning.md)）；
   - **`DOUBLE_SUPPORT`**：设备支持 `cl_khr_fp64` 或 `cl_amd_fp64` 时才添加，kernel
     里按它启用 `#pragma OPENCL EXTENSION`；
   - **设备特化宏**：OpenCV 自动添加 `-D AMD_DEVICE` 或 `-D INTEL_DEVICE`（仅源码形式的

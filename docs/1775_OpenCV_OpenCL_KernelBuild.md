@@ -2,14 +2,14 @@
 Title | OpenCV OpenCL KernelBuild
 -- | --
 Created @ | `2026-12-08T08:07:16Z`
-Updated @| `2026-12-08T08:07:16Z`
+Updated @| `2026-12-08T08:11:06Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1775)
 
 ---
 # kernel 的嵌入、编译与缓存
 
-OpenCV 的 OpenCL kernel 是**在线编译**的：源码以字符串嵌在库里，第一次使用时由驱动编译；为了避免每次启动都重新编译，有内存与磁盘两级缓存。同一份 kernel 通过 `-D` 宏被“模板化”成多个类型/通道/操作版本。本文讲这条链路，使用方在 [Kernel 解析](OpenCV_OpenCL_KernelWalkthrough)、调优见 [Kernel 调优](OpenCV_OpenCL_KernelTuning)。
+OpenCV 的 OpenCL kernel 是**在线编译**的：源码以字符串嵌在库里，第一次使用时由驱动编译；为了避免每次启动都重新编译，有内存与磁盘两级缓存。同一份 kernel 通过 `-D` 宏被“模板化”成多个类型/通道/操作版本。本文讲这条链路，使用方在 [Kernel 解析](1776_OpenCV_OpenCL_KernelWalkthrough.md)、调优见 [Kernel 调优](1777_OpenCV_OpenCL_KernelTuning.md)。
 
 ## 从 .cl 到 C 字符串
 
@@ -65,7 +65,7 @@ return k.run(2, globalsize, NULL, false);               // localsize=NULL：由�
 - **类型宏**：`srcT1`、`dstT`、`workT` 等由 `ocl::typeToStr(CV_MAKETYPE(depth, kercn))` 得到（如 `uchar4`、`float2`），kernel 里直接用这些名字；
 - **转换宏**：`convertToWT1=convert_int4` 等由 `ocl::convertTypeStr` 生成（饱和转换用 `convert_uchar4_sat`）；`noconvert` 表示无需转换，kernel 里定义成空宏；
 - **操作选择**：`-D OP_ADD`、`-D BINARY_OP`/`UNARY_OP`、`-D MASK_...`，用 `#ifdef` 选取代码段；`oclop2str[]` 映射操作名到宏；
-- **向量宽度 `kercn` 与通道 `cn`**：`kercn = predictOptimalVectorWidth(...)`——每个工作项一次处理 `kercn` 个相邻元素（见 [调优](OpenCV_OpenCL_KernelTuning)）；
+- **向量宽度 `kercn` 与通道 `cn`**：`kercn = predictOptimalVectorWidth(...)`——每个工作项一次处理 `kercn` 个相邻元素（见 [调优](1777_OpenCV_OpenCL_KernelTuning.md)）；
 - **`DOUBLE_SUPPORT`**：设备支持 `cl_khr_fp64` 或 `cl_amd_fp64` 时才添加，kernel 里按它启用 `#pragma OPENCL EXTENSION`；
 - **设备特化宏**：OpenCV 自动添加 `-D AMD_DEVICE` 或 `-D INTEL_DEVICE`（仅源码形式的 program），kernel 里可以按厂商选择实现；
 - **额外选项**：环境变量 `OPENCV_OPENCL_BUILD_EXTRA_OPTIONS` 会被追加到 build 选项（调试时可加 `-cl-opt-disable` 等）。
