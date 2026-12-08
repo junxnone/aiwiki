@@ -2,7 +2,7 @@
 Title | OpenCV CPUOpt Memory
 -- | --
 Created @ | `2026-12-08T08:06:43Z`
-Updated @| `2026-12-08T08:06:43Z`
+Updated @| `2026-12-08T08:10:41Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1771)
 
@@ -84,7 +84,7 @@ template<class W> inline int columnAccumulateLoop(int* SUM, const int* Sp, int i
 
 - 矩阵乘 `gemm`（`core/src/matmul.simd.hpp`）是典型的分块实现：源码里有 `block_lin_size = 128` 的块边长和 `GEMMBlockMul_32f/64f/32fc` 等块乘函数，并有针对 SSE4_1/AVX2/AVX512_SKX/NEON_DOTPROD 的分派版本；
 - 转置这类“读行写列”的算子天然需要分块，使读写都落在同一批缓存行内（OpenCL 版见 `core/src/opencl/transpose.cl`）；
-- 条带化：`parallel_for_` 把图像按行分给线程（见 [并行 Framework](OpenCV_ParallelFor_Framework)），每个线程处理连续的若干行，天然具有空间局部性；
+- 条带化：`parallel_for_` 把图像按行分给线程（见 [并行 Framework](1766_OpenCV_ParallelFor_Framework.md)），每个线程处理连续的若干行，天然具有空间局部性；
 - 选块大小：使“输入块 + 输出块 + 临时缓冲”之和小于 L1（32–48 KB）或 L2（256 KB–2 MB）的一半，留余量；块边缘要处理（滤波核的 halo）。
 
 ## 减少分配与复用中间结果
@@ -92,13 +92,13 @@ template<class W> inline int columnAccumulateLoop(int* SUM, const int* Sp, int i
 - **避免在热路径反复 `create`/`new`**：`Mat::create` 如果尺寸类型相同会复用已有数据；OpenCV 的 API 都接受“输出参数复用”（`dst` 已分配则不再分配），调用方复用同一个 `dst` 能避免每帧分配；
 - 临时缓冲用 `AutoBuffer<T, N>`（栈上小缓冲 + 溢出到堆）；
 - 在 `FilterEngine`/`Decimate` 类里，缓冲区在对象构造时一次分配，处理多块图像时复用，所以**创建滤波器对象一次、多次 `apply`** 可以省掉每次的缓冲区分配与表构造（收益需要用性能测试确认）；
-- UMat 与 OpenCL 路径有缓冲池（`OPENCV_OPENCL_BUFFERPOOL_LIMIT`），见 [OpenCL UMat 内存](OpenCV_OpenCL_UMat)。
+- UMat 与 OpenCL 路径有缓冲池（`OPENCV_OPENCL_BUFFERPOOL_LIMIT`），见 [OpenCL UMat 内存](1773_OpenCV_OpenCL_UMat.md)。
 
 ## 定点与位精确
 
 - 图像算子常用**整数定点**代替浮点：速度快、可位精确。`imgproc/src/fixedpoint.inl.hpp` 定义了 `ufixedpoint16/32/64`、`fixedpoint32/64` 等小型定点类，`resize.cpp` 里按元素类型选择定点累加类型（如 `uint16_t` 输入用 `ufixedpoint32`）；
 - 位精确的价值：不同 ISA（SSE、AVX2、NEON）、不同线程数得到**逐位相同**的结果，便于测试与回归；代价是系数要量化（如 11 位小数），精度略低于浮点，且容易溢出需要设计位宽；
-- 写定点算子的要点：先确定输入范围，推导累加器需要的位数；用“+0.5 再右移”实现四舍五入；`v_rshr_pack` 在 UI 中就是“右移取整饱和收窄”的单指令表达（见 [进阶 API](OpenCV_SIMD_API_Advanced)）。
+- 写定点算子的要点：先确定输入范围，推导累加器需要的位数；用“+0.5 再右移”实现四舍五入；`v_rshr_pack` 在 UI 中就是“右移取整饱和收窄”的单指令表达（见 [进阶 API](1761_OpenCV_SIMD_API_Advanced.md)）。
 
 ## LUT 查表
 

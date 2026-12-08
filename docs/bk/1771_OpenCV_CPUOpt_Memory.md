@@ -3,7 +3,7 @@
 | Title     | OpenCV CPUOpt Memory                                   |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T08:06:43Z`                                 |
-| Updated @ | `2026-12-08T08:06:43Z`                                 |
+| Updated @ | `2026-12-08T08:10:41Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1771) |
 
@@ -112,7 +112,7 @@ template<class W> inline int columnAccumulateLoop(int* SUM, const int* Sp, int i
   - 转置这类“读行写列”的算子天然需要分块，使读写都落在同一批缓存行内（OpenCL 版见
     `core/src/opencl/transpose.cl`）；
   - 条带化：`parallel_for_` 把图像按行分给线程（见 [并行
-    Framework](OpenCV_ParallelFor_Framework)），每个线程处理连续的若干行，天然具有空间局部性；
+    Framework](1766_OpenCV_ParallelFor_Framework.md)），每个线程处理连续的若干行，天然具有空间局部性；
   - 选块大小：使“输入块 + 输出块 + 临时缓冲”之和小于 L1（32–48 KB）或 L2（256 KB–2
     MB）的一半，留余量；块边缘要处理（滤波核的 halo）。
 
@@ -125,7 +125,7 @@ template<class W> inline int columnAccumulateLoop(int* SUM, const int* Sp, int i
     类里，缓冲区在对象构造时一次分配，处理多块图像时复用，所以**创建滤波器对象一次、多次
     `apply`** 可以省掉每次的缓冲区分配与表构造（收益需要用性能测试确认）；
   - UMat 与 OpenCL 路径有缓冲池（`OPENCV_OPENCL_BUFFERPOOL_LIMIT`），见 [OpenCL
-    UMat 内存](OpenCV_OpenCL_UMat)。
+    UMat 内存](1773_OpenCV_OpenCL_UMat.md)。
 
 ## 定点与位精确
 
@@ -135,7 +135,8 @@ template<class W> inline int columnAccumulateLoop(int* SUM, const int* Sp, int i
   - 位精确的价值：不同 ISA（SSE、AVX2、NEON）、不同线程数得到**逐位相同**的结果，便于测试与回归；代价是系数要量化（如
     11 位小数），精度略低于浮点，且容易溢出需要设计位宽；
   - 写定点算子的要点：先确定输入范围，推导累加器需要的位数；用“+0.5 再右移”实现四舍五入；`v_rshr_pack` 在 UI
-    中就是“右移取整饱和收窄”的单指令表达（见 [进阶 API](OpenCV_SIMD_API_Advanced)）。
+    中就是“右移取整饱和收窄”的单指令表达（见 [进阶
+    API](1761_OpenCV_SIMD_API_Advanced.md)）。
 
 ## LUT 查表
 
