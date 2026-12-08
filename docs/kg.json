@@ -8425,6 +8425,24 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki OpenCV ObjDetect Cascade",
+      "group": 3,
+      "title": "经典检测器：Haar 与 LBP 级联、HOGDescriptor",
+      "url": "https://junxnone.github.io/aiwiki/#/1818_OpenCV_ObjDetect_Cascade",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ObjDetect Marker",
+      "group": 3,
+      "title": "标记与人脸：QRCodeDetector、ArUco 与 FaceDetectorYN",
+      "url": "https://junxnone.github.io/aiwiki/#/1819_OpenCV_ObjDetect_Marker",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",

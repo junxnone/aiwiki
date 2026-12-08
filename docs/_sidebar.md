@@ -455,6 +455,9 @@
       - [形态学、直方图与积分图的优化](/1809_OpenCV_ImgProc_Morph)
       - [形状分析内部：findContours、矩、凸包与轮廓特征](/1810_OpenCV_ImgProc_Shape)
       - [几何变换内部：resize、warpAffine、remap 与定点插值表](/1807_OpenCV_ImgProc_Warp)
+    - ObjDetect
+      - [经典检测器：Haar 与 LBP 级联、HOGDescriptor](/1818_OpenCV_ObjDetect_Cascade)
+      - [标记与人脸：QRCodeDetector、ArUco 与 FaceDetectorYN](/1819_OpenCV_ObjDetect_Marker)
     - Overview
       - [版本演进与仓库分工](/1789_OpenCV_Overview_Versions)
     - Prerequisite
@@ -1905,4 +1908,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1848511208</sub></kbd>
+<kbd><sub>@1849081208</sub></kbd>

@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-12-08 18:48&nbsp;&nbsp; [标记与人脸：QRCodeDetector、ArUco 与 FaceDetectorYN](/1819_OpenCV_ObjDetect_Marker)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ObjDetect :bookmark:Marker
+- 2026-12-08 18:48&nbsp;&nbsp; [经典检测器：Haar 与 LBP 级联、HOGDescriptor](/1818_OpenCV_ObjDetect_Cascade)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ObjDetect :bookmark:Cascade
 - 2026-12-08 18:48&nbsp;&nbsp; [光流内部：calcOpticalFlowPyrLK 与 Farneback](/1817_OpenCV_Video_OpticalFlow)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Video :bookmark:OpticalFlow
 - 2026-12-08 18:47&nbsp;&nbsp; [立体视觉内部：StereoBM、StereoSGBM 与 stereoRectify](/1816_OpenCV_Calib_Stereo)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Stereo
 - 2026-12-08 18:47&nbsp;&nbsp; [位姿估计内部：solvePnP 各算法与 RANSAC 重投影](/1815_OpenCV_Calib_PnP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:PnP
@@ -1787,6 +1789,8 @@
 
 #### **Updated**
 
+- 2026-12-08 18:48&nbsp;&nbsp; [标记与人脸：QRCodeDetector、ArUco 与 FaceDetectorYN](/1819_OpenCV_ObjDetect_Marker)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ObjDetect :bookmark:Marker
+- 2026-12-08 18:48&nbsp;&nbsp; [经典检测器：Haar 与 LBP 级联、HOGDescriptor](/1818_OpenCV_ObjDetect_Cascade)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ObjDetect :bookmark:Cascade
 - 2026-12-08 18:48&nbsp;&nbsp; [光流内部：calcOpticalFlowPyrLK 与 Farneback](/1817_OpenCV_Video_OpticalFlow)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Video :bookmark:OpticalFlow
 - 2026-12-08 18:47&nbsp;&nbsp; [立体视觉内部：StereoBM、StereoSGBM 与 stereoRectify](/1816_OpenCV_Calib_Stereo)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Stereo
 - 2026-12-08 18:47&nbsp;&nbsp; [位姿估计内部：solvePnP 各算法与 RANSAC 重投影](/1815_OpenCV_Calib_PnP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:PnP
