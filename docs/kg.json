@@ -8299,6 +8299,123 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki OpenCV Profile Tools",
+      "group": 3,
+      "title": "性能分析工具：perf、VTune、Valgrind 与 OpenCV trace",
+      "url": "https://junxnone.github.io/aiwiki/#/1804_OpenCV_Profile_Tools",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Profile Method",
+      "group": 3,
+      "title": "性能分析方法：Roofline、微基准与收益验证",
+      "url": "https://junxnone.github.io/aiwiki/#/1805_OpenCV_Profile_Method",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ImgProc Filter",
+      "group": 3,
+      "title": "滤波内部：FilterEngine、filter2D 与边界处理",
+      "url": "https://junxnone.github.io/aiwiki/#/1806_OpenCV_ImgProc_Filter",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ImgProc Warp",
+      "group": 3,
+      "title": "几何变换内部：resize、warpAffine、remap 与定点插值表",
+      "url": "https://junxnone.github.io/aiwiki/#/1807_OpenCV_ImgProc_Warp",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ImgProc ColorLUT",
+      "group": 3,
+      "title": "颜色与点运算：cvtColor、LUT 与 convertScaleAbs",
+      "url": "https://junxnone.github.io/aiwiki/#/1808_OpenCV_ImgProc_ColorLUT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ImgProc Morph",
+      "group": 3,
+      "title": "形态学、直方图与积分图的优化",
+      "url": "https://junxnone.github.io/aiwiki/#/1809_OpenCV_ImgProc_Morph",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ImgProc Shape",
+      "group": 3,
+      "title": "形状分析内部：findContours、矩、凸包与轮廓特征",
+      "url": "https://junxnone.github.io/aiwiki/#/1810_OpenCV_ImgProc_Shape",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Features Detector",
+      "group": 3,
+      "title": "特征点内部：FAST、ORB、SIFT 与 Feature2D 接口",
+      "url": "https://junxnone.github.io/aiwiki/#/1811_OpenCV_Features_Detector",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Features Matcher",
+      "group": 3,
+      "title": "匹配内部：BFMatcher、FLANN 与 matchTemplate 的 FFT 实现",
+      "url": "https://junxnone.github.io/aiwiki/#/1812_OpenCV_Features_Matcher",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Geometry RANSAC",
+      "group": 3,
+      "title": "几何估计内部：RANSAC、USAC 与 Levenberg-Marquardt",
+      "url": "https://junxnone.github.io/aiwiki/#/1813_OpenCV_Geometry_RANSAC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Calib Camera",
+      "group": 3,
+      "title": "相机标定内部：calibrateCamera、棋盘格检测与鱼眼模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1814_OpenCV_Calib_Camera",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Calib PnP",
+      "group": 3,
+      "title": "位姿估计内部：solvePnP 各算法与 RANSAC 重投影",
+      "url": "https://junxnone.github.io/aiwiki/#/1815_OpenCV_Calib_PnP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Calib Stereo",
+      "group": 3,
+      "title": "立体视觉内部：StereoBM、StereoSGBM 与 stereoRectify",
+      "url": "https://junxnone.github.io/aiwiki/#/1816_OpenCV_Calib_Stereo",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",

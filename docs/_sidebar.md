@@ -438,14 +438,32 @@
       - [模块系统：目录规范、CMake 函数与新增模块](/1794_OpenCV_Build_Module)
       - [跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V](/1796_OpenCV_Build_Platform)
       - [发行与分发：Python wheel、静态库与许可证](/1798_OpenCV_Build_Release)
+    - Calib
+      - [相机标定内部：calibrateCamera、棋盘格检测与鱼眼模型](/1814_OpenCV_Calib_Camera)
+      - [位姿估计内部：solvePnP 各算法与 RANSAC 重投影](/1815_OpenCV_Calib_PnP)
+      - [立体视觉内部：StereoBM、StereoSGBM 与 stereoRectify](/1816_OpenCV_Calib_Stereo)
     - Config
       - [运行时配置、日志与构建信息](/1792_OpenCV_Config_Runtime)
+    - Features
+      - [特征点内部：FAST、ORB、SIFT 与 Feature2D 接口](/1811_OpenCV_Features_Detector)
+      - [匹配内部：BFMatcher、FLANN 与 matchTemplate 的 FFT 实现](/1812_OpenCV_Features_Matcher)
+    - Geometry
+      - [几何估计内部：RANSAC、USAC 与 Levenberg-Marquardt](/1813_OpenCV_Geometry_RANSAC)
+    - ImgProc
+      - [颜色与点运算：cvtColor、LUT 与 convertScaleAbs](/1808_OpenCV_ImgProc_ColorLUT)
+      - [滤波内部：FilterEngine、filter2D 与边界处理](/1806_OpenCV_ImgProc_Filter)
+      - [形态学、直方图与积分图的优化](/1809_OpenCV_ImgProc_Morph)
+      - [形状分析内部：findContours、矩、凸包与轮廓特征](/1810_OpenCV_ImgProc_Shape)
+      - [几何变换内部：resize、warpAffine、remap 与定点插值表](/1807_OpenCV_ImgProc_Warp)
     - Overview
       - [版本演进与仓库分工](/1789_OpenCV_Overview_Versions)
     - Prerequisite
       - [体系结构：cache、对齐、伪共享与多线程可见性](/1786_OpenCV_Prerequisite_Arch)
       - [数值与精度：浮点、定点、饱和与 bit-exact](/1787_OpenCV_Prerequisite_Numeric)
       - [工程工具：CMake、Git 与调试入门](/1788_OpenCV_Prerequisite_Tools)
+    - Profile
+      - [性能分析方法：Roofline、微基准与收益验证](/1805_OpenCV_Profile_Method)
+      - [性能分析工具：perf、VTune、Valgrind 与 OpenCV trace](/1804_OpenCV_Profile_Tools)
 - [视觉任务 Image Tasks](/0420_ML_Tasks_Image)
   - [视觉任务对照与选型](/1628_ML_Tasks_Image_TaskTable)
   - [状态空间模型用于视觉](/1675_ML_Tasks_Image_Vision_Mamba)
@@ -1885,4 +1903,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1846551208</sub></kbd>
+<kbd><sub>@1848361208</sub></kbd>

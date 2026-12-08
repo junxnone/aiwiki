@@ -4,6 +4,19 @@
 
 #### **Created**
 
+- 2026-12-08 18:47&nbsp;&nbsp; [立体视觉内部：StereoBM、StereoSGBM 与 stereoRectify](/1816_OpenCV_Calib_Stereo)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Stereo
+- 2026-12-08 18:47&nbsp;&nbsp; [位姿估计内部：solvePnP 各算法与 RANSAC 重投影](/1815_OpenCV_Calib_PnP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:PnP
+- 2026-12-08 18:47&nbsp;&nbsp; [相机标定内部：calibrateCamera、棋盘格检测与鱼眼模型](/1814_OpenCV_Calib_Camera)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Camera
+- 2026-12-08 18:47&nbsp;&nbsp; [几何估计内部：RANSAC、USAC 与 Levenberg-Marquardt](/1813_OpenCV_Geometry_RANSAC)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Geometry :bookmark:RANSAC
+- 2026-12-08 18:47&nbsp;&nbsp; [匹配内部：BFMatcher、FLANN 与 matchTemplate 的 FFT 实现](/1812_OpenCV_Features_Matcher)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Features :bookmark:Matcher
+- 2026-12-08 18:47&nbsp;&nbsp; [特征点内部：FAST、ORB、SIFT 与 Feature2D 接口](/1811_OpenCV_Features_Detector)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Features :bookmark:Detector
+- 2026-12-08 18:47&nbsp;&nbsp; [形状分析内部：findContours、矩、凸包与轮廓特征](/1810_OpenCV_ImgProc_Shape)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Shape
+- 2026-12-08 18:47&nbsp;&nbsp; [形态学、直方图与积分图的优化](/1809_OpenCV_ImgProc_Morph)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Morph
+- 2026-12-08 18:46&nbsp;&nbsp; [颜色与点运算：cvtColor、LUT 与 convertScaleAbs](/1808_OpenCV_ImgProc_ColorLUT)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:ColorLUT
+- 2026-12-08 18:46&nbsp;&nbsp; [几何变换内部：resize、warpAffine、remap 与定点插值表](/1807_OpenCV_ImgProc_Warp)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Warp
+- 2026-12-08 18:46&nbsp;&nbsp; [滤波内部：FilterEngine、filter2D 与边界处理](/1806_OpenCV_ImgProc_Filter)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Filter
+- 2026-12-08 18:46&nbsp;&nbsp; [性能分析方法：Roofline、微基准与收益验证](/1805_OpenCV_Profile_Method)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Profile :bookmark:Method
+- 2026-12-08 18:46&nbsp;&nbsp; [性能分析工具：perf、VTune、Valgrind 与 OpenCV trace](/1804_OpenCV_Profile_Tools)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Profile :bookmark:Tools
 - 2026-12-08 18:46&nbsp;&nbsp; [与 PyTorch、Eigen 的零拷贝互操作](/1803_OpenCV_Core_Interop)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Interop
 - 2026-12-08 18:46&nbsp;&nbsp; [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](/1802_OpenCV_Core_Numeric)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Numeric
 - 2026-12-08 18:46&nbsp;&nbsp; [通用设施：Algorithm、FileStorage 与 TickMeter](/1801_OpenCV_Core_Utility)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Utility
@@ -1773,6 +1786,19 @@
 
 #### **Updated**
 
+- 2026-12-08 18:47&nbsp;&nbsp; [立体视觉内部：StereoBM、StereoSGBM 与 stereoRectify](/1816_OpenCV_Calib_Stereo)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Stereo
+- 2026-12-08 18:47&nbsp;&nbsp; [位姿估计内部：solvePnP 各算法与 RANSAC 重投影](/1815_OpenCV_Calib_PnP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:PnP
+- 2026-12-08 18:47&nbsp;&nbsp; [相机标定内部：calibrateCamera、棋盘格检测与鱼眼模型](/1814_OpenCV_Calib_Camera)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Camera
+- 2026-12-08 18:47&nbsp;&nbsp; [几何估计内部：RANSAC、USAC 与 Levenberg-Marquardt](/1813_OpenCV_Geometry_RANSAC)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Geometry :bookmark:RANSAC
+- 2026-12-08 18:47&nbsp;&nbsp; [匹配内部：BFMatcher、FLANN 与 matchTemplate 的 FFT 实现](/1812_OpenCV_Features_Matcher)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Features :bookmark:Matcher
+- 2026-12-08 18:47&nbsp;&nbsp; [特征点内部：FAST、ORB、SIFT 与 Feature2D 接口](/1811_OpenCV_Features_Detector)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Features :bookmark:Detector
+- 2026-12-08 18:47&nbsp;&nbsp; [形状分析内部：findContours、矩、凸包与轮廓特征](/1810_OpenCV_ImgProc_Shape)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Shape
+- 2026-12-08 18:47&nbsp;&nbsp; [形态学、直方图与积分图的优化](/1809_OpenCV_ImgProc_Morph)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Morph
+- 2026-12-08 18:46&nbsp;&nbsp; [颜色与点运算：cvtColor、LUT 与 convertScaleAbs](/1808_OpenCV_ImgProc_ColorLUT)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:ColorLUT
+- 2026-12-08 18:46&nbsp;&nbsp; [几何变换内部：resize、warpAffine、remap 与定点插值表](/1807_OpenCV_ImgProc_Warp)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Warp
+- 2026-12-08 18:46&nbsp;&nbsp; [滤波内部：FilterEngine、filter2D 与边界处理](/1806_OpenCV_ImgProc_Filter)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Filter
+- 2026-12-08 18:46&nbsp;&nbsp; [性能分析方法：Roofline、微基准与收益验证](/1805_OpenCV_Profile_Method)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Profile :bookmark:Method
+- 2026-12-08 18:46&nbsp;&nbsp; [性能分析工具：perf、VTune、Valgrind 与 OpenCV trace](/1804_OpenCV_Profile_Tools)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Profile :bookmark:Tools
 - 2026-12-08 18:46&nbsp;&nbsp; [与 PyTorch、Eigen 的零拷贝互操作](/1803_OpenCV_Core_Interop)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Interop
 - 2026-12-08 18:46&nbsp;&nbsp; [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](/1802_OpenCV_Core_Numeric)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Numeric
 - 2026-12-08 18:46&nbsp;&nbsp; [通用设施：Algorithm、FileStorage 与 TickMeter](/1801_OpenCV_Core_Utility)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Utility
