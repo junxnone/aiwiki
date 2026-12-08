@@ -3,7 +3,7 @@
 | Title     | OpenCV SIMD API Basic                                  |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T08:05:11Z`                                 |
-| Updated @ | `2026-12-08T08:05:11Z`                                 |
+| Updated @ | `2026-12-08T08:09:10Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1760) |
 
@@ -11,9 +11,9 @@
 
 # 基础 API：类型、加载存储、运算与规约
 
-本文是 [Universal Intrinsics 设计](OpenCV_SIMD_Overview) 的 API
-篇上半部分：类型、加载存储、基本运算、规约与掩码、尾部处理。API 规格以
-`intrin_cpp.hpp` 的文档为准。
+本文是 [Universal Intrinsics 设计](1759_OpenCV_SIMD_Overview.md) 的 API
+篇上半部分：类型、加载存储、基本运算、规约与掩码、尾部处理。API 规格以 `intrin_cpp.hpp`
+的文档为准。
 
 ## 命名与类型
 
@@ -24,7 +24,7 @@
     保留了旧写法的兼容。
   - 元素个数：编译期常量 `v_float32::nlanes`，或通用写法
     `VTraits<v_float32>::vlanes()`（VLA 平台只能用后者，见
-    [设计篇](OpenCV_SIMD_Overview)）。
+    [设计篇](1759_OpenCV_SIMD_Overview.md)）。
   - 函数名后缀表示类型：`vx_setall_u8`、`vx_setzero_f32`、`v_reinterpret_as_s8`。
 
 ## 加载与存储
@@ -101,14 +101,14 @@ res = v_check_any(v_ne(v_or(v0, v1), v_zero));   // 非零即停止
 3.  **按步长对齐长度**：`len0 = len & -step` 求出整倍数部分，`step` 为 2 的幂时是常用技巧。
 
 `v_cleanup()` 在循环结束后调用：在 AVX 后端里它会执行 `_mm256_zeroall()`（等价于 `vzeroupper`
-一类的效果，避免 AVX–SSE 切换惩罚，详见 [ISA 差异](OpenCV_SIMD_ISA)），其他后端为空操作。UI
+一类的效果，避免 AVX–SSE 切换惩罚，详见 [ISA 差异](1763_OpenCV_SIMD_ISA.md)），其他后端为空操作。UI
 代码中保持“向量循环后 `v_cleanup()`”的习惯。
 
 ## 常用写法清单
 
   - 区间长度用 `VTraits<T>::vlanes()` 计算步长，不要写死 `16`/`32`。
   - 同一循环中的各向量类型宽度需一致：宽度由元素类型决定，混用不同位宽的类型时需要借助 `v_expand`/`v_pack`（见
-    [转换与重排](OpenCV_SIMD_API_Advanced)）。
+    [转换与重排](1761_OpenCV_SIMD_API_Advanced.md)）。
   - 编写时用 `#if (CV_SIMD || CV_SIMD_SCALABLE)` 包住向量路径，`#endif`
     之后保留标量路径，两者都要能工作。
 
