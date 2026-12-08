@@ -388,14 +388,28 @@
     - 性能优化与加速
       - [OpenCV CPU Optimizations](/0438_OpenCV_CPUOpt)
       - [HAL - Universal Intrinsics](/0435_OpenCV_HAL)
+        - [HAL 函数级替换接口](/1770_OpenCV_HAL_Replacement)
       - [OpenCV parallel_for_](/0437_OpenCV_ParallelFor)
+        - [并行后端与线程数配置](/1767_OpenCV_ParallelFor_Config)
+        - [parallel_for_ 的实现](/1766_OpenCV_ParallelFor_Framework)
+        - [为串行算子加并行](/1768_OpenCV_ParallelFor_Practice)
       - [OpenCV With IPP](/0430_OpenCV_IPP)
+        - [IPP 的接入方式与开关](/1769_OpenCV_IPP_Integration)
       - [OpenCV with OpenCL](/0432_OpenCV_OpenCL)
       - [TAPI - Transparent API](/0436_OpenCV_TAPI)
       - [G-API - Graph API](/0439_OpenCV_GAPI)
       - [OpenCV Performance Test](/0431_OpenCV_PerfTest)
     - [Debug OpenCV](/0434_OpenCV_Debug)
     - [OpenCV js](/0339_OpenCV_js)
+    - SIMD
+      - API
+        - [进阶 API：转换、重排、点积与查表](/1761_OpenCV_SIMD_API_Advanced)
+        - [基础 API：类型、加载存储、运算与规约](/1760_OpenCV_SIMD_API_Basic)
+      - [CPU 特性检测与多版本分派](/1762_OpenCV_SIMD_CPUDispatch)
+      - [各指令集的特性与坑](/1763_OpenCV_SIMD_ISA)
+      - [Universal Intrinsics 设计与文件组织](/1759_OpenCV_SIMD_Overview)
+      - [从标量到 SIMD 的算子改写](/1764_OpenCV_SIMD_Practice)
+      - [多 ISA 一致性验证](/1765_OpenCV_SIMD_Verification)
 - [视觉任务 Image Tasks](/0420_ML_Tasks_Image)
   - [视觉任务对照与选型](/1628_ML_Tasks_Image_TaskTable)
   - [状态空间模型用于视觉](/1675_ML_Tasks_Image_Vision_Mamba)
@@ -1835,4 +1849,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1249331208</sub></kbd>
+<kbd><sub>@1607141208</sub></kbd>

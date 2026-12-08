@@ -4,6 +4,18 @@
 
 #### **Created**
 
+- 2026-12-08 16:06&nbsp;&nbsp; [HAL 函数级替换接口](/1770_OpenCV_HAL_Replacement)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:HAL :bookmark:Replacement
+- 2026-12-08 16:06&nbsp;&nbsp; [IPP 的接入方式与开关](/1769_OpenCV_IPP_Integration)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IPP :bookmark:Integration
+- 2026-12-08 16:06&nbsp;&nbsp; [为串行算子加并行](/1768_OpenCV_ParallelFor_Practice)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor :bookmark:Practice
+- 2026-12-08 16:06&nbsp;&nbsp; [并行后端与线程数配置](/1767_OpenCV_ParallelFor_Config)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor :bookmark:Config
+- 2026-12-08 16:06&nbsp;&nbsp; [parallel_for_ 的实现](/1766_OpenCV_ParallelFor_Framework)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor :bookmark:Framework
+- 2026-12-08 16:05&nbsp;&nbsp; [多 ISA 一致性验证](/1765_OpenCV_SIMD_Verification)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:Verification
+- 2026-12-08 16:05&nbsp;&nbsp; [从标量到 SIMD 的算子改写](/1764_OpenCV_SIMD_Practice)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:Practice
+- 2026-12-08 16:05&nbsp;&nbsp; [各指令集的特性与坑](/1763_OpenCV_SIMD_ISA)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:ISA
+- 2026-12-08 16:05&nbsp;&nbsp; [CPU 特性检测与多版本分派](/1762_OpenCV_SIMD_CPUDispatch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:CPUDispatch
+- 2026-12-08 16:05&nbsp;&nbsp; [进阶 API：转换、重排、点积与查表](/1761_OpenCV_SIMD_API_Advanced)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:API :bookmark:Advanced
+- 2026-12-08 16:05&nbsp;&nbsp; [基础 API：类型、加载存储、运算与规约](/1760_OpenCV_SIMD_API_Basic)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:API :bookmark:Basic
+- 2026-12-08 16:05&nbsp;&nbsp; [Universal Intrinsics 设计与文件组织](/1759_OpenCV_SIMD_Overview)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:Overview
 - 2026-12-08 10:06&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
 - 2026-12-07 22:49&nbsp;&nbsp; [服务化推理：框架、动态批处理与 GPU 利用率](/1757_x_Pipeline_Serving)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:Serving
 - 2026-12-07 22:49&nbsp;&nbsp; [延迟预算分解、流水线并行与零拷贝](/1756_x_Pipeline_LatencyBudget)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:LatencyBudget
@@ -1728,6 +1740,18 @@
 
 #### **Updated**
 
+- 2026-12-08 16:06&nbsp;&nbsp; [HAL 函数级替换接口](/1770_OpenCV_HAL_Replacement)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:HAL :bookmark:Replacement
+- 2026-12-08 16:06&nbsp;&nbsp; [IPP 的接入方式与开关](/1769_OpenCV_IPP_Integration)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IPP :bookmark:Integration
+- 2026-12-08 16:06&nbsp;&nbsp; [为串行算子加并行](/1768_OpenCV_ParallelFor_Practice)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor :bookmark:Practice
+- 2026-12-08 16:06&nbsp;&nbsp; [并行后端与线程数配置](/1767_OpenCV_ParallelFor_Config)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor :bookmark:Config
+- 2026-12-08 16:06&nbsp;&nbsp; [parallel_for_ 的实现](/1766_OpenCV_ParallelFor_Framework)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor :bookmark:Framework
+- 2026-12-08 16:05&nbsp;&nbsp; [多 ISA 一致性验证](/1765_OpenCV_SIMD_Verification)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:Verification
+- 2026-12-08 16:05&nbsp;&nbsp; [从标量到 SIMD 的算子改写](/1764_OpenCV_SIMD_Practice)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:Practice
+- 2026-12-08 16:05&nbsp;&nbsp; [各指令集的特性与坑](/1763_OpenCV_SIMD_ISA)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:ISA
+- 2026-12-08 16:05&nbsp;&nbsp; [CPU 特性检测与多版本分派](/1762_OpenCV_SIMD_CPUDispatch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:CPUDispatch
+- 2026-12-08 16:05&nbsp;&nbsp; [进阶 API：转换、重排、点积与查表](/1761_OpenCV_SIMD_API_Advanced)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:API :bookmark:Advanced
+- 2026-12-08 16:05&nbsp;&nbsp; [基础 API：类型、加载存储、运算与规约](/1760_OpenCV_SIMD_API_Basic)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:API :bookmark:Basic
+- 2026-12-08 16:05&nbsp;&nbsp; [Universal Intrinsics 设计与文件组织](/1759_OpenCV_SIMD_Overview)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:Overview
 - 2026-12-08 12:48&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
 - 2026-12-08 10:06&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
 - 2026-12-07 23:02&nbsp;&nbsp; [服务化推理：框架、动态批处理与 GPU 利用率](/1757_x_Pipeline_Serving)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:Serving

@@ -7912,6 +7912,96 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki OpenCV SIMD Overview",
+      "group": 3,
+      "title": "Universal Intrinsics 设计与文件组织",
+      "url": "https://junxnone.github.io/aiwiki/#/1759_OpenCV_SIMD_Overview",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV SIMD CPUDispatch",
+      "group": 3,
+      "title": "CPU 特性检测与多版本分派",
+      "url": "https://junxnone.github.io/aiwiki/#/1762_OpenCV_SIMD_CPUDispatch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV SIMD ISA",
+      "group": 3,
+      "title": "各指令集的特性与坑",
+      "url": "https://junxnone.github.io/aiwiki/#/1763_OpenCV_SIMD_ISA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV SIMD Practice",
+      "group": 3,
+      "title": "从标量到 SIMD 的算子改写",
+      "url": "https://junxnone.github.io/aiwiki/#/1764_OpenCV_SIMD_Practice",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV SIMD Verification",
+      "group": 3,
+      "title": "多 ISA 一致性验证",
+      "url": "https://junxnone.github.io/aiwiki/#/1765_OpenCV_SIMD_Verification",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ParallelFor Framework",
+      "group": 3,
+      "title": "parallel_for_ 的实现",
+      "url": "https://junxnone.github.io/aiwiki/#/1766_OpenCV_ParallelFor_Framework",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ParallelFor Config",
+      "group": 3,
+      "title": "并行后端与线程数配置",
+      "url": "https://junxnone.github.io/aiwiki/#/1767_OpenCV_ParallelFor_Config",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ParallelFor Practice",
+      "group": 3,
+      "title": "为串行算子加并行",
+      "url": "https://junxnone.github.io/aiwiki/#/1768_OpenCV_ParallelFor_Practice",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV IPP Integration",
+      "group": 3,
+      "title": "IPP 的接入方式与开关",
+      "url": "https://junxnone.github.io/aiwiki/#/1769_OpenCV_IPP_Integration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV HAL Replacement",
+      "group": 3,
+      "title": "HAL 函数级替换接口",
+      "url": "https://junxnone.github.io/aiwiki/#/1770_OpenCV_HAL_Replacement",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -9923,6 +10013,24 @@
       "group": 4,
       "title": "合成数据、域随机化与域适应",
       "url": "https://junxnone.github.io/aiwiki/#/1747_ML_PreP_DataAug_Synthetic",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV SIMD API Basic",
+      "group": 4,
+      "title": "基础 API：类型、加载存储、运算与规约",
+      "url": "https://junxnone.github.io/aiwiki/#/1760_OpenCV_SIMD_API_Basic",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV SIMD API Advanced",
+      "group": 4,
+      "title": "进阶 API：转换、重排、点积与查表",
+      "url": "https://junxnone.github.io/aiwiki/#/1761_OpenCV_SIMD_API_Advanced",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -18021,6 +18129,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki OpenCV IP",
+      "target": "aiwiki OpenCV IPP Integration",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki Media Image",
       "target": "aiwiki Media Image 2DImage",
       "value": 3,
@@ -18884,6 +18999,41 @@
     {
       "source": "aiwiki OpenCV IO",
       "target": "aiwiki OpenCV IO Mat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV IPP",
+      "target": "aiwiki OpenCV IPP Integration",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV HAL",
+      "target": "aiwiki OpenCV HAL Replacement",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV ParallelFor",
+      "target": "aiwiki OpenCV ParallelFor Framework",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV ParallelFor",
+      "target": "aiwiki OpenCV ParallelFor Config",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV ParallelFor",
+      "target": "aiwiki OpenCV ParallelFor Practice",
       "value": 3,
       "visible": true,
       "expand": true
