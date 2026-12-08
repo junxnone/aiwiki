@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-08 18:49&nbsp;&nbsp; [DNN 后端接入：OpenCV CPU OpenCL CUDA、OpenVINO 子图与 INT8 量化](/1832_OpenCV_DNN_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Backend
 - 2026-12-08 18:49&nbsp;&nbsp; [DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状](/1831_OpenCV_DNN_Layer)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Layer
 - 2026-12-08 18:49&nbsp;&nbsp; [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](/1830_OpenCV_DNN_Architecture)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Architecture
 - 2026-12-08 18:49&nbsp;&nbsp; [G-API 扩展：自定义 kernel 与后端、流水线并行](/1829_OpenCV_GAPI_Extend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:GAPI :bookmark:Extend
@@ -1801,6 +1802,7 @@
 
 #### **Updated**
 
+- 2026-12-08 18:49&nbsp;&nbsp; [DNN 后端接入：OpenCV CPU OpenCL CUDA、OpenVINO 子图与 INT8 量化](/1832_OpenCV_DNN_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Backend
 - 2026-12-08 18:49&nbsp;&nbsp; [DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状](/1831_OpenCV_DNN_Layer)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Layer
 - 2026-12-08 18:49&nbsp;&nbsp; [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](/1830_OpenCV_DNN_Architecture)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Architecture
 - 2026-12-08 18:49&nbsp;&nbsp; [G-API 扩展：自定义 kernel 与后端、流水线并行](/1829_OpenCV_GAPI_Extend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:GAPI :bookmark:Extend

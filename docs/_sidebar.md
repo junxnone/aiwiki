@@ -354,6 +354,7 @@
     - [OpenCV Python：Mat 与 ndarray、BGR 与 RGB](/1665_OpenCV_Python_NumPy)
     - [OpenCV DNN 模块](/1755_OpenCV_DNN)
       - [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](/1830_OpenCV_DNN_Architecture)
+      - [DNN 后端接入：OpenCV CPU OpenCL CUDA、OpenVINO 子图与 INT8 量化](/1832_OpenCV_DNN_Backend)
       - [DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状](/1831_OpenCV_DNN_Layer)
     - [OpenCV 数据结构](/0364_OpenCV_data)
     - [OpenCV 读写](/0426_OpenCV_IO)
@@ -1926,4 +1927,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1850221208</sub></kbd>
+<kbd><sub>@1850331208</sub></kbd>

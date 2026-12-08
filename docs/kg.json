@@ -8551,6 +8551,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki OpenCV DNN Backend",
+      "group": 3,
+      "title": "DNN 后端接入：OpenCV CPU OpenCL CUDA、OpenVINO 子图与 INT8 量化",
+      "url": "https://junxnone.github.io/aiwiki/#/1832_OpenCV_DNN_Backend",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -20990,6 +20999,13 @@
     {
       "source": "aiwiki OpenCV DNN",
       "target": "aiwiki OpenCV DNN Layer",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV DNN",
+      "target": "aiwiki OpenCV DNN Backend",
       "value": 3,
       "visible": true,
       "expand": true
