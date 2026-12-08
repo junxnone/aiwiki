@@ -8191,6 +8191,78 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki OpenCV Config Runtime",
+      "group": 3,
+      "title": "运行时配置、日志与构建信息",
+      "url": "https://junxnone.github.io/aiwiki/#/1792_OpenCV_Config_Runtime",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Build CMake",
+      "group": 3,
+      "title": "CMake 构建：流程、选项、依赖与排查",
+      "url": "https://junxnone.github.io/aiwiki/#/1793_OpenCV_Build_CMake",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Build Module",
+      "group": 3,
+      "title": "模块系统：目录规范、CMake 函数与新增模块",
+      "url": "https://junxnone.github.io/aiwiki/#/1794_OpenCV_Build_Module",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Build Backend",
+      "group": 3,
+      "title": "后端编译：CUDA、IPP MKL OpenVINO、OpenCL Vulkan",
+      "url": "https://junxnone.github.io/aiwiki/#/1795_OpenCV_Build_Backend",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Build Platform",
+      "group": 3,
+      "title": "跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V",
+      "url": "https://junxnone.github.io/aiwiki/#/1796_OpenCV_Build_Platform",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Build Debug",
+      "group": 3,
+      "title": "用 gdb 与 lldb 调试 OpenCV 内部",
+      "url": "https://junxnone.github.io/aiwiki/#/1797_OpenCV_Build_Debug",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Build Release",
+      "group": 3,
+      "title": "发行与分发：Python wheel、静态库与许可证",
+      "url": "https://junxnone.github.io/aiwiki/#/1798_OpenCV_Build_Release",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Core Mat",
+      "group": 3,
+      "title": "Mat 内存模型：头与数据分离、step、分配器与 TLS",
+      "url": "https://junxnone.github.io/aiwiki/#/1799_OpenCV_Core_Mat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -19160,6 +19232,13 @@
     {
       "source": "aiwiki OpenCV Core",
       "target": "aiwiki OpenCV Core bitwisexxx",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV Core",
+      "target": "aiwiki OpenCV Core Mat",
       "value": 3,
       "visible": true,
       "expand": true

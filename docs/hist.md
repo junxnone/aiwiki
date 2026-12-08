@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-12-08 18:45&nbsp;&nbsp; [Mat 内存模型：头与数据分离、step、分配器与 TLS](/1799_OpenCV_Core_Mat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Mat
+- 2026-12-08 18:45&nbsp;&nbsp; [发行与分发：Python wheel、静态库与许可证](/1798_OpenCV_Build_Release)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Release
+- 2026-12-08 18:45&nbsp;&nbsp; [用 gdb 与 lldb 调试 OpenCV 内部](/1797_OpenCV_Build_Debug)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Debug
+- 2026-12-08 18:45&nbsp;&nbsp; [跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V](/1796_OpenCV_Build_Platform)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Platform
+- 2026-12-08 18:45&nbsp;&nbsp; [后端编译：CUDA、IPP MKL OpenVINO、OpenCL Vulkan](/1795_OpenCV_Build_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Backend
+- 2026-12-08 18:45&nbsp;&nbsp; [模块系统：目录规范、CMake 函数与新增模块](/1794_OpenCV_Build_Module)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Module
+- 2026-12-08 18:45&nbsp;&nbsp; [CMake 构建：流程、选项、依赖与排查](/1793_OpenCV_Build_CMake)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:CMake
+- 2026-12-08 18:44&nbsp;&nbsp; [运行时配置、日志与构建信息](/1792_OpenCV_Config_Runtime)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Config :bookmark:Runtime
 - 2026-12-08 18:44&nbsp;&nbsp; [API 边界、ABI 与弃用策略](/1791_OpenCV_Architecture_API)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Architecture :bookmark:API
 - 2026-12-08 18:44&nbsp;&nbsp; [模块依赖与源码目录](/1790_OpenCV_Architecture_Modules)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Architecture :bookmark:Modules
 - 2026-12-08 18:44&nbsp;&nbsp; [版本演进与仓库分工](/1789_OpenCV_Overview_Versions)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Overview :bookmark:Versions
@@ -1761,6 +1769,14 @@
 
 #### **Updated**
 
+- 2026-12-08 18:45&nbsp;&nbsp; [Mat 内存模型：头与数据分离、step、分配器与 TLS](/1799_OpenCV_Core_Mat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Mat
+- 2026-12-08 18:45&nbsp;&nbsp; [发行与分发：Python wheel、静态库与许可证](/1798_OpenCV_Build_Release)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Release
+- 2026-12-08 18:45&nbsp;&nbsp; [用 gdb 与 lldb 调试 OpenCV 内部](/1797_OpenCV_Build_Debug)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Debug
+- 2026-12-08 18:45&nbsp;&nbsp; [跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V](/1796_OpenCV_Build_Platform)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Platform
+- 2026-12-08 18:45&nbsp;&nbsp; [后端编译：CUDA、IPP MKL OpenVINO、OpenCL Vulkan](/1795_OpenCV_Build_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Backend
+- 2026-12-08 18:45&nbsp;&nbsp; [模块系统：目录规范、CMake 函数与新增模块](/1794_OpenCV_Build_Module)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Module
+- 2026-12-08 18:45&nbsp;&nbsp; [CMake 构建：流程、选项、依赖与排查](/1793_OpenCV_Build_CMake)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:CMake
+- 2026-12-08 18:44&nbsp;&nbsp; [运行时配置、日志与构建信息](/1792_OpenCV_Config_Runtime)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Config :bookmark:Runtime
 - 2026-12-08 18:44&nbsp;&nbsp; [API 边界、ABI 与弃用策略](/1791_OpenCV_Architecture_API)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Architecture :bookmark:API
 - 2026-12-08 18:44&nbsp;&nbsp; [模块依赖与源码目录](/1790_OpenCV_Architecture_Modules)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Architecture :bookmark:Modules
 - 2026-12-08 18:44&nbsp;&nbsp; [版本演进与仓库分工](/1789_OpenCV_Overview_Versions)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Overview :bookmark:Versions
