@@ -2,14 +2,14 @@
 Title | OpenCV OpenCL PortOperator
 -- | --
 Created @ | `2026-12-08T08:07:50Z`
-Updated @| `2026-12-08T08:07:50Z`
+Updated @| `2026-12-08T08:11:32Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1779)
 
 ---
 # 把 CPU 算子改写成 OpenCL 算子
 
-本文把前面几篇串成一个可操作的流程：给一个只有 CPU 实现的 OpenCV 算子增加 OpenCL（T-API）路径，并验证。以一个假想的逐像素算子 `foo(src, dst, alpha, beta)`（`dst = saturate(alpha*src + beta)`）为例，结构参照 `core/src/arithm.cpp`、`imgproc/src/box_filter.dispatch.cpp` 里的真实写法。前置：[分派](OpenCV_OpenCL_Dispatch)、[kernel 构建](OpenCV_OpenCL_KernelBuild)、[kernel 解析](OpenCV_OpenCL_KernelWalkthrough)。
+本文把前面几篇串成一个可操作的流程：给一个只有 CPU 实现的 OpenCV 算子增加 OpenCL（T-API）路径，并验证。以一个假想的逐像素算子 `foo(src, dst, alpha, beta)`（`dst = saturate(alpha*src + beta)`）为例，结构参照 `core/src/arithm.cpp`、`imgproc/src/box_filter.dispatch.cpp` 里的真实写法。前置：[分派](1774_OpenCV_OpenCL_Dispatch.md)、[kernel 构建](1775_OpenCV_OpenCL_KernelBuild.md)、[kernel 解析](1776_OpenCV_OpenCL_KernelWalkthrough.md)。
 
 ## 流程总览
 
@@ -33,7 +33,7 @@ flowchart TD
 
 ## 第 2 步：写 .cl
 
-放在 `modules/core/src/opencl/foo.cl`（或所在模块的 `src/opencl/`）。**不需要改 CMake**：`ocv_glob_module_sources` 用通配符收集 `src/opencl/*.cl`，重新运行 CMake（让通配符重新展开）后，会自动生成 `opencl_kernels_<module>.hpp`，其中有 `foo_oclsrc` 对象（`cl2cpp` 以文件名作为变量名前缀，见 [kernel 构建](OpenCV_OpenCL_KernelBuild)）。
+放在 `modules/core/src/opencl/foo.cl`（或所在模块的 `src/opencl/`）。**不需要改 CMake**：`ocv_glob_module_sources` 用通配符收集 `src/opencl/*.cl`，重新运行 CMake（让通配符重新展开）后，会自动生成 `opencl_kernels_<module>.hpp`，其中有 `foo_oclsrc` 对象（`cl2cpp` 以文件名作为变量名前缀，见 [kernel 构建](1775_OpenCV_OpenCL_KernelBuild.md)）。
 
 ```c
 // foo.cl
@@ -67,7 +67,7 @@ __kernel void foo(__global const uchar * srcptr, int src_step, int src_offset,
 - 类型、转换、向量宽度用 `-D` 宏，不要写死；
 - 开头做边界检查；
 - 双精度相关代码放在 `DOUBLE_SUPPORT` 下；
-- 先写**标量版本**（`kercn = 1`）保证正确，再优化为向量化（见 [调优](OpenCV_OpenCL_KernelTuning)）。
+- 先写**标量版本**（`kercn = 1`）保证正确，再优化为向量化（见 [调优](1777_OpenCV_OpenCL_KernelTuning.md)）。
 
 ## 第 3 步：主机函数 `ocl_foo`
 
@@ -128,7 +128,7 @@ void foo(InputArray _src, OutputArray _dst, double alpha, double beta)
 
 - `CV_OCL_RUN` 要放在**第一次 `getMat()` 之前**；
 - 条件里写清楚适用范围，`dims <= 2` 常见；
-- 如果算子在小图上 OpenCL 反而慢，把规模判断放进 `OCL_PERFORMANCE_CHECK`（见 [分派](OpenCV_OpenCL_Dispatch)）；
+- 如果算子在小图上 OpenCL 反而慢，把规模判断放进 `OCL_PERFORMANCE_CHECK`（见 [分派](1774_OpenCV_OpenCL_Dispatch.md)）；
 - HAL 与 SIMD 路径在 OpenCL 之后，不需要改。
 
 ## 第 5 步：精度测试（OCL_OFF / OCL_ON 范式）
@@ -163,7 +163,7 @@ OCL_TEST_P(Foo, Mat)
 OCL_INSTANTIATE_TEST_CASE_P(Core, Foo, Combine(OCL_ALL_DEPTHS, OCL_ALL_CHANNELS, Bool()));
 ```
 
-必须覆盖：**所有深度与通道**（`OCL_ALL_DEPTHS`、`OCL_ALL_CHANNELS`）、**ROI 与非 ROI**、**随机尺寸**（含 1 和奇数）。`OCL_EXPECT_MATS_NEAR` 会同时检查 ROI 外无越界写。细节见 [验证](OpenCV_OpenCL_DebugVerify) 与 [测试框架](OpenCV_Test_MultiBackend)。
+必须覆盖：**所有深度与通道**（`OCL_ALL_DEPTHS`、`OCL_ALL_CHANNELS`）、**ROI 与非 ROI**、**随机尺寸**（含 1 和奇数）。`OCL_EXPECT_MATS_NEAR` 会同时检查 ROI 外无越界写。细节见 [验证](1778_OpenCV_OpenCL_DebugVerify.md) 与 [测试框架](1784_OpenCV_Test_MultiBackend.md)。
 
 ## 第 6 步：性能测试
 
@@ -184,7 +184,7 @@ OCL_PERF_TEST_P(FooFixture, Foo, ::testing::Combine(OCL_TEST_SIZES, OCL_TEST_TYP
 }
 ```
 
-同时对比 CPU 版本（同一参数的 `perf_foo.cpp` 中的 `Mat` 版）。性能报告至少给出：不同尺寸（小图/大图）、不同类型、核显与独显（如有）上的耗时，以及与 CPU 的加速比。如果在小图上更慢，要在 `OCL_PERFORMANCE_CHECK` 里加阈值。详见 [性能测试](OpenCV_PerfTest_Writing)。
+同时对比 CPU 版本（同一参数的 `perf_foo.cpp` 中的 `Mat` 版）。性能报告至少给出：不同尺寸（小图/大图）、不同类型、核显与独显（如有）上的耗时，以及与 CPU 的加速比。如果在小图上更慢，要在 `OCL_PERFORMANCE_CHECK` 里加阈值。详见 [性能测试](1783_OpenCV_PerfTest_Writing.md)。
 
 ## 第 7 步：多设备验证与清理
 
