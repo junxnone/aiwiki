@@ -3,7 +3,7 @@
 | Title     | OpenCV Core Utility                                    |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:46:05Z`                                 |
-| Updated @ | `2026-12-08T10:46:05Z`                                 |
+| Updated @ | `2026-12-09T09:24:22Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1801) |
 
@@ -36,7 +36,7 @@ OpenCV 的 `core` 里有几个贯穿各模块的小设施：`Algorithm`
 注意：4.x 的 `Algorithm` **没有**通用的 `set("name", value)` / `get("name")`
 动态参数表（早期的 2.x 有）；参数通过各子类自己的 `setXxx` / `getXxx` 虚函数暴露，并用
 `CV_WRAP` 标记给 Python 等绑定，见 [hdr\_parser 解析头文件与 CV\_WRAP CV\_EXPORTS\_W
-宏](@N1a)。
+宏](1833_OpenCV_Binding_Python.md)。
 
 **工厂与加载**：约定子类提供静态的 `create()`，返回 `Ptr<子类>`；`Algorithm`
 的静态模板函数在此基础上提供加载：
@@ -114,7 +114,8 @@ Ptr<SVM> svm3 = Algorithm::read<SVM>(fileNode);                     // 从节点
   - 输出文件是否 gzip 压缩由扩展名决定（`.xml.gz`、`.yml.gz`），源码里有对应处理；
   - **安全**：解析来自不可信来源的 XML、YAML、JSON 时，要把它当作不可信输入，解析器的缺陷会影响整个进程，参见
     [质量保障：Sanitizer、覆盖率、fuzz 与
-    CI](1785_OpenCV_Test_Quality.md) 与 [解码器的安全性与 fuzz](@J1)。
+    CI](1785_OpenCV_Test_Quality.md) 与 [解码器的安全性与
+    fuzz](1821_OpenCV_ImgCodecs_Codec.md)。
 
 DNN、标定、级联分类器的配置文件都用这套格式，例如相机标定结果的 `.yml`、`haarcascade_*.xml`。
 
@@ -162,7 +163,7 @@ std::cout << tm.getAvgTimeMilli() << " ms, " << tm.getFPS() << " fps\n";
     之前同步（`cv::ocl::finish()`、`cudaDeviceSynchronize`），否则测到的只是提交命令的时间；
 4.  正式的性能回归应使用 perf 测试框架而不是手写计时，它处理了预热、迭代次数、统计与基线比较，见
     [性能测试写法](1783_OpenCV_PerfTest_Writing.md)；
-5.  更深入的剖析工具见 [性能分析工具](@E1)。
+5.  更深入的剖析工具见 [性能分析工具](1804_OpenCV_Profile_Tools.md)。
 
 ## Reference
 
