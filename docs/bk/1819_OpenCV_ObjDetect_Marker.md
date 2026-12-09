@@ -3,7 +3,7 @@
 | Title     | OpenCV ObjDetect Marker                                |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:48:25Z`                                 |
-| Updated @ | `2026-12-08T10:48:25Z`                                 |
+| Updated @ | `2026-12-09T09:26:22Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1819) |
 
@@ -16,7 +16,8 @@
 OpenCV 的 API**。本文基于 4.15-dev
 源码（`modules/objdetect/src/qrcode.cpp`、`aruco/aruco_detector.cpp`、`aruco_dictionary.cpp`、`face_detect.cpp`、`face_recognize.cpp`），讲
 QRCodeDetector 与 ArUco 的实现、FaceDetectorYN 与 FaceRecognizerSF。经典检测器见
-[经典检测器：Haar 与 LBP 级联、HOGDescriptor](@I2a)，路线见 [OpenCV
+[经典检测器：Haar 与 LBP
+级联、HOGDescriptor](1818_OpenCV_ObjDetect_Cascade.md)，路线见 [OpenCV
 RoadMap](1758_OpenCV_RoadMap.md)。
 
 ## QRCodeDetector 与 ArUco 标记检测
@@ -62,11 +63,12 @@ ArUco 是一种方形基准标记：**黑色粗边框加内部 $n \\times n$ 的
     [为串行算子加并行](1768_OpenCV_ParallelFor_Practice.md)；
 2.  **找候选**（`_findMarkerContours`）：对每个二值图找轮廓，用 `approxPolyDP`（精度
     `polygonalApproxAccuracyRate`，见
-    [形状分析内部：findContours、矩、凸包与轮廓特征](@F5)）近似为四边形，并按周长范围（`minMarkerPerimeterRate`、`maxMarkerPerimeterRate`）、凸性、角点最小距离筛选；
+    [形状分析内部：findContours、矩、凸包与轮廓特征](1810_OpenCV_ImgProc_Shape.md)）近似为四边形，并按周长范围（`minMarkerPerimeterRate`、`maxMarkerPerimeterRate`）、凸性、角点最小距离筛选；
 3.  **去除重复候选**（`_filterTooCloseCandidates`）：不同尺度会检出同一个标记，保留一个；
 4.  **识别**（`_identifyCandidates` → `_identifyOneCandidate`）：对每个候选：
       - 用 **透视变换**把它展平成正方形图（`warpPerspective`，见
-        [几何变换内部：resize、warpAffine、remap 与定点插值表](@F2)）；
+        [几何变换内部：resize、warpAffine、remap
+        与定点插值表](1807_OpenCV_ImgProc_Warp.md)）；
       - 用 Otsu 二值化，按 `markerSize + 2 × 边框` 网格采样每个单元的黑白（`_extractBits`）；
       - 检查边框：边框应全黑，错误位比例超过 `maxErroneousBitsInBorderRate` 就丢弃；
       - 在**字典**（`Dictionary`）里查：把 $n \\times n$ 位转成字节串，与每个 ID 的 4
@@ -84,7 +86,7 @@ ArUco 是一种方形基准标记：**黑色粗边框加内部 $n \\times n$ 的
 系列。位数越多，可用 ID
 越多、纠错能力越强，但单个标记需要更多像素才能识别。位姿估计用检测到的四个角点加已知的标记边长，调用
 `solvePnP`（`SOLVEPNP_IPPE_SQUARE` 最合适），见 [solvePnP 各算法 EPnP IPPE 与
-迭代](@H2)。多标记的 `Board` 与 ChArUco 板（棋盘格加
+迭代](1815_OpenCV_Calib_PnP.md)。多标记的 `Board` 与 ChArUco 板（棋盘格加
 ArUco，`charuco_detector.cpp`）用于更稳定的标定与位姿。
 
 ## FaceDetectorYN 与 FaceRecognizerSF
@@ -108,7 +110,8 @@ ArUco，`charuco_detector.cpp`）用于更稳定的标定与位姿。
     个）、5 个关键点（右眼、左眼、鼻尖、右嘴角、左嘴角）的 $x, y$（10 个）、置信度（1 个）；
   - **后端**：`backend_id`、`target_id` 取
     `dnn::DNN_BACKEND_*`、`DNN_TARGET_*`，在 CPU、OpenCL、CUDA、OpenVINO
-    间切换，见 [DNN 后端 OpenCV CPU OpenCL CUDA 的接入](@M3)；
+    间切换，见 [DNN 后端 OpenCV CPU OpenCL CUDA
+    的接入](1832_OpenCV_DNN_Backend.md)；
   - **要点**：输入尺寸固定时可以复用先验框，所以每次改变图像大小要 `setInputSize`；YuNet
     很轻量（几十万参数），CPU 上也能实时。
 
