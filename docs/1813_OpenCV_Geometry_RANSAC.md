@@ -2,14 +2,14 @@
 Title | OpenCV Geometry RANSAC
 -- | --
 Created @ | `2026-12-08T10:47:32Z`
-Updated @| `2026-12-08T10:47:32Z`
+Updated @| `2026-12-09T09:25:43Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1813)
 
 ---
 # 几何估计内部：RANSAC、USAC 与 Levenberg-Marquardt
 
-`calib3d` 里的单应、基础矩阵、仿射、PnP、标定都有一个共同结构：**先用鲁棒的随机采样从含外点的数据里找到初始模型，再用非线性最小二乘（Levenberg-Marquardt）精修**。本文基于 4.15-dev 源码（`modules/calib3d/src/ptsetreg.cpp`、`levmarq.cpp`、`calibration.cpp`、`calibration_base.cpp`、`rho.cpp`、`usac/*.cpp`、`include/opencv2/calib3d.hpp`），讲 RANSAC 与 USAC 框架的实现、LM 在 calib3d 里的实现。原理见 [单应性估计与分解](1657_CV_Geometry_Homography.md)、[对极几何与三角化](1658_CV_Geometry_Epipolar.md)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。5.x 里这部分被拆到 `calib`、`geometry` 等模块，见 [版本演进与仓库分工](@B1)。
+`calib3d` 里的单应、基础矩阵、仿射、PnP、标定都有一个共同结构：**先用鲁棒的随机采样从含外点的数据里找到初始模型，再用非线性最小二乘（Levenberg-Marquardt）精修**。本文基于 4.15-dev 源码（`modules/calib3d/src/ptsetreg.cpp`、`levmarq.cpp`、`calibration.cpp`、`calibration_base.cpp`、`rho.cpp`、`usac/*.cpp`、`include/opencv2/calib3d.hpp`），讲 RANSAC 与 USAC 框架的实现、LM 在 calib3d 里的实现。原理见 [单应性估计与分解](1657_CV_Geometry_Homography.md)、[对极几何与三角化](1658_CV_Geometry_Epipolar.md)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。5.x 里这部分被拆到 `calib`、`geometry` 等模块，见 [版本演进与仓库分工](1789_OpenCV_Overview_Versions.md)。
 
 ## RANSAC 与 USAC 框架实现
 
@@ -53,7 +53,7 @@ $$ N = \frac{\log(1 - p)}{\log\left(1 - (1 - \varepsilon)^{s}\right)} $$
 | `findHomography` | `RANSAC`、`LMEDS`、`RHO`、`USAC_*` |
 | `findFundamentalMat` | `FM_7POINT`、`FM_8POINT`、`FM_RANSAC`、`FM_LMEDS`、`USAC_*` |
 | `estimateAffine2D`、`estimateAffinePartial2D` | `RANSAC`、`LMEDS` |
-| `solvePnPRansac` | 内部自带的采样循环，见 [solvePnP 各算法 EPnP IPPE 与 迭代](@H2) |
+| `solvePnPRansac` | 内部自带的采样循环，见 [solvePnP 各算法 EPnP IPPE 与 迭代](1815_OpenCV_Calib_PnP.md) |
 
 ### USAC：统一的现代框架
 
@@ -117,7 +117,7 @@ $$ \rho = \frac{S - S_d}{\Delta S_{pred}} $$
 2. 参数做**归一化**（如把像素坐标平移缩放到零均值单位尺度，参考 Hartley 归一化），改善 `J^T J` 的条件数；
 3. 选好初值：LM 是局部方法，初值靠线性解（DLT、`initCameraMatrix2D`）或鲁棒估计提供；
 4. 结构性稀疏（相机与点、内参与外参）要利用 Schur 补，不要盲目稠密求解；
-5. 每次迭代的主要开销是雅可比计算与稠密求解，先分析再优化，见 [性能分析方法](@E2)。
+5. 每次迭代的主要开销是雅可比计算与稠密求解，先分析再优化，见 [性能分析方法](1805_OpenCV_Profile_Method.md)。
 
 ## Reference
 
