@@ -1822,6 +1822,7 @@
 
 #### **Updated**
 
+- 2026-12-09 17:42&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
 - 2026-12-09 17:41&nbsp;&nbsp; [HuggingFace 上的 OpenVINO 模型库](/1852_Tools_OV_HFModels)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:HFModels
 - 2026-12-09 17:41&nbsp;&nbsp; [官方示例总览](/1851_Tools_OV_Samples)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Samples
 - 2026-12-09 17:41&nbsp;&nbsp; [常见安装报错](/1850_Tools_OV_InstallErrors)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:InstallErrors
@@ -2698,7 +2699,6 @@
 - 2026-12-02 19:48&nbsp;&nbsp; [检索与重排序](/1075_LM_RAG_Rerank)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Rerank
 - 2026-12-02 19:48&nbsp;&nbsp; [向量数据库](/1074_LM_RAG_VectorDB)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:VectorDB
 - 2026-12-02 19:48&nbsp;&nbsp; [文档切分与 Embedding](/1073_LM_RAG_Chunking)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Chunking
-- 2026-12-02 19:45&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
 - 2026-12-02 19:42&nbsp;&nbsp; [提示词评测与回归](/1072_LM_Prompt_Evaluation)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Evaluation
 - 2026-12-02 19:42&nbsp;&nbsp; [提示压缩与长文本](/1071_LM_Prompt_Compression)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Compression
 - 2026-12-02 19:42&nbsp;&nbsp; [ReAct 与思维树](/1070_LM_Prompt_ReActToT)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:ReActToT
