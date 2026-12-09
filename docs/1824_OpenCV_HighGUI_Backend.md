@@ -2,7 +2,7 @@
 Title | OpenCV HighGUI Backend
 -- | --
 Created @ | `2026-12-08T10:49:00Z`
-Updated @| `2026-12-08T10:49:00Z`
+Updated @| `2026-12-09T09:26:55Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1824)
 
@@ -27,7 +27,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1824)
 
 **构建时的选择**（`CMakeLists.txt`）：Framebuffer 由单独的开关 `WITH_FRAMEBUFFER` 控制；其余的 Wayland、Qt（`HAVE_QT`）、Cocoa、Win32、GTK 按顺序用 `if / elseif` 链决定**内置（builtin）后端**，也就是这几个里同一次构建只会选一个；若设置了 `HIGHGUI_PLUGIN_LIST`（如 `gtk3;qt`），则对应后端不再内置而是编成**插件**。GTK3 优先于 GTK2（`WITH_GTK_2_X` 可强制 2），构建信息里的 `GUI:` 一栏显示最终选了哪个（例如 `GTK3`、`QT5`、`NONE`）。
 
-**运行时的选择**（`backend.cpp`、`registry.impl.hpp`）：当有多个后端（内置加插件）时，`registry` 按优先级排序，规则与 videoio 类似，见 [videoio 后端：选择、优先级、插件与新增后端](@J2a)：
+**运行时的选择**（`backend.cpp`、`registry.impl.hpp`）：当有多个后端（内置加插件）时，`registry` 按优先级排序，规则与 videoio 类似，见 [videoio 后端：选择、优先级、插件与新增后端](1822_OpenCV_VideoIO_Backend.md)：
 
 | 环境变量 | 作用 |
 |---|---|
@@ -51,11 +51,11 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1824)
 
 处理方案：
 
-1. **根本不用 `imshow`**：服务端程序应把结果写文件（`imwrite`）、推流（见 [videoio 后端：选择、优先级、插件与新增后端](@J2a)）、或送到 Web 前端，**不要在业务代码里依赖 GUI**。用 `opencv-python-headless` 部署，库里没有 GUI 依赖，镜像更小；
+1. **根本不用 `imshow`**：服务端程序应把结果写文件（`imwrite`）、推流（见 [videoio 后端：选择、优先级、插件与新增后端](1822_OpenCV_VideoIO_Backend.md)）、或送到 Web 前端，**不要在业务代码里依赖 GUI**。用 `opencv-python-headless` 部署，库里没有 GUI 依赖，镜像更小；
 2. **虚拟显示**：`xvfb-run -a python app.py` 提供一个虚拟的 X 服务，让 `imshow` 不崩溃（但看不到画面），常用于 CI 里跑带 GUI 调用的测试；
 3. **远程可视化**：SSH 用 `-X` 或 `-Y` 转发 X11（慢），或用 VNC、noVNC，或在 Jupyter 里用 `matplotlib`、`IPython.display` 显示图像代替 `imshow`；
 4. **嵌入式**：用 Framebuffer 后端（`WITH_FRAMEBUFFER=ON`），直接写帧缓冲，无需桌面；
-5. **构建时**：自己构建 OpenCV 时，在有 GUI 需求的镜像里安装 `libgtk-3-dev`（或 Qt 开发包）再配置；要检查结果看 `cv2.getBuildInformation()` 的 `GUI` 段，见 [运行时配置、日志与构建信息](@B4)；
+5. **构建时**：自己构建 OpenCV 时，在有 GUI 需求的镜像里安装 `libgtk-3-dev`（或 Qt 开发包）再配置；要检查结果看 `cv2.getBuildInformation()` 的 `GUI` 段，见 [运行时配置、日志与构建信息](1792_OpenCV_Config_Runtime.md)；
 6. **线程**：GUI 调用（`imshow`、`waitKey`、`namedWindow`）应在**同一个（主）线程**里，多线程里调用在多数后端上行为未定义；GTK 与 Cocoa 尤其依赖主线程的事件循环；
 7. **`waitKey` 的角色**：它不只是等待按键，还承担**处理 GUI 事件**（重绘、窗口移动）的职责，不调用它窗口就不刷新。在无 GUI 后端上，`waitKey` 也会抛出同样的未实现错误，所以要用 `waitKey` 做延时的脚本在 headless 环境里要换成 `time.sleep`。
 
@@ -64,7 +64,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1824)
 - **窗口标志**：`WINDOW_NORMAL`（可拖放缩放）与 `WINDOW_AUTOSIZE`（按图像大小）；`WINDOW_KEEPRATIO` 与 `WINDOW_FREERATIO`；`WINDOW_GUI_EXPANDED`（Qt 的状态栏与工具栏）与 `WINDOW_GUI_NORMAL`；`WINDOW_OPENGL`（需要编译 OpenGL 支持，配合 `imshow` 传 `ogl::Texture2D`）；`WINDOW_FULLSCREEN`（用 `setWindowProperty` 切换）；
 - **滑动条与鼠标**：`createTrackbar`、`setMouseCallback`，回调在 GUI 线程里执行，不要在里面做耗时操作；
 - **`selectROI`、`selectROIs`**（`roiSelector.cpp`）：基于 `setMouseCallback` 的交互式选框，同样需要 GUI；
-- **新增窗口后端**：实现 `UIBackend` 与 `UIWindow` 接口，在 `registry.impl.hpp` 里用 `DECLARE_STATIC_BACKEND` 或 `DECLARE_DYNAMIC_BACKEND` 注册，CMake 里加探测与源文件，并考虑插件接口（`plugin_api.hpp`），见 [模块系统：目录规范、CMake 函数与新增模块](@C2)；
+- **新增窗口后端**：实现 `UIBackend` 与 `UIWindow` 接口，在 `registry.impl.hpp` 里用 `DECLARE_STATIC_BACKEND` 或 `DECLARE_DYNAMIC_BACKEND` 注册，CMake 里加探测与源文件，并考虑插件接口（`plugin_api.hpp`），见 [模块系统：目录规范、CMake 函数与新增模块](1794_OpenCV_Build_Module.md)；
 - **测试**：GUI 很难自动测试，OpenCV 的 highgui 测试集中在不依赖真实窗口的部分，需要窗口的用 Xvfb 之类的虚拟显示运行。
 
 ## Reference

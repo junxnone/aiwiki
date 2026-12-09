@@ -3,7 +3,7 @@
 | Title     | OpenCV HighGUI Backend                                 |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:49:00Z`                                 |
-| Updated @ | `2026-12-08T10:49:00Z`                                 |
+| Updated @ | `2026-12-09T09:26:55Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1824) |
 
@@ -42,7 +42,8 @@ GTK2（`WITH_GTK_2_X` 可强制 2），构建信息里的 `GUI:` 一栏显示最
 `GTK3`、`QT5`、`NONE`）。
 
 **运行时的选择**（`backend.cpp`、`registry.impl.hpp`）：当有多个后端（内置加插件）时，`registry`
-按优先级排序，规则与 videoio 类似，见 [videoio 后端：选择、优先级、插件与新增后端](@J2a)：
+按优先级排序，规则与 videoio 类似，见 [videoio
+后端：选择、优先级、插件与新增后端](1822_OpenCV_VideoIO_Backend.md)：
 
 | 环境变量                      | 作用                                                |
 | ------------------------- | ------------------------------------------------- |
@@ -68,9 +69,9 @@ GTK2（`WITH_GTK_2_X` 可强制 2），构建信息里的 `GUI:` 一栏显示最
 处理方案：
 
 1.  **根本不用 `imshow`**：服务端程序应把结果写文件（`imwrite`）、推流（见 [videoio
-    后端：选择、优先级、插件与新增后端](@J2a)）、或送到 Web
-    前端，**不要在业务代码里依赖 GUI**。用 `opencv-python-headless`
-    部署，库里没有 GUI 依赖，镜像更小；
+    后端：选择、优先级、插件与新增后端](1822_OpenCV_VideoIO_Backend.md)）、或送到
+    Web 前端，**不要在业务代码里依赖 GUI**。用 `opencv-python-headless` 部署，库里没有 GUI
+    依赖，镜像更小；
 2.  **虚拟显示**：`xvfb-run -a python app.py` 提供一个虚拟的 X 服务，让 `imshow`
     不崩溃（但看不到画面），常用于 CI 里跑带 GUI 调用的测试；
 3.  **远程可视化**：SSH 用 `-X` 或 `-Y` 转发 X11（慢），或用 VNC、noVNC，或在 Jupyter 里用
@@ -78,7 +79,7 @@ GTK2（`WITH_GTK_2_X` 可强制 2），构建信息里的 `GUI:` 一栏显示最
 4.  **嵌入式**：用 Framebuffer 后端（`WITH_FRAMEBUFFER=ON`），直接写帧缓冲，无需桌面；
 5.  **构建时**：自己构建 OpenCV 时，在有 GUI 需求的镜像里安装 `libgtk-3-dev`（或 Qt
     开发包）再配置；要检查结果看 `cv2.getBuildInformation()` 的
-    `GUI` 段，见 [运行时配置、日志与构建信息](@B4)；
+    `GUI` 段，见 [运行时配置、日志与构建信息](1792_OpenCV_Config_Runtime.md)；
 6.  **线程**：GUI
     调用（`imshow`、`waitKey`、`namedWindow`）应在**同一个（主）线程**里，多线程里调用在多数后端上行为未定义；GTK
     与 Cocoa 尤其依赖主线程的事件循环；
@@ -101,7 +102,7 @@ GTK2（`WITH_GTK_2_X` 可强制 2），构建信息里的 `GUI:` 一栏显示最
   - **新增窗口后端**：实现 `UIBackend` 与 `UIWindow` 接口，在 `registry.impl.hpp` 里用
     `DECLARE_STATIC_BACKEND` 或 `DECLARE_DYNAMIC_BACKEND` 注册，CMake
     里加探测与源文件，并考虑插件接口（`plugin_api.hpp`），见 [模块系统：目录规范、CMake
-    函数与新增模块](@C2)；
+    函数与新增模块](1794_OpenCV_Build_Module.md)；
   - **测试**：GUI 很难自动测试，OpenCV 的 highgui 测试集中在不依赖真实窗口的部分，需要窗口的用 Xvfb
     之类的虚拟显示运行。
 
