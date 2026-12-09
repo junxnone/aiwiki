@@ -2,20 +2,20 @@
 Title | OpenCV Profile Tools
 -- | --
 Created @ | `2026-12-08T10:46:27Z`
-Updated @| `2026-12-08T10:46:27Z`
+Updated @| `2026-12-09T09:24:42Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1804)
 
 ---
 # 性能分析工具：perf、VTune、Valgrind 与 OpenCV trace
 
-优化 OpenCV 算子的第一步是找到时间花在哪里。凭直觉改代码，常常改的不是瓶颈。本文介绍四类工具在 OpenCV 开发中的用法：Linux `perf` 与火焰图、Intel VTune 的微架构分析、Valgrind 的 cachegrind 与访存分析、OpenCV 自带的 trace 与 ITT 集成。分析方法见 [性能分析方法](@E2)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
+优化 OpenCV 算子的第一步是找到时间花在哪里。凭直觉改代码，常常改的不是瓶颈。本文介绍四类工具在 OpenCV 开发中的用法：Linux `perf` 与火焰图、Intel VTune 的微架构分析、Valgrind 的 cachegrind 与访存分析、OpenCV 自带的 trace 与 ITT 集成。分析方法见 [性能分析方法](1805_OpenCV_Profile_Method.md)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
 
 ## 先让被测程序可分析
 
 - **构建**：用 `RelWithDebInfo`（优化加调试符号），或 `Release` 加 `-DBUILD_WITH_DEBUG_INFO=ON`，让工具能把采样地址还原到源码行；关闭 LTO，否则函数边界被打乱。GCC 或 Clang 加 `-fno-omit-frame-pointer` 能让基于帧指针的调用栈采样更完整（`-DCMAKE_CXX_FLAGS="-fno-omit-frame-pointer"`）。
 - **被测对象**：优先用 perf 测试二进制，如 `opencv_perf_imgproc`，配 `--gtest_filter` 选定单个用例，并加 `--perf_min_samples`、`--perf_force_samples` 等选项固定迭代次数，见 [性能测试写法](1783_OpenCV_PerfTest_Writing.md)。这样样本里几乎全是目标算子，不会被图像读取、初始化稀释。
-- **固定环境**：锁频、绑核、关掉其他负载，见 [性能分析方法](@E2)。
+- **固定环境**：锁频、绑核、关掉其他负载，见 [性能分析方法](1805_OpenCV_Profile_Method.md)。
 
 ## perf 与火焰图
 
@@ -47,7 +47,7 @@ perf script | stackcollapse-perf.pl | flamegraph.pl > resize.svg
 |---|---|
 | 一个宽的 `cv::opt_AVX2::...` 或 `cv::cpu_baseline::...` 帧 | 时间花在 SIMD 内核里，是计算或访存受限，下一步看 `perf stat` 与 `annotate` |
 | 大量时间在 `cv::parallel_for_`、`pthread`、`futex` | 线程调度、同步开销大，任务划分过细，见 [并行后端与线程数配置](1767_OpenCV_ParallelFor_Config.md) |
-| `fastMalloc`、`memcpy`、`memset` 占比高 | 反复分配或不必要的拷贝，检查输出矩阵是否复用，见 [Mat 内存模型：头与数据分离、step、分配器与 TLS](@D1) |
+| `fastMalloc`、`memcpy`、`memset` 占比高 | 反复分配或不必要的拷贝，检查输出矩阵是否复用，见 [Mat 内存模型：头与数据分离、step、分配器与 TLS](1799_OpenCV_Core_Mat.md) |
 | 时间落在 `cv::hal::...` 的标量函数 | 没走 SIMD 或 IPP，检查 `CPU_DISPATCH`、`OPENCV_CPU_DISABLE` 是否误设 |
 
 注意：多 ISA 分派会让同一个算子出现在不同的命名空间（`opt_AVX2`、`opt_AVX512_SKX`、`cpu_baseline`），用符号名就能确认实际走的是哪个版本，见 [CPU 特性检测与多版本分派](1762_OpenCV_SIMD_CPUDispatch.md)。
@@ -115,7 +115,7 @@ cg_annotate cachegrind.out.<pid> /path/to/resize.cpp
 3. 相关的环境变量：`OPENCV_TRACE_DEPTH_OPENCV`（OpenCV 内部区域的最大嵌套深度，默认 1）、`OPENCV_TRACE_MAX_CHILDREN`、`OPENCV_TRACE_MAX_CHILDREN_OPENCV`（限制记录量）、`OPENCV_TRACE_SYNC_OPENCL`（每个区域结束时同步 OpenCL 队列，使耗时包含 GPU 执行，默认关）、`OPENCV_TRACE_ITT_ENABLE`、`OPENCV_TRACE_ITT_PARENT`；
 4. 设了 `OPENCV_TRACE_ITT_ENABLE`（默认真）后，用 VTune 采集时，OpenCV 的区域会作为 ITT 任务出现在时间线上，可以把「OpenCV 算子」与「硬件事件」对齐。
 
-`ENABLE_INSTRUMENTATION`（CMake 选项，默认 OFF）会对函数插桩收集调用链与性能（`CV_INSTRUMENT_REGION` 生效），用于生成算子调用的统计，开销较大，只在分析时使用。环境变量总表见 [运行时配置、日志与构建信息](@B4)。
+`ENABLE_INSTRUMENTATION`（CMake 选项，默认 OFF）会对函数插桩收集调用链与性能（`CV_INSTRUMENT_REGION` 生效），用于生成算子调用的统计，开销较大，只在分析时使用。环境变量总表见 [运行时配置、日志与构建信息](1792_OpenCV_Config_Runtime.md)。
 
 ## 工具选择速查
 
