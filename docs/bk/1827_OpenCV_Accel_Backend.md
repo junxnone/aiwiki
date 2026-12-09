@@ -3,7 +3,7 @@
 | Title     | OpenCV Accel Backend                                   |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:49:21Z`                                 |
-| Updated @ | `2026-12-08T10:49:21Z`                                 |
+| Updated @ | `2026-12-09T09:27:16Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1827) |
 
@@ -15,10 +15,10 @@ OpenCV 里的加速后端并不只有 CUDA 与 OpenCL。DNN 模块通过统一�
 枚举接入了一批后端：Vulkan（`VKCOM`）、华为昇腾 CANN、芯原 TIM-VX 的
 NPU、WebNN、Halide 等。它们的共同点是：**以 DNN 子图为单位**接入，不是通用的图像算子加速。本文基于 4.15-dev
 源码（`modules/dnn/include/opencv2/dnn/dnn.hpp`、`modules/dnn/src/op_vkcom.cpp`、`vkcom/`、`op_cann.cpp`、`net_cann.cpp`、`op_timvx.cpp`、`cmake/OpenCVFindCANN.cmake`、`OpenCVFindTIMVX.cmake`），讲这几个后端的现状与接入方式，并总结选后端的通用原则。DNN
-引擎本身见 [DNN 引擎架构：Net Layer Blob](@M1)，其他后端见 [OpenCL
-加速架构](1772_OpenCV_OpenCL_Architecture.md)、[CUDA 模块：cv::cuda
-组成、GpuMat Stream Event 与 cudev](@K1)，路线见 [OpenCV
-RoadMap](1758_OpenCV_RoadMap.md)。
+引擎本身见 [DNN 引擎架构：Net Layer Blob](1830_OpenCV_DNN_Architecture.md)，其他后端见
+[OpenCL 加速架构](1772_OpenCV_OpenCL_Architecture.md)、[CUDA 模块：cv::cuda
+组成、GpuMat Stream Event 与 cudev](1825_OpenCV_CUDA_Module.md)，路线见
+[OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
 
 ## DNN 的 Backend 与 Target
 
@@ -68,7 +68,8 @@ net.setPreferableTarget(cv::dnn::DNN_TARGET_XXX);`。`cv::dnn::getAvailableBacke
   - 默认**关闭**：`WITH_VULKAN` 默认 OFF，打开后需要 Vulkan
     SDK（`cmake/OpenCVDetectVulkan.cmake`、`FindVulkan.cmake`），配置摘要会显示
     `Vulkan: YES` 与链接方式（常见是运行时动态加载，`Link libraries: Dynamic load`），见
-    [后端编译：CUDA、IPP MKL OpenVINO、OpenCL Vulkan](@C3)；
+    [后端编译：CUDA、IPP MKL OpenVINO、OpenCL
+    Vulkan](1795_OpenCV_Build_Backend.md)；
   - 它是**面向手机与嵌入式 GPU** 的方案（Android 等没有 OpenCL 或 OpenCL 支持差的平台）。
 
 **接入方式**（读 `op_vkcom.cpp` 就是看「一个 DNN 后端怎样接入」的范例）：
@@ -87,7 +88,8 @@ net.setPreferableTarget(cv::dnn::DNN_TARGET_XXX);`。`cv::dnn::getAvailableBacke
 
 **局限与建议**：算子覆盖少、驱动质量差异大、调优空间小；有 OpenCL 的平台通常 OpenCL 后端更完整；Vulkan
 适合作为没有别的选择时的 GPU 方案，或作为学习「新 DNN 后端接入」的样例。5.x 的树里仍有
-`op_vkcom.*` 与 `vkcom/`，但新引擎的接入方式有变化，见 [新旧引擎的差异与切换](@M1)。
+`op_vkcom.*` 与 `vkcom/`，但新引擎的接入方式有变化，见
+[新旧引擎的差异与切换](1830_OpenCV_DNN_Architecture.md)。
 
 ## CANN 与 TIM-VX NPU 后端的接入
 
@@ -110,8 +112,8 @@ net.setPreferableTarget(cv::dnn::DNN_TARGET_XXX);`。`cv::dnn::getAvailableBacke
     库（`OpenVX`、`VSC`、`GAL` 等，缺少会报错），`3rdparty/libtim-vx` 是内置的获取方式；
   - 接入思路：层通过 `initTimVX` 把自己转成 TIM-VX 的 tensor 与 op，整图编译后在 NPU
     上执行；**主要面向 INT8 量化模型**（NPU 的优势所在），所以通常需要先量化，见 [DNN 的
-    INT8 量化推理](@M3)；目标是 `DNN_TARGET_NPU`；常见于 Khadas VIM3 一类使用芯原 NPU
-    的开发板；
+    INT8 量化推理](1832_OpenCV_DNN_Backend.md)；目标是 `DNN_TARGET_NPU`；常见于
+    Khadas VIM3 一类使用芯原 NPU 的开发板；
   - 限制：支持的层、数据类型与量化格式受限，动态形状基本不支持。
 
 **这类 NPU 后端的共性**：
@@ -140,8 +142,9 @@ net.setPreferableTarget(cv::dnn::DNN_TARGET_XXX);`。`cv::dnn::getAvailableBacke
 5.  **构建与部署成本**：CUDA 需要匹配版本的驱动与库，CANN 与 TIM-VX 需要厂商 SDK，Vulkan
     需要驱动支持；多后端一起编译会增加构建时间与二进制大小，用插件或分开的构建来控制；
 6.  **维护状态**：某些后端（Halide、部分 NPU 后端）更新较少，先看 release notes 与 issue 活跃度，见
-    [阅读 release notes 与跟踪上游变化](@O2)；
-7.  **用数据说话**：对同一模型在目标硬件上跑固定输入，测延迟的中位数与分位数，比较后端，方法见 [性能分析方法](@E2)。
+    [阅读 release notes 与跟踪上游变化](1838_OpenCV_Contrib_Roadmap.md)；
+7.  **用数据说话**：对同一模型在目标硬件上跑固定输入，测延迟的中位数与分位数，比较后端，方法见
+    [性能分析方法](1805_OpenCV_Profile_Method.md)。
 
 ## Reference
 
