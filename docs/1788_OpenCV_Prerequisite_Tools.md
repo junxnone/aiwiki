@@ -2,14 +2,14 @@
 Title | OpenCV Prerequisite Tools
 -- | --
 Created @ | `2026-12-08T10:44:29Z`
-Updated @| `2026-12-08T10:44:29Z`
+Updated @| `2026-12-09T09:22:56Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1788)
 
 ---
 # 工程工具：CMake、Git 与调试入门
 
-深度开发 OpenCV 的日常离不开三类工具：CMake（构建）、Git（补丁管理）、gdb / lldb 与 sanitizer（调试）。本文只讲读 OpenCV 源码、提交补丁时用得上的最小集合；更细的构建流程见 [构建流程与关键选项](@C1)，调试 OpenCV 见 [Debug OpenCV](0434_OpenCV_Debug.md)。路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
+深度开发 OpenCV 的日常离不开三类工具：CMake（构建）、Git（补丁管理）、gdb / lldb 与 sanitizer（调试）。本文只讲读 OpenCV 源码、提交补丁时用得上的最小集合；更细的构建流程见 [构建流程与关键选项](1793_OpenCV_Build_CMake.md)，调试 OpenCV 见 [Debug OpenCV](0434_OpenCV_Debug.md)。路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
 
 ## CMake 基础
 
@@ -33,14 +33,14 @@ cmake --build build -j
 cmake --install build --prefix /tmp/ocv_install
 ```
 
-读 OpenCV 构建脚本时常见的函数（均在 `cmake/` 下）：`ocv_add_module`、`ocv_define_module`、`ocv_glob_module_sources`、`ocv_create_module`、`ocv_add_accuracy_tests`、`ocv_add_perf_tests`、`ocv_add_dispatched_file`。它们的含义见 [ocv_define_module 与 OpenCV 自带 CMake 函数](@C2)。
+读 OpenCV 构建脚本时常见的函数（均在 `cmake/` 下）：`ocv_add_module`、`ocv_define_module`、`ocv_glob_module_sources`、`ocv_create_module`、`ocv_add_accuracy_tests`、`ocv_add_perf_tests`、`ocv_add_dispatched_file`。它们的含义见 [ocv_define_module 与 OpenCV 自带 CMake 函数](1794_OpenCV_Build_Module.md)。
 
 ## Git 工作流与 patch 管理
 
 OpenCV 在 GitHub 上以 PR 形式接受补丁。日常工作流：
 
 1. fork 仓库并克隆自己的 fork，添加上游远程：`git remote add upstream https://github.com/opencv/opencv.git`。
-2. 选基线分支：本文快照里的 `CONTRIBUTING.md` 与 PR 模板写明，所有新工作面向 `5.x`，`4.x` 是维护模式，只收缺陷修复与小改动，不收新功能、性能优化与大改动（见 [PR 流程、代码风格与 review 要求](@O1)）。
+2. 选基线分支：本文快照里的 `CONTRIBUTING.md` 与 PR 模板写明，所有新工作面向 `5.x`，`4.x` 是维护模式，只收缺陷修复与小改动，不收新功能、性能优化与大改动（见 [PR 流程、代码风格与 review 要求](1837_OpenCV_Contrib_Process.md)）。
 3. 每个补丁用独立分支：`git switch -c fix-xxx upstream/<目标分支>`。
 4. 小步提交，提交信息说明做了什么、为什么，关联 issue 编号。
 5. 变基而不是合并：`git fetch upstream && git rebase upstream/<目标分支>`，保持线性历史。
@@ -60,7 +60,7 @@ OpenCV 在 GitHub 上以 PR 形式接受补丁。日常工作流：
 
 ## gdb、lldb 与 sanitizer 使用入门
 
-先决条件：用带调试信息的构建（`Debug` 或 `RelWithDebInfo`），详见 [用 gdb lldb 调试 OpenCV 内部](@C5)。入门命令：
+先决条件：用带调试信息的构建（`Debug` 或 `RelWithDebInfo`），详见 [用 gdb lldb 调试 OpenCV 内部](1797_OpenCV_Build_Debug.md)。入门命令：
 
 | 目的 | gdb | lldb |
 |---|---|---|
