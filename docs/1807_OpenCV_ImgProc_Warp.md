@@ -2,7 +2,7 @@
 Title | OpenCV ImgProc Warp
 -- | --
 Created @ | `2026-12-08T10:46:49Z`
-Updated @| `2026-12-08T10:46:49Z`
+Updated @| `2026-12-09T09:25:03Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1807)
 
@@ -27,7 +27,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1807)
 |---|---|
 | `INTER_NEAREST` | `resizeNN`：预算每个目标列对应的源列偏移表 `x_ofs`，按行复制；有 AVX2、SSE4.1、LASX 的专用分支处理 2 字节与 4 字节元素（`resizeNN2_AVX2`、`resizeNN4_AVX2` 等）；`INTER_NEAREST_EXACT` 是位精确的另一实现 |
 | `INTER_LINEAR` | 通用路径：预算水平方向的 `xofs` 与权重 `alpha`、垂直方向的 `yofs` 与 `beta`，对 8 位图用 **11 位定点权重**（`INTER_RESIZE_COEF_BITS = 11`），分「水平先行缩放进环形缓冲，垂直再合成」两步；放大和一般缩小都用它 |
-| `INTER_LINEAR_EXACT` | 位精确实现 `resize_bitExact`：用 `ufixedpoint16`、`ufixedpoint32` 等定点类型，水平方向有按通道数（1 到 4）特化的 `hlineResizeCn`，垂直方向 `vlineSet` 完成取整，结果跨平台完全一致，见 [数值与精度：浮点、定点、饱和与 bit-exact](@P3) |
+| `INTER_LINEAR_EXACT` | 位精确实现 `resize_bitExact`：用 `ufixedpoint16`、`ufixedpoint32` 等定点类型，水平方向有按通道数（1 到 4）特化的 `hlineResizeCn`，垂直方向 `vlineSet` 完成取整，结果跨平台完全一致，见 [数值与精度：浮点、定点、饱和与 bit-exact](1787_OpenCV_Prerequisite_Numeric.md) |
 | `INTER_AREA` | 缩小（`scale_x >= 1` 且 `scale_y >= 1`）才是真正的区域平均；整数倍缩小走 `resizeAreaFast_`（带 SIMD 的 `ResizeAreaFastVec`，按类型特化 8u、16u、16s、32f），非整数倍走 `resizeArea_`；其他情况用线性插值模拟 |
 | `INTER_CUBIC`、`INTER_LANCZOS4` | 4 点与 8 点的核，权重按相同的预计算方式生成 |
 
@@ -36,7 +36,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1807)
 **优化手法**：
 
 - **预计算偏移与权重**：每列的源位置与权重只与列号有关，不随行变化，所以算一次反复用；
-- **水平垂直分离**：和可分离滤波相同的思路，见 [滤波内部：FilterEngine、filter2D 与边界处理](@F1)；
+- **水平垂直分离**：和可分离滤波相同的思路，见 [滤波内部：FilterEngine、filter2D 与边界处理](1806_OpenCV_ImgProc_Filter.md)；
 - **行缓冲**：水平结果放进几行的环形缓冲，垂直合成时从缓冲取，不分配整图中间结果；
 - **并行**：`parallel_for_(range, invoker, dst.total()/(double)(1<<16))`，`nstripes` 按目标像素数除以 $2^{16}$ 估算，保证每个任务至少处理约 6.5 万个像素，避免任务过细，见 [为串行算子加并行](1768_OpenCV_ParallelFor_Practice.md)；
 - **SIMD 与多 ISA**：`resize.avx2.cpp`、`resize.sse4_1.cpp`、`resize.lasx.cpp` 是按 ISA 单独编译的文件，运行时按 `checkHardwareSupport` 选择，见 [CPU 特性检测与多版本分派](1762_OpenCV_SIMD_CPUDispatch.md)。
