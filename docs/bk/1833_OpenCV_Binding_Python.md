@@ -3,7 +3,7 @@
 | Title     | OpenCV Binding Python                                  |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:50:04Z`                                 |
-| Updated @ | `2026-12-08T10:50:04Z`                                 |
+| Updated @ | `2026-12-09T09:28:04Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1833) |
 
@@ -33,7 +33,7 @@ RoadMap](1758_OpenCV_RoadMap.md)。
 | `modules/python/bindings/CMakeLists.txt`                                                                    | 把生成器作为构建步骤调用                                                                                                  |
 | `modules/python/python3/CMakeLists.txt`、`common.cmake`                                                      | 编译生成的代码得到 `cv2.*.so`（Windows 是 `.pyd`）                                                                        |
 | `modules/python/package/`                                                                                   | Python 包装层：`cv2/__init__.py`、`load_config_py3.py`、模板 `config.py.in`，处理库的加载路径                                  |
-| `src2/typing_stubs_generation/`、`typing_stubs_generator.py`                                                 | 生成**类型存根**（`.pyi`），见 [新增 API 暴露给 Python、GIL 与类型存根](@N1b)                                                      |
+| `src2/typing_stubs_generation/`、`typing_stubs_generator.py`                                                 | 生成**类型存根**（`.pyi`），见 [新增 API 暴露给 Python、GIL 与类型存根](1834_OpenCV_Binding_PythonDev.md)                          |
 
 ### 生成流程
 
@@ -50,7 +50,7 @@ flowchart LR
 图的各步骤对应 `bindings/CMakeLists.txt` 里的内容：
 
 1.  **收集头文件**：CMake 对每个声明了 `WRAP python` 的模块（见
-    [模块依赖与源码目录](@B2)）收集公共头文件，列表写进
+    [模块依赖与源码目录](1790_OpenCV_Architecture_Modules.md)）收集公共头文件，列表写进
     `headers.txt`；
 2.  **调用生成器**：`COMMAND python gen2.py <输出目录>
     <headers.txt>`；`bindings/CMakeLists.txt`
@@ -168,7 +168,7 @@ ArgInfo&)`）：
 3.  **维数**：不超过 `CV_MAX_DIM`；**3 维数组**默认解释为 `H×W×C`（`ismultichannel =
     ndims == 3 && !info.nd_mat`），最后一维是通道数（要在 `[1, CV_CN_MAX]`），所以 `(H,
     W, 3)` 的数组对应 `CV_8UC3` 的 `Mat`，见 [接口抽象：InputArray、类型系统与
-    MatExpr](@D2) 里 4.x 与 5.x 的通道上限差异；
+    MatExpr](1800_OpenCV_Core_InputArray.md) 里 4.x 与 5.x 的通道上限差异；
 4.  **是否需要拷贝**：检查字节序（`PyArray_ISNOTSWAPPED`）与
     **strides**。若最内层不是紧凑的元素步长（`_strides[ndims-1]
     != elemsize`）、或存在转置（strides 非降序）、或翻转（负
@@ -191,7 +191,8 @@ ArgInfo&)`）：
 ### NumpyAllocator：Mat 与 numpy 的桥
 
 `NumpyAllocator`（`cv2_numpy.cpp`）是一个 `MatAllocator` 的子类（见 [Mat
-内存模型：头与数据分离、step、分配器与 TLS](@D1)）：
+内存模型：头与数据分离、step、分配器与
+TLS](1799_OpenCV_Core_Mat.md)）：
 
   - `allocate(dims, sizes, type, data, step, ...)`：**由 numpy
     来分配**：`PyArray_SimpleNew` 创建 `ndarray`，再把它的数据指针填进
@@ -213,7 +214,7 @@ ArgInfo&)`）：
 | 数组切片后调用函数，原数组也被修改（对输出参数）                                                        | 共享内存                              |
 
 更多约定与用法见 [Mat 与 ndarray 以及 BGR 与 RGB](1665_OpenCV_Python_NumPy.md)、与
-PyTorch 的互操作见 [与 PyTorch、Eigen 的零拷贝互操作](@D5)。
+PyTorch 的互操作见 [与 PyTorch、Eigen 的零拷贝互操作](1803_OpenCV_Core_Interop.md)。
 
 ## Reference
 

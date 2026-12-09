@@ -2,7 +2,7 @@
 Title | OpenCV Binding Python
 -- | --
 Created @ | `2026-12-08T10:50:04Z`
-Updated @| `2026-12-08T10:50:04Z`
+Updated @| `2026-12-09T09:28:04Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1833)
 
@@ -24,7 +24,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1833)
 | `modules/python/bindings/CMakeLists.txt` | 把生成器作为构建步骤调用 |
 | `modules/python/python3/CMakeLists.txt`、`common.cmake` | 编译生成的代码得到 `cv2.*.so`（Windows 是 `.pyd`） |
 | `modules/python/package/` | Python 包装层：`cv2/__init__.py`、`load_config_py3.py`、模板 `config.py.in`，处理库的加载路径 |
-| `src2/typing_stubs_generation/`、`typing_stubs_generator.py` | 生成**类型存根**（`.pyi`），见 [新增 API 暴露给 Python、GIL 与类型存根](@N1b) |
+| `src2/typing_stubs_generation/`、`typing_stubs_generator.py` | 生成**类型存根**（`.pyi`），见 [新增 API 暴露给 Python、GIL 与类型存根](1834_OpenCV_Binding_PythonDev.md) |
 
 ### 生成流程
 
@@ -40,7 +40,7 @@ flowchart LR
 
 图的各步骤对应 `bindings/CMakeLists.txt` 里的内容：
 
-1. **收集头文件**：CMake 对每个声明了 `WRAP python` 的模块（见 [模块依赖与源码目录](@B2)）收集公共头文件，列表写进 `headers.txt`；
+1. **收集头文件**：CMake 对每个声明了 `WRAP python` 的模块（见 [模块依赖与源码目录](1790_OpenCV_Architecture_Modules.md)）收集公共头文件，列表写进 `headers.txt`；
 2. **调用生成器**：`COMMAND python gen2.py <输出目录> <headers.txt>`；`bindings/CMakeLists.txt` 里列出的**输出文件**即：`pyopencv_generated_enums.h`（枚举常量）、`pyopencv_generated_funcs.h`（函数包装）、`pyopencv_generated_include.h`（要包含的头）、`pyopencv_generated_modules.h`、`pyopencv_generated_modules_content.h`（模块与子模块）、`pyopencv_generated_types.h`、`pyopencv_generated_types_content.h`（类的 Python 类型对象）；还输出 `pyopencv_signatures.json`（所有函数签名的 JSON，供存根生成与文档使用）；
 3. **编译**：`cv2.cpp` 包含这些生成文件，加上手写的转换器，链接 OpenCV 各模块库，得到扩展模块；
 4. **打包**：`package/` 下的 `__init__.py` 在导入时按配置文件（`config.py`）找到并加载原生库与绑定的 `.so`，处理 `LD_LIBRARY_PATH`，把子模块（`cv2.dnn`、`cv2.cuda`、`cv2.ml` 等）挂到 `cv2` 上。
@@ -113,7 +113,7 @@ template<typename T> PyObject* pyopencv_from(const T& src);                     
 
 1. 参数不是 `ndarray` 时：数字或元组转成 `Scalar` 一类的 1 到 4 元素数组，列表尝试转成 `ndarray`；
 2. 是 `ndarray` 时检查**数据类型**：映射 `NPY_UBYTE`→`CV_8U`、`NPY_BYTE`→`CV_8S`、`NPY_USHORT`→`CV_16U`、`NPY_SHORT`→`CV_16S`、`NPY_INT`/`NPY_INT32`→`CV_32S`、`NPY_HALF`→`CV_16F`、`NPY_FLOAT`→`CV_32F`、`NPY_DOUBLE`→`CV_64F`；**不支持的类型**（如 `int64`）会被**转换**（源码里 `NPY_INT64`、`NPY_UINT64`、`NPY_LONG` 触发 `needcopy = needcast = true`，转成 `NPY_INT`），其他不识别的报错「data type = ... is not supported」；
-3. **维数**：不超过 `CV_MAX_DIM`；**3 维数组**默认解释为 `H×W×C`（`ismultichannel = ndims == 3 && !info.nd_mat`），最后一维是通道数（要在 `[1, CV_CN_MAX]`），所以 `(H, W, 3)` 的数组对应 `CV_8UC3` 的 `Mat`，见 [接口抽象：InputArray、类型系统与 MatExpr](@D2) 里 4.x 与 5.x 的通道上限差异；
+3. **维数**：不超过 `CV_MAX_DIM`；**3 维数组**默认解释为 `H×W×C`（`ismultichannel = ndims == 3 && !info.nd_mat`），最后一维是通道数（要在 `[1, CV_CN_MAX]`），所以 `(H, W, 3)` 的数组对应 `CV_8UC3` 的 `Mat`，见 [接口抽象：InputArray、类型系统与 MatExpr](1800_OpenCV_Core_InputArray.md) 里 4.x 与 5.x 的通道上限差异；
 4. **是否需要拷贝**：检查字节序（`PyArray_ISNOTSWAPPED`）与 **strides**。若最内层不是紧凑的元素步长（`_strides[ndims-1] != elemsize`）、或存在转置（strides 非降序）、或翻转（负 strides），就**必须拷贝成连续数组**（`PyArray_GETCONTIGUOUS`）；输出参数遇到这种布局会直接报错「Layout of the output array ... is incompatible with cv::Mat」，因为拷贝后写入就不会反映到原数组；
 5. **零拷贝**：满足条件时，直接用数组的数据指针和 strides 构造 `Mat` 头（`m.allocator = &GetNumpyAllocator()`，`step` 取自 numpy 的 strides，行间距可以大于紧凑值），**不拷贝像素**；因此在 Python 里 `cv2.GaussianBlur(a, (5,5), 0, dst=a)` 的原地操作是安全的，对 `a[10:20, 30:40]` 这样的**切片视图**也能直接处理；
 6. **引用计数**：`Mat` 持有对 `ndarray` 的 Python 引用（`NumpyAllocator` 的 `UMatData::userdata` 存 `PyObject*`，`Py_INCREF`），保证数据在 `Mat` 使用期间不被释放。
@@ -122,7 +122,7 @@ template<typename T> PyObject* pyopencv_from(const T& src);                     
 
 ### NumpyAllocator：Mat 与 numpy 的桥
 
-`NumpyAllocator`（`cv2_numpy.cpp`）是一个 `MatAllocator` 的子类（见 [Mat 内存模型：头与数据分离、step、分配器与 TLS](@D1)）：
+`NumpyAllocator`（`cv2_numpy.cpp`）是一个 `MatAllocator` 的子类（见 [Mat 内存模型：头与数据分离、step、分配器与 TLS](1799_OpenCV_Core_Mat.md)）：
 
 - `allocate(dims, sizes, type, data, step, ...)`：**由 numpy 来分配**：`PyArray_SimpleNew` 创建 `ndarray`，再把它的数据指针填进 `UMatData`（`u->data = u->origdata = PyArray_DATA(o)`，`u->userdata = o`）；当 C++ 里的算子 `dst.create(...)` 时，输出直接就是 numpy 数组，无需拷贝；
 - `deallocate(u)`：`refcount` 降为 0 时 `Py_DECREF` 对应的 `ndarray`（需要持有 GIL，所以内部用 `PyEnsureGIL`）；
@@ -139,7 +139,7 @@ template<typename T> PyObject* pyopencv_from(const T& src);                     
 | `(H, W)` 的灰度图与 `(H, W, 1)` 的区别 | 前者是 `CV_8UC1`；后者通道维被识别为 1 通道，通常等价 |
 | 数组切片后调用函数，原数组也被修改（对输出参数） | 共享内存 |
 
-更多约定与用法见 [Mat 与 ndarray 以及 BGR 与 RGB](1665_OpenCV_Python_NumPy.md)、与 PyTorch 的互操作见 [与 PyTorch、Eigen 的零拷贝互操作](@D5)。
+更多约定与用法见 [Mat 与 ndarray 以及 BGR 与 RGB](1665_OpenCV_Python_NumPy.md)、与 PyTorch 的互操作见 [与 PyTorch、Eigen 的零拷贝互操作](1803_OpenCV_Core_Interop.md)。
 
 ## Reference
 
