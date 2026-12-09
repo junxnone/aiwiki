@@ -2,14 +2,14 @@
 Title | OpenCV VideoIO Property
 -- | --
 Created @ | `2026-12-08T10:48:53Z`
-Updated @| `2026-12-08T10:48:53Z`
+Updated @| `2026-12-09T09:26:49Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1823)
 
 ---
 # VideoCapture 与 VideoWriter：属性、编码器与硬件加速
 
-后端选好之后，实际使用 `VideoCapture` 和 `VideoWriter` 时最常碰到的是三类问题：**属性怎么读写**（相机参数、视频信息）、**写视频要选什么编码器与封装**、**怎样用硬件解码并避免拷贝**。本文基于 4.15-dev 源码（`modules/videoio/include/opencv2/videoio.hpp`、`src/cap_ffmpeg_impl.hpp`、`cap_ffmpeg_hw.hpp`、`cap_interface.hpp`）。后端选择见 [videoio 后端：选择、优先级、插件与新增后端](@J2a)，用法见 [Video](0352_OpenCV_IO_Video.md)、[硬件编解码](0772_Media_Video_HWCodec.md)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
+后端选好之后，实际使用 `VideoCapture` 和 `VideoWriter` 时最常碰到的是三类问题：**属性怎么读写**（相机参数、视频信息）、**写视频要选什么编码器与封装**、**怎样用硬件解码并避免拷贝**。本文基于 4.15-dev 源码（`modules/videoio/include/opencv2/videoio.hpp`、`src/cap_ffmpeg_impl.hpp`、`cap_ffmpeg_hw.hpp`、`cap_interface.hpp`）。后端选择见 [videoio 后端：选择、优先级、插件与新增后端](1822_OpenCV_VideoIO_Backend.md)，用法见 [Video](0352_OpenCV_IO_Video.md)、[硬件编解码](0772_Media_Video_HWCodec.md)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
 
 ## VideoCapture 属性与相机参数设置
 
@@ -39,7 +39,7 @@ cv::VideoCapture cap("rtsp://host/stream", cv::CAP_FFMPEG, {
 3. **缓冲区**：`CAP_PROP_BUFFERSIZE` 设小（如 1）能减小延迟，对实时应用重要，但只有部分后端支持；
 4. **丢帧与延迟**：`grab()` 与 `retrieve()` 分开调用，先对多个相机都 `grab`，再依次 `retrieve`，保证多相机帧在时间上接近；对实时流用单独线程不停读取，主线程取最新帧，避免缓冲积压；
 5. **后端特定的属性**：很多相机 SDK 的专有属性（如 OpenNI 的深度模式、`CAP_PROP_XI_*`、`CAP_PROP_ARAVIS_*`）用 `CAP_PROP_` 加厂商前缀，只在对应后端有效；
-6. **排查**：属性 `set` 返回 `false` 时，用 `OPENCV_VIDEOIO_DEBUG=1`、`OPENCV_VIDEOCAPTURE_DEBUG=1` 看后端日志，见 [运行时配置、日志与构建信息](@B4)。
+6. **排查**：属性 `set` 返回 `false` 时，用 `OPENCV_VIDEOIO_DEBUG=1`、`OPENCV_VIDEOCAPTURE_DEBUG=1` 看后端日志，见 [运行时配置、日志与构建信息](1792_OpenCV_Config_Runtime.md)。
 
 ## VideoWriter 编码器与封装格式
 
@@ -91,7 +91,7 @@ cv::VideoCapture cap("rtsp://host/stream", cv::CAP_FFMPEG, {
 - 看日志（`OPENCV_LOG_LEVEL=DEBUG`）里是否出现 hw 相关信息；`cap.get(cv::CAP_PROP_HW_ACCELERATION)` 查询实际使用的类型；
 - 用 `intel_gpu_top`（Intel）、`nvidia-smi dmon`（NVIDIA）或任务管理器 GPU 的 Video Decode 栏确认真的在用硬件解码；
 - 测同一视频在软件与硬件解码下的 CPU 占用与帧率，并核对输出像素是否一致（硬件解码器对颜色矩阵与范围的处理可能与软件不同）；
-- 性能测量方法见 [性能分析方法](@E2)。
+- 性能测量方法见 [性能分析方法](1805_OpenCV_Profile_Method.md)。
 
 ## Reference
 
