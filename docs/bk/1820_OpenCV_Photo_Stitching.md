@@ -3,7 +3,7 @@
 | Title     | OpenCV Photo Stitching                                 |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:48:32Z`                                 |
-| Updated @ | `2026-12-08T10:48:32Z`                                 |
+| Updated @ | `2026-12-09T09:26:29Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1820) |
 
@@ -70,12 +70,12 @@ Method）**：
 `photo` 里的 HDR 流水线分为**对齐、标定、合成、色调映射**四步，每一步一个类（都继承 `Algorithm`，有
 `create` 工厂）：
 
-| 步骤   | 类                                                                    | 说明                                                                                                         |
-| ---- | -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| 对齐   | `AlignMTB`                                                           | Median Threshold Bitmap：把图像转为中值阈值位图，在金字塔上用位运算搜索平移，快且对曝光差异稳健                                                |
-| 标定   | `CalibrateDebevec`、`CalibrateRobertson`                              | 估计**相机响应曲线**（把像素值映射到场景辐照度的非线性函数），Debevec 解一个带平滑项的线性最小二乘（用 `solve`，见 [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](@D4)） |
-| 合成   | `MergeDebevec`、`MergeRobertson`、`MergeMertens`                       | 把多张不同曝光的 LDR 合成一张 32 位浮点 HDR；`MergeMertens` 是**曝光融合**，直接得到可显示的 LDR，不需要曝光时间和响应曲线                            |
-| 色调映射 | `TonemapDrago`、`TonemapReinhard`、`TonemapMantiuk`（及基类 `Tonemap` 的伽马） | 把高动态范围压到 8 位显示范围，保持局部对比                                                                                    |
+| 步骤   | 类                                                                    | 说明                                                                                                                                 |
+| ---- | -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| 对齐   | `AlignMTB`                                                           | Median Threshold Bitmap：把图像转为中值阈值位图，在金字塔上用位运算搜索平移，快且对曝光差异稳健                                                                        |
+| 标定   | `CalibrateDebevec`、`CalibrateRobertson`                              | 估计**相机响应曲线**（把像素值映射到场景辐照度的非线性函数），Debevec 解一个带平滑项的线性最小二乘（用 `solve`，见 [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](1802_OpenCV_Core_Numeric.md)） |
+| 合成   | `MergeDebevec`、`MergeRobertson`、`MergeMertens`                       | 把多张不同曝光的 LDR 合成一张 32 位浮点 HDR；`MergeMertens` 是**曝光融合**，直接得到可显示的 LDR，不需要曝光时间和响应曲线                                                    |
+| 色调映射 | `TonemapDrago`、`TonemapReinhard`、`TonemapMantiuk`（及基类 `Tonemap` 的伽马） | 把高动态范围压到 8 位显示范围，保持局部对比                                                                                                            |
 
 实现里大量使用 `parallel_for_` 与逐像素的浮点运算；`MergeMertens`
 里用拉普拉斯金字塔融合（`buildPyramid` 一类函数），所以它的速度受金字塔层数影响。
@@ -87,17 +87,17 @@ Method）**：
 
 ### 流水线阶段
 
-| 阶段         | 做什么                                                     | 组件（`Stitcher` 的 setter）             | 默认（`PANORAMA` 模式）                                                                |
-| ---------- | ------------------------------------------------------- | ----------------------------------- | -------------------------------------------------------------------------------- |
-| 1\. 特征     | 对每幅图提取特征点与描述子（在配准分辨率 `registr_resol`，默认 0.6 Mpx 的缩小图上做） | `setFeaturesFinder(Ptr<Feature2D>)` | `ORB::create()`；可换成 `SIFT`、`AKAZE` 等，见 [特征点内部：FAST、ORB、SIFT 与 Feature2D 接口](@G1) |
-| 2\. 匹配     | 两两图像匹配，计算置信度                                            | `setFeaturesMatcher`                | `BestOf2NearestMatcher`（2-近邻比率检验加单应 RANSAC，见 [RANSAC 与 USAC 框架实现](@G3)）          |
-| 3\. 估计初始位姿 | 由两两匹配得到各相机的初始焦距与旋转                                      | `setEstimator`                      | `HomographyBasedEstimator`                                                       |
-| 4\. 光束法平差  | 全局联合优化所有相机的参数，最小化重投影误差                                  | `setBundleAdjuster`                 | `BundleAdjusterRay`（射线距离误差）                                                      |
-| 5\. 波形校正   | 让水平线保持水平，防止全景整体弯曲                                       | `setWaveCorrection(bool)`           | 开                                                                                |
-| 6\. 投影     | 把各图 warp 到公共的投影面                                        | `setWarper(Ptr<WarperCreator>)`     | `SphericalWarper`（球面）                                                            |
-| 7\. 曝光补偿   | 平衡各图亮度差                                                 | `setExposureCompensator`            | `BlocksGainCompensator`                                                          |
-| 8\. 缝合线    | 在重叠区寻找最优拼缝，避免重影                                         | `setSeamFinder`                     | `GraphCutSeamFinder`（颜色代价图割）                                                     |
-| 9\. 融合     | 沿缝合线融合                                                  | `setBlender`                        | `MultiBandBlender`（多频带融合，拉普拉斯金字塔）                                                |
+| 阶段         | 做什么                                                     | 组件（`Stitcher` 的 setter）             | 默认（`PANORAMA` 模式）                                                                                             |
+| ---------- | ------------------------------------------------------- | ----------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| 1\. 特征     | 对每幅图提取特征点与描述子（在配准分辨率 `registr_resol`，默认 0.6 Mpx 的缩小图上做） | `setFeaturesFinder(Ptr<Feature2D>)` | `ORB::create()`；可换成 `SIFT`、`AKAZE` 等，见 [特征点内部：FAST、ORB、SIFT 与 Feature2D 接口](1811_OpenCV_Features_Detector.md) |
+| 2\. 匹配     | 两两图像匹配，计算置信度                                            | `setFeaturesMatcher`                | `BestOf2NearestMatcher`（2-近邻比率检验加单应 RANSAC，见 [RANSAC 与 USAC 框架实现](1813_OpenCV_Geometry_RANSAC.md)）            |
+| 3\. 估计初始位姿 | 由两两匹配得到各相机的初始焦距与旋转                                      | `setEstimator`                      | `HomographyBasedEstimator`                                                                                    |
+| 4\. 光束法平差  | 全局联合优化所有相机的参数，最小化重投影误差                                  | `setBundleAdjuster`                 | `BundleAdjusterRay`（射线距离误差）                                                                                   |
+| 5\. 波形校正   | 让水平线保持水平，防止全景整体弯曲                                       | `setWaveCorrection(bool)`           | 开                                                                                                             |
+| 6\. 投影     | 把各图 warp 到公共的投影面                                        | `setWarper(Ptr<WarperCreator>)`     | `SphericalWarper`（球面）                                                                                         |
+| 7\. 曝光补偿   | 平衡各图亮度差                                                 | `setExposureCompensator`            | `BlocksGainCompensator`                                                                                       |
+| 8\. 缝合线    | 在重叠区寻找最优拼缝，避免重影                                         | `setSeamFinder`                     | `GraphCutSeamFinder`（颜色代价图割）                                                                                  |
+| 9\. 融合     | 沿缝合线融合                                                  | `setBlender`                        | `MultiBandBlender`（多频带融合，拉普拉斯金字塔）                                                                             |
 
 `SCANS`
 模式（扫描文档、航拍等仿射变换场景）换成：`AffineBasedEstimator`、`AffineBestOf2NearestMatcher`、`BundleAdjusterAffinePartial`、`AffineWarper`，因为扫描图之间只有平移、旋转、缩放，不需要全景的球面模型。
@@ -116,7 +116,7 @@ Method）**：
 5.  **`detail` 命名空间**：全部低层组件放在 `cv::detail`，可以脱离 `Stitcher` 单独使用，自己写
     `stitching_detailed` 式的流水线；
 6.  **性能热点**：特征提取与匹配（占大头，可换更快的特征或限制匹配对数）、光束法平差（迭代优化）、缝合线图割、多频带融合（金字塔）。每个热点都能通过换组件或调分辨率来处理，见
-    [性能分析方法](@E2)。
+    [性能分析方法](1805_OpenCV_Profile_Method.md)。
 
 **自定义一个组件的步骤**：继承相应基类，实现纯虚函数（如
 `Blender::feed`、`Blender::blend`；`SeamFinder::find`），在业务代码里

@@ -2,7 +2,7 @@
 Title | OpenCV Photo Stitching
 -- | --
 Created @ | `2026-12-08T10:48:32Z`
-Updated @| `2026-12-08T10:48:32Z`
+Updated @| `2026-12-09T09:26:29Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1820)
 
@@ -48,7 +48,7 @@ OpenCV 的「fast」实现的技巧（`fast_nlmeans_denoising_invoker.hpp`）：
 | 步骤 | 类 | 说明 |
 |---|---|---|
 | 对齐 | `AlignMTB` | Median Threshold Bitmap：把图像转为中值阈值位图，在金字塔上用位运算搜索平移，快且对曝光差异稳健 |
-| 标定 | `CalibrateDebevec`、`CalibrateRobertson` | 估计**相机响应曲线**（把像素值映射到场景辐照度的非线性函数），Debevec 解一个带平滑项的线性最小二乘（用 `solve`，见 [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](@D4)） |
+| 标定 | `CalibrateDebevec`、`CalibrateRobertson` | 估计**相机响应曲线**（把像素值映射到场景辐照度的非线性函数），Debevec 解一个带平滑项的线性最小二乘（用 `solve`，见 [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](1802_OpenCV_Core_Numeric.md)） |
 | 合成 | `MergeDebevec`、`MergeRobertson`、`MergeMertens` | 把多张不同曝光的 LDR 合成一张 32 位浮点 HDR；`MergeMertens` 是**曝光融合**，直接得到可显示的 LDR，不需要曝光时间和响应曲线 |
 | 色调映射 | `TonemapDrago`、`TonemapReinhard`、`TonemapMantiuk`（及基类 `Tonemap` 的伽马） | 把高动态范围压到 8 位显示范围，保持局部对比 |
 
@@ -62,8 +62,8 @@ OpenCV 的「fast」实现的技巧（`fast_nlmeans_denoising_invoker.hpp`）：
 
 | 阶段 | 做什么 | 组件（`Stitcher` 的 setter） | 默认（`PANORAMA` 模式） |
 |---|---|---|---|
-| 1. 特征 | 对每幅图提取特征点与描述子（在配准分辨率 `registr_resol`，默认 0.6 Mpx 的缩小图上做） | `setFeaturesFinder(Ptr<Feature2D>)` | `ORB::create()`；可换成 `SIFT`、`AKAZE` 等，见 [特征点内部：FAST、ORB、SIFT 与 Feature2D 接口](@G1) |
-| 2. 匹配 | 两两图像匹配，计算置信度 | `setFeaturesMatcher` | `BestOf2NearestMatcher`（2-近邻比率检验加单应 RANSAC，见 [RANSAC 与 USAC 框架实现](@G3)） |
+| 1. 特征 | 对每幅图提取特征点与描述子（在配准分辨率 `registr_resol`，默认 0.6 Mpx 的缩小图上做） | `setFeaturesFinder(Ptr<Feature2D>)` | `ORB::create()`；可换成 `SIFT`、`AKAZE` 等，见 [特征点内部：FAST、ORB、SIFT 与 Feature2D 接口](1811_OpenCV_Features_Detector.md) |
+| 2. 匹配 | 两两图像匹配，计算置信度 | `setFeaturesMatcher` | `BestOf2NearestMatcher`（2-近邻比率检验加单应 RANSAC，见 [RANSAC 与 USAC 框架实现](1813_OpenCV_Geometry_RANSAC.md)） |
 | 3. 估计初始位姿 | 由两两匹配得到各相机的初始焦距与旋转 | `setEstimator` | `HomographyBasedEstimator` |
 | 4. 光束法平差 | 全局联合优化所有相机的参数，最小化重投影误差 | `setBundleAdjuster` | `BundleAdjusterRay`（射线距离误差） |
 | 5. 波形校正 | 让水平线保持水平，防止全景整体弯曲 | `setWaveCorrection(bool)` | 开 |
@@ -81,7 +81,7 @@ OpenCV 的「fast」实现的技巧（`fast_nlmeans_denoising_invoker.hpp`）：
 3. **两阶段接口**：`estimateTransform` 只算相机参数并保存在内部；之后可多次 `composePanorama`（例如换分辨率重新渲染）；`composePanorama(images, pano)` 还能用新的图像（同样的相机配置）重新合成，适用于固定多相机阵列的重复拼接；
 4. **多分辨率策略**：配准用低分辨率（`setRegistrationResol`），缝合线估计用中分辨率（`setSeamEstimationResol`），最终合成用全分辨率（`setCompositingResol`），平衡速度与质量；
 5. **`detail` 命名空间**：全部低层组件放在 `cv::detail`，可以脱离 `Stitcher` 单独使用，自己写 `stitching_detailed` 式的流水线；
-6. **性能热点**：特征提取与匹配（占大头，可换更快的特征或限制匹配对数）、光束法平差（迭代优化）、缝合线图割、多频带融合（金字塔）。每个热点都能通过换组件或调分辨率来处理，见 [性能分析方法](@E2)。
+6. **性能热点**：特征提取与匹配（占大头，可换更快的特征或限制匹配对数）、光束法平差（迭代优化）、缝合线图割、多频带融合（金字塔）。每个热点都能通过换组件或调分辨率来处理，见 [性能分析方法](1805_OpenCV_Profile_Method.md)。
 
 **自定义一个组件的步骤**：继承相应基类，实现纯虚函数（如 `Blender::feed`、`Blender::blend`；`SeamFinder::find`），在业务代码里 `stitcher->setBlender(makePtr<MyBlender>())`。状态码 `Stitcher::Status`（`OK`、`ERR_NEED_MORE_IMGS`、`ERR_HOMOGRAPHY_EST_FAIL`、`ERR_CAMERA_PARAMS_ADJUST_FAIL`）要逐步检查，失败多半是匹配点不足或重叠太小。
 
