@@ -2,7 +2,7 @@
 Title | Tools OV ARMApple
 -- | --
 Created @ | `2026-12-09T10:46:34Z`
-Updated @| `2026-12-09T10:46:34Z`
+Updated @| `2026-12-09T11:09:24Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1885)
 
@@ -28,7 +28,7 @@ pip install openvino
 python -c "import openvino as ov; print(ov.Core().available_devices)"
 ```
 
-结果应有 `CPU`，其底层实现在 ARM 上是不同的内核集合，见 [ARM CPU 插件](1913_Tools_OV_ARMPlugin.md)。
+结果应有 `CPU`，其底层实现在 ARM 上是不同的内核集合，见 [ARM CPU 插件](1935_Tools_OV_ARMPlugin.md)。
 
 ## 注意
 
