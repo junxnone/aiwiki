@@ -2,7 +2,7 @@
 Title | OpenCV Prerequisite Arch
 -- | --
 Created @ | `2026-12-08T10:44:14Z`
-Updated @| `2026-12-08T10:44:14Z`
+Updated @| `2026-12-09T09:22:44Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1786)
 
@@ -62,8 +62,8 @@ OpenCV 里的体现：
 
 ## 与 OpenCV 实践的衔接
 
-1. 用 `perf stat` 看 cache-misses、LLC-load-misses 判断访存压力，见 [性能分析工具](@E1)。
-2. 先用 Roofline 判断瓶颈类型，再决定是加 SIMD、做分块还是减少遍历次数，见 [性能分析方法](@E2)。
+1. 用 `perf stat` 看 cache-misses、LLC-load-misses 判断访存压力，见 [性能分析工具](1804_OpenCV_Profile_Tools.md)。
+2. 先用 Roofline 判断瓶颈类型，再决定是加 SIMD、做分块还是减少遍历次数，见 [性能分析方法](1805_OpenCV_Profile_Method.md)。
 3. 多线程算子用独立的局部缓冲加规约，避免伪共享。
 
 ## Reference
