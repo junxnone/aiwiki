@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-09 18:48&nbsp;&nbsp; [量化粒度](/1899_Tools_OV_Granularity)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Granularity
 - 2026-12-09 18:46&nbsp;&nbsp; [Ubuntu Snap 集成](/1897_Tools_OV_Snap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Snap
 - 2026-12-09 18:46&nbsp;&nbsp; [条件编译裁剪](/1896_Tools_OV_SelectiveBuild)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SelectiveBuild
 - 2026-12-09 18:46&nbsp;&nbsp; [本地分发与最小体积](/1895_Tools_OV_MinFootprint)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MinFootprint
@@ -1867,6 +1868,7 @@
 
 #### **Updated**
 
+- 2026-12-09 18:48&nbsp;&nbsp; [量化粒度](/1899_Tools_OV_Granularity)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Granularity
 - 2026-12-09 18:46&nbsp;&nbsp; [Ubuntu Snap 集成](/1897_Tools_OV_Snap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Snap
 - 2026-12-09 18:46&nbsp;&nbsp; [条件编译裁剪](/1896_Tools_OV_SelectiveBuild)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SelectiveBuild
 - 2026-12-09 18:46&nbsp;&nbsp; [本地分发与最小体积](/1895_Tools_OV_MinFootprint)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MinFootprint

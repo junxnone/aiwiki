@@ -1860,6 +1860,7 @@
     - [C++ 应用集成](/1893_Tools_OV_CppIntegration)
     - [GPU 设备详解](/1880_Tools_OV_GPUDevice)
     - [GPU Remote Tensor](/1890_Tools_OV_GPURemoteTensor)
+    - [量化粒度](/1899_Tools_OV_Granularity)
     - [HuggingFace 模型获取](/1871_Tools_OV_HFDownload)
     - [IR 格式详解](/1868_Tools_OV_IRFormat)
     - [InferRequest 详解](/1874_Tools_OV_InferRequest)
@@ -1986,4 +1987,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1848071209</sub></kbd>
+<kbd><sub>@1849411209</sub></kbd>
