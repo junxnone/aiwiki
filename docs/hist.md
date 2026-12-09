@@ -4,6 +4,19 @@
 
 #### **Created**
 
+- 2026-12-09 19:06&nbsp;&nbsp; [ARM 设备部署](/2027_Tools_OV_ARMDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ARMDeploy
+- 2026-12-09 19:06&nbsp;&nbsp; [Ubuntu 服务部署](/2026_Tools_OV_UbuntuService)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:UbuntuService
+- 2026-12-09 19:06&nbsp;&nbsp; [Windows 应用部署](/2025_Tools_OV_WinAppDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WinAppDeploy
+- 2026-12-09 19:06&nbsp;&nbsp; [多路视频流](/2024_Tools_OV_MultiStream)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MultiStream
+- 2026-12-09 19:06&nbsp;&nbsp; [嵌入检索](/2023_Tools_OV_EmbedSearch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EmbedSearch
+- 2026-12-09 19:06&nbsp;&nbsp; [BERT 文本分类](/2022_Tools_OV_BERTClassify)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:BERTClassify
+- 2026-12-09 19:06&nbsp;&nbsp; [Whisper 语音识别](/2021_Tools_OV_WhisperDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WhisperDeploy
+- 2026-12-09 19:06&nbsp;&nbsp; [深度估计](/2020_Tools_OV_DepthEst)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DepthEst
+- 2026-12-09 19:06&nbsp;&nbsp; [超分辨率](/2019_Tools_OV_SuperRes)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SuperRes
+- 2026-12-09 19:06&nbsp;&nbsp; [OCR 部署](/2018_Tools_OV_DeployOCR)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DeployOCR
+- 2026-12-09 19:06&nbsp;&nbsp; [分割部署](/2017_Tools_OV_DeploySeg)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DeploySeg
+- 2026-12-09 19:06&nbsp;&nbsp; [YOLO 检测部署](/2016_Tools_OV_DeployYOLO)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DeployYOLO
+- 2026-12-09 19:06&nbsp;&nbsp; [图像分类部署](/2015_Tools_OV_DeployClassify)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DeployClassify
 - 2026-12-09 19:04&nbsp;&nbsp; [吞吐量基准示例](/2014_Tools_OV_SampleThroughput)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SampleThroughput
 - 2026-12-09 19:04&nbsp;&nbsp; [远程张量示例](/2013_Tools_OV_SampleRemoteTensor)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SampleRemoteTensor
 - 2026-12-09 19:04&nbsp;&nbsp; [异步分类示例](/2012_Tools_OV_SampleAsyncClassify)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SampleAsyncClassify
@@ -1984,6 +1997,19 @@
 
 #### **Updated**
 
+- 2026-12-09 19:06&nbsp;&nbsp; [ARM 设备部署](/2027_Tools_OV_ARMDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ARMDeploy
+- 2026-12-09 19:06&nbsp;&nbsp; [Ubuntu 服务部署](/2026_Tools_OV_UbuntuService)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:UbuntuService
+- 2026-12-09 19:06&nbsp;&nbsp; [Windows 应用部署](/2025_Tools_OV_WinAppDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WinAppDeploy
+- 2026-12-09 19:06&nbsp;&nbsp; [多路视频流](/2024_Tools_OV_MultiStream)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MultiStream
+- 2026-12-09 19:06&nbsp;&nbsp; [嵌入检索](/2023_Tools_OV_EmbedSearch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EmbedSearch
+- 2026-12-09 19:06&nbsp;&nbsp; [BERT 文本分类](/2022_Tools_OV_BERTClassify)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:BERTClassify
+- 2026-12-09 19:06&nbsp;&nbsp; [Whisper 语音识别](/2021_Tools_OV_WhisperDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WhisperDeploy
+- 2026-12-09 19:06&nbsp;&nbsp; [深度估计](/2020_Tools_OV_DepthEst)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DepthEst
+- 2026-12-09 19:06&nbsp;&nbsp; [超分辨率](/2019_Tools_OV_SuperRes)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SuperRes
+- 2026-12-09 19:06&nbsp;&nbsp; [OCR 部署](/2018_Tools_OV_DeployOCR)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DeployOCR
+- 2026-12-09 19:06&nbsp;&nbsp; [分割部署](/2017_Tools_OV_DeploySeg)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DeploySeg
+- 2026-12-09 19:06&nbsp;&nbsp; [YOLO 检测部署](/2016_Tools_OV_DeployYOLO)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DeployYOLO
+- 2026-12-09 19:06&nbsp;&nbsp; [图像分类部署](/2015_Tools_OV_DeployClassify)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DeployClassify
 - 2026-12-09 19:04&nbsp;&nbsp; [吞吐量基准示例](/2014_Tools_OV_SampleThroughput)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SampleThroughput
 - 2026-12-09 19:04&nbsp;&nbsp; [远程张量示例](/2013_Tools_OV_SampleRemoteTensor)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SampleRemoteTensor
 - 2026-12-09 19:04&nbsp;&nbsp; [异步分类示例](/2012_Tools_OV_SampleAsyncClassify)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SampleAsyncClassify

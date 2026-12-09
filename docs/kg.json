@@ -10198,6 +10198,123 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools OV DeployClassify",
+      "group": 3,
+      "title": "图像分类部署",
+      "url": "https://junxnone.github.io/aiwiki/#/2015_Tools_OV_DeployClassify",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV DeployYOLO",
+      "group": 3,
+      "title": "YOLO 检测部署",
+      "url": "https://junxnone.github.io/aiwiki/#/2016_Tools_OV_DeployYOLO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV DeploySeg",
+      "group": 3,
+      "title": "分割部署",
+      "url": "https://junxnone.github.io/aiwiki/#/2017_Tools_OV_DeploySeg",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV DeployOCR",
+      "group": 3,
+      "title": "OCR 部署",
+      "url": "https://junxnone.github.io/aiwiki/#/2018_Tools_OV_DeployOCR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV SuperRes",
+      "group": 3,
+      "title": "超分辨率",
+      "url": "https://junxnone.github.io/aiwiki/#/2019_Tools_OV_SuperRes",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV DepthEst",
+      "group": 3,
+      "title": "深度估计",
+      "url": "https://junxnone.github.io/aiwiki/#/2020_Tools_OV_DepthEst",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV WhisperDeploy",
+      "group": 3,
+      "title": "Whisper 语音识别",
+      "url": "https://junxnone.github.io/aiwiki/#/2021_Tools_OV_WhisperDeploy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV BERTClassify",
+      "group": 3,
+      "title": "BERT 文本分类",
+      "url": "https://junxnone.github.io/aiwiki/#/2022_Tools_OV_BERTClassify",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV EmbedSearch",
+      "group": 3,
+      "title": "嵌入检索",
+      "url": "https://junxnone.github.io/aiwiki/#/2023_Tools_OV_EmbedSearch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV MultiStream",
+      "group": 3,
+      "title": "多路视频流",
+      "url": "https://junxnone.github.io/aiwiki/#/2024_Tools_OV_MultiStream",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV WinAppDeploy",
+      "group": 3,
+      "title": "Windows 应用部署",
+      "url": "https://junxnone.github.io/aiwiki/#/2025_Tools_OV_WinAppDeploy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV UbuntuService",
+      "group": 3,
+      "title": "Ubuntu 服务部署",
+      "url": "https://junxnone.github.io/aiwiki/#/2026_Tools_OV_UbuntuService",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ARMDeploy",
+      "group": 3,
+      "title": "ARM 设备部署",
+      "url": "https://junxnone.github.io/aiwiki/#/2027_Tools_OV_ARMDeploy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -21223,6 +21340,97 @@
     {
       "source": "aiwiki Tools OV",
       "target": "aiwiki Tools OV SampleThroughput",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV DeployClassify",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV DeployYOLO",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV DeploySeg",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV DeployOCR",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV SuperRes",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV DepthEst",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV WhisperDeploy",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV BERTClassify",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV EmbedSearch",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV MultiStream",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV WinAppDeploy",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV UbuntuService",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ARMDeploy",
       "value": 3,
       "visible": true,
       "expand": true
