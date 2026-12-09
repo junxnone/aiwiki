@@ -9586,6 +9586,78 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools OV ModelEncrypt",
+      "group": 3,
+      "title": "模型加密实战",
+      "url": "https://junxnone.github.io/aiwiki/#/1947_Tools_OV_ModelEncrypt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV CacheEncrypt",
+      "group": 3,
+      "title": "缓存加密",
+      "url": "https://junxnone.github.io/aiwiki/#/1948_Tools_OV_CacheEncrypt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV SGXTEE",
+      "group": 3,
+      "title": "SGX 与可信执行",
+      "url": "https://junxnone.github.io/aiwiki/#/1949_Tools_OV_SGXTEE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV SupplyChain",
+      "group": 3,
+      "title": "blob 校验与供应链",
+      "url": "https://junxnone.github.io/aiwiki/#/1950_Tools_OV_SupplyChain",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV PyCustomOp",
+      "group": 3,
+      "title": "Python 自定义算子",
+      "url": "https://junxnone.github.io/aiwiki/#/1952_Tools_OV_PyCustomOp",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV GPUCustomKernel",
+      "group": 3,
+      "title": "GPU 自定义内核",
+      "url": "https://junxnone.github.io/aiwiki/#/1953_Tools_OV_GPUCustomKernel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ExtLibPack",
+      "group": 3,
+      "title": "扩展库打包",
+      "url": "https://junxnone.github.io/aiwiki/#/1954_Tools_OV_ExtLibPack",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV StreamChat",
+      "group": 3,
+      "title": "流式输出与对话历史",
+      "url": "https://junxnone.github.io/aiwiki/#/1958_Tools_OV_StreamChat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -20135,6 +20207,62 @@
     {
       "source": "aiwiki Tools OV",
       "target": "aiwiki Tools OV CustomTransform",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ModelEncrypt",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV CacheEncrypt",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV SGXTEE",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV SupplyChain",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV PyCustomOp",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV GPUCustomKernel",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ExtLibPack",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV StreamChat",
       "value": 3,
       "visible": true,
       "expand": true

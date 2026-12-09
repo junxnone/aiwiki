@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-12-09 18:57&nbsp;&nbsp; [流式输出与对话历史](/1958_Tools_OV_StreamChat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:StreamChat
+- 2026-12-09 18:56&nbsp;&nbsp; [扩展库打包](/1954_Tools_OV_ExtLibPack)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ExtLibPack
+- 2026-12-09 18:56&nbsp;&nbsp; [GPU 自定义内核](/1953_Tools_OV_GPUCustomKernel)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUCustomKernel
+- 2026-12-09 18:56&nbsp;&nbsp; [Python 自定义算子](/1952_Tools_OV_PyCustomOp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PyCustomOp
+- 2026-12-09 18:56&nbsp;&nbsp; [blob 校验与供应链](/1950_Tools_OV_SupplyChain)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SupplyChain
+- 2026-12-09 18:56&nbsp;&nbsp; [SGX 与可信执行](/1949_Tools_OV_SGXTEE)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SGXTEE
+- 2026-12-09 18:56&nbsp;&nbsp; [缓存加密](/1948_Tools_OV_CacheEncrypt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CacheEncrypt
+- 2026-12-09 18:56&nbsp;&nbsp; [模型加密实战](/1947_Tools_OV_ModelEncrypt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ModelEncrypt
 - 2026-12-09 18:55&nbsp;&nbsp; [自定义图变换](/1946_Tools_OV_CustomTransform)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CustomTransform
 - 2026-12-09 18:54&nbsp;&nbsp; [Transformation API](/1945_Tools_OV_TransformationAPI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TransformationAPI
 - 2026-12-09 18:54&nbsp;&nbsp; [插件开发指南](/1944_Tools_OV_PluginDev)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PluginDev
@@ -1916,6 +1924,14 @@
 
 #### **Updated**
 
+- 2026-12-09 18:57&nbsp;&nbsp; [流式输出与对话历史](/1958_Tools_OV_StreamChat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:StreamChat
+- 2026-12-09 18:56&nbsp;&nbsp; [扩展库打包](/1954_Tools_OV_ExtLibPack)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ExtLibPack
+- 2026-12-09 18:56&nbsp;&nbsp; [GPU 自定义内核](/1953_Tools_OV_GPUCustomKernel)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUCustomKernel
+- 2026-12-09 18:56&nbsp;&nbsp; [Python 自定义算子](/1952_Tools_OV_PyCustomOp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PyCustomOp
+- 2026-12-09 18:56&nbsp;&nbsp; [blob 校验与供应链](/1950_Tools_OV_SupplyChain)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SupplyChain
+- 2026-12-09 18:56&nbsp;&nbsp; [SGX 与可信执行](/1949_Tools_OV_SGXTEE)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SGXTEE
+- 2026-12-09 18:56&nbsp;&nbsp; [缓存加密](/1948_Tools_OV_CacheEncrypt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CacheEncrypt
+- 2026-12-09 18:56&nbsp;&nbsp; [模型加密实战](/1947_Tools_OV_ModelEncrypt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ModelEncrypt
 - 2026-12-09 18:55&nbsp;&nbsp; [自定义图变换](/1946_Tools_OV_CustomTransform)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CustomTransform
 - 2026-12-09 18:54&nbsp;&nbsp; [Transformation API](/1945_Tools_OV_TransformationAPI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TransformationAPI
 - 2026-12-09 18:54&nbsp;&nbsp; [插件开发指南](/1944_Tools_OV_PluginDev)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PluginDev
