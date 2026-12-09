@@ -3,7 +3,7 @@
 | Title     | OpenCV Architecture API                                |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:44:51Z`                                 |
-| Updated @ | `2026-12-08T10:44:51Z`                                 |
+| Updated @ | `2026-12-09T09:23:16Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1791) |
 
@@ -32,7 +32,7 @@ RoadMap](1758_OpenCV_RoadMap.md)，源码为 4.15-dev 与 5.2-dev。
 | `CV_WRAP`、`CV_PROP`、`CV_PROP_RW`、`CV_IN_OUT`、`CV_OUT`          | 绑定生成的细粒度标记：方法、属性、输入输出参数，C++ 编译时它们展开为空                                                                            |
 
 这些宏的作用链：头文件里的标记 → `hdr_parser.py` 扫描 → 生成绑定代码，见 [hdr\_parser 解析头文件与
-CV\_WRAP CV\_EXPORTS\_W 宏](@N1a)。
+CV\_WRAP CV\_EXPORTS\_W 宏](1833_OpenCV_Binding_Python.md)。
 
 **头文件的公共 / 私有划分**：
 
@@ -54,7 +54,8 @@ CV\_WRAP CV\_EXPORTS\_W 宏](@N1a)。
     主版本。代码里用 `#if OPENCV_ABI_COMPATIBILITY < 500` 包裹「5.x
     将会移除或改变」的部分，例如 `_InputArray` 的 `EXPR` 与
     `STD_ARRAY` 两种 kind（注释指向对应 PR 与 issue），以及 `Point_` 的拷贝构造默认实现。这样在 4.x
-    里保持类布局与符号稳定，5.x 里可以清理，见 [InputArray OutputArray 代理类机制](@D2)。
+    里保持类布局与符号稳定，5.x 里可以清理，见 [InputArray OutputArray
+    代理类机制](1800_OpenCV_Core_InputArray.md)。
   - **Debug 构建防护**：MSVC 的 Debug 构建或 `_GLIBCXX_DEBUG` 下，STL 的二进制布局与
     Release 不同，混用会崩溃。所以 `cvdef.h` 里 `CV__DEBUG_NS_BEGIN` 在这种情况下展开成
     `namespace debug_build_guard {`，把相关符号放进另一个内联命名空间，链接时如果混用 Debug 与
@@ -92,7 +93,8 @@ CV\_WRAP CV\_EXPORTS\_W 宏](@N1a)。
 1.  想去掉一个 API：先标 `CV_DEPRECATED`，保留至少一个主版本周期，文档里写出替代方案；
 2.  在下一个主版本（5.x）里删除，用 `#if OPENCV_ABI_COMPATIBILITY < 500`
     把过渡代码圈起来，到时候一并清理；
-3.  在 release notes 里记录，见 [阅读 release notes 与跟踪上游变化](@O2)。
+3.  在 release notes 里记录，见 [阅读 release notes
+    与跟踪上游变化](1838_OpenCV_Contrib_Roadmap.md)。
 
 给新 API 的建议：公共函数签名保守设计，参数用 `InputArray` / `OutputArray`，选项用 `enum class`
 或 flag 整数、预留扩展；绑定要用的类才加 `CV_EXPORTS_W`；内部用的东西放 `detail`、`cv::utils` 或
