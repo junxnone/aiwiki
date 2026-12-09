@@ -2,7 +2,7 @@
 Title | OpenCV ImgCodecs Codec
 -- | --
 Created @ | `2026-12-08T10:48:39Z`
-Updated @| `2026-12-08T10:48:39Z`
+Updated @| `2026-12-09T09:26:36Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1821)
 
@@ -40,8 +40,8 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1821)
 | JPEG 解码速度 | libjpeg-turbo（SIMD 加速，比 libjpeg 快数倍），`BUILD_JPEG=ON` 时默认内置的就是它（`3rdparty/readme.txt` 说明） |
 | PNG | libspng 是更小的实现（`WITH_SPNG` 时优先使用）；`IMWRITE_PNG_ZLIBBUFFER_SIZE` 等部分选项只对 libpng 有效（API 注释里写明） |
 | 压缩比 | WebP、AVIF、JPEG XL 对同等画质压缩更好，但解码与编码更慢、依赖更重 |
-| 许可证与体积 | 内置库与系统库的取舍见 [发行与分发：Python wheel、静态库与许可证](@C6) |
-| 构建里没有的格式 | `imread` 返回空 `Mat`（不抛异常），先检查构建信息：`cv::getBuildInformation()` 的 Media I/O 段，见 [运行时配置、日志与构建信息](@B4) |
+| 许可证与体积 | 内置库与系统库的取舍见 [发行与分发：Python wheel、静态库与许可证](1798_OpenCV_Build_Release.md) |
+| 构建里没有的格式 | `imread` 返回空 `Mat`（不抛异常），先检查构建信息：`cv::getBuildInformation()` 的 Media I/O 段，见 [运行时配置、日志与构建信息](1792_OpenCV_Config_Runtime.md) |
 
 ## imread imwrite 的参数与 EXIF 方向
 
@@ -88,10 +88,10 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1821)
    - 可选：`setScale`、`nextPage`（多页）、`setRGB`、元数据（`getMetadata`）。
 2. **写编码器**（可选）：继承 `BaseImageEncoder`，实现 `write(img, params)`、`isFormatSupported(depth)`、`isValidEncodeKey(key)`、`newEncoder()`、`getDescription()`，构造里设 `m_description`（扩展名列表，如 `"Windows bitmap (*.bmp;*.dib)"`）。
 3. **注册**：在 `grfmts.hpp` 里包含头文件，在 `loadsave.cpp` 的 `ImageCodecInitializer` 里按编译宏 `HAVE_XXX` 加入 `decoders.push_back(makePtr<MyDecoder>())` 与 `encoders.push_back(...)`。注意**顺序**：靠前的优先，让更严格的签名在前；
-4. **构建选项**：如果依赖外部库，在 `cmake/OpenCVFindLibsGrfmt.cmake` 里加探测与 `WITH_XXX` 选项，在 `imgcodecs/CMakeLists.txt` 里加源文件与链接，生成 `HAVE_XXX` 宏，见 [模块系统：目录规范、CMake 函数与新增模块](@C2)；
+4. **构建选项**：如果依赖外部库，在 `cmake/OpenCVFindLibsGrfmt.cmake` 里加探测与 `WITH_XXX` 选项，在 `imgcodecs/CMakeLists.txt` 里加源文件与链接，生成 `HAVE_XXX` 宏，见 [模块系统：目录规范、CMake 函数与新增模块](1794_OpenCV_Build_Module.md)；
 5. **验证**：
    - **测试**：在 `modules/imgcodecs/test/` 里加 `test_<fmt>.cpp`：往返（写再读，像素一致）、各种深度与通道、损坏文件不崩溃、内存缓冲 `imdecode`，见 [精度测试写法](1782_OpenCV_Test_Accuracy.md)；`test_grfmt.cpp`、`test_read_write.cpp` 是通用测试，加入新格式可以复用；
-   - **测试数据**：放在 `opencv_extra` 的 `testdata/` 下，见 [版本演进与仓库分工](@B1)；
+   - **测试数据**：放在 `opencv_extra` 的 `testdata/` 下，见 [版本演进与仓库分工](1789_OpenCV_Overview_Versions.md)；
 6. **文档**：在 `imgcodecs.hpp` 里补文档，若有新的写参数，加 `IMWRITE_*` 枚举。
 
 **设计提示**：`readHeader` 与 `readData` 分开，让 `imread` 能在分配内存前先检查大小（见下一节的限制）；多线程并发读取时，解码器必须是**可重入**的，所以注册表里存的是原型、每次 `newDecoder`，不要在类的静态变量里保存解码状态。
@@ -116,7 +116,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1821)
 1. **使用最新的第三方库**：多数漏洞在 libpng、libtiff、libjpeg、libwebp 里，3rdparty 内置的版本随 OpenCV 更新，系统库由发行版更新；
 2. **不需要的格式不要编进去**：`WITH_JASPER=OFF`、`WITH_GDAL=OFF` 等，减小攻击面；`OPENCV_IO_ENABLE_OPENEXR`、`OPENCV_IO_ENABLE_JASPER` 这类默认关闭的开关，遵循「默认安全」；
 3. **沙箱**：对不可信的文件，在单独的低权限进程里解码；
-4. **fuzz 测试**：用 libFuzzer 或 AFL 对 `cv::imdecode`、各个 `Decoder::readHeader`/`readData` 做模糊测试，配合 ASan、UBSan（编译标志见 [工程工具：CMake、Git 与调试入门](@P4)）。OpenCV 加入了 Google 的 OSS-Fuzz 持续模糊测试项目（具体模糊目标由 `opencv/opencv` 与 `google/oss-fuzz` 的配置决定，请以那两个仓库为准）；构建时的宏 `OPENCV_ENABLE_MEMORY_SANITIZER` 与 `FUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION`（`alloc.cpp` 里可见）就是为模糊环境准备的，见 [质量保障：Sanitizer、覆盖率、fuzz 与 CI](1785_OpenCV_Test_Quality.md)；
+4. **fuzz 测试**：用 libFuzzer 或 AFL 对 `cv::imdecode`、各个 `Decoder::readHeader`/`readData` 做模糊测试，配合 ASan、UBSan（编译标志见 [工程工具：CMake、Git 与调试入门](1788_OpenCV_Prerequisite_Tools.md)）。OpenCV 加入了 Google 的 OSS-Fuzz 持续模糊测试项目（具体模糊目标由 `opencv/opencv` 与 `google/oss-fuzz` 的配置决定，请以那两个仓库为准）；构建时的宏 `OPENCV_ENABLE_MEMORY_SANITIZER` 与 `FUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION`（`alloc.cpp` 里可见）就是为模糊环境准备的，见 [质量保障：Sanitizer、覆盖率、fuzz 与 CI](1785_OpenCV_Test_Quality.md)；
 5. **自己写解码器时的检查清单**：所有来自文件的尺寸字段先校验再使用；乘法前检查溢出（宽 × 高 × 通道 × 位深）；循环有上限；对游程编码与字典压缩限制展开后的总大小；失败路径释放内存；绝不信任文件里的「长度」字段去决定读取量；
 6. **测试里放损坏文件**：截断、翻转比特、超大尺寸字段、重复的块，验证只会得到「读取失败」而不是崩溃。
 

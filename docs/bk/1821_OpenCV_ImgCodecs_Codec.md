@@ -3,7 +3,7 @@
 | Title     | OpenCV ImgCodecs Codec                                 |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:48:39Z`                                 |
-| Updated @ | `2026-12-08T10:48:39Z`                                 |
+| Updated @ | `2026-12-09T09:26:36Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1821) |
 
@@ -51,13 +51,13 @@ RoadMap](1758_OpenCV_RoadMap.md)。
 
 **选择依赖库的取舍**：
 
-| 问题        | 建议                                                                                                |
-| --------- | ------------------------------------------------------------------------------------------------- |
-| JPEG 解码速度 | libjpeg-turbo（SIMD 加速，比 libjpeg 快数倍），`BUILD_JPEG=ON` 时默认内置的就是它（`3rdparty/readme.txt` 说明）          |
-| PNG       | libspng 是更小的实现（`WITH_SPNG` 时优先使用）；`IMWRITE_PNG_ZLIBBUFFER_SIZE` 等部分选项只对 libpng 有效（API 注释里写明）      |
-| 压缩比       | WebP、AVIF、JPEG XL 对同等画质压缩更好，但解码与编码更慢、依赖更重                                                         |
-| 许可证与体积    | 内置库与系统库的取舍见 [发行与分发：Python wheel、静态库与许可证](@C6)                                                     |
-| 构建里没有的格式  | `imread` 返回空 `Mat`（不抛异常），先检查构建信息：`cv::getBuildInformation()` 的 Media I/O 段，见 [运行时配置、日志与构建信息](@B4) |
+| 问题        | 建议                                                                                                                          |
+| --------- | --------------------------------------------------------------------------------------------------------------------------- |
+| JPEG 解码速度 | libjpeg-turbo（SIMD 加速，比 libjpeg 快数倍），`BUILD_JPEG=ON` 时默认内置的就是它（`3rdparty/readme.txt` 说明）                                    |
+| PNG       | libspng 是更小的实现（`WITH_SPNG` 时优先使用）；`IMWRITE_PNG_ZLIBBUFFER_SIZE` 等部分选项只对 libpng 有效（API 注释里写明）                                |
+| 压缩比       | WebP、AVIF、JPEG XL 对同等画质压缩更好，但解码与编码更慢、依赖更重                                                                                   |
+| 许可证与体积    | 内置库与系统库的取舍见 [发行与分发：Python wheel、静态库与许可证](1798_OpenCV_Build_Release.md)                                                      |
+| 构建里没有的格式  | `imread` 返回空 `Mat`（不抛异常），先检查构建信息：`cv::getBuildInformation()` 的 Media I/O 段，见 [运行时配置、日志与构建信息](1792_OpenCV_Config_Runtime.md) |
 
 ## imread imwrite 的参数与 EXIF 方向
 
@@ -121,14 +121,15 @@ RoadMap](1758_OpenCV_RoadMap.md)。
     `encoders.push_back(...)`。注意**顺序**：靠前的优先，让更严格的签名在前；
 4.  **构建选项**：如果依赖外部库，在 `cmake/OpenCVFindLibsGrfmt.cmake` 里加探测与
     `WITH_XXX` 选项，在 `imgcodecs/CMakeLists.txt` 里加源文件与链接，生成 `HAVE_XXX`
-    宏，见 [模块系统：目录规范、CMake 函数与新增模块](@C2)；
+    宏，见 [模块系统：目录规范、CMake 函数与新增模块](1794_OpenCV_Build_Module.md)；
 5.  **验证**：
       - **测试**：在 `modules/imgcodecs/test/` 里加
         `test_<fmt>.cpp`：往返（写再读，像素一致）、各种深度与通道、损坏文件不崩溃、内存缓冲
         `imdecode`，见
         [精度测试写法](1782_OpenCV_Test_Accuracy.md)；`test_grfmt.cpp`、`test_read_write.cpp`
         是通用测试，加入新格式可以复用；
-      - **测试数据**：放在 `opencv_extra` 的 `testdata/` 下，见 [版本演进与仓库分工](@B1)；
+      - **测试数据**：放在 `opencv_extra` 的 `testdata/` 下，见
+        [版本演进与仓库分工](1789_OpenCV_Overview_Versions.md)；
 6.  **文档**：在 `imgcodecs.hpp` 里补文档，若有新的写参数，加 `IMWRITE_*` 枚举。
 
 **设计提示**：`readHeader` 与 `readData` 分开，让 `imread`
@@ -162,9 +163,10 @@ RoadMap](1758_OpenCV_RoadMap.md)。
 3.  **沙箱**：对不可信的文件，在单独的低权限进程里解码；
 4.  **fuzz 测试**：用 libFuzzer 或 AFL 对 `cv::imdecode`、各个
     `Decoder::readHeader`/`readData` 做模糊测试，配合 ASan、UBSan（编译标志见
-    [工程工具：CMake、Git 与调试入门](@P4)）。OpenCV 加入了 Google 的 OSS-Fuzz
-    持续模糊测试项目（具体模糊目标由 `opencv/opencv` 与 `google/oss-fuzz`
-    的配置决定，请以那两个仓库为准）；构建时的宏
+    [工程工具：CMake、Git
+    与调试入门](1788_OpenCV_Prerequisite_Tools.md)）。OpenCV 加入了
+    Google 的 OSS-Fuzz 持续模糊测试项目（具体模糊目标由 `opencv/opencv` 与
+    `google/oss-fuzz` 的配置决定，请以那两个仓库为准）；构建时的宏
     `OPENCV_ENABLE_MEMORY_SANITIZER` 与
     `FUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION`（`alloc.cpp`
     里可见）就是为模糊环境准备的，见
