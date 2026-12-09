@@ -9325,6 +9325,267 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools OV LatencyOpt",
+      "group": 3,
+      "title": "延迟优化",
+      "url": "https://junxnone.github.io/aiwiki/#/1918_Tools_OV_LatencyOpt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ThroughputOpt",
+      "group": 3,
+      "title": "吞吐量优化",
+      "url": "https://junxnone.github.io/aiwiki/#/1919_Tools_OV_ThroughputOpt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV FirstInferLatency",
+      "group": 3,
+      "title": "首次推理延迟",
+      "url": "https://junxnone.github.io/aiwiki/#/1920_Tools_OV_FirstInferLatency",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV MemoryOpt",
+      "group": 3,
+      "title": "内存占用优化",
+      "url": "https://junxnone.github.io/aiwiki/#/1921_Tools_OV_MemoryOpt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV PowerMeasure",
+      "group": 3,
+      "title": "功耗与能效测量",
+      "url": "https://junxnone.github.io/aiwiki/#/1922_Tools_OV_PowerMeasure",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV VTune",
+      "group": 3,
+      "title": "VTune 与 ITT",
+      "url": "https://junxnone.github.io/aiwiki/#/1923_Tools_OV_VTune",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV PerfRegression",
+      "group": 3,
+      "title": "性能回归检查",
+      "url": "https://junxnone.github.io/aiwiki/#/1924_Tools_OV_PerfRegression",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV AccuracyDebug",
+      "group": 3,
+      "title": "精度问题排查",
+      "url": "https://junxnone.github.io/aiwiki/#/1925_Tools_OV_AccuracyDebug",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV RuntimeErrors",
+      "group": 3,
+      "title": "常见运行错误",
+      "url": "https://junxnone.github.io/aiwiki/#/1926_Tools_OV_RuntimeErrors",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV SaveIntermediateIR",
+      "group": 3,
+      "title": "保存中间 IR",
+      "url": "https://junxnone.github.io/aiwiki/#/1927_Tools_OV_SaveIntermediateIR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV KernelSelection",
+      "group": 3,
+      "title": "内核选择问题",
+      "url": "https://junxnone.github.io/aiwiki/#/1928_Tools_OV_KernelSelection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV OpsetEvolution",
+      "group": 3,
+      "title": "Opset 版本演进",
+      "url": "https://junxnone.github.io/aiwiki/#/1929_Tools_OV_OpsetEvolution",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ShapeInference",
+      "group": 3,
+      "title": "形状推理",
+      "url": "https://junxnone.github.io/aiwiki/#/1930_Tools_OV_ShapeInference",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV OpSupport",
+      "group": 3,
+      "title": "算子支持查询",
+      "url": "https://junxnone.github.io/aiwiki/#/1931_Tools_OV_OpSupport",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV CPUThreading",
+      "group": 3,
+      "title": "CPU 线程调度",
+      "url": "https://junxnone.github.io/aiwiki/#/1932_Tools_OV_CPUThreading",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ISADispatch",
+      "group": 3,
+      "title": "指令集分发",
+      "url": "https://junxnone.github.io/aiwiki/#/1933_Tools_OV_ISADispatch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV AMXBF16",
+      "group": 3,
+      "title": "AMX 与 BF16",
+      "url": "https://junxnone.github.io/aiwiki/#/1934_Tools_OV_AMXBF16",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ARMPlugin",
+      "group": 3,
+      "title": "ARM CPU 插件",
+      "url": "https://junxnone.github.io/aiwiki/#/1935_Tools_OV_ARMPlugin",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV GPUKernelCache",
+      "group": 3,
+      "title": "内核编译与缓存",
+      "url": "https://junxnone.github.io/aiwiki/#/1936_Tools_OV_GPUKernelCache",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV GPUMemory",
+      "group": 3,
+      "title": "GPU 内存管理",
+      "url": "https://junxnone.github.io/aiwiki/#/1937_Tools_OV_GPUMemory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV GPUDynamic",
+      "group": 3,
+      "title": "GPU 动态形状",
+      "url": "https://junxnone.github.io/aiwiki/#/1938_Tools_OV_GPUDynamic",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV LevelZero",
+      "group": 3,
+      "title": "Level Zero 后端",
+      "url": "https://junxnone.github.io/aiwiki/#/1939_Tools_OV_LevelZero",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV MultiTile",
+      "group": 3,
+      "title": "多 tile 与多卡",
+      "url": "https://junxnone.github.io/aiwiki/#/1940_Tools_OV_MultiTile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV NPUCompiler",
+      "group": 3,
+      "title": "NPU 编译器",
+      "url": "https://junxnone.github.io/aiwiki/#/1941_Tools_OV_NPUCompiler",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV NPUOffline",
+      "group": 3,
+      "title": "NPU 离线编译",
+      "url": "https://junxnone.github.io/aiwiki/#/1942_Tools_OV_NPUOffline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV NPUDynamic",
+      "group": 3,
+      "title": "NPU 动态形状",
+      "url": "https://junxnone.github.io/aiwiki/#/1943_Tools_OV_NPUDynamic",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV PluginDev",
+      "group": 3,
+      "title": "插件开发指南",
+      "url": "https://junxnone.github.io/aiwiki/#/1944_Tools_OV_PluginDev",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV TransformationAPI",
+      "group": 3,
+      "title": "Transformation API",
+      "url": "https://junxnone.github.io/aiwiki/#/1945_Tools_OV_TransformationAPI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV CustomTransform",
+      "group": 3,
+      "title": "自定义图变换",
+      "url": "https://junxnone.github.io/aiwiki/#/1946_Tools_OV_CustomTransform",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -19671,6 +19932,209 @@
     {
       "source": "aiwiki Tools OV",
       "target": "aiwiki Tools OV AccPerfTradeoff",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV LatencyOpt",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ThroughputOpt",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV FirstInferLatency",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV MemoryOpt",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV PowerMeasure",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV VTune",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV PerfRegression",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV AccuracyDebug",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV RuntimeErrors",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV SaveIntermediateIR",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV KernelSelection",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OpsetEvolution",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ShapeInference",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OpSupport",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV CPUThreading",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ISADispatch",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV AMXBF16",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ARMPlugin",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV GPUKernelCache",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV GPUMemory",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV GPUDynamic",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV LevelZero",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV MultiTile",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV NPUCompiler",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV NPUOffline",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV NPUDynamic",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV PluginDev",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV TransformationAPI",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV CustomTransform",
       "value": 3,
       "visible": true,
       "expand": true

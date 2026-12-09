@@ -4,6 +4,35 @@
 
 #### **Created**
 
+- 2026-12-09 18:55&nbsp;&nbsp; [自定义图变换](/1946_Tools_OV_CustomTransform)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CustomTransform
+- 2026-12-09 18:54&nbsp;&nbsp; [Transformation API](/1945_Tools_OV_TransformationAPI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TransformationAPI
+- 2026-12-09 18:54&nbsp;&nbsp; [插件开发指南](/1944_Tools_OV_PluginDev)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PluginDev
+- 2026-12-09 18:54&nbsp;&nbsp; [NPU 动态形状](/1943_Tools_OV_NPUDynamic)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUDynamic
+- 2026-12-09 18:54&nbsp;&nbsp; [NPU 离线编译](/1942_Tools_OV_NPUOffline)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUOffline
+- 2026-12-09 18:54&nbsp;&nbsp; [NPU 编译器](/1941_Tools_OV_NPUCompiler)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUCompiler
+- 2026-12-09 18:54&nbsp;&nbsp; [多 tile 与多卡](/1940_Tools_OV_MultiTile)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MultiTile
+- 2026-12-09 18:54&nbsp;&nbsp; [Level Zero 后端](/1939_Tools_OV_LevelZero)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LevelZero
+- 2026-12-09 18:54&nbsp;&nbsp; [GPU 动态形状](/1938_Tools_OV_GPUDynamic)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUDynamic
+- 2026-12-09 18:54&nbsp;&nbsp; [GPU 内存管理](/1937_Tools_OV_GPUMemory)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUMemory
+- 2026-12-09 18:54&nbsp;&nbsp; [内核编译与缓存](/1936_Tools_OV_GPUKernelCache)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUKernelCache
+- 2026-12-09 18:54&nbsp;&nbsp; [ARM CPU 插件](/1935_Tools_OV_ARMPlugin)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ARMPlugin
+- 2026-12-09 18:54&nbsp;&nbsp; [AMX 与 BF16](/1934_Tools_OV_AMXBF16)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AMXBF16
+- 2026-12-09 18:54&nbsp;&nbsp; [指令集分发](/1933_Tools_OV_ISADispatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ISADispatch
+- 2026-12-09 18:54&nbsp;&nbsp; [CPU 线程调度](/1932_Tools_OV_CPUThreading)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CPUThreading
+- 2026-12-09 18:54&nbsp;&nbsp; [算子支持查询](/1931_Tools_OV_OpSupport)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OpSupport
+- 2026-12-09 18:54&nbsp;&nbsp; [形状推理](/1930_Tools_OV_ShapeInference)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ShapeInference
+- 2026-12-09 18:54&nbsp;&nbsp; [Opset 版本演进](/1929_Tools_OV_OpsetEvolution)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OpsetEvolution
+- 2026-12-09 18:54&nbsp;&nbsp; [内核选择问题](/1928_Tools_OV_KernelSelection)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:KernelSelection
+- 2026-12-09 18:54&nbsp;&nbsp; [保存中间 IR](/1927_Tools_OV_SaveIntermediateIR)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SaveIntermediateIR
+- 2026-12-09 18:54&nbsp;&nbsp; [常见运行错误](/1926_Tools_OV_RuntimeErrors)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RuntimeErrors
+- 2026-12-09 18:54&nbsp;&nbsp; [精度问题排查](/1925_Tools_OV_AccuracyDebug)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AccuracyDebug
+- 2026-12-09 18:54&nbsp;&nbsp; [性能回归检查](/1924_Tools_OV_PerfRegression)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PerfRegression
+- 2026-12-09 18:54&nbsp;&nbsp; [VTune 与 ITT](/1923_Tools_OV_VTune)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:VTune
+- 2026-12-09 18:54&nbsp;&nbsp; [功耗与能效测量](/1922_Tools_OV_PowerMeasure)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PowerMeasure
+- 2026-12-09 18:54&nbsp;&nbsp; [内存占用优化](/1921_Tools_OV_MemoryOpt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MemoryOpt
+- 2026-12-09 18:54&nbsp;&nbsp; [首次推理延迟](/1920_Tools_OV_FirstInferLatency)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:FirstInferLatency
+- 2026-12-09 18:54&nbsp;&nbsp; [吞吐量优化](/1919_Tools_OV_ThroughputOpt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ThroughputOpt
+- 2026-12-09 18:53&nbsp;&nbsp; [延迟优化](/1918_Tools_OV_LatencyOpt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LatencyOpt
 - 2026-12-09 18:49&nbsp;&nbsp; [精度与性能取舍](/1917_Tools_OV_AccPerfTradeoff)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AccPerfTradeoff
 - 2026-12-09 18:49&nbsp;&nbsp; [LLM INT4 实战](/1916_Tools_OV_LLMInt4)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMInt4
 - 2026-12-09 18:49&nbsp;&nbsp; [语音模型量化](/1915_Tools_OV_QuantSpeech)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantSpeech
@@ -1887,6 +1916,35 @@
 
 #### **Updated**
 
+- 2026-12-09 18:55&nbsp;&nbsp; [自定义图变换](/1946_Tools_OV_CustomTransform)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CustomTransform
+- 2026-12-09 18:54&nbsp;&nbsp; [Transformation API](/1945_Tools_OV_TransformationAPI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TransformationAPI
+- 2026-12-09 18:54&nbsp;&nbsp; [插件开发指南](/1944_Tools_OV_PluginDev)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PluginDev
+- 2026-12-09 18:54&nbsp;&nbsp; [NPU 动态形状](/1943_Tools_OV_NPUDynamic)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUDynamic
+- 2026-12-09 18:54&nbsp;&nbsp; [NPU 离线编译](/1942_Tools_OV_NPUOffline)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUOffline
+- 2026-12-09 18:54&nbsp;&nbsp; [NPU 编译器](/1941_Tools_OV_NPUCompiler)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUCompiler
+- 2026-12-09 18:54&nbsp;&nbsp; [多 tile 与多卡](/1940_Tools_OV_MultiTile)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MultiTile
+- 2026-12-09 18:54&nbsp;&nbsp; [Level Zero 后端](/1939_Tools_OV_LevelZero)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LevelZero
+- 2026-12-09 18:54&nbsp;&nbsp; [GPU 动态形状](/1938_Tools_OV_GPUDynamic)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUDynamic
+- 2026-12-09 18:54&nbsp;&nbsp; [GPU 内存管理](/1937_Tools_OV_GPUMemory)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUMemory
+- 2026-12-09 18:54&nbsp;&nbsp; [内核编译与缓存](/1936_Tools_OV_GPUKernelCache)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUKernelCache
+- 2026-12-09 18:54&nbsp;&nbsp; [ARM CPU 插件](/1935_Tools_OV_ARMPlugin)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ARMPlugin
+- 2026-12-09 18:54&nbsp;&nbsp; [AMX 与 BF16](/1934_Tools_OV_AMXBF16)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AMXBF16
+- 2026-12-09 18:54&nbsp;&nbsp; [指令集分发](/1933_Tools_OV_ISADispatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ISADispatch
+- 2026-12-09 18:54&nbsp;&nbsp; [CPU 线程调度](/1932_Tools_OV_CPUThreading)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CPUThreading
+- 2026-12-09 18:54&nbsp;&nbsp; [算子支持查询](/1931_Tools_OV_OpSupport)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OpSupport
+- 2026-12-09 18:54&nbsp;&nbsp; [形状推理](/1930_Tools_OV_ShapeInference)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ShapeInference
+- 2026-12-09 18:54&nbsp;&nbsp; [Opset 版本演进](/1929_Tools_OV_OpsetEvolution)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OpsetEvolution
+- 2026-12-09 18:54&nbsp;&nbsp; [内核选择问题](/1928_Tools_OV_KernelSelection)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:KernelSelection
+- 2026-12-09 18:54&nbsp;&nbsp; [保存中间 IR](/1927_Tools_OV_SaveIntermediateIR)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SaveIntermediateIR
+- 2026-12-09 18:54&nbsp;&nbsp; [常见运行错误](/1926_Tools_OV_RuntimeErrors)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RuntimeErrors
+- 2026-12-09 18:54&nbsp;&nbsp; [精度问题排查](/1925_Tools_OV_AccuracyDebug)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AccuracyDebug
+- 2026-12-09 18:54&nbsp;&nbsp; [性能回归检查](/1924_Tools_OV_PerfRegression)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PerfRegression
+- 2026-12-09 18:54&nbsp;&nbsp; [VTune 与 ITT](/1923_Tools_OV_VTune)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:VTune
+- 2026-12-09 18:54&nbsp;&nbsp; [功耗与能效测量](/1922_Tools_OV_PowerMeasure)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PowerMeasure
+- 2026-12-09 18:54&nbsp;&nbsp; [内存占用优化](/1921_Tools_OV_MemoryOpt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MemoryOpt
+- 2026-12-09 18:54&nbsp;&nbsp; [首次推理延迟](/1920_Tools_OV_FirstInferLatency)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:FirstInferLatency
+- 2026-12-09 18:54&nbsp;&nbsp; [吞吐量优化](/1919_Tools_OV_ThroughputOpt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ThroughputOpt
+- 2026-12-09 18:53&nbsp;&nbsp; [延迟优化](/1918_Tools_OV_LatencyOpt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LatencyOpt
 - 2026-12-09 18:49&nbsp;&nbsp; [精度与性能取舍](/1917_Tools_OV_AccPerfTradeoff)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AccPerfTradeoff
 - 2026-12-09 18:49&nbsp;&nbsp; [LLM INT4 实战](/1916_Tools_OV_LLMInt4)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMInt4
 - 2026-12-09 18:49&nbsp;&nbsp; [语音模型量化](/1915_Tools_OV_QuantSpeech)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantSpeech
