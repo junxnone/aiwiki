@@ -1809,6 +1809,16 @@
 
 #### **Updated**
 
+- 2026-12-09 17:28&nbsp;&nbsp; [社区路线：5.x 方向、跟踪上游与入门贡献点](/1838_OpenCV_Contrib_Roadmap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Roadmap
+- 2026-12-09 17:28&nbsp;&nbsp; [文档开发：Doxygen 注释规范与教程示例编写](/1836_OpenCV_Doc_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Doc :bookmark:Writing
+- 2026-12-09 17:28&nbsp;&nbsp; [其他语言绑定：Java 与 Android JNI、JavaScript 与 WebAssembly、C API](/1835_OpenCV_Binding_Others)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:Others
+- 2026-12-09 17:28&nbsp;&nbsp; [Python 绑定开发：暴露新 API、GIL 与引用语义、类型存根](/1834_OpenCV_Binding_PythonDev)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:PythonDev
+- 2026-12-09 17:28&nbsp;&nbsp; [Python 绑定：架构、gen2、hdr_parser 与 numpy 共享内存](/1833_OpenCV_Binding_Python)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:Python
+- 2026-12-09 17:27&nbsp;&nbsp; [DNN 后端接入：OpenCV CPU OpenCL CUDA、OpenVINO 子图与 INT8 量化](/1832_OpenCV_DNN_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Backend
+- 2026-12-09 17:27&nbsp;&nbsp; [DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状](/1831_OpenCV_DNN_Layer)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Layer
+- 2026-12-09 17:27&nbsp;&nbsp; [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](/1830_OpenCV_DNN_Architecture)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Architecture
+- 2026-12-09 17:27&nbsp;&nbsp; [G-API 扩展：自定义 kernel 与后端、流水线并行](/1829_OpenCV_GAPI_Extend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:GAPI :bookmark:Extend
+- 2026-12-09 17:27&nbsp;&nbsp; [G-API 内部：图表达、图编译、后端与 Fluid](/1828_OpenCV_GAPI_Graph)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:GAPI :bookmark:Graph
 - 2026-12-09 17:27&nbsp;&nbsp; [其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则](/1827_OpenCV_Accel_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Accel :bookmark:Backend
 - 2026-12-09 17:27&nbsp;&nbsp; [CUDA 算子：实现解析、多流与统一内存、优化与 PyTorch 互操作](/1826_OpenCV_CUDA_Kernel)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Kernel
 - 2026-12-09 17:27&nbsp;&nbsp; [CUDA 模块：cv::cuda 组成、GpuMat Stream Event 与 cudev](/1825_OpenCV_CUDA_Module)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Module
@@ -1851,17 +1861,7 @@
 - 2026-12-09 17:22&nbsp;&nbsp; [工程工具：CMake、Git 与调试入门](/1788_OpenCV_Prerequisite_Tools)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Tools
 - 2026-12-09 17:22&nbsp;&nbsp; [体系结构：cache、对齐、伪共享与多线程可见性](/1786_OpenCV_Prerequisite_Arch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Arch
 - 2026-12-09 17:22&nbsp;&nbsp; [C++ 惯例：标准、内联、Ptr 与错误处理](/1839_OpenCV_Prerequisite_CPP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:CPP
-- 2026-12-08 18:50&nbsp;&nbsp; [社区路线：5.x 方向、跟踪上游与入门贡献点](/1838_OpenCV_Contrib_Roadmap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Roadmap
 - 2026-12-08 18:50&nbsp;&nbsp; [贡献流程：issue、PR、性能优化 PR 与许可证](/1837_OpenCV_Contrib_Process)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Process
-- 2026-12-08 18:50&nbsp;&nbsp; [文档开发：Doxygen 注释规范与教程示例编写](/1836_OpenCV_Doc_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Doc :bookmark:Writing
-- 2026-12-08 18:50&nbsp;&nbsp; [其他语言绑定：Java 与 Android JNI、JavaScript 与 WebAssembly、C API](/1835_OpenCV_Binding_Others)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:Others
-- 2026-12-08 18:50&nbsp;&nbsp; [Python 绑定开发：暴露新 API、GIL 与引用语义、类型存根](/1834_OpenCV_Binding_PythonDev)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:PythonDev
-- 2026-12-08 18:50&nbsp;&nbsp; [Python 绑定：架构、gen2、hdr_parser 与 numpy 共享内存](/1833_OpenCV_Binding_Python)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:Python
-- 2026-12-08 18:49&nbsp;&nbsp; [DNN 后端接入：OpenCV CPU OpenCL CUDA、OpenVINO 子图与 INT8 量化](/1832_OpenCV_DNN_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Backend
-- 2026-12-08 18:49&nbsp;&nbsp; [DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状](/1831_OpenCV_DNN_Layer)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Layer
-- 2026-12-08 18:49&nbsp;&nbsp; [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](/1830_OpenCV_DNN_Architecture)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Architecture
-- 2026-12-08 18:49&nbsp;&nbsp; [G-API 扩展：自定义 kernel 与后端、流水线并行](/1829_OpenCV_GAPI_Extend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:GAPI :bookmark:Extend
-- 2026-12-08 18:49&nbsp;&nbsp; [G-API 内部：图表达、图编译、后端与 Fluid](/1828_OpenCV_GAPI_Graph)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:GAPI :bookmark:Graph
 - 2026-12-08 18:44&nbsp;&nbsp; [数值与精度：浮点、定点、饱和与 bit-exact](/1787_OpenCV_Prerequisite_Numeric)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Numeric
 - 2026-12-08 16:12&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
 - 2026-12-08 16:12&nbsp;&nbsp; [质量保障：Sanitizer、覆盖率、fuzz 与 CI](/1785_OpenCV_Test_Quality)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Quality
