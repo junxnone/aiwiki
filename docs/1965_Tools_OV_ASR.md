@@ -2,7 +2,7 @@
 Title | Tools OV ASR
 -- | --
 Created @ | `2026-12-09T10:57:57Z`
-Updated @| `2026-12-09T10:57:57Z`
+Updated @| `2026-12-09T11:09:36Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1965)
 
@@ -44,7 +44,7 @@ print(result)
 ## 评估与优化
 
 - 词错误率 WER 见 [语音模型量化](1915_Tools_OV_QuantSpeech.md)。
-- 解码器可做权重压缩，编码器可做 INT8；也可用小模型加投机解码提升速度，见 [投机解码](1955_Tools_OV_SpecDecoding.md)。
+- 解码器可做权重压缩，编码器可做 INT8；也可用小模型加投机解码提升速度，见 [投机解码](1968_Tools_OV_SpecDecoding.md)。
 - 长音频要分段处理，管线内部按 30 秒窗口切分。
 
 ## Reference
