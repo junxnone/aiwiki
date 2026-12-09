@@ -2,14 +2,14 @@
 Title | OpenCV DNN Backend
 -- | --
 Created @ | `2026-12-08T10:49:57Z`
-Updated @| `2026-12-08T10:49:57Z`
+Updated @| `2026-12-09T09:27:57Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1832)
 
 ---
 # DNN 后端接入：OpenCV CPU OpenCL CUDA、OpenVINO 子图与 INT8 量化
 
-DNN 的「后端」（backend）是怎样接到引擎上的，决定了一个新设备或新推理库能否加进来、能加速多少。本文基于 4.15-dev 源码（`modules/dnn/src/net_impl_backend.cpp`、`net_openvino.cpp`、`ie_ngraph.cpp`、`net_cann.cpp`、`legacy_backend.cpp`、`op_cuda.cpp`、`cuda4dnn/`、`ocl4dnn/`、`net_quantization.cpp`、`int8layers/`），讲 OpenCV 自带 CPU、OpenCL、CUDA 后端怎么接入、OpenVINO 后端的子图转换、INT8 量化推理。后端的总览与选择见 [其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则](@K3)，引擎结构见 [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](@M1)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
+DNN 的「后端」（backend）是怎样接到引擎上的，决定了一个新设备或新推理库能否加进来、能加速多少。本文基于 4.15-dev 源码（`modules/dnn/src/net_impl_backend.cpp`、`net_openvino.cpp`、`ie_ngraph.cpp`、`net_cann.cpp`、`legacy_backend.cpp`、`op_cuda.cpp`、`cuda4dnn/`、`ocl4dnn/`、`net_quantization.cpp`、`int8layers/`），讲 OpenCV 自带 CPU、OpenCL、CUDA 后端怎么接入、OpenVINO 后端的子图转换、INT8 量化推理。后端的总览与选择见 [其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则](1827_OpenCV_Accel_Backend.md)，引擎结构见 [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](1830_OpenCV_DNN_Architecture.md)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
 
 ## DNN 后端 OpenCV CPU OpenCL CUDA 的接入
 
@@ -33,9 +33,9 @@ DNN 的「后端」（backend）是怎样接到引擎上的，决定了一个新
 
 ### OpenCV 自带的 CPU 与 OpenCL
 
-- **CPU**：`DNN_BACKEND_OPENCV` + `DNN_TARGET_CPU`，每层 `Layer::forward` 的 CPU 实现，卷积用 `cpu_kernels` 的快速路径，见 [DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状](@M2)；`DNN_TARGET_CPU_FP16` 只支持 ARM；
+- **CPU**：`DNN_BACKEND_OPENCV` + `DNN_TARGET_CPU`，每层 `Layer::forward` 的 CPU 实现，卷积用 `cpu_kernels` 的快速路径，见 [DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状](1831_OpenCV_DNN_Layer.md)；`DNN_TARGET_CPU_FP16` 只支持 ARM；
 - **OpenCL**：仍是 `DNN_BACKEND_OPENCV`，目标为 `DNN_TARGET_OPENCL` 或 `DNN_TARGET_OPENCL_FP16`（`initBackend` 里的断言就是 `preferableTarget == DNN_TARGET_CPU || DNN_TARGET_CPU_FP16 || IS_DNN_OPENCL_TARGET(...)`）。层的 `forward` 开头用 `CV_OCL_RUN(IS_DNN_OPENCL_TARGET(preferableTarget), forward_ocl(...))`，`forward_ocl` 用 `UMat` 与 OpenCL kernel 实现，见 [算子如何走到 OpenCL](1774_OpenCV_OpenCL_Dispatch.md)。卷积、全连接、池化、LRN、Softmax 有专门的 **ocl4dnn** 实现（`ocl4dnn/src/ocl4dnn_conv_spatial.cpp`、`ocl4dnn_inner_product.cpp` 等，含**自动调优**：对同一层尝试多种 kernel 配置，把最快的缓存起来）；
-- 环境变量 `OPENCV_DNN_OPENCL_ALLOW_ALL_DEVICES` 控制是否允许在所有 OpenCL 设备上启用 DNN 的 OpenCL 目标（默认不是所有设备都允许，具体的设备白名单见 `dnn_params.cpp` 与 OpenCL 目标检查代码），见 [运行时配置、日志与构建信息](@B4)；
+- 环境变量 `OPENCV_DNN_OPENCL_ALLOW_ALL_DEVICES` 控制是否允许在所有 OpenCL 设备上启用 DNN 的 OpenCL 目标（默认不是所有设备都允许，具体的设备白名单见 `dnn_params.cpp` 与 OpenCL 目标检查代码），见 [运行时配置、日志与构建信息](1792_OpenCV_Config_Runtime.md)；
 - `DNN_TARGET_OPENCL_FP16` 用半精度计算，更快但需验证精度。
 
 ### CUDA 后端
@@ -64,7 +64,7 @@ DNN 的「后端」（backend）是怎样接到引擎上的，决定了一个新
 
 ## OpenVINO 后端的接入与子图转换
 
-OpenVINO 后端用 `DNN_BACKEND_INFERENCE_ENGINE`（内部会被换成 `DNN_BACKEND_INFERENCE_ENGINE_NGRAPH`，`setPreferableBackend` 里做了转换），构建要求见 [后端编译：CUDA、IPP MKL OpenVINO、OpenCL Vulkan](@C3)，目标有 `DNN_TARGET_CPU`、`OPENCL`、`OPENCL_FP16`、`MYRIAD`、`HDDL`、`NPU`。
+OpenVINO 后端用 `DNN_BACKEND_INFERENCE_ENGINE`（内部会被换成 `DNN_BACKEND_INFERENCE_ENGINE_NGRAPH`，`setPreferableBackend` 里做了转换），构建要求见 [后端编译：CUDA、IPP MKL OpenVINO、OpenCL Vulkan](1795_OpenCV_Build_Backend.md)，目标有 `DNN_TARGET_CPU`、`OPENCL`、`OPENCL_FP16`、`MYRIAD`、`HDDL`、`NPU`。
 
 **子图转换**（`net_openvino.cpp` 的 `NetImplOpenVINO::initBackend`）：
 
@@ -91,7 +91,7 @@ $$ q = \operatorname{clamp}\left(\operatorname{round}\left(\frac{x}{s}\right) + 
 
 **两种使用方式**：
 
-1. **加载已量化的 ONNX 模型**（QDQ 格式或 QLinear 算子）：importer（见 [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](@M1)）识别 `QuantizeLinear`、`DequantizeLinear`、`QLinearConv`、`QLinearMatMul` 等，直接构建 INT8 层；
+1. **加载已量化的 ONNX 模型**（QDQ 格式或 QLinear 算子）：importer（见 [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](1830_OpenCV_DNN_Architecture.md)）识别 `QuantizeLinear`、`DequantizeLinear`、`QLinearConv`、`QLinearMatMul` 等，直接构建 INT8 层；
 2. **用 OpenCV 自己量化**：`Net::quantize(calibData, inputsDtype, outputsDtype, perChannel)`（`net.cpp`、`net_quantization.cpp`），把一个浮点网络变成 INT8 网络。
 
 **`Net::quantize` 的流程**（`net_quantization.cpp`）：
@@ -114,7 +114,7 @@ $$ q = \operatorname{clamp}\left(\operatorname{round}\left(\frac{x}{s}\right) + 
 | 动态量化 | `quantize_dynamic_layer.cpp` 提供运行时动态量化激活的层，不需要校准 |
 | 工具 | 复杂模型常用 ONNX Runtime 或 OpenVINO NNCF 先量化，再导入 OpenCV |
 
-量化的精度与速度评估方法见 [量化总览](0312_MO_Quantization.md)、[性能分析方法](@E2)。
+量化的精度与速度评估方法见 [量化总览](0312_MO_Quantization.md)、[性能分析方法](1805_OpenCV_Profile_Method.md)。
 
 ## Reference
 
