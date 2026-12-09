@@ -2,7 +2,7 @@
 Title | Tools OV NPUDevice
 -- | --
 Created @ | `2026-12-09T10:46:26Z`
-Updated @| `2026-12-09T10:46:26Z`
+Updated @| `2026-12-09T11:09:18Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1881)
 
@@ -14,7 +14,7 @@ NPU 是低功耗的 AI 加速单元，适合持续运行的小到中等模型，
 ## 特点
 
 - 能效高，适合笔记本上的后台推理，把 CPU 与 GPU 空出来。
-- 偏好静态形状；动态形状支持较新，见 [NPU 动态形状](1936_Tools_OV_NPUDynamic.md)。
+- 偏好静态形状；动态形状支持较新，见 [NPU 动态形状](1943_Tools_OV_NPUDynamic.md)。
 - 支持 FP16 与 INT8；大模型常用 INT4 权重压缩。
 - 模型在编译时由 NPU 编译器生成可执行 blob，首次较慢，可用缓存，见 [模型缓存](0943_Tools_OV_ModelCache.md)。
 
