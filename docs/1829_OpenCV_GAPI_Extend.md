@@ -2,14 +2,14 @@
 Title | OpenCV GAPI Extend
 -- | --
 Created @ | `2026-12-08T10:49:35Z`
-Updated @| `2026-12-08T10:49:35Z`
+Updated @| `2026-12-09T09:27:37Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1829)
 
 ---
 # G-API 扩展：自定义 kernel 与后端、流水线并行
 
-G-API 的价值有一半在**可扩展**：自己加一个算子、给已有算子换一个实现、写一个全新的后端，都不用改框架核心；另一半在**流式执行**：把图按流水线并行地跑在视频流上。本文基于 4.15-dev 源码（`modules/gapi/include/opencv2/gapi/gkernel.hpp`、`cpu/gcpukernel.hpp`、`fluid/gfluidkernel.hpp`、`gstreaming.hpp`、`streaming/`、`src/api/gbackend_priv.hpp`、`src/compiler/gislandmodel.hpp`、`src/backends/cpu/`、`src/executor/`）。图的基本概念见 [G-API 内部：图表达、图编译、后端与 Fluid](@L1)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。5.x 的主仓库不含 `gapi`，本文以 4.x 为准。
+G-API 的价值有一半在**可扩展**：自己加一个算子、给已有算子换一个实现、写一个全新的后端，都不用改框架核心；另一半在**流式执行**：把图按流水线并行地跑在视频流上。本文基于 4.15-dev 源码（`modules/gapi/include/opencv2/gapi/gkernel.hpp`、`cpu/gcpukernel.hpp`、`fluid/gfluidkernel.hpp`、`gstreaming.hpp`、`streaming/`、`src/api/gbackend_priv.hpp`、`src/compiler/gislandmodel.hpp`、`src/backends/cpu/`、`src/executor/`）。图的基本概念见 [G-API 内部：图表达、图编译、后端与 Fluid](1828_OpenCV_GAPI_Graph.md)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。5.x 的主仓库不含 `gapi`，本文以 4.x 为准。
 
 ## 自定义 kernel 与自定义操作
 
@@ -50,7 +50,7 @@ graph.apply(src, dst, cv::compile_args(pkg));
 - 输出缓冲由框架根据 `outMeta` **事先分配**，实现里往里写即可；
 - 需要持有状态的 kernel（如背景建模）用 `GAPI_OCV_KERNEL_ST`，状态对象在 `setup` 里创建，每次 `run` 带着状态。
 
-**Fluid 后端实现**：`GAPI_FLUID_KERNEL(Name, API, scratch)`，`run` 接收的是**行视图**，需要声明窗口大小（`window`）与边界处理、每次迭代的行数（`lpi`），适合逐像素与小窗口操作，见 [G-API 内部：图表达、图编译、后端与 Fluid](@L1) 的 Fluid 一节；
+**Fluid 后端实现**：`GAPI_FLUID_KERNEL(Name, API, scratch)`，`run` 接收的是**行视图**，需要声明窗口大小（`window`）与边界处理、每次迭代的行数（`lpi`），适合逐像素与小窗口操作，见 [G-API 内部：图表达、图编译、后端与 Fluid](1828_OpenCV_GAPI_Graph.md) 的 Fluid 一节；
 
 **OpenCL 后端实现**：`GAPI_OCL_KERNEL`，参数是 `cv::UMat`；
 
@@ -67,7 +67,7 @@ graph.apply(src, dst, cv::compile_args(pkg));
 2. kernel 不要有隐含的全局状态，因为图可能被并行执行；
 3. 对每个新操作写**单元测试**，和不用 G-API 的参考实现逐像素对比，见 [精度测试写法](1782_OpenCV_Test_Accuracy.md)；
 4. 序列化（`s11n`）需要的话，为自定义的参数类型提供序列化支持；
-5. 新操作想暴露给 Python，需要 `GAPI_WRAP` 一类的标记与绑定声明，见 [hdr_parser 解析头文件与 CV_WRAP CV_EXPORTS_W 宏](@N1a)。
+5. 新操作想暴露给 Python，需要 `GAPI_WRAP` 一类的标记与绑定声明，见 [hdr_parser 解析头文件与 CV_WRAP CV_EXPORTS_W 宏](1833_OpenCV_Binding_Python.md)。
 
 ## 自定义后端的开发
 
@@ -129,10 +129,10 @@ while (pipeline.pull(cv::gout(out))) {        // 阻塞取一帧结果；流结�
 | 阶段并行 | 吞吐接近**最慢一个阶段**的倒数，而不是各阶段耗时之和 |
 | 异构分岛 | 把 CPU 预处理、GPU 或 VPU 推理、CPU 后处理放在不同的岛，各用各的硬件，同时工作 |
 | **desync（去同步）** | `cv::gapi::streaming::desync(g)`（`streaming/desync.hpp`）开启一个**不与主流水线同步**的分支：例如检测只每几帧做一次，而显示每帧都刷新；分支的输出用带去同步结果的 `pull` 取，慢分支不会拖慢快分支 |
-| 零拷贝帧 | `cv::GFrame` 与 `MediaFrame`（`media.hpp`）把硬件解码出的帧**直接传给推理后端**，不转换成 `cv::Mat`，见 [VideoCapture 与 VideoWriter：属性、编码器与硬件加速](@J2b) |
+| 零拷贝帧 | `cv::GFrame` 与 `MediaFrame`（`media.hpp`）把硬件解码出的帧**直接传给推理后端**，不转换成 `cv::Mat`，见 [VideoCapture 与 VideoWriter：属性、编码器与硬件加速](1823_OpenCV_VideoIO_Property.md) |
 | 异步 API | `cv::gapi::wip::async(...)`（`gcomputation_async.hpp`）把一次 `apply` 放到后台线程，回调或 future 取结果，适合少量异步任务而不是连续流 |
 | 多线程执行器 | `cv::use_threaded_executor(n)` 让**图内独立的分支**并行执行（`GThreadedExecutor`），和流式的阶段并行互补 |
-| Fluid 的并行 ROI | 同一帧内部按输出 ROI 并行，见 [G-API 内部：图表达、图编译、后端与 Fluid](@L1) |
+| Fluid 的并行 ROI | 同一帧内部按输出 ROI 并行，见 [G-API 内部：图表达、图编译、后端与 Fluid](1828_OpenCV_GAPI_Graph.md) |
 
 ### 调优方法
 
@@ -140,7 +140,7 @@ while (pipeline.pull(cv::gout(out))) {        // 阻塞取一帧结果；流结�
 2. **关注延迟**：流水线并行提升**吞吐**但**增加延迟**（帧要穿过所有队列）；实时交互应用把 `queue_capacity` 保持小，并用 desync 把非关键分支分出去；
 3. **丢帧策略**：源产生帧快于消费时，队列满会阻塞源（背压）；对摄像头源，通常希望丢旧帧保最新，需要在源里实现，或在 `QueueSource` 外自己控制；
 4. **验证正确性**：每帧输出与同一图的非流式 `apply` 结果对比（流式只改变调度，不改变结果）；
-5. **性能分析**：用 `GRAPH_DUMP_PATH` 导出图确认岛划分是否符合预期（跨岛太多会增加转换开销），线程活动用 `perf`、VTune 的线程视图观察，见 [性能分析工具](@E1)。
+5. **性能分析**：用 `GRAPH_DUMP_PATH` 导出图确认岛划分是否符合预期（跨岛太多会增加转换开销），线程活动用 `perf`、VTune 的线程视图观察，见 [性能分析工具](1804_OpenCV_Profile_Tools.md)。
 
 ## Reference
 
