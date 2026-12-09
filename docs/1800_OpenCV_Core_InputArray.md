@@ -2,14 +2,14 @@
 Title | OpenCV Core InputArray
 -- | --
 Created @ | `2026-12-08T10:45:58Z`
-Updated @| `2026-12-08T10:45:58Z`
+Updated @| `2026-12-09T09:24:16Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1800)
 
 ---
 # 接口抽象：InputArray、类型系统与 MatExpr
 
-OpenCV 的公共函数几乎都写成 `void f(InputArray src, OutputArray dst, ...)`，而不是 `const Mat&`、`Mat&`。这套「代理类」让同一个函数同时接受 `Mat`、`UMat`、`std::vector`、`Matx`、`GpuMat` 等，也是 T-API（透明 OpenCL）的接口基础。本文讲三件事：`InputArray` / `OutputArray` 的代理机制、`depth`、`channels` 与 `CV_MAKETYPE` 的类型系统、`MatExpr` 表达式模板与惰性求值。基于 4.15-dev 源码（`mat.hpp`、`matrix_wrap.cpp`、`matrix_expressions.cpp`、`hal/interface.h`），并标出 5.x 的差异。路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)，`Mat` 的内存布局见 [Mat 内存模型：头与数据分离、step、分配器与 TLS](@D1)。
+OpenCV 的公共函数几乎都写成 `void f(InputArray src, OutputArray dst, ...)`，而不是 `const Mat&`、`Mat&`。这套「代理类」让同一个函数同时接受 `Mat`、`UMat`、`std::vector`、`Matx`、`GpuMat` 等，也是 T-API（透明 OpenCL）的接口基础。本文讲三件事：`InputArray` / `OutputArray` 的代理机制、`depth`、`channels` 与 `CV_MAKETYPE` 的类型系统、`MatExpr` 表达式模板与惰性求值。基于 4.15-dev 源码（`mat.hpp`、`matrix_wrap.cpp`、`matrix_expressions.cpp`、`hal/interface.h`），并标出 5.x 的差异。路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)，`Mat` 的内存布局见 [Mat 内存模型：头与数据分离、step、分配器与 TLS](1799_OpenCV_Core_Mat.md)。
 
 ## InputArray 与 OutputArray 代理类
 
@@ -65,7 +65,7 @@ void f(InputArray _src, OutputArray _dst) {
 - `noArray()` 表示可选参数缺省，内部种类为 `NONE`。
 - `InputOutputArray` 表示既读又写（如原地操作）。
 - `_InputArray` 可以由 `Mat`、`Mat_<T>`、`Matx<T,m,n>`、`std::vector<T>`、`std::array<T,n>`、`UMat`、`cuda::GpuMat` 隐式构造，所以用户代码不用显式转换。
-- **ABI 注意**：`_InputArray` 的 `EXPR` 与 `STD_ARRAY` 两个 kind 在源码里被 `#if OPENCV_ABI_COMPATIBILITY < 500` 包裹，注释指向对应的 PR 与 issue，说明它们计划在 5.x 里去掉，见 [API 边界、ABI 与弃用策略](@B3)。
+- **ABI 注意**：`_InputArray` 的 `EXPR` 与 `STD_ARRAY` 两个 kind 在源码里被 `#if OPENCV_ABI_COMPATIBILITY < 500` 包裹，注释指向对应的 PR 与 issue，说明它们计划在 5.x 里去掉，见 [API 边界、ABI 与弃用策略](1791_OpenCV_Architecture_API.md)。
 - 性能：代理对象很轻，但每次 `getMat` 与 `create` 都有分支；热点函数内部常常在入口处一次性取出 `Mat` 头，内层循环只用裸指针。
 
 ## 类型系统：depth、channels 与 CV_MAKETYPE
@@ -107,9 +107,9 @@ $$ \text{type} = \text{depth} + (\text{cn} - 1) \ll \text{CV\_CN\_SHIFT} $$
 类型相关的实践：
 
 - 同一算子要对多种 depth 实现时，用函数表按 `depth` 索引，见 [IPP 的接入方式与开关](1769_OpenCV_IPP_Integration.md) 里的类似写法；
-- 用 `CV_Assert(src.type() == CV_8UC1)`、`CV_CheckDepth`、`CV_CheckChannels` 校验，见 [C++ 惯例：标准、内联、Ptr 与错误处理](@P1)；
+- 用 `CV_Assert(src.type() == CV_8UC1)`、`CV_CheckDepth`、`CV_CheckChannels` 校验，见 [C++ 惯例：标准、内联、Ptr 与错误处理](1839_OpenCV_Prerequisite_CPP.md)；
 - 模板类 `Mat_<_Tp>` 通过 `traits::Type<_Tp>::value` 在编译期映射到类型值；
-- 数值语义（饱和、舍入）见 [数值与精度：浮点、定点、饱和与 bit-exact](@P3)。
+- 数值语义（饱和、舍入）见 [数值与精度：浮点、定点、饱和与 bit-exact](1787_OpenCV_Prerequisite_Numeric.md)。
 
 ## MatExpr 表达式模板与惰性求值
 
