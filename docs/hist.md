@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-09 19:08&nbsp;&nbsp; [已移除功能速查](/2037_Tools_OV_RemovedFeatures)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RemovedFeatures
 - 2026-12-09 19:08&nbsp;&nbsp; [从 Open Model Zoo 迁移](/2036_Tools_OV_MigrateOMZ)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateOMZ
 - 2026-12-09 19:08&nbsp;&nbsp; [从 MULTI 迁移到 AUTO](/2035_Tools_OV_MigrateMulti)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateMulti
 - 2026-12-09 19:08&nbsp;&nbsp; [从 POT 迁移到 NNCF](/2034_Tools_OV_MigratePOT)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigratePOT
@@ -2006,6 +2007,7 @@
 
 #### **Updated**
 
+- 2026-12-09 19:08&nbsp;&nbsp; [已移除功能速查](/2037_Tools_OV_RemovedFeatures)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RemovedFeatures
 - 2026-12-09 19:08&nbsp;&nbsp; [从 Open Model Zoo 迁移](/2036_Tools_OV_MigrateOMZ)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateOMZ
 - 2026-12-09 19:08&nbsp;&nbsp; [从 MULTI 迁移到 AUTO](/2035_Tools_OV_MigrateMulti)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateMulti
 - 2026-12-09 19:08&nbsp;&nbsp; [从 POT 迁移到 NNCF](/2034_Tools_OV_MigratePOT)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigratePOT

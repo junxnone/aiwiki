@@ -1986,6 +1986,7 @@
     - [YOLO 检测量化](/1913_Tools_OV_QuantYOLO)
     - [RAG 应用](/1982_Tools_OV_RAG)
     - [冗余结构消除](/1864_Tools_OV_RedundantElim)
+    - [已移除功能速查](/2037_Tools_OV_RemovedFeatures)
     - [常见运行错误](/1926_Tools_OV_RuntimeErrors)
     - [SGX 与可信执行](/1949_Tools_OV_SGXTEE)
     - [异步分类示例](/2012_Tools_OV_SampleAsyncClassify)
@@ -2125,4 +2126,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1909571209</sub></kbd>
+<kbd><sub>@1910141209</sub></kbd>

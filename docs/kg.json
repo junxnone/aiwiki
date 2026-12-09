@@ -10396,6 +10396,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools OV RemovedFeatures",
+      "group": 3,
+      "title": "已移除功能速查",
+      "url": "https://junxnone.github.io/aiwiki/#/2037_Tools_OV_RemovedFeatures",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -21575,6 +21584,13 @@
     {
       "source": "aiwiki Tools OV",
       "target": "aiwiki Tools OV MigrateOMZ",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV RemovedFeatures",
       "value": 3,
       "visible": true,
       "expand": true
