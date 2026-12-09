@@ -1809,6 +1809,16 @@
 
 #### **Updated**
 
+- 2026-12-09 17:24&nbsp;&nbsp; [滤波内部：FilterEngine、filter2D 与边界处理](/1806_OpenCV_ImgProc_Filter)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Filter
+- 2026-12-09 17:24&nbsp;&nbsp; [性能分析方法：Roofline、微基准与收益验证](/1805_OpenCV_Profile_Method)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Profile :bookmark:Method
+- 2026-12-09 17:24&nbsp;&nbsp; [性能分析工具：perf、VTune、Valgrind 与 OpenCV trace](/1804_OpenCV_Profile_Tools)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Profile :bookmark:Tools
+- 2026-12-09 17:24&nbsp;&nbsp; [与 PyTorch、Eigen 的零拷贝互操作](/1803_OpenCV_Core_Interop)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Interop
+- 2026-12-09 17:24&nbsp;&nbsp; [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](/1802_OpenCV_Core_Numeric)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Numeric
+- 2026-12-09 17:24&nbsp;&nbsp; [通用设施：Algorithm、FileStorage 与 TickMeter](/1801_OpenCV_Core_Utility)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Utility
+- 2026-12-09 17:24&nbsp;&nbsp; [接口抽象：InputArray、类型系统与 MatExpr](/1800_OpenCV_Core_InputArray)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:InputArray
+- 2026-12-09 17:24&nbsp;&nbsp; [Mat 内存模型：头与数据分离、step、分配器与 TLS](/1799_OpenCV_Core_Mat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Mat
+- 2026-12-09 17:24&nbsp;&nbsp; [发行与分发：Python wheel、静态库与许可证](/1798_OpenCV_Build_Release)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Release
+- 2026-12-09 17:23&nbsp;&nbsp; [用 gdb 与 lldb 调试 OpenCV 内部](/1797_OpenCV_Build_Debug)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Debug
 - 2026-12-09 17:23&nbsp;&nbsp; [跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V](/1796_OpenCV_Build_Platform)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Platform
 - 2026-12-09 17:23&nbsp;&nbsp; [后端编译：CUDA、IPP MKL OpenVINO、OpenCL Vulkan](/1795_OpenCV_Build_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Backend
 - 2026-12-09 17:23&nbsp;&nbsp; [模块系统：目录规范、CMake 函数与新增模块](/1794_OpenCV_Build_Module)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Module
@@ -1852,16 +1862,6 @@
 - 2026-12-08 18:47&nbsp;&nbsp; [形态学、直方图与积分图的优化](/1809_OpenCV_ImgProc_Morph)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Morph
 - 2026-12-08 18:46&nbsp;&nbsp; [颜色与点运算：cvtColor、LUT 与 convertScaleAbs](/1808_OpenCV_ImgProc_ColorLUT)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:ColorLUT
 - 2026-12-08 18:46&nbsp;&nbsp; [几何变换内部：resize、warpAffine、remap 与定点插值表](/1807_OpenCV_ImgProc_Warp)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Warp
-- 2026-12-08 18:46&nbsp;&nbsp; [滤波内部：FilterEngine、filter2D 与边界处理](/1806_OpenCV_ImgProc_Filter)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Filter
-- 2026-12-08 18:46&nbsp;&nbsp; [性能分析方法：Roofline、微基准与收益验证](/1805_OpenCV_Profile_Method)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Profile :bookmark:Method
-- 2026-12-08 18:46&nbsp;&nbsp; [性能分析工具：perf、VTune、Valgrind 与 OpenCV trace](/1804_OpenCV_Profile_Tools)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Profile :bookmark:Tools
-- 2026-12-08 18:46&nbsp;&nbsp; [与 PyTorch、Eigen 的零拷贝互操作](/1803_OpenCV_Core_Interop)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Interop
-- 2026-12-08 18:46&nbsp;&nbsp; [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](/1802_OpenCV_Core_Numeric)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Numeric
-- 2026-12-08 18:46&nbsp;&nbsp; [通用设施：Algorithm、FileStorage 与 TickMeter](/1801_OpenCV_Core_Utility)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Utility
-- 2026-12-08 18:45&nbsp;&nbsp; [接口抽象：InputArray、类型系统与 MatExpr](/1800_OpenCV_Core_InputArray)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:InputArray
-- 2026-12-08 18:45&nbsp;&nbsp; [Mat 内存模型：头与数据分离、step、分配器与 TLS](/1799_OpenCV_Core_Mat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Mat
-- 2026-12-08 18:45&nbsp;&nbsp; [发行与分发：Python wheel、静态库与许可证](/1798_OpenCV_Build_Release)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Release
-- 2026-12-08 18:45&nbsp;&nbsp; [用 gdb 与 lldb 调试 OpenCV 内部](/1797_OpenCV_Build_Debug)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Debug
 - 2026-12-08 18:44&nbsp;&nbsp; [数值与精度：浮点、定点、饱和与 bit-exact](/1787_OpenCV_Prerequisite_Numeric)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Numeric
 - 2026-12-08 16:12&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
 - 2026-12-08 16:12&nbsp;&nbsp; [质量保障：Sanitizer、覆盖率、fuzz 与 CI](/1785_OpenCV_Test_Quality)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Quality
