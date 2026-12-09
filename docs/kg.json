@@ -9901,6 +9901,33 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools OV RAG",
+      "group": 3,
+      "title": "RAG 应用",
+      "url": "https://junxnone.github.io/aiwiki/#/1982_Tools_OV_RAG",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV AgentTools",
+      "group": 3,
+      "title": "Agent 与工具调用",
+      "url": "https://junxnone.github.io/aiwiki/#/1983_Tools_OV_AgentTools",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV MCP",
+      "group": 3,
+      "title": "MCP 集成",
+      "url": "https://junxnone.github.io/aiwiki/#/1984_Tools_OV_MCP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki Tools OV Chatbot",
       "group": 3,
       "title": "聊天机器人",
@@ -9910,10 +9937,64 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools OV LangChain",
+      "group": 3,
+      "title": "LangChain 集成",
+      "url": "https://junxnone.github.io/aiwiki/#/1986_Tools_OV_LangChain",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV LlamaIndex",
+      "group": 3,
+      "title": "LlamaIndex 集成",
+      "url": "https://junxnone.github.io/aiwiki/#/1987_Tools_OV_LlamaIndex",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki Tools OV OVMSVision",
       "group": 3,
       "title": "视觉模型部署",
       "url": "https://junxnone.github.io/aiwiki/#/1988_Tools_OV_OVMSVision",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV LLMServing",
+      "group": 3,
+      "title": "LLM 服务部署",
+      "url": "https://junxnone.github.io/aiwiki/#/1989_Tools_OV_LLMServing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV OVMSVersions",
+      "group": 3,
+      "title": "多模型与版本管理",
+      "url": "https://junxnone.github.io/aiwiki/#/1990_Tools_OV_OVMSVersions",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV OVMSEmbed",
+      "group": 3,
+      "title": "嵌入与重排服务",
+      "url": "https://junxnone.github.io/aiwiki/#/1991_Tools_OV_OVMSEmbed",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV OVMSImageAudio",
+      "group": 3,
+      "title": "图像与语音服务",
+      "url": "https://junxnone.github.io/aiwiki/#/1992_Tools_OV_OVMSImageAudio",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -20719,6 +20800,27 @@
     },
     {
       "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV RAG",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV AgentTools",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV MCP",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
       "target": "aiwiki Tools OV Chatbot",
       "value": 3,
       "visible": true,
@@ -20726,7 +20828,49 @@
     },
     {
       "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV LangChain",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV LlamaIndex",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
       "target": "aiwiki Tools OV OVMSVision",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV LLMServing",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OVMSVersions",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OVMSEmbed",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OVMSImageAudio",
       "value": 3,
       "visible": true,
       "expand": true

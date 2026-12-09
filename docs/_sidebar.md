@@ -1850,6 +1850,7 @@
     - [精度与性能取舍](/1917_Tools_OV_AccPerfTradeoff)
     - [带精度控制的量化](/1902_Tools_OV_AccuracyAware)
     - [精度问题排查](/1925_Tools_OV_AccuracyDebug)
+    - [Agent 与工具调用](/1983_Tools_OV_AgentTools)
     - [自动批处理](/1882_Tools_OV_AutoBatch)
     - [CPU 设备详解](/1879_Tools_OV_CPUDevice)
     - [CPU 线程调度](/1932_Tools_OV_CPUThreading)
@@ -1904,12 +1905,16 @@
     - [GPU 上跑 LLM](/1976_Tools_OV_LLMOnGPU)
     - [NPU 上跑 LLM](/1977_Tools_OV_LLMOnNPU)
     - [LLMPipeline 详解](/1956_Tools_OV_LLMPipeline)
+    - [LLM 服务部署](/1989_Tools_OV_LLMServing)
+    - [LangChain 集成](/1986_Tools_OV_LangChain)
     - [延迟优化](/1918_Tools_OV_LatencyOpt)
     - [Layout API](/1866_Tools_OV_LayoutAPI)
     - [Level Zero 后端](/1939_Tools_OV_LevelZero)
+    - [LlamaIndex 集成](/1987_Tools_OV_LlamaIndex)
     - [日志与错误处理](/1878_Tools_OV_Logging)
     - [长上下文与内存](/1978_Tools_OV_LongContext)
     - [LoRA 修正](/1909_Tools_OV_LoraCorrection)
+    - [MCP 集成](/1984_Tools_OV_MCP)
     - [微缩格式 MX 量化](/1906_Tools_OV_MXFormat)
     - [内存占用优化](/1921_Tools_OV_MemoryOpt)
     - [本地分发与最小体积](/1895_Tools_OV_MinFootprint)
@@ -1925,6 +1930,9 @@
     - [NV12 输入](/1888_Tools_OV_NV12)
     - [Node.js 绑定](/1894_Tools_OV_NodeJS)
     - [Open Model Zoo 迁移](/1873_Tools_OV_OMZ)
+    - [嵌入与重排服务](/1991_Tools_OV_OVMSEmbed)
+    - [图像与语音服务](/1992_Tools_OV_OVMSImageAudio)
+    - [多模型与版本管理](/1990_Tools_OV_OVMSVersions)
     - [视觉模型部署](/1988_Tools_OV_OVMSVision)
     - [算子支持查询](/1931_Tools_OV_OpSupport)
     - [Opset 算子集](/1869_Tools_OV_Opset)
@@ -1948,6 +1956,7 @@
     - [量化精度评估](/1901_Tools_OV_QuantEval)
     - [语音模型量化](/1915_Tools_OV_QuantSpeech)
     - [YOLO 检测量化](/1913_Tools_OV_QuantYOLO)
+    - [RAG 应用](/1982_Tools_OV_RAG)
     - [冗余结构消除](/1864_Tools_OV_RedundantElim)
     - [常见运行错误](/1926_Tools_OV_RuntimeErrors)
     - [SGX 与可信执行](/1949_Tools_OV_SGXTEE)
@@ -2072,4 +2081,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1903341209</sub></kbd>
+<kbd><sub>@1904361209</sub></kbd>

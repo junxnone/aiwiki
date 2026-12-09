@@ -4,8 +4,17 @@
 
 #### **Created**
 
+- 2026-12-09 19:02&nbsp;&nbsp; [图像与语音服务](/1992_Tools_OV_OVMSImageAudio)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSImageAudio
+- 2026-12-09 19:02&nbsp;&nbsp; [嵌入与重排服务](/1991_Tools_OV_OVMSEmbed)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSEmbed
+- 2026-12-09 19:02&nbsp;&nbsp; [多模型与版本管理](/1990_Tools_OV_OVMSVersions)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSVersions
+- 2026-12-09 19:02&nbsp;&nbsp; [LLM 服务部署](/1989_Tools_OV_LLMServing)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMServing
 - 2026-12-09 19:02&nbsp;&nbsp; [视觉模型部署](/1988_Tools_OV_OVMSVision)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSVision
+- 2026-12-09 19:02&nbsp;&nbsp; [LlamaIndex 集成](/1987_Tools_OV_LlamaIndex)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LlamaIndex
+- 2026-12-09 19:02&nbsp;&nbsp; [LangChain 集成](/1986_Tools_OV_LangChain)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LangChain
 - 2026-12-09 19:02&nbsp;&nbsp; [聊天机器人](/1985_Tools_OV_Chatbot)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Chatbot
+- 2026-12-09 19:01&nbsp;&nbsp; [MCP 集成](/1984_Tools_OV_MCP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MCP
+- 2026-12-09 19:01&nbsp;&nbsp; [Agent 与工具调用](/1983_Tools_OV_AgentTools)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AgentTools
+- 2026-12-09 19:01&nbsp;&nbsp; [RAG 应用](/1982_Tools_OV_RAG)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RAG
 - 2026-12-09 19:00&nbsp;&nbsp; [genai-cli 导出](/1981_Tools_OV_GenAICLI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenAICLI
 - 2026-12-09 19:00&nbsp;&nbsp; [加密模型部署](/1980_Tools_OV_EncryptedDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EncryptedDeploy
 - 2026-12-09 18:59&nbsp;&nbsp; [GGUF 模型支持](/1979_Tools_OV_GGUF)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GGUF
@@ -1953,8 +1962,17 @@
 
 #### **Updated**
 
+- 2026-12-09 19:02&nbsp;&nbsp; [图像与语音服务](/1992_Tools_OV_OVMSImageAudio)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSImageAudio
+- 2026-12-09 19:02&nbsp;&nbsp; [嵌入与重排服务](/1991_Tools_OV_OVMSEmbed)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSEmbed
+- 2026-12-09 19:02&nbsp;&nbsp; [多模型与版本管理](/1990_Tools_OV_OVMSVersions)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSVersions
+- 2026-12-09 19:02&nbsp;&nbsp; [LLM 服务部署](/1989_Tools_OV_LLMServing)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMServing
 - 2026-12-09 19:02&nbsp;&nbsp; [视觉模型部署](/1988_Tools_OV_OVMSVision)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSVision
+- 2026-12-09 19:02&nbsp;&nbsp; [LlamaIndex 集成](/1987_Tools_OV_LlamaIndex)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LlamaIndex
+- 2026-12-09 19:02&nbsp;&nbsp; [LangChain 集成](/1986_Tools_OV_LangChain)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LangChain
 - 2026-12-09 19:02&nbsp;&nbsp; [聊天机器人](/1985_Tools_OV_Chatbot)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Chatbot
+- 2026-12-09 19:01&nbsp;&nbsp; [MCP 集成](/1984_Tools_OV_MCP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MCP
+- 2026-12-09 19:01&nbsp;&nbsp; [Agent 与工具调用](/1983_Tools_OV_AgentTools)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AgentTools
+- 2026-12-09 19:01&nbsp;&nbsp; [RAG 应用](/1982_Tools_OV_RAG)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RAG
 - 2026-12-09 19:00&nbsp;&nbsp; [genai-cli 导出](/1981_Tools_OV_GenAICLI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenAICLI
 - 2026-12-09 19:00&nbsp;&nbsp; [加密模型部署](/1980_Tools_OV_EncryptedDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EncryptedDeploy
 - 2026-12-09 18:59&nbsp;&nbsp; [GGUF 模型支持](/1979_Tools_OV_GGUF)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GGUF
