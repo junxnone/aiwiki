@@ -4,6 +4,19 @@
 
 #### **Created**
 
+- 2026-12-09 17:41&nbsp;&nbsp; [HuggingFace 上的 OpenVINO 模型库](/1852_Tools_OV_HFModels)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:HFModels
+- 2026-12-09 17:41&nbsp;&nbsp; [官方示例总览](/1851_Tools_OV_Samples)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Samples
+- 2026-12-09 17:41&nbsp;&nbsp; [常见安装报错](/1850_Tools_OV_InstallErrors)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:InstallErrors
+- 2026-12-09 17:41&nbsp;&nbsp; [C 与 C++ 工程搭建](/1849_Tools_OV_CppProject)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CppProject
+- 2026-12-09 17:41&nbsp;&nbsp; [从源码编译](/1848_Tools_OV_Build)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Build
+- 2026-12-09 17:41&nbsp;&nbsp; [WSL2 使用](/1847_Tools_OV_WSL2)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WSL2
+- 2026-12-09 17:41&nbsp;&nbsp; [NPU 驱动配置](/1846_Tools_OV_NPUDriver)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUDriver
+- 2026-12-09 17:41&nbsp;&nbsp; [GPU 驱动配置](/1845_Tools_OV_GPUDriver)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUDriver
+- 2026-12-09 17:41&nbsp;&nbsp; [conda 与 brew 安装](/1844_Tools_OV_CondaBrew)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CondaBrew
+- 2026-12-09 17:41&nbsp;&nbsp; [Docker 镜像](/1843_Tools_OV_Docker)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Docker
+- 2026-12-09 17:41&nbsp;&nbsp; [术语表](/1842_Tools_OV_Glossary)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Glossary
+- 2026-12-09 17:41&nbsp;&nbsp; [版本与发布节奏](/1841_Tools_OV_Releases)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Releases
+- 2026-12-09 17:41&nbsp;&nbsp; [与其他推理框架对比](/1840_Tools_OV_Compare)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Compare
 - 2026-12-09 17:22&nbsp;&nbsp; [C++ 惯例：标准、内联、Ptr 与错误处理](/1839_OpenCV_Prerequisite_CPP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:CPP
 - 2026-12-08 18:50&nbsp;&nbsp; [社区路线：5.x 方向、跟踪上游与入门贡献点](/1838_OpenCV_Contrib_Roadmap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Roadmap
 - 2026-12-08 18:50&nbsp;&nbsp; [贡献流程：issue、PR、性能优化 PR 与许可证](/1837_OpenCV_Contrib_Process)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Process
@@ -1809,6 +1822,19 @@
 
 #### **Updated**
 
+- 2026-12-09 17:41&nbsp;&nbsp; [HuggingFace 上的 OpenVINO 模型库](/1852_Tools_OV_HFModels)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:HFModels
+- 2026-12-09 17:41&nbsp;&nbsp; [官方示例总览](/1851_Tools_OV_Samples)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Samples
+- 2026-12-09 17:41&nbsp;&nbsp; [常见安装报错](/1850_Tools_OV_InstallErrors)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:InstallErrors
+- 2026-12-09 17:41&nbsp;&nbsp; [C 与 C++ 工程搭建](/1849_Tools_OV_CppProject)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CppProject
+- 2026-12-09 17:41&nbsp;&nbsp; [从源码编译](/1848_Tools_OV_Build)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Build
+- 2026-12-09 17:41&nbsp;&nbsp; [WSL2 使用](/1847_Tools_OV_WSL2)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WSL2
+- 2026-12-09 17:41&nbsp;&nbsp; [NPU 驱动配置](/1846_Tools_OV_NPUDriver)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUDriver
+- 2026-12-09 17:41&nbsp;&nbsp; [GPU 驱动配置](/1845_Tools_OV_GPUDriver)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUDriver
+- 2026-12-09 17:41&nbsp;&nbsp; [conda 与 brew 安装](/1844_Tools_OV_CondaBrew)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CondaBrew
+- 2026-12-09 17:41&nbsp;&nbsp; [Docker 镜像](/1843_Tools_OV_Docker)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Docker
+- 2026-12-09 17:41&nbsp;&nbsp; [术语表](/1842_Tools_OV_Glossary)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Glossary
+- 2026-12-09 17:41&nbsp;&nbsp; [版本与发布节奏](/1841_Tools_OV_Releases)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Releases
+- 2026-12-09 17:41&nbsp;&nbsp; [与其他推理框架对比](/1840_Tools_OV_Compare)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Compare
 - 2026-12-09 17:29&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
 - 2026-12-09 17:28&nbsp;&nbsp; [C++ 惯例：标准、内联、Ptr 与错误处理](/1839_OpenCV_Prerequisite_CPP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:CPP
 - 2026-12-09 17:28&nbsp;&nbsp; [社区路线：5.x 方向、跟踪上游与入门贡献点](/1838_OpenCV_Contrib_Roadmap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Roadmap

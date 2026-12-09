@@ -8623,6 +8623,123 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools OV Compare",
+      "group": 3,
+      "title": "与其他推理框架对比",
+      "url": "https://junxnone.github.io/aiwiki/#/1840_Tools_OV_Compare",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Releases",
+      "group": 3,
+      "title": "版本与发布节奏",
+      "url": "https://junxnone.github.io/aiwiki/#/1841_Tools_OV_Releases",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Glossary",
+      "group": 3,
+      "title": "术语表",
+      "url": "https://junxnone.github.io/aiwiki/#/1842_Tools_OV_Glossary",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Docker",
+      "group": 3,
+      "title": "Docker 镜像",
+      "url": "https://junxnone.github.io/aiwiki/#/1843_Tools_OV_Docker",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV CondaBrew",
+      "group": 3,
+      "title": "conda 与 brew 安装",
+      "url": "https://junxnone.github.io/aiwiki/#/1844_Tools_OV_CondaBrew",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV GPUDriver",
+      "group": 3,
+      "title": "GPU 驱动配置",
+      "url": "https://junxnone.github.io/aiwiki/#/1845_Tools_OV_GPUDriver",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV NPUDriver",
+      "group": 3,
+      "title": "NPU 驱动配置",
+      "url": "https://junxnone.github.io/aiwiki/#/1846_Tools_OV_NPUDriver",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV WSL2",
+      "group": 3,
+      "title": "WSL2 使用",
+      "url": "https://junxnone.github.io/aiwiki/#/1847_Tools_OV_WSL2",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Build",
+      "group": 3,
+      "title": "从源码编译",
+      "url": "https://junxnone.github.io/aiwiki/#/1848_Tools_OV_Build",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV CppProject",
+      "group": 3,
+      "title": "C 与 C++ 工程搭建",
+      "url": "https://junxnone.github.io/aiwiki/#/1849_Tools_OV_CppProject",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV InstallErrors",
+      "group": 3,
+      "title": "常见安装报错",
+      "url": "https://junxnone.github.io/aiwiki/#/1850_Tools_OV_InstallErrors",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Samples",
+      "group": 3,
+      "title": "官方示例总览",
+      "url": "https://junxnone.github.io/aiwiki/#/1851_Tools_OV_Samples",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV HFModels",
+      "group": 3,
+      "title": "HuggingFace 上的 OpenVINO 模型库",
+      "url": "https://junxnone.github.io/aiwiki/#/1852_Tools_OV_HFModels",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -18423,6 +18540,97 @@
     {
       "source": "aiwiki Tools OV",
       "target": "aiwiki Tools OV AsyncInfer",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Compare",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Releases",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Glossary",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Docker",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV CondaBrew",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV GPUDriver",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV NPUDriver",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV WSL2",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Build",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV CppProject",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV InstallErrors",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Samples",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV HFModels",
       "value": 3,
       "visible": true,
       "expand": true

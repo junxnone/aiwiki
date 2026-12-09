@@ -1829,6 +1829,19 @@
     - [Workbench](/0178_Tools_OV_Workbench)
     - [DevCloud](/0179_Tools_OV_DevCloud)
     - [~~POT~~](/0177_Tools_OV_POT)
+    - [从源码编译](/1848_Tools_OV_Build)
+    - [与其他推理框架对比](/1840_Tools_OV_Compare)
+    - [conda 与 brew 安装](/1844_Tools_OV_CondaBrew)
+    - [C 与 C++ 工程搭建](/1849_Tools_OV_CppProject)
+    - [Docker 镜像](/1843_Tools_OV_Docker)
+    - [GPU 驱动配置](/1845_Tools_OV_GPUDriver)
+    - [术语表](/1842_Tools_OV_Glossary)
+    - [HuggingFace 上的 OpenVINO 模型库](/1852_Tools_OV_HFModels)
+    - [常见安装报错](/1850_Tools_OV_InstallErrors)
+    - [NPU 驱动配置](/1846_Tools_OV_NPUDriver)
+    - [版本与发布节奏](/1841_Tools_OV_Releases)
+    - [官方示例总览](/1851_Tools_OV_Samples)
+    - [WSL2 使用](/1847_Tools_OV_WSL2)
 - [工具与框架](/0415_Tools)
   - [timm 与 torchvision 模型库](/1680_Tools_timm)
   - [Jetson 平台与 TensorRT](/1751_Tools_Jetson_TensorRT)
@@ -1928,4 +1941,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1729531209</sub></kbd>
+<kbd><sub>@1742511209</sub></kbd>
