@@ -4,6 +4,30 @@
 
 #### **Created**
 
+- 2026-12-09 18:46&nbsp;&nbsp; [Ubuntu Snap 集成](/1897_Tools_OV_Snap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Snap
+- 2026-12-09 18:46&nbsp;&nbsp; [条件编译裁剪](/1896_Tools_OV_SelectiveBuild)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SelectiveBuild
+- 2026-12-09 18:46&nbsp;&nbsp; [本地分发与最小体积](/1895_Tools_OV_MinFootprint)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MinFootprint
+- 2026-12-09 18:46&nbsp;&nbsp; [Node.js 绑定](/1894_Tools_OV_NodeJS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NodeJS
+- 2026-12-09 18:46&nbsp;&nbsp; [C++ 应用集成](/1893_Tools_OV_CppIntegration)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CppIntegration
+- 2026-12-09 18:46&nbsp;&nbsp; [NPU 批处理](/1892_Tools_OV_NPUBatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUBatch
+- 2026-12-09 18:46&nbsp;&nbsp; [NPU Remote Tensor](/1891_Tools_OV_NPURemoteTensor)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPURemoteTensor
+- 2026-12-09 18:46&nbsp;&nbsp; [GPU Remote Tensor](/1890_Tools_OV_GPURemoteTensor)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPURemoteTensor
+- 2026-12-09 18:46&nbsp;&nbsp; [torchvision 预处理转换](/1889_Tools_OV_TVPreprocess)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TVPreprocess
+- 2026-12-09 18:46&nbsp;&nbsp; [NV12 输入](/1888_Tools_OV_NV12)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NV12
+- 2026-12-09 18:46&nbsp;&nbsp; [颜色空间转换](/1887_Tools_OV_ColorConvert)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ColorConvert
+- 2026-12-09 18:46&nbsp;&nbsp; [预处理 API 详解](/1886_Tools_OV_PrePostAPI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PrePostAPI
+- 2026-12-09 18:46&nbsp;&nbsp; [ARM 与 Apple 芯片](/1885_Tools_OV_ARMApple)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ARMApple
+- 2026-12-09 18:46&nbsp;&nbsp; [多 GPU 使用](/1884_Tools_OV_MultiGPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MultiGPU
+- 2026-12-09 18:46&nbsp;&nbsp; [精度提示](/1883_Tools_OV_PrecisionHint)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PrecisionHint
+- 2026-12-09 18:46&nbsp;&nbsp; [自动批处理](/1882_Tools_OV_AutoBatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AutoBatch
+- 2026-12-09 18:46&nbsp;&nbsp; [NPU 设备详解](/1881_Tools_OV_NPUDevice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUDevice
+- 2026-12-09 18:46&nbsp;&nbsp; [GPU 设备详解](/1880_Tools_OV_GPUDevice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUDevice
+- 2026-12-09 18:46&nbsp;&nbsp; [CPU 设备详解](/1879_Tools_OV_CPUDevice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CPUDevice
+- 2026-12-09 18:46&nbsp;&nbsp; [日志与错误处理](/1878_Tools_OV_Logging)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Logging
+- 2026-12-09 18:46&nbsp;&nbsp; [属性查询与设置](/1877_Tools_OV_Properties)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Properties
+- 2026-12-09 18:46&nbsp;&nbsp; [有状态模型](/1876_Tools_OV_Stateful)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Stateful
+- 2026-12-09 18:46&nbsp;&nbsp; [Tensor 与零拷贝](/1875_Tools_OV_TensorZeroCopy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TensorZeroCopy
+- 2026-12-09 18:46&nbsp;&nbsp; [InferRequest 详解](/1874_Tools_OV_InferRequest)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:InferRequest
 - 2026-12-09 18:43&nbsp;&nbsp; [Open Model Zoo 迁移](/1873_Tools_OV_OMZ)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OMZ
 - 2026-12-09 18:43&nbsp;&nbsp; [Optimum Intel 导出](/1872_Tools_OV_OptimumExport)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OptimumExport
 - 2026-12-09 18:43&nbsp;&nbsp; [HuggingFace 模型获取](/1871_Tools_OV_HFDownload)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:HFDownload
@@ -1843,6 +1867,30 @@
 
 #### **Updated**
 
+- 2026-12-09 18:46&nbsp;&nbsp; [Ubuntu Snap 集成](/1897_Tools_OV_Snap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Snap
+- 2026-12-09 18:46&nbsp;&nbsp; [条件编译裁剪](/1896_Tools_OV_SelectiveBuild)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SelectiveBuild
+- 2026-12-09 18:46&nbsp;&nbsp; [本地分发与最小体积](/1895_Tools_OV_MinFootprint)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MinFootprint
+- 2026-12-09 18:46&nbsp;&nbsp; [Node.js 绑定](/1894_Tools_OV_NodeJS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NodeJS
+- 2026-12-09 18:46&nbsp;&nbsp; [C++ 应用集成](/1893_Tools_OV_CppIntegration)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CppIntegration
+- 2026-12-09 18:46&nbsp;&nbsp; [NPU 批处理](/1892_Tools_OV_NPUBatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUBatch
+- 2026-12-09 18:46&nbsp;&nbsp; [NPU Remote Tensor](/1891_Tools_OV_NPURemoteTensor)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPURemoteTensor
+- 2026-12-09 18:46&nbsp;&nbsp; [GPU Remote Tensor](/1890_Tools_OV_GPURemoteTensor)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPURemoteTensor
+- 2026-12-09 18:46&nbsp;&nbsp; [torchvision 预处理转换](/1889_Tools_OV_TVPreprocess)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TVPreprocess
+- 2026-12-09 18:46&nbsp;&nbsp; [NV12 输入](/1888_Tools_OV_NV12)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NV12
+- 2026-12-09 18:46&nbsp;&nbsp; [颜色空间转换](/1887_Tools_OV_ColorConvert)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ColorConvert
+- 2026-12-09 18:46&nbsp;&nbsp; [预处理 API 详解](/1886_Tools_OV_PrePostAPI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PrePostAPI
+- 2026-12-09 18:46&nbsp;&nbsp; [ARM 与 Apple 芯片](/1885_Tools_OV_ARMApple)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ARMApple
+- 2026-12-09 18:46&nbsp;&nbsp; [多 GPU 使用](/1884_Tools_OV_MultiGPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MultiGPU
+- 2026-12-09 18:46&nbsp;&nbsp; [精度提示](/1883_Tools_OV_PrecisionHint)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PrecisionHint
+- 2026-12-09 18:46&nbsp;&nbsp; [自动批处理](/1882_Tools_OV_AutoBatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AutoBatch
+- 2026-12-09 18:46&nbsp;&nbsp; [NPU 设备详解](/1881_Tools_OV_NPUDevice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUDevice
+- 2026-12-09 18:46&nbsp;&nbsp; [GPU 设备详解](/1880_Tools_OV_GPUDevice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUDevice
+- 2026-12-09 18:46&nbsp;&nbsp; [CPU 设备详解](/1879_Tools_OV_CPUDevice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CPUDevice
+- 2026-12-09 18:46&nbsp;&nbsp; [日志与错误处理](/1878_Tools_OV_Logging)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Logging
+- 2026-12-09 18:46&nbsp;&nbsp; [属性查询与设置](/1877_Tools_OV_Properties)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Properties
+- 2026-12-09 18:46&nbsp;&nbsp; [有状态模型](/1876_Tools_OV_Stateful)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Stateful
+- 2026-12-09 18:46&nbsp;&nbsp; [Tensor 与零拷贝](/1875_Tools_OV_TensorZeroCopy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TensorZeroCopy
+- 2026-12-09 18:46&nbsp;&nbsp; [InferRequest 详解](/1874_Tools_OV_InferRequest)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:InferRequest
 - 2026-12-09 18:43&nbsp;&nbsp; [Open Model Zoo 迁移](/1873_Tools_OV_OMZ)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OMZ
 - 2026-12-09 18:43&nbsp;&nbsp; [Optimum Intel 导出](/1872_Tools_OV_OptimumExport)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OptimumExport
 - 2026-12-09 18:43&nbsp;&nbsp; [HuggingFace 模型获取](/1871_Tools_OV_HFDownload)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:HFDownload

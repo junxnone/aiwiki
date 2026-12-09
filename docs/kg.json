@@ -8929,6 +8929,222 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools OV InferRequest",
+      "group": 3,
+      "title": "InferRequest 详解",
+      "url": "https://junxnone.github.io/aiwiki/#/1874_Tools_OV_InferRequest",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV TensorZeroCopy",
+      "group": 3,
+      "title": "Tensor 与零拷贝",
+      "url": "https://junxnone.github.io/aiwiki/#/1875_Tools_OV_TensorZeroCopy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Stateful",
+      "group": 3,
+      "title": "有状态模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1876_Tools_OV_Stateful",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Properties",
+      "group": 3,
+      "title": "属性查询与设置",
+      "url": "https://junxnone.github.io/aiwiki/#/1877_Tools_OV_Properties",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Logging",
+      "group": 3,
+      "title": "日志与错误处理",
+      "url": "https://junxnone.github.io/aiwiki/#/1878_Tools_OV_Logging",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV CPUDevice",
+      "group": 3,
+      "title": "CPU 设备详解",
+      "url": "https://junxnone.github.io/aiwiki/#/1879_Tools_OV_CPUDevice",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV GPUDevice",
+      "group": 3,
+      "title": "GPU 设备详解",
+      "url": "https://junxnone.github.io/aiwiki/#/1880_Tools_OV_GPUDevice",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV NPUDevice",
+      "group": 3,
+      "title": "NPU 设备详解",
+      "url": "https://junxnone.github.io/aiwiki/#/1881_Tools_OV_NPUDevice",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV AutoBatch",
+      "group": 3,
+      "title": "自动批处理",
+      "url": "https://junxnone.github.io/aiwiki/#/1882_Tools_OV_AutoBatch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV PrecisionHint",
+      "group": 3,
+      "title": "精度提示",
+      "url": "https://junxnone.github.io/aiwiki/#/1883_Tools_OV_PrecisionHint",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV MultiGPU",
+      "group": 3,
+      "title": "多 GPU 使用",
+      "url": "https://junxnone.github.io/aiwiki/#/1884_Tools_OV_MultiGPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ARMApple",
+      "group": 3,
+      "title": "ARM 与 Apple 芯片",
+      "url": "https://junxnone.github.io/aiwiki/#/1885_Tools_OV_ARMApple",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV PrePostAPI",
+      "group": 3,
+      "title": "预处理 API 详解",
+      "url": "https://junxnone.github.io/aiwiki/#/1886_Tools_OV_PrePostAPI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ColorConvert",
+      "group": 3,
+      "title": "颜色空间转换",
+      "url": "https://junxnone.github.io/aiwiki/#/1887_Tools_OV_ColorConvert",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV NV12",
+      "group": 3,
+      "title": "NV12 输入",
+      "url": "https://junxnone.github.io/aiwiki/#/1888_Tools_OV_NV12",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV TVPreprocess",
+      "group": 3,
+      "title": "torchvision 预处理转换",
+      "url": "https://junxnone.github.io/aiwiki/#/1889_Tools_OV_TVPreprocess",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV GPURemoteTensor",
+      "group": 3,
+      "title": "GPU Remote Tensor",
+      "url": "https://junxnone.github.io/aiwiki/#/1890_Tools_OV_GPURemoteTensor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV NPURemoteTensor",
+      "group": 3,
+      "title": "NPU Remote Tensor",
+      "url": "https://junxnone.github.io/aiwiki/#/1891_Tools_OV_NPURemoteTensor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV NPUBatch",
+      "group": 3,
+      "title": "NPU 批处理",
+      "url": "https://junxnone.github.io/aiwiki/#/1892_Tools_OV_NPUBatch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV CppIntegration",
+      "group": 3,
+      "title": "C++ 应用集成",
+      "url": "https://junxnone.github.io/aiwiki/#/1893_Tools_OV_CppIntegration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV NodeJS",
+      "group": 3,
+      "title": "Node.js 绑定",
+      "url": "https://junxnone.github.io/aiwiki/#/1894_Tools_OV_NodeJS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV MinFootprint",
+      "group": 3,
+      "title": "本地分发与最小体积",
+      "url": "https://junxnone.github.io/aiwiki/#/1895_Tools_OV_MinFootprint",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV SelectiveBuild",
+      "group": 3,
+      "title": "条件编译裁剪",
+      "url": "https://junxnone.github.io/aiwiki/#/1896_Tools_OV_SelectiveBuild",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Snap",
+      "group": 3,
+      "title": "Ubuntu Snap 集成",
+      "url": "https://junxnone.github.io/aiwiki/#/1897_Tools_OV_Snap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -18967,6 +19183,174 @@
     {
       "source": "aiwiki Tools OV",
       "target": "aiwiki Tools OV OMZ",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV InferRequest",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV TensorZeroCopy",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Stateful",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Properties",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Logging",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV CPUDevice",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV GPUDevice",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV NPUDevice",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV AutoBatch",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV PrecisionHint",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV MultiGPU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ARMApple",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV PrePostAPI",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ColorConvert",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV NV12",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV TVPreprocess",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV GPURemoteTensor",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV NPURemoteTensor",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV NPUBatch",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV CppIntegration",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV NodeJS",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV MinFootprint",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV SelectiveBuild",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Snap",
       "value": 3,
       "visible": true,
       "expand": true
