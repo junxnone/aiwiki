@@ -3,7 +3,7 @@
 | Title     | OpenCV Build Module                                    |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:45:13Z`                                 |
-| Updated @ | `2026-12-08T10:45:13Z`                                 |
+| Updated @ | `2026-12-09T09:23:36Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1794) |
 
@@ -15,7 +15,7 @@ OpenCV 的所有功能都组织成「模块」，每个模块有统一的目录�
 `CMakeLists.txt`，也才能新增一个模块（无论放进主仓库还是放进 contrib）。本文讲四件事：模块目录规范与 `opencv_`
 前缀、`ocv_define_module` 等自带 CMake 函数、新增模块的完整流程、可选依赖与 `HAVE_` 条件编译。源码为
 4.15-dev。路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)，构建流程见 [CMake
-构建：流程、选项、依赖与排查](@C1)。
+构建：流程、选项、依赖与排查](1793_OpenCV_Build_CMake.md)。
 
 ## 目录规范与 opencv\_ 前缀
 
@@ -40,7 +40,7 @@ modules/photo/
     里依赖其他模块要写目标名（`opencv_imgproc`），用 `${the_module}` 引用当前模块目标。
   - 头文件放在 `include/opencv2/<模块名>/` 下，用户这样包含：`#include
     <opencv2/photo.hpp>`。文件名含 `private` 的头文件不会被安装，见 [API 边界、ABI
-    与弃用策略](@B3)。
+    与弃用策略](1791_OpenCV_Architecture_API.md)。
   - `src/` 里的文件通过 `ocv_glob_module_sources` 自动收集（递归匹配
     `src/*.cpp`、`src/*.hpp`、`src/*.h`），**新增源文件不需要改 CMake 列表**，但需要重新运行
     `cmake` 让通配符刷新。
@@ -112,7 +112,7 @@ ocv_add_samples()
 
 3.  **写公共头文件**：用 `CV_EXPORTS_W` 标记要暴露给 Python 的类和函数，把函数声明放进 `cv`
     命名空间，并在文件开头写 Doxygen 的 `@defgroup mymod`，见 [Doxygen
-    文档注释规范](@N3)。
+    文档注释规范](1836_OpenCV_Doc_Writing.md)。
 
 4.  **写测试**：`test_main.cpp` 里 `CV_TEST_MAIN("cv")`；至少写一个精度测试，见
     [精度测试写法](1782_OpenCV_Test_Accuracy.md)。
