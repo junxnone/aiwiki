@@ -3,7 +3,7 @@
 | Title     | OpenCV ImgProc ColorLUT                                |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:46:56Z`                                 |
-| Updated @ | `2026-12-08T10:46:56Z`                                 |
+| Updated @ | `2026-12-09T09:25:10Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1808) |
 
@@ -59,7 +59,8 @@ $$ Y = \\left( R \\cdot RY15 + G \\cdot GY15 + B \\cdot BY15 + 2^{14}
 
 其中：$R$、$G$、$B$ 为 8 位通道值，$RY15$、$GY15$、$BY15$ 为 15 位定点系数，加 $2^{14}$
 是四舍五入的偏置（即半个单位），$\\gg 15$ 为右移还原。整数结果可复现，所以 8 位的 `cvtColor`
-是位精确的，见 [数值与精度：浮点、定点、饱和与 bit-exact](@P3)；`float` 图像用浮点系数。
+是位精确的，见 [数值与精度：浮点、定点、饱和与
+bit-exact](1787_OpenCV_Prerequisite_Numeric.md)；`float` 图像用浮点系数。
 
 **SIMD 优化手法**：
 
@@ -77,7 +78,7 @@ $$ Y = \\left( R \\cdot RY15 + G \\cdot GY15 + B \\cdot BY15 + 2^{14}
     [为串行算子加并行](1768_OpenCV_ParallelFor_Practice.md)；
   - **减少遍历**：`cvtColor`
     内部一次读一次写，所以在流水线里要尽量把颜色转换与其他逐像素操作合在一个循环里（自己写算子时）或用
-    G-API 融合，见 [G-API 图执行框架](@L1)。
+    G-API 融合，见 [G-API 图执行框架](1828_OpenCV_GAPI_Graph.md)。
 
 **AlgorithmHint**：`cvtColor` 比较新的签名多了一个 `hint` 参数，取值
 `ALGO_HINT_DEFAULT`、`ALGO_HINT_ACCURATE`（通用、可移植的实现）、`ALGO_HINT_APPROX`（允许使用近似实现以换取速度，结果依平台而定）。在
@@ -131,7 +132,8 @@ YUV 等转换里（`color_yuv.dispatch.cpp`），`hint == ALGO_HINT_APPROX` 时�
 1.  把多个逐像素步骤合并到一个循环（融合）；
 2.  8 位数据用饱和指令，避免显式比较；
 3.  用 LUT 取代复杂函数；
-4.  保证连续内存时把多行当一行处理，减少外层循环，见 [Mat 内存模型：头与数据分离、step、分配器与 TLS](@D1)；
+4.  保证连续内存时把多行当一行处理，减少外层循环，见 [Mat 内存模型：头与数据分离、step、分配器与
+    TLS](1799_OpenCV_Core_Mat.md)；
 5.  并行的任务粒度不低于 $2^{16}$ 个元素；
 6.  位精确的路径不能随便换成近似实现，见 [多 ISA 一致性验证](1765_OpenCV_SIMD_Verification.md)。
 
