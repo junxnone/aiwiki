@@ -1872,6 +1872,7 @@
     - [扩展库打包](/1954_Tools_OV_ExtLibPack)
     - [FP8 与查找表量化](/1910_Tools_OV_FP8LUT)
     - [首次推理延迟](/1920_Tools_OV_FirstInferLatency)
+    - [前端扩展映射](/1951_Tools_OV_FrontendExt)
     - [GPU 自定义内核](/1953_Tools_OV_GPUCustomKernel)
     - [GPU 设备详解](/1880_Tools_OV_GPUDevice)
     - [GPU 动态形状](/1938_Tools_OV_GPUDynamic)
@@ -2043,4 +2044,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1858461209</sub></kbd>
+<kbd><sub>@1859041209</sub></kbd>

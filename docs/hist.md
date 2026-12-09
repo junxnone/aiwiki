@@ -8,6 +8,7 @@
 - 2026-12-09 18:56&nbsp;&nbsp; [扩展库打包](/1954_Tools_OV_ExtLibPack)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ExtLibPack
 - 2026-12-09 18:56&nbsp;&nbsp; [GPU 自定义内核](/1953_Tools_OV_GPUCustomKernel)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUCustomKernel
 - 2026-12-09 18:56&nbsp;&nbsp; [Python 自定义算子](/1952_Tools_OV_PyCustomOp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PyCustomOp
+- 2026-12-09 18:56&nbsp;&nbsp; [前端扩展映射](/1951_Tools_OV_FrontendExt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:FrontendExt
 - 2026-12-09 18:56&nbsp;&nbsp; [blob 校验与供应链](/1950_Tools_OV_SupplyChain)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SupplyChain
 - 2026-12-09 18:56&nbsp;&nbsp; [SGX 与可信执行](/1949_Tools_OV_SGXTEE)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SGXTEE
 - 2026-12-09 18:56&nbsp;&nbsp; [缓存加密](/1948_Tools_OV_CacheEncrypt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CacheEncrypt
@@ -1928,6 +1929,7 @@
 - 2026-12-09 18:56&nbsp;&nbsp; [扩展库打包](/1954_Tools_OV_ExtLibPack)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ExtLibPack
 - 2026-12-09 18:56&nbsp;&nbsp; [GPU 自定义内核](/1953_Tools_OV_GPUCustomKernel)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUCustomKernel
 - 2026-12-09 18:56&nbsp;&nbsp; [Python 自定义算子](/1952_Tools_OV_PyCustomOp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PyCustomOp
+- 2026-12-09 18:56&nbsp;&nbsp; [前端扩展映射](/1951_Tools_OV_FrontendExt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:FrontendExt
 - 2026-12-09 18:56&nbsp;&nbsp; [blob 校验与供应链](/1950_Tools_OV_SupplyChain)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SupplyChain
 - 2026-12-09 18:56&nbsp;&nbsp; [SGX 与可信执行](/1949_Tools_OV_SGXTEE)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SGXTEE
 - 2026-12-09 18:56&nbsp;&nbsp; [缓存加密](/1948_Tools_OV_CacheEncrypt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CacheEncrypt

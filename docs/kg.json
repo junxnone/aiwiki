@@ -9622,6 +9622,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools OV FrontendExt",
+      "group": 3,
+      "title": "前端扩展映射",
+      "url": "https://junxnone.github.io/aiwiki/#/1951_Tools_OV_FrontendExt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki Tools OV PyCustomOp",
       "group": 3,
       "title": "Python 自定义算子",
@@ -20235,6 +20244,13 @@
     {
       "source": "aiwiki Tools OV",
       "target": "aiwiki Tools OV SupplyChain",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV FrontendExt",
       "value": 3,
       "visible": true,
       "expand": true
