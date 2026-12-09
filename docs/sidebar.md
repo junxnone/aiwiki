@@ -354,6 +354,9 @@ mode: tree
     - @1758  # OpenCV RoadMap
     - @1665  # Mat 与 ndarray BGR 与 RGB
     - @1755  # OpenCV DNN
+      - @1830  # DNN 引擎架构：Net Layer Blob、新旧引擎与 importer
+      - @1831  # DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状
+      - @1832  # DNN 后端接入：OpenCV CPU OpenCL CUDA、OpenVINO 子图与 INT8 量化
     - @0364  # OpenCV 数据结构
     - @0426  # OpenCV 读写
       - @0361  # Image
@@ -415,6 +418,8 @@ mode: tree
         - @1779  # 把 CPU 算子改写成 OpenCL 算子
       - @0436  # TAPI - Transparent API
       - @0439  # G-API - Graph API
+        - @1828  # G-API 内部：图表达、图编译、后端与 Fluid
+        - @1829  # G-API 扩展：自定义 kernel 与后端、流水线并行
       - @0431  # OpenCV Performance Test
         - @1780  # 测试体系总览
         - @1781  # ts 测试框架
@@ -422,7 +427,68 @@ mode: tree
         - @1783  # 性能测试写法
         - @1784  # 多后端测试
         - @1785  # 质量保障
+    - 前置知识与全景
+      - @1839  # C++ 惯例：标准、内联、Ptr 与错误处理
+      - @1786  # 体系结构：cache、对齐、伪共享与多线程可见性
+      - @1787  # 数值与精度：浮点、定点、饱和与 bit-exact
+      - @1788  # 工程工具：CMake、Git 与调试入门
+      - @1789  # 版本演进与仓库分工
+      - @1790  # 模块依赖与源码目录
+      - @1791  # API 边界、ABI 与弃用策略
+      - @1792  # 运行时配置、日志与构建信息
+    - 构建系统与发行
+      - @1793  # CMake 构建：流程、选项、依赖与排查
+      - @1794  # 模块系统：目录规范、CMake 函数与新增模块
+      - @1795  # 后端编译：CUDA、IPP MKL OpenVINO、OpenCL Vulkan
+      - @1796  # 跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V
+      - @1798  # 发行与分发：Python wheel、静态库与许可证
+    - core 核心模块内部
+      - @1799  # Mat 内存模型：头与数据分离、step、分配器与 TLS
+      - @1800  # 接口抽象：InputArray、类型系统与 MatExpr
+      - @1801  # 通用设施：Algorithm、FileStorage 与 TickMeter
+      - @1802  # 数值算法：矩阵运算、DFT 与 kmeans PCA RNG
+      - @1803  # 与 PyTorch、Eigen 的零拷贝互操作
+    - 性能分析
+      - @1804  # 性能分析工具：perf、VTune、Valgrind 与 OpenCV trace
+      - @1805  # 性能分析方法：Roofline、微基准与收益验证
+    - imgproc 内部
+      - @1806  # 滤波内部：FilterEngine、filter2D 与边界处理
+      - @1807  # 几何变换内部：resize、warpAffine、remap 与定点插值表
+      - @1808  # 颜色与点运算：cvtColor、LUT 与 convertScaleAbs
+      - @1809  # 形态学、直方图与积分图的优化
+      - @1810  # 形状分析内部：findContours、矩、凸包与轮廓特征
+    - 特征 匹配与几何
+      - @1811  # 特征点内部：FAST、ORB、SIFT 与 Feature2D 接口
+      - @1812  # 匹配内部：BFMatcher、FLANN 与 matchTemplate 的 FFT 实现
+      - @1813  # 几何估计内部：RANSAC、USAC 与 Levenberg-Marquardt
+    - calib3d 标定与三维
+      - @1814  # 相机标定内部：calibrateCamera、棋盘格检测与鱼眼模型
+      - @1815  # 位姿估计内部：solvePnP 各算法与 RANSAC 重投影
+      - @1816  # 立体视觉内部：StereoBM、StereoSGBM 与 stereoRectify
+    - video objdetect photo stitching
+      - @1817  # 光流内部：calcOpticalFlowPyrLK 与 Farneback
+      - @1818  # 经典检测器：Haar 与 LBP 级联、HOGDescriptor
+      - @1819  # 标记与人脸：QRCodeDetector、ArUco 与 FaceDetectorYN
+      - @1820  # 计算摄影与拼接：photo 模块与 Stitcher 流水线
+    - IO 模块 imgcodecs videoio highgui
+      - @1821  # imgcodecs：编解码器选择、imread 参数、新增格式与安全
+      - @1822  # videoio 后端：选择、优先级、插件与新增后端
+      - @1823  # VideoCapture 与 VideoWriter：属性、编码器与硬件加速
+      - @1824  # highgui：窗口后端、GTK Qt Win32 与无头环境
+    - CUDA 与其他加速后端
+      - @1825  # CUDA 模块：cv::cuda 组成、GpuMat Stream Event 与 cudev
+      - @1826  # CUDA 算子：实现解析、多流与统一内存、优化与 PyTorch 互操作
+      - @1827  # 其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则
+    - 语言绑定与文档
+      - @1833  # Python 绑定：架构、gen2、hdr_parser 与 numpy 共享内存
+      - @1834  # Python 绑定开发：暴露新 API、GIL 与引用语义、类型存根
+      - @1835  # 其他语言绑定：Java 与 Android JNI、JavaScript 与 WebAssembly、C API
+      - @1836  # 文档开发：Doxygen 注释规范与教程示例编写
+    - 参与社区贡献
+      - @1837  # 贡献流程：issue、PR、性能优化 PR 与许可证
+      - @1838  # 社区路线：5.x 方向、跟踪上游与入门贡献点
     - @0434  # Debug OpenCV
+      - @1797  # 用 gdb 与 lldb 调试 OpenCV 内部
     - @0339  # OpenCV js
 - @0420 视觉任务 Image Tasks
   - @1628  # 视觉任务对照与选型
