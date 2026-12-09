@@ -3,7 +3,7 @@
 | Title     | Tools OV LLMPipeline                                   |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-09T10:57:39Z`                                 |
-| Updated @ | `2026-12-09T10:57:39Z`                                 |
+| Updated @ | `2026-12-09T11:09:30Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1956) |
 
@@ -56,7 +56,7 @@ flowchart LR
 
   - 首 token 延迟与预填充（处理提示）有关，之后每个 token 的速度由解码阶段决定。
   - GPU 上启用缓存减少启动时间，见 [模型缓存](0943_Tools_OV_ModelCache.md)。
-  - 更多加速手段见 [投机解码](1955_Tools_OV_SpecDecoding.md)。
+  - 更多加速手段见 [投机解码](1968_Tools_OV_SpecDecoding.md)。
 
 ## Reference
 
