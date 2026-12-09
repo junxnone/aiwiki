@@ -3,7 +3,7 @@
 | Title     | OpenCV Build Debug                                     |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:45:35Z`                                 |
-| Updated @ | `2026-12-08T10:45:35Z`                                 |
+| Updated @ | `2026-12-09T09:23:56Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1797) |
 
@@ -14,8 +14,9 @@
 OpenCV 的算子里有 SIMD
 内联、并行线程、模板展开和宏，直接单步调试体验不好。本文给出一套可操作的调试方法：怎样构建出可调试版本、怎样在断言和异常处停下、怎样看
 `Mat` 与向量寄存器、并行与 SIMD 代码怎样调。OpenCV 的整体调试入口见 [Debug
-OpenCV](0434_OpenCV_Debug.md)，gdb 基本命令见 [工程工具：CMake、Git 与调试入门](@P4)，路线见
-[OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
+OpenCV](0434_OpenCV_Debug.md)，gdb 基本命令见 [工程工具：CMake、Git
+与调试入门](1788_OpenCV_Prerequisite_Tools.md)，路线见 [OpenCV
+RoadMap](1758_OpenCV_RoadMap.md)。
 
 ## 构建可调试版本
 
@@ -29,14 +30,16 @@ OpenCV](0434_OpenCV_Debug.md)，gdb 基本命令见 [工程工具：CMake、Git 
 
   - 调 SIMD 版本的算子时用 `RelWithDebInfo`，因为 `Debug` 下 `CPU_DISPATCH` 的路径与
     Release 一致，但每个 intrinsic 包装函数不再内联，栈很深、很慢；
-  - 调试时想只保留一部分模块以加快构建，用 `BUILD_LIST`，见 [CMake 构建：流程、选项、依赖与排查](@C1)；
-  - 调试 Debug 与 Release 混用的链接错误：见 [API 边界、ABI 与弃用策略](@B3) 里的
+  - 调试时想只保留一部分模块以加快构建，用 `BUILD_LIST`，见 [CMake
+    构建：流程、选项、依赖与排查](1793_OpenCV_Build_CMake.md)；
+  - 调试 Debug 与 Release 混用的链接错误：见 [API 边界、ABI
+    与弃用策略](1791_OpenCV_Architecture_API.md) 里的
     `debug_build_guard`。
 
 ## 在断言与异常处停下
 
 OpenCV 用 `CV_Assert`、`CV_Error` 抛出 `cv::Exception`，见 [C++ 惯例：标准、内联、Ptr
-与错误处理](@P1)。
+与错误处理](1839_OpenCV_Prerequisite_CPP.md)。
 
 ``` text
 # gdb
@@ -72,7 +75,7 @@ OpenCV 用 `CV_Assert`、`CV_Error` 抛出 `cv::Exception`，见 [C++ 惯例：�
     src.data`（按字节）或 `x/8fw src.data`（按 float）。`Mat` 的 `type()`
     等方法在调试器里能不能调用取决于是否内联，可以用 `print src.flags
     & 7`（4.x，深度字段 3 位）手动取 depth；5.x 的深度字段更宽（`CV_CN_SHIFT` 为 5，掩码是
-    31），见 [版本演进与仓库分工](@B1)。
+    31），见 [版本演进与仓库分工](1789_OpenCV_Overview_Versions.md)。
   - 官方提供了 `Mat` 的 gdb pretty printer：`samples/gdb/mat_pretty_printer.py`
     与 `gdbinit`（教程
     `doc/tutorials/introduction/linux_gdb_pretty_printer`，作者给出的兼容性是
@@ -107,7 +110,8 @@ OpenCV 用 `CV_Assert`、`CV_Error` 抛出 `cv::Exception`，见 [C++ 惯例：�
     `p/x v.val` 打印；也可以写一个小函数把向量存回数组再打印，不依赖调试器对向量类型的支持。
 4.  **临时降级**：在小 case 上 `-DCPU_DISPATCH=` 置空（只用基线）重新编译，可以定位是哪一个 ISA
     版本出的问题。
-5.  **用 `OPENCV_TRACE`** 或日志确认实际走了哪个版本，见 [运行时配置、日志与构建信息](@B4)。
+5.  **用 `OPENCV_TRACE`** 或日志确认实际走了哪个版本，见
+    [运行时配置、日志与构建信息](1792_OpenCV_Config_Runtime.md)。
 
 ## 常见问题
 
