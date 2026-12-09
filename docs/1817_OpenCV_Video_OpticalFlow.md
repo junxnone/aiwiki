@@ -2,7 +2,7 @@
 Title | OpenCV Video OpticalFlow
 -- | --
 Created @ | `2026-12-08T10:48:11Z`
-Updated @| `2026-12-08T10:48:11Z`
+Updated @| `2026-12-09T09:26:09Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1817)
 
@@ -77,7 +77,7 @@ LK 只在**小位移**下成立。OpenCV 的做法是**金字塔 + 迭代**：
 
 ### 与其他稠密光流的关系
 
-`video` 模块里还有 `DISOpticalFlow`（`dis_flow.cpp`，Dense Inverse Search，速度快，适合实时）、`VariationalRefinement`（`variational_refinement.cpp`，变分精修，可叠在其他方法之后）。从精度到速度的大致顺序：深度学习方法（RAFT 等，通过 DNN 模块部署）> Farneback ≈ DIS（精度）；DIS > Farneback（速度）。选型时用同一组数据在目标硬件上实测，见 [性能分析方法](@E2)。
+`video` 模块里还有 `DISOpticalFlow`（`dis_flow.cpp`，Dense Inverse Search，速度快，适合实时）、`VariationalRefinement`（`variational_refinement.cpp`，变分精修，可叠在其他方法之后）。从精度到速度的大致顺序：深度学习方法（RAFT 等，通过 DNN 模块部署）> Farneback ≈ DIS（精度）；DIS > Farneback（速度）。选型时用同一组数据在目标硬件上实测，见 [性能分析方法](1805_OpenCV_Profile_Method.md)。
 
 ## Reference
 
