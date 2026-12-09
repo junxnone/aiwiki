@@ -2,7 +2,7 @@
 Title | Tools OV NPUBatch
 -- | --
 Created @ | `2026-12-09T10:46:48Z`
-Updated @| `2026-12-09T10:46:48Z`
+Updated @| `2026-12-09T11:09:27Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1892)
 
@@ -15,7 +15,7 @@ NPU 对批大小的处理与 CPU、GPU 不同：模型常以固定批大小编�
 
 - 模型批大小为 1 是最稳妥的情形。
 - 批大小大于 1 时，可能被自动拆分处理，或需要显式配置，视驱动与 OpenVINO 版本而定。
-- 动态批尚受限，见 [NPU 动态形状](1936_Tools_OV_NPUDynamic.md)。
+- 动态批尚受限，见 [NPU 动态形状](1943_Tools_OV_NPUDynamic.md)。
 
 ## 配置思路
 
