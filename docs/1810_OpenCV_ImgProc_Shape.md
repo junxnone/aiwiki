@@ -2,7 +2,7 @@
 Title | OpenCV ImgProc Shape
 -- | --
 Created @ | `2026-12-08T10:47:11Z`
-Updated @| `2026-12-08T10:47:11Z`
+Updated @| `2026-12-09T09:25:23Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1810)
 
@@ -50,7 +50,7 @@ for (int i = 0; i >= 0; i = hierarchy[i][0]) {      // 遍历最外层兄弟
 
 实践：
 
-1. 先把图二值化并去噪（形态学开运算），否则会得到大量碎小轮廓，见 [形态学、直方图与积分图的优化](@F4)；
+1. 先把图二值化并去噪（形态学开运算），否则会得到大量碎小轮廓，见 [形态学、直方图与积分图的优化](1809_OpenCV_ImgProc_Morph.md)；
 2. 只要外轮廓的包围框、不要层次，优先 `RETR_EXTERNAL` 或 `RETR_LIST`；
 3. 不需要全部点时用 `CHAIN_APPROX_SIMPLE`，能大幅减少点数与内存；
 4. 大图上轮廓很多时，选 `RETR_LIST` 且不要 `hierarchy` 以走并行路径；
