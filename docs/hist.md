@@ -4,6 +4,15 @@
 
 #### **Created**
 
+- 2026-12-09 19:08&nbsp;&nbsp; [从 Open Model Zoo 迁移](/2036_Tools_OV_MigrateOMZ)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateOMZ
+- 2026-12-09 19:08&nbsp;&nbsp; [从 MULTI 迁移到 AUTO](/2035_Tools_OV_MigrateMulti)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateMulti
+- 2026-12-09 19:08&nbsp;&nbsp; [从 POT 迁移到 NNCF](/2034_Tools_OV_MigratePOT)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigratePOT
+- 2026-12-09 19:08&nbsp;&nbsp; [从 mo 迁移到 ovc](/2033_Tools_OV_MigrateMO)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateMO
+- 2026-12-09 19:08&nbsp;&nbsp; [从 IE 1.0 迁移](/2032_Tools_OV_MigrateIE)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateIE
+- 2026-12-09 19:08&nbsp;&nbsp; [2026 变化](/2031_Tools_OV_Ver2026)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Ver2026
+- 2026-12-09 19:08&nbsp;&nbsp; [2025 变化](/2030_Tools_OV_Ver2025)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Ver2025
+- 2026-12-09 19:08&nbsp;&nbsp; [2023 到 2024 变化](/2029_Tools_OV_Ver2023to24)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Ver2023to24
+- 2026-12-09 19:08&nbsp;&nbsp; [2022 API 2.0 变化](/2028_Tools_OV_Ver2022)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Ver2022
 - 2026-12-09 19:06&nbsp;&nbsp; [ARM 设备部署](/2027_Tools_OV_ARMDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ARMDeploy
 - 2026-12-09 19:06&nbsp;&nbsp; [Ubuntu 服务部署](/2026_Tools_OV_UbuntuService)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:UbuntuService
 - 2026-12-09 19:06&nbsp;&nbsp; [Windows 应用部署](/2025_Tools_OV_WinAppDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WinAppDeploy
@@ -1997,6 +2006,15 @@
 
 #### **Updated**
 
+- 2026-12-09 19:08&nbsp;&nbsp; [从 Open Model Zoo 迁移](/2036_Tools_OV_MigrateOMZ)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateOMZ
+- 2026-12-09 19:08&nbsp;&nbsp; [从 MULTI 迁移到 AUTO](/2035_Tools_OV_MigrateMulti)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateMulti
+- 2026-12-09 19:08&nbsp;&nbsp; [从 POT 迁移到 NNCF](/2034_Tools_OV_MigratePOT)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigratePOT
+- 2026-12-09 19:08&nbsp;&nbsp; [从 mo 迁移到 ovc](/2033_Tools_OV_MigrateMO)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateMO
+- 2026-12-09 19:08&nbsp;&nbsp; [从 IE 1.0 迁移](/2032_Tools_OV_MigrateIE)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateIE
+- 2026-12-09 19:08&nbsp;&nbsp; [2026 变化](/2031_Tools_OV_Ver2026)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Ver2026
+- 2026-12-09 19:08&nbsp;&nbsp; [2025 变化](/2030_Tools_OV_Ver2025)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Ver2025
+- 2026-12-09 19:08&nbsp;&nbsp; [2023 到 2024 变化](/2029_Tools_OV_Ver2023to24)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Ver2023to24
+- 2026-12-09 19:08&nbsp;&nbsp; [2022 API 2.0 变化](/2028_Tools_OV_Ver2022)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Ver2022
 - 2026-12-09 19:06&nbsp;&nbsp; [ARM 设备部署](/2027_Tools_OV_ARMDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ARMDeploy
 - 2026-12-09 19:06&nbsp;&nbsp; [Ubuntu 服务部署](/2026_Tools_OV_UbuntuService)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:UbuntuService
 - 2026-12-09 19:06&nbsp;&nbsp; [Windows 应用部署](/2025_Tools_OV_WinAppDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WinAppDeploy

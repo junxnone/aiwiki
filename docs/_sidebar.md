@@ -1930,6 +1930,11 @@
     - [MCP 集成](/1984_Tools_OV_MCP)
     - [微缩格式 MX 量化](/1906_Tools_OV_MXFormat)
     - [内存占用优化](/1921_Tools_OV_MemoryOpt)
+    - [从 IE 1.0 迁移](/2032_Tools_OV_MigrateIE)
+    - [从 mo 迁移到 ovc](/2033_Tools_OV_MigrateMO)
+    - [从 MULTI 迁移到 AUTO](/2035_Tools_OV_MigrateMulti)
+    - [从 Open Model Zoo 迁移](/2036_Tools_OV_MigrateOMZ)
+    - [从 POT 迁移到 NNCF](/2034_Tools_OV_MigratePOT)
     - [本地分发与最小体积](/1895_Tools_OV_MinFootprint)
     - [模型加密实战](/1947_Tools_OV_ModelEncrypt)
     - [多 GPU 使用](/1884_Tools_OV_MultiGPU)
@@ -2014,6 +2019,10 @@
     - [Ubuntu 服务部署](/2026_Tools_OV_UbuntuService)
     - [VLM 视觉语言](/1961_Tools_OV_VLM)
     - [VTune 与 ITT](/1923_Tools_OV_VTune)
+    - [2022 API 2.0 变化](/2028_Tools_OV_Ver2022)
+    - [2023 到 2024 变化](/2029_Tools_OV_Ver2023to24)
+    - [2025 变化](/2030_Tools_OV_Ver2025)
+    - [2026 变化](/2031_Tools_OV_Ver2026)
     - [Whisper 语音识别](/2021_Tools_OV_WhisperDeploy)
     - [Windows 应用部署](/2025_Tools_OV_WinAppDeploy)
     - [Windows ML 后端](/2003_Tools_OV_WindowsML)
@@ -2116,4 +2125,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1908461209</sub></kbd>
+<kbd><sub>@1909571209</sub></kbd>

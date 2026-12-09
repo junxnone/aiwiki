@@ -10315,6 +10315,87 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools OV Ver2022",
+      "group": 3,
+      "title": "2022 API 2.0 变化",
+      "url": "https://junxnone.github.io/aiwiki/#/2028_Tools_OV_Ver2022",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Ver2023to24",
+      "group": 3,
+      "title": "2023 到 2024 变化",
+      "url": "https://junxnone.github.io/aiwiki/#/2029_Tools_OV_Ver2023to24",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Ver2025",
+      "group": 3,
+      "title": "2025 变化",
+      "url": "https://junxnone.github.io/aiwiki/#/2030_Tools_OV_Ver2025",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Ver2026",
+      "group": 3,
+      "title": "2026 变化",
+      "url": "https://junxnone.github.io/aiwiki/#/2031_Tools_OV_Ver2026",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV MigrateIE",
+      "group": 3,
+      "title": "从 IE 1.0 迁移",
+      "url": "https://junxnone.github.io/aiwiki/#/2032_Tools_OV_MigrateIE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV MigrateMO",
+      "group": 3,
+      "title": "从 mo 迁移到 ovc",
+      "url": "https://junxnone.github.io/aiwiki/#/2033_Tools_OV_MigrateMO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV MigratePOT",
+      "group": 3,
+      "title": "从 POT 迁移到 NNCF",
+      "url": "https://junxnone.github.io/aiwiki/#/2034_Tools_OV_MigratePOT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV MigrateMulti",
+      "group": 3,
+      "title": "从 MULTI 迁移到 AUTO",
+      "url": "https://junxnone.github.io/aiwiki/#/2035_Tools_OV_MigrateMulti",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV MigrateOMZ",
+      "group": 3,
+      "title": "从 Open Model Zoo 迁移",
+      "url": "https://junxnone.github.io/aiwiki/#/2036_Tools_OV_MigrateOMZ",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -21431,6 +21512,69 @@
     {
       "source": "aiwiki Tools OV",
       "target": "aiwiki Tools OV ARMDeploy",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Ver2022",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Ver2023to24",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Ver2025",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Ver2026",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV MigrateIE",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV MigrateMO",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV MigratePOT",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV MigrateMulti",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV MigrateOMZ",
       "value": 3,
       "visible": true,
       "expand": true
