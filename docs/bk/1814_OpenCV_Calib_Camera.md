@@ -3,7 +3,7 @@
 | Title     | OpenCV Calib Camera                                    |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:47:40Z`                                 |
-| Updated @ | `2026-12-08T10:47:40Z`                                 |
+| Updated @ | `2026-12-09T09:25:49Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1814) |
 
@@ -32,7 +32,7 @@ RoadMap](1758_OpenCV_RoadMap.md)。
     时按给定宽高比锁定 `fx/fy`；源码对用户给的宽高比做范围检查（不合理会直接报错）。这一步只需要**平面标定板**；
 3.  **初始化外参**：对每幅图在当前内参下用 `solvePnP`（`SOLVEPNP_ITERATIVE`，源码里
     `calibration.cpp` 对应处）得到旋转与平移的初值，见 [solvePnP 各算法 EPnP IPPE 与
-    迭代](@H2)；
+    迭代](1815_OpenCV_Calib_PnP.md)；
 4.  **非线性优化**：把所有参数（内参 4 个、畸变系数若干、每幅图 6
     个外参）放进一个参数向量，最小化所有点的**重投影误差平方和**，用
     Levenberg-Marquardt，迭代到收敛或达到 `criteria`（默认 30 次、`DBL_EPSILON`）；
@@ -52,13 +52,15 @@ k3`；`CALIB_RATIONAL_MODEL` 增加 `k4`、`k5`、`k6`；`CALIB_THIN_PRISM_MODEL
 增加薄棱镜项；`CALIB_TILTED_MODEL` 增加倾斜传感器模型。没被选用的参数通过「固定位」（源码里 `mask_vec` 与
 `CALIB_FIX_K4`
 等）排除在优化之外。常用标志：`CALIB_FIX_PRINCIPAL_POINT`、`CALIB_FIX_FOCAL_LENGTH`、`CALIB_ZERO_TANGENT_DIST`、`CALIB_FIX_ASPECT_RATIO`、`CALIB_USE_INTRINSIC_GUESS`；`CALIB_USE_LU`
-与 `CALIB_USE_QR` 选线性代数的求解方式，见 [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](@D4)。
+与 `CALIB_USE_QR` 选线性代数的求解方式，见 [数值算法：矩阵运算、DFT 与 kmeans PCA
+RNG](1802_OpenCV_Core_Numeric.md)。
 
 **实现要点**：
 
   - 优化器是
     `SchurLMSolver`（`calibration.cpp`），利用「**内参与畸变（全局）**加**每幅图外参（局部）**」的块结构，`J^T
-    J` 是箭头形矩阵，用 Schur 补降低求解成本，见 [RANSAC 与 USAC 框架实现](@G3)；
+    J` 是箭头形矩阵，用 Schur 补降低求解成本，见 [RANSAC 与 USAC
+    框架实现](1813_OpenCV_Geometry_RANSAC.md)；
   - 雅可比与残差的累加由 `JAccumulator` 完成，它是
     `ParallelLoopBody`，按图像并行（`parallel_for_`），每幅图的雅可比块独立计算再规约，见
     [为串行算子加并行](1768_OpenCV_ParallelFor_Practice.md)；
@@ -129,7 +131,7 @@ skew。该模型直接对**角度**建模，可描述视场角超过 180° 的�
 | `fisheye::projectPoints`、`distortPoints`、`undistortPoints` | 投影与畸变，源码里算 `theta_d`、`cdist = theta_d / r`（`r` 接近 0 时取 1 避免除零）                                        |
 | `fisheye::calibrate`                                       | 标定：初始化内参，用 `InitExtrinsics`、`CalibrateExtrinsics` 求外参，再迭代精修，带 `alpha_smooth = 0.4` 的平滑与收敛判据（`change`） |
 | `fisheye::stereoCalibrate`                                 | 鱼眼双目                                                                                                  |
-| `fisheye::initUndistortRectifyMap`、`undistortImage`        | 去畸变映射与图像，见 [几何变换内部：resize、warpAffine、remap 与定点插值表](@F2)                                               |
+| `fisheye::initUndistortRectifyMap`、`undistortImage`        | 去畸变映射与图像，见 [几何变换内部：resize、warpAffine、remap 与定点插值表](1807_OpenCV_ImgProc_Warp.md)                       |
 | `fisheye::estimateNewCameraMatrixForUndistortRectify`      | 选新内参，平衡保留视野与黑边                                                                                        |
 | `fisheye::solvePnP`、`solvePnPRansac`                       | 鱼眼下的位姿                                                                                                |
 

@@ -2,7 +2,7 @@
 Title | OpenCV Calib Camera
 -- | --
 Created @ | `2026-12-08T10:47:40Z`
-Updated @| `2026-12-08T10:47:40Z`
+Updated @| `2026-12-09T09:25:49Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1814)
 
@@ -17,7 +17,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1814)
 
 1. 输入：若干幅图的 3D 物点（板上点，$Z=0$）与对应的 2D 像点、图像尺寸；
 2. **初始化内参**：如果用户没给内参（没有 `CALIB_USE_INTRINSIC_GUESS`），用 `initIntrinsicParams2D`（对外是 `initCameraMatrix2D`）：对每幅图用平面单应得到约束，再用 **Zhang 方法**（张正友法）解线性方程求焦距与主点。主点默认设在图像中心，`CALIB_FIX_ASPECT_RATIO` 时按给定宽高比锁定 `fx/fy`；源码对用户给的宽高比做范围检查（不合理会直接报错）。这一步只需要**平面标定板**；
-3. **初始化外参**：对每幅图在当前内参下用 `solvePnP`（`SOLVEPNP_ITERATIVE`，源码里 `calibration.cpp` 对应处）得到旋转与平移的初值，见 [solvePnP 各算法 EPnP IPPE 与 迭代](@H2)；
+3. **初始化外参**：对每幅图在当前内参下用 `solvePnP`（`SOLVEPNP_ITERATIVE`，源码里 `calibration.cpp` 对应处）得到旋转与平移的初值，见 [solvePnP 各算法 EPnP IPPE 与 迭代](1815_OpenCV_Calib_PnP.md)；
 4. **非线性优化**：把所有参数（内参 4 个、畸变系数若干、每幅图 6 个外参）放进一个参数向量，最小化所有点的**重投影误差平方和**，用 Levenberg-Marquardt，迭代到收敛或达到 `criteria`（默认 30 次、`DBL_EPSILON`）；
 5. 输出：重投影均方根误差 RMS（返回值）、`cameraMatrix`、`distCoeffs`、`rvecs`、`tvecs`，以及可选的内参与外参标准差、每点误差。
 
@@ -27,11 +27,11 @@ $$ \min_{K, d, \{R_i, t_i\}} \sum_{i=1}^{n} \sum_{j} \left\lVert m_{ij} - \pi\le
 
 其中：$m_{ij}$ 为第 $i$ 幅图第 $j$ 个角点的观测像素，$M_j$ 为板上第 $j$ 点的 3D 坐标，$R_i, t_i$ 为第 $i$ 幅图的外参，$K$ 为内参矩阵，$d$ 为畸变系数，$\pi(\cdot)$ 为含畸变的投影函数。
 
-**畸变模型与标志位**：参数总数由 `flags` 决定。默认只估计 `k1, k2, p1, p2, k3`；`CALIB_RATIONAL_MODEL` 增加 `k4`、`k5`、`k6`；`CALIB_THIN_PRISM_MODEL` 增加薄棱镜项；`CALIB_TILTED_MODEL` 增加倾斜传感器模型。没被选用的参数通过「固定位」（源码里 `mask_vec` 与 `CALIB_FIX_K4` 等）排除在优化之外。常用标志：`CALIB_FIX_PRINCIPAL_POINT`、`CALIB_FIX_FOCAL_LENGTH`、`CALIB_ZERO_TANGENT_DIST`、`CALIB_FIX_ASPECT_RATIO`、`CALIB_USE_INTRINSIC_GUESS`；`CALIB_USE_LU` 与 `CALIB_USE_QR` 选线性代数的求解方式，见 [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](@D4)。
+**畸变模型与标志位**：参数总数由 `flags` 决定。默认只估计 `k1, k2, p1, p2, k3`；`CALIB_RATIONAL_MODEL` 增加 `k4`、`k5`、`k6`；`CALIB_THIN_PRISM_MODEL` 增加薄棱镜项；`CALIB_TILTED_MODEL` 增加倾斜传感器模型。没被选用的参数通过「固定位」（源码里 `mask_vec` 与 `CALIB_FIX_K4` 等）排除在优化之外。常用标志：`CALIB_FIX_PRINCIPAL_POINT`、`CALIB_FIX_FOCAL_LENGTH`、`CALIB_ZERO_TANGENT_DIST`、`CALIB_FIX_ASPECT_RATIO`、`CALIB_USE_INTRINSIC_GUESS`；`CALIB_USE_LU` 与 `CALIB_USE_QR` 选线性代数的求解方式，见 [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](1802_OpenCV_Core_Numeric.md)。
 
 **实现要点**：
 
-- 优化器是 `SchurLMSolver`（`calibration.cpp`），利用「**内参与畸变（全局）**加**每幅图外参（局部）**」的块结构，`J^T J` 是箭头形矩阵，用 Schur 补降低求解成本，见 [RANSAC 与 USAC 框架实现](@G3)；
+- 优化器是 `SchurLMSolver`（`calibration.cpp`），利用「**内参与畸变（全局）**加**每幅图外参（局部）**」的块结构，`J^T J` 是箭头形矩阵，用 Schur 补降低求解成本，见 [RANSAC 与 USAC 框架实现](1813_OpenCV_Geometry_RANSAC.md)；
 - 雅可比与残差的累加由 `JAccumulator` 完成，它是 `ParallelLoopBody`，按图像并行（`parallel_for_`），每幅图的雅可比块独立计算再规约，见 [为串行算子加并行](1768_OpenCV_ParallelFor_Practice.md)；
 - 整个引擎注释里写明是「**Bouguet 的 Matlab 标定工具箱 v3 的直接移植**」（`calibrateCameraInternalBouguet`），所以数值行为与那个工具箱接近；
 - 新旧两套代码并存：`calibration.cpp` 里还有旧的 C 风格实现，新的 `calibrateCameraRO`（RO 指 releasing object：允许释放标定板上的一个点以修正板的制造误差）是现行入口。
@@ -80,7 +80,7 @@ $$ \theta = \arctan(r), \qquad \theta_d = \theta \left(1 + k_1 \theta^2 + k_2 \t
 | `fisheye::projectPoints`、`distortPoints`、`undistortPoints` | 投影与畸变，源码里算 `theta_d`、`cdist = theta_d / r`（`r` 接近 0 时取 1 避免除零） |
 | `fisheye::calibrate` | 标定：初始化内参，用 `InitExtrinsics`、`CalibrateExtrinsics` 求外参，再迭代精修，带 `alpha_smooth = 0.4` 的平滑与收敛判据（`change`） |
 | `fisheye::stereoCalibrate` | 鱼眼双目 |
-| `fisheye::initUndistortRectifyMap`、`undistortImage` | 去畸变映射与图像，见 [几何变换内部：resize、warpAffine、remap 与定点插值表](@F2) |
+| `fisheye::initUndistortRectifyMap`、`undistortImage` | 去畸变映射与图像，见 [几何变换内部：resize、warpAffine、remap 与定点插值表](1807_OpenCV_ImgProc_Warp.md) |
 | `fisheye::estimateNewCameraMatrixForUndistortRectify` | 选新内参，平衡保留视野与黑边 |
 | `fisheye::solvePnP`、`solvePnPRansac` | 鱼眼下的位姿 |
 
