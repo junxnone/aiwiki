@@ -1809,6 +1809,27 @@
 
 #### **Updated**
 
+- 2026-12-09 17:27&nbsp;&nbsp; [其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则](/1827_OpenCV_Accel_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Accel :bookmark:Backend
+- 2026-12-09 17:27&nbsp;&nbsp; [CUDA 算子：实现解析、多流与统一内存、优化与 PyTorch 互操作](/1826_OpenCV_CUDA_Kernel)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Kernel
+- 2026-12-09 17:27&nbsp;&nbsp; [CUDA 模块：cv::cuda 组成、GpuMat Stream Event 与 cudev](/1825_OpenCV_CUDA_Module)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Module
+- 2026-12-09 17:26&nbsp;&nbsp; [highgui：窗口后端、GTK Qt Win32 与无头环境](/1824_OpenCV_HighGUI_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:HighGUI :bookmark:Backend
+- 2026-12-09 17:26&nbsp;&nbsp; [VideoCapture 与 VideoWriter：属性、编码器与硬件加速](/1823_OpenCV_VideoIO_Property)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:VideoIO :bookmark:Property
+- 2026-12-09 17:26&nbsp;&nbsp; [videoio 后端：选择、优先级、插件与新增后端](/1822_OpenCV_VideoIO_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:VideoIO :bookmark:Backend
+- 2026-12-09 17:26&nbsp;&nbsp; [imgcodecs：编解码器选择、imread 参数、新增格式与安全](/1821_OpenCV_ImgCodecs_Codec)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgCodecs :bookmark:Codec
+- 2026-12-09 17:26&nbsp;&nbsp; [计算摄影与拼接：photo 模块与 Stitcher 流水线](/1820_OpenCV_Photo_Stitching)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Photo :bookmark:Stitching
+- 2026-12-09 17:26&nbsp;&nbsp; [标记与人脸：QRCodeDetector、ArUco 与 FaceDetectorYN](/1819_OpenCV_ObjDetect_Marker)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ObjDetect :bookmark:Marker
+- 2026-12-09 17:26&nbsp;&nbsp; [经典检测器：Haar 与 LBP 级联、HOGDescriptor](/1818_OpenCV_ObjDetect_Cascade)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ObjDetect :bookmark:Cascade
+- 2026-12-09 17:26&nbsp;&nbsp; [光流内部：calcOpticalFlowPyrLK 与 Farneback](/1817_OpenCV_Video_OpticalFlow)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Video :bookmark:OpticalFlow
+- 2026-12-09 17:26&nbsp;&nbsp; [立体视觉内部：StereoBM、StereoSGBM 与 stereoRectify](/1816_OpenCV_Calib_Stereo)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Stereo
+- 2026-12-09 17:25&nbsp;&nbsp; [位姿估计内部：solvePnP 各算法与 RANSAC 重投影](/1815_OpenCV_Calib_PnP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:PnP
+- 2026-12-09 17:25&nbsp;&nbsp; [相机标定内部：calibrateCamera、棋盘格检测与鱼眼模型](/1814_OpenCV_Calib_Camera)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Camera
+- 2026-12-09 17:25&nbsp;&nbsp; [几何估计内部：RANSAC、USAC 与 Levenberg-Marquardt](/1813_OpenCV_Geometry_RANSAC)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Geometry :bookmark:RANSAC
+- 2026-12-09 17:25&nbsp;&nbsp; [匹配内部：BFMatcher、FLANN 与 matchTemplate 的 FFT 实现](/1812_OpenCV_Features_Matcher)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Features :bookmark:Matcher
+- 2026-12-09 17:25&nbsp;&nbsp; [特征点内部：FAST、ORB、SIFT 与 Feature2D 接口](/1811_OpenCV_Features_Detector)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Features :bookmark:Detector
+- 2026-12-09 17:25&nbsp;&nbsp; [形状分析内部：findContours、矩、凸包与轮廓特征](/1810_OpenCV_ImgProc_Shape)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Shape
+- 2026-12-09 17:25&nbsp;&nbsp; [形态学、直方图与积分图的优化](/1809_OpenCV_ImgProc_Morph)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Morph
+- 2026-12-09 17:25&nbsp;&nbsp; [颜色与点运算：cvtColor、LUT 与 convertScaleAbs](/1808_OpenCV_ImgProc_ColorLUT)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:ColorLUT
+- 2026-12-09 17:25&nbsp;&nbsp; [几何变换内部：resize、warpAffine、remap 与定点插值表](/1807_OpenCV_ImgProc_Warp)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Warp
 - 2026-12-09 17:24&nbsp;&nbsp; [滤波内部：FilterEngine、filter2D 与边界处理](/1806_OpenCV_ImgProc_Filter)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Filter
 - 2026-12-09 17:24&nbsp;&nbsp; [性能分析方法：Roofline、微基准与收益验证](/1805_OpenCV_Profile_Method)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Profile :bookmark:Method
 - 2026-12-09 17:24&nbsp;&nbsp; [性能分析工具：perf、VTune、Valgrind 与 OpenCV trace](/1804_OpenCV_Profile_Tools)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Profile :bookmark:Tools
@@ -1841,27 +1862,6 @@
 - 2026-12-08 18:49&nbsp;&nbsp; [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](/1830_OpenCV_DNN_Architecture)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Architecture
 - 2026-12-08 18:49&nbsp;&nbsp; [G-API 扩展：自定义 kernel 与后端、流水线并行](/1829_OpenCV_GAPI_Extend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:GAPI :bookmark:Extend
 - 2026-12-08 18:49&nbsp;&nbsp; [G-API 内部：图表达、图编译、后端与 Fluid](/1828_OpenCV_GAPI_Graph)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:GAPI :bookmark:Graph
-- 2026-12-08 18:49&nbsp;&nbsp; [其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则](/1827_OpenCV_Accel_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Accel :bookmark:Backend
-- 2026-12-08 18:49&nbsp;&nbsp; [CUDA 算子：实现解析、多流与统一内存、优化与 PyTorch 互操作](/1826_OpenCV_CUDA_Kernel)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Kernel
-- 2026-12-08 18:49&nbsp;&nbsp; [CUDA 模块：cv::cuda 组成、GpuMat Stream Event 与 cudev](/1825_OpenCV_CUDA_Module)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Module
-- 2026-12-08 18:49&nbsp;&nbsp; [highgui：窗口后端、GTK Qt Win32 与无头环境](/1824_OpenCV_HighGUI_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:HighGUI :bookmark:Backend
-- 2026-12-08 18:48&nbsp;&nbsp; [VideoCapture 与 VideoWriter：属性、编码器与硬件加速](/1823_OpenCV_VideoIO_Property)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:VideoIO :bookmark:Property
-- 2026-12-08 18:48&nbsp;&nbsp; [videoio 后端：选择、优先级、插件与新增后端](/1822_OpenCV_VideoIO_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:VideoIO :bookmark:Backend
-- 2026-12-08 18:48&nbsp;&nbsp; [imgcodecs：编解码器选择、imread 参数、新增格式与安全](/1821_OpenCV_ImgCodecs_Codec)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgCodecs :bookmark:Codec
-- 2026-12-08 18:48&nbsp;&nbsp; [计算摄影与拼接：photo 模块与 Stitcher 流水线](/1820_OpenCV_Photo_Stitching)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Photo :bookmark:Stitching
-- 2026-12-08 18:48&nbsp;&nbsp; [标记与人脸：QRCodeDetector、ArUco 与 FaceDetectorYN](/1819_OpenCV_ObjDetect_Marker)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ObjDetect :bookmark:Marker
-- 2026-12-08 18:48&nbsp;&nbsp; [经典检测器：Haar 与 LBP 级联、HOGDescriptor](/1818_OpenCV_ObjDetect_Cascade)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ObjDetect :bookmark:Cascade
-- 2026-12-08 18:48&nbsp;&nbsp; [光流内部：calcOpticalFlowPyrLK 与 Farneback](/1817_OpenCV_Video_OpticalFlow)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Video :bookmark:OpticalFlow
-- 2026-12-08 18:47&nbsp;&nbsp; [立体视觉内部：StereoBM、StereoSGBM 与 stereoRectify](/1816_OpenCV_Calib_Stereo)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Stereo
-- 2026-12-08 18:47&nbsp;&nbsp; [位姿估计内部：solvePnP 各算法与 RANSAC 重投影](/1815_OpenCV_Calib_PnP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:PnP
-- 2026-12-08 18:47&nbsp;&nbsp; [相机标定内部：calibrateCamera、棋盘格检测与鱼眼模型](/1814_OpenCV_Calib_Camera)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Camera
-- 2026-12-08 18:47&nbsp;&nbsp; [几何估计内部：RANSAC、USAC 与 Levenberg-Marquardt](/1813_OpenCV_Geometry_RANSAC)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Geometry :bookmark:RANSAC
-- 2026-12-08 18:47&nbsp;&nbsp; [匹配内部：BFMatcher、FLANN 与 matchTemplate 的 FFT 实现](/1812_OpenCV_Features_Matcher)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Features :bookmark:Matcher
-- 2026-12-08 18:47&nbsp;&nbsp; [特征点内部：FAST、ORB、SIFT 与 Feature2D 接口](/1811_OpenCV_Features_Detector)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Features :bookmark:Detector
-- 2026-12-08 18:47&nbsp;&nbsp; [形状分析内部：findContours、矩、凸包与轮廓特征](/1810_OpenCV_ImgProc_Shape)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Shape
-- 2026-12-08 18:47&nbsp;&nbsp; [形态学、直方图与积分图的优化](/1809_OpenCV_ImgProc_Morph)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Morph
-- 2026-12-08 18:46&nbsp;&nbsp; [颜色与点运算：cvtColor、LUT 与 convertScaleAbs](/1808_OpenCV_ImgProc_ColorLUT)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:ColorLUT
-- 2026-12-08 18:46&nbsp;&nbsp; [几何变换内部：resize、warpAffine、remap 与定点插值表](/1807_OpenCV_ImgProc_Warp)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Warp
 - 2026-12-08 18:44&nbsp;&nbsp; [数值与精度：浮点、定点、饱和与 bit-exact](/1787_OpenCV_Prerequisite_Numeric)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Numeric
 - 2026-12-08 16:12&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
 - 2026-12-08 16:12&nbsp;&nbsp; [质量保障：Sanitizer、覆盖率、fuzz 与 CI](/1785_OpenCV_Test_Quality)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Quality
