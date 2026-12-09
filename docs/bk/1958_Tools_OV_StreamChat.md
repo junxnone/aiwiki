@@ -3,7 +3,7 @@
 | Title     | Tools OV StreamChat                                    |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-09T10:57:43Z`                                 |
-| Updated @ | `2026-12-09T10:57:43Z`                                 |
+| Updated @ | `2026-12-09T11:09:33Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1958) |
 
@@ -56,8 +56,8 @@ flowchart LR
 
 ## 注意
 
-  - 历史越长占用越多，参见 [长上下文与内存](1964_Tools_OV_LongContext.md)。
-  - 前缀缓存可复用相同历史的计算，见 [前缀缓存](1958_Tools_OV_PrefixCache.md)。
+  - 历史越长占用越多，参见 [长上下文与内存](1978_Tools_OV_LongContext.md)。
+  - 前缀缓存可复用相同历史的计算，见 [前缀缓存](1971_Tools_OV_PrefixCache.md)。
 
 ## Reference
 
