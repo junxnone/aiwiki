@@ -2,14 +2,14 @@
 Title | OpenCV Doc Writing
 -- | --
 Created @ | `2026-12-08T10:50:27Z`
-Updated @| `2026-12-08T10:50:27Z`
+Updated @| `2026-12-09T09:28:24Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1836)
 
 ---
 # 文档开发：Doxygen 注释规范与教程示例编写
 
-OpenCV 的在线文档（API 参考与教程）全部由 Doxygen 从源码注释与 Markdown 页面生成。给 PR 附上正确的文档，既是合并的要求，也直接决定 Python、Java 绑定里的 docstring 质量（见 [Python 绑定开发：暴露新 API、GIL 与引用语义、类型存根](@N1b)）。本文基于 4.15-dev 源码中的官方文档开发教程（`doc/tutorials/introduction/documenting_opencv/documentation_tutorial.markdown`）与教程示例（`doc/tutorials/introduction/display_image/display_image.markdown` 等），讲 Doxygen 文档注释的规范与教程、示例的编写规范。路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)，贡献流程见 [PR 流程、代码风格与 review 要求](@O1)。
+OpenCV 的在线文档（API 参考与教程）全部由 Doxygen 从源码注释与 Markdown 页面生成。给 PR 附上正确的文档，既是合并的要求，也直接决定 Python、Java 绑定里的 docstring 质量（见 [Python 绑定开发：暴露新 API、GIL 与引用语义、类型存根](1834_OpenCV_Binding_PythonDev.md)）。本文基于 4.15-dev 源码中的官方文档开发教程（`doc/tutorials/introduction/documenting_opencv/documentation_tutorial.markdown`）与教程示例（`doc/tutorials/introduction/display_image/display_image.markdown` 等），讲 Doxygen 文档注释的规范与教程、示例的编写规范。路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)，贡献流程见 [PR 流程、代码风格与 review 要求](1837_OpenCV_Contrib_Process.md)。
 
 ## 本地生成文档
 
@@ -22,7 +22,7 @@ make doxygen                                # 生成
 make check_pylint                           # 测试 Python 示例（需要先装 pylint，且在 cmake 前就已安装）
 ```
 
-`BUILD_DOCS` 默认 OFF（见 [CMake 构建：流程、选项、依赖与排查](@C1)）。文档构建依赖 Doxygen（并按需要 LaTeX、Graphviz）。**提交前一定要本地生成一次，看有没有 Doxygen 警告**（引用不存在的名字、`@param` 与形参不符会报警告）。
+`BUILD_DOCS` 默认 OFF（见 [CMake 构建：流程、选项、依赖与排查](1793_OpenCV_Build_CMake.md)）。文档构建依赖 Doxygen（并按需要 LaTeX、Graphviz）。**提交前一定要本地生成一次，看有没有 Doxygen 警告**（引用不存在的名字、`@param` 与形参不符会报警告）。
 
 ## Doxygen 文档注释规范
 
@@ -97,7 +97,7 @@ CV_EXPORTS_W void abs(InputArray src, OutputArray dst);
 | 首句 | `@brief` 一句话说清**做什么**，不是「这是一个函数」 |
 | 参数 | 每个都写，说明取值范围、单位、默认值含义、是否输入输出 |
 | 类型与尺寸 | 输出的尺寸与类型如何确定、支持的深度与通道数 |
-| 错误 | 什么条件会抛异常（对应 `CV_Assert` 的条件），见 [C++ 惯例：标准、内联、Ptr 与错误处理](@P1) |
+| 错误 | 什么条件会抛异常（对应 `CV_Assert` 的条件），见 [C++ 惯例：标准、内联、Ptr 与错误处理](1839_OpenCV_Prerequisite_CPP.md) |
 | 线程与原地 | 是否线程安全、是否支持原地操作 |
 | 后端 | 与 OpenCL、CUDA、IPP 的相关行为（如「只有 `UMat` 输入时才用 OpenCL」） |
 | 绑定 | 注释会进入 Python、Java 的 docstring，避免只在 C++ 里才成立的写法（如 `std::vector` 的具体细节） |
@@ -148,12 +148,12 @@ Source Code
 2. **用标记切分片段**：在示例源码里用 `//! [tag]` 与 `//! [tag]` 包住要展示的行（Python 里 `## [tag]`），然后在页面里 `@snippet samples/cpp/tutorial_code/.../xxx.cpp tag` 引用；比起行号引用，**`@snippet` 更不容易因示例修改而失效**（教程里明确建议新示例用 `snippet` 而不是旧的 `dontinclude`）；
 3. **引用整个文件**：`@include samples/cpp/...` 或带行号的 `@includelineno`（带行号会妨碍复制）；
 4. **多语言切换按钮**：用 `@add_toggle_cpp`、`@add_toggle_java`、`@add_toggle_python`、通用的 `@add_toggle{名称}`，必须以 `@end_toggle` 结束；同一教程应把 C++、Java、Python 三种实现用并列的按钮展示；
-5. **示例的约定**：用 `CommandLineParser` 读参数；提供默认输入（`samples/data/` 里的图片）；检查输入是否成功读取并给出清晰报错；不要依赖当前目录；代码风格同库（见 [PR 流程、代码风格与 review 要求](@O1)）。
+5. **示例的约定**：用 `CommandLineParser` 读参数；提供默认输入（`samples/data/` 里的图片）；检查输入是否成功读取并给出清晰报错；不要依赖当前目录；代码风格同库（见 [PR 流程、代码风格与 review 要求](1837_OpenCV_Contrib_Process.md)）。
 
 ### 图片与数据
 
 - 图片放在教程目录，用 Markdown 的 `![说明](xxx.png)` 或 Doxygen 的 `@image`，体积要小（优先 PNG 或 JPG，能压缩就压缩）；
-- 示例用的数据放 `samples/data/`；大文件不要提交到主仓库，放在 `opencv_extra`，见 [版本演进与仓库分工](@B1)。
+- 示例用的数据放 `samples/data/`；大文件不要提交到主仓库，放在 `opencv_extra`，见 [版本演进与仓库分工](1789_OpenCV_Overview_Versions.md)。
 
 ### 验证清单
 
