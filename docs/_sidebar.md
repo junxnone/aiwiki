@@ -354,8 +354,8 @@
     - [OpenCV Python：Mat 与 ndarray、BGR 与 RGB](/1665_OpenCV_Python_NumPy)
     - [OpenCV DNN 模块](/1755_OpenCV_DNN)
       - [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](/1830_OpenCV_DNN_Architecture)
-      - [DNN 后端接入：OpenCV CPU OpenCL CUDA、OpenVINO 子图与 INT8 量化](/1832_OpenCV_DNN_Backend)
       - [DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状](/1831_OpenCV_DNN_Layer)
+      - [DNN 后端接入：OpenCV CPU OpenCL CUDA、OpenVINO 子图与 INT8 量化](/1832_OpenCV_DNN_Backend)
     - [OpenCV 数据结构](/0364_OpenCV_data)
     - [OpenCV 读写](/0426_OpenCV_IO)
       - [Image](/0361_OpenCV_IO_Image)
@@ -365,11 +365,6 @@
     - [Core functionality 核心功能函数](/0425_OpenCV_Core)
       - [absdiff 检测物体运动](/0353_OpenCV_Core_absdiff)
       - [bitwise_xxx](/0444_OpenCV_Core_bitwisexxx)
-      - [接口抽象：InputArray、类型系统与 MatExpr](/1800_OpenCV_Core_InputArray)
-      - [与 PyTorch、Eigen 的零拷贝互操作](/1803_OpenCV_Core_Interop)
-      - [Mat 内存模型：头与数据分离、step、分配器与 TLS](/1799_OpenCV_Core_Mat)
-      - [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](/1802_OpenCV_Core_Numeric)
-      - [通用设施：Algorithm、FileStorage 与 TickMeter](/1801_OpenCV_Core_Utility)
     - [Image Processing](/0316_OpenCV_IP)
       - [Image Filtering](/0363_OpenCV_IP_Filter)
         - [boxFilter](/0319_OpenCV_IP_Filter_boxFilter)
@@ -422,8 +417,8 @@
         - [把 CPU 算子改写成 OpenCL 算子](/1779_OpenCV_OpenCL_PortOperator)
       - [TAPI - Transparent API](/0436_OpenCV_TAPI)
       - [G-API - Graph API](/0439_OpenCV_GAPI)
-        - [G-API 扩展：自定义 kernel 与后端、流水线并行](/1829_OpenCV_GAPI_Extend)
         - [G-API 内部：图表达、图编译、后端与 Fluid](/1828_OpenCV_GAPI_Graph)
+        - [G-API 扩展：自定义 kernel 与后端、流水线并行](/1829_OpenCV_GAPI_Extend)
       - [OpenCV Performance Test](/0431_OpenCV_PerfTest)
         - [测试体系总览](/1780_OpenCV_Test_Overview)
         - [ts 测试框架](/1781_OpenCV_Test_TSFramework)
@@ -431,73 +426,69 @@
         - [性能测试写法](/1783_OpenCV_PerfTest_Writing)
         - [多后端测试](/1784_OpenCV_Test_MultiBackend)
         - [质量保障：Sanitizer、覆盖率、fuzz 与 CI](/1785_OpenCV_Test_Quality)
-    - [Debug OpenCV](/0434_OpenCV_Debug)
-    - [OpenCV js](/0339_OpenCV_js)
-    - Accel
-      - [其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则](/1827_OpenCV_Accel_Backend)
-    - Architecture
-      - [API 边界、ABI 与弃用策略](/1791_OpenCV_Architecture_API)
+    - 前置知识与全景
+      - [C++ 惯例：标准、内联、Ptr 与错误处理](/1839_OpenCV_Prerequisite_CPP)
+      - [体系结构：cache、对齐、伪共享与多线程可见性](/1786_OpenCV_Prerequisite_Arch)
+      - [数值与精度：浮点、定点、饱和与 bit-exact](/1787_OpenCV_Prerequisite_Numeric)
+      - [工程工具：CMake、Git 与调试入门](/1788_OpenCV_Prerequisite_Tools)
+      - [版本演进与仓库分工](/1789_OpenCV_Overview_Versions)
       - [模块依赖与源码目录](/1790_OpenCV_Architecture_Modules)
-    - Binding
-      - [其他语言绑定：Java 与 Android JNI、JavaScript 与 WebAssembly、C API](/1835_OpenCV_Binding_Others)
-      - [Python 绑定：架构、gen2、hdr_parser 与 numpy 共享内存](/1833_OpenCV_Binding_Python)
-      - [Python 绑定开发：暴露新 API、GIL 与引用语义、类型存根](/1834_OpenCV_Binding_PythonDev)
-    - Build
-      - [后端编译：CUDA、IPP MKL OpenVINO、OpenCL Vulkan](/1795_OpenCV_Build_Backend)
+      - [API 边界、ABI 与弃用策略](/1791_OpenCV_Architecture_API)
+      - [运行时配置、日志与构建信息](/1792_OpenCV_Config_Runtime)
+    - 构建系统与发行
       - [CMake 构建：流程、选项、依赖与排查](/1793_OpenCV_Build_CMake)
-      - [用 gdb 与 lldb 调试 OpenCV 内部](/1797_OpenCV_Build_Debug)
       - [模块系统：目录规范、CMake 函数与新增模块](/1794_OpenCV_Build_Module)
+      - [后端编译：CUDA、IPP MKL OpenVINO、OpenCL Vulkan](/1795_OpenCV_Build_Backend)
       - [跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V](/1796_OpenCV_Build_Platform)
       - [发行与分发：Python wheel、静态库与许可证](/1798_OpenCV_Build_Release)
-    - CUDA
-      - [CUDA 算子：实现解析、多流与统一内存、优化与 PyTorch 互操作](/1826_OpenCV_CUDA_Kernel)
-      - [CUDA 模块：cv::cuda 组成、GpuMat Stream Event 与 cudev](/1825_OpenCV_CUDA_Module)
-    - Calib
+    - core 核心模块内部
+      - [Mat 内存模型：头与数据分离、step、分配器与 TLS](/1799_OpenCV_Core_Mat)
+      - [接口抽象：InputArray、类型系统与 MatExpr](/1800_OpenCV_Core_InputArray)
+      - [通用设施：Algorithm、FileStorage 与 TickMeter](/1801_OpenCV_Core_Utility)
+      - [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](/1802_OpenCV_Core_Numeric)
+      - [与 PyTorch、Eigen 的零拷贝互操作](/1803_OpenCV_Core_Interop)
+    - 性能分析
+      - [性能分析工具：perf、VTune、Valgrind 与 OpenCV trace](/1804_OpenCV_Profile_Tools)
+      - [性能分析方法：Roofline、微基准与收益验证](/1805_OpenCV_Profile_Method)
+    - imgproc 内部
+      - [滤波内部：FilterEngine、filter2D 与边界处理](/1806_OpenCV_ImgProc_Filter)
+      - [几何变换内部：resize、warpAffine、remap 与定点插值表](/1807_OpenCV_ImgProc_Warp)
+      - [颜色与点运算：cvtColor、LUT 与 convertScaleAbs](/1808_OpenCV_ImgProc_ColorLUT)
+      - [形态学、直方图与积分图的优化](/1809_OpenCV_ImgProc_Morph)
+      - [形状分析内部：findContours、矩、凸包与轮廓特征](/1810_OpenCV_ImgProc_Shape)
+    - 特征 匹配与几何
+      - [特征点内部：FAST、ORB、SIFT 与 Feature2D 接口](/1811_OpenCV_Features_Detector)
+      - [匹配内部：BFMatcher、FLANN 与 matchTemplate 的 FFT 实现](/1812_OpenCV_Features_Matcher)
+      - [几何估计内部：RANSAC、USAC 与 Levenberg-Marquardt](/1813_OpenCV_Geometry_RANSAC)
+    - calib3d 标定与三维
       - [相机标定内部：calibrateCamera、棋盘格检测与鱼眼模型](/1814_OpenCV_Calib_Camera)
       - [位姿估计内部：solvePnP 各算法与 RANSAC 重投影](/1815_OpenCV_Calib_PnP)
       - [立体视觉内部：StereoBM、StereoSGBM 与 stereoRectify](/1816_OpenCV_Calib_Stereo)
-    - Config
-      - [运行时配置、日志与构建信息](/1792_OpenCV_Config_Runtime)
-    - Contrib
-      - [贡献流程：issue、PR、性能优化 PR 与许可证](/1837_OpenCV_Contrib_Process)
-      - [社区路线：5.x 方向、跟踪上游与入门贡献点](/1838_OpenCV_Contrib_Roadmap)
-    - Doc
-      - [文档开发：Doxygen 注释规范与教程示例编写](/1836_OpenCV_Doc_Writing)
-    - Features
-      - [特征点内部：FAST、ORB、SIFT 与 Feature2D 接口](/1811_OpenCV_Features_Detector)
-      - [匹配内部：BFMatcher、FLANN 与 matchTemplate 的 FFT 实现](/1812_OpenCV_Features_Matcher)
-    - Geometry
-      - [几何估计内部：RANSAC、USAC 与 Levenberg-Marquardt](/1813_OpenCV_Geometry_RANSAC)
-    - HighGUI
-      - [highgui：窗口后端、GTK Qt Win32 与无头环境](/1824_OpenCV_HighGUI_Backend)
-    - ImgCodecs
-      - [imgcodecs：编解码器选择、imread 参数、新增格式与安全](/1821_OpenCV_ImgCodecs_Codec)
-    - ImgProc
-      - [颜色与点运算：cvtColor、LUT 与 convertScaleAbs](/1808_OpenCV_ImgProc_ColorLUT)
-      - [滤波内部：FilterEngine、filter2D 与边界处理](/1806_OpenCV_ImgProc_Filter)
-      - [形态学、直方图与积分图的优化](/1809_OpenCV_ImgProc_Morph)
-      - [形状分析内部：findContours、矩、凸包与轮廓特征](/1810_OpenCV_ImgProc_Shape)
-      - [几何变换内部：resize、warpAffine、remap 与定点插值表](/1807_OpenCV_ImgProc_Warp)
-    - ObjDetect
+    - video objdetect photo stitching
+      - [光流内部：calcOpticalFlowPyrLK 与 Farneback](/1817_OpenCV_Video_OpticalFlow)
       - [经典检测器：Haar 与 LBP 级联、HOGDescriptor](/1818_OpenCV_ObjDetect_Cascade)
       - [标记与人脸：QRCodeDetector、ArUco 与 FaceDetectorYN](/1819_OpenCV_ObjDetect_Marker)
-    - Overview
-      - [版本演进与仓库分工](/1789_OpenCV_Overview_Versions)
-    - Photo
       - [计算摄影与拼接：photo 模块与 Stitcher 流水线](/1820_OpenCV_Photo_Stitching)
-    - Prerequisite
-      - [体系结构：cache、对齐、伪共享与多线程可见性](/1786_OpenCV_Prerequisite_Arch)
-      - [C++ 惯例：标准、内联、Ptr 与错误处理](/1839_OpenCV_Prerequisite_CPP)
-      - [数值与精度：浮点、定点、饱和与 bit-exact](/1787_OpenCV_Prerequisite_Numeric)
-      - [工程工具：CMake、Git 与调试入门](/1788_OpenCV_Prerequisite_Tools)
-    - Profile
-      - [性能分析方法：Roofline、微基准与收益验证](/1805_OpenCV_Profile_Method)
-      - [性能分析工具：perf、VTune、Valgrind 与 OpenCV trace](/1804_OpenCV_Profile_Tools)
-    - Video
-      - [光流内部：calcOpticalFlowPyrLK 与 Farneback](/1817_OpenCV_Video_OpticalFlow)
-    - VideoIO
+    - IO 模块 imgcodecs videoio highgui
+      - [imgcodecs：编解码器选择、imread 参数、新增格式与安全](/1821_OpenCV_ImgCodecs_Codec)
       - [videoio 后端：选择、优先级、插件与新增后端](/1822_OpenCV_VideoIO_Backend)
       - [VideoCapture 与 VideoWriter：属性、编码器与硬件加速](/1823_OpenCV_VideoIO_Property)
+      - [highgui：窗口后端、GTK Qt Win32 与无头环境](/1824_OpenCV_HighGUI_Backend)
+    - CUDA 与其他加速后端
+      - [CUDA 模块：cv::cuda 组成、GpuMat Stream Event 与 cudev](/1825_OpenCV_CUDA_Module)
+      - [CUDA 算子：实现解析、多流与统一内存、优化与 PyTorch 互操作](/1826_OpenCV_CUDA_Kernel)
+      - [其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则](/1827_OpenCV_Accel_Backend)
+    - 语言绑定与文档
+      - [Python 绑定：架构、gen2、hdr_parser 与 numpy 共享内存](/1833_OpenCV_Binding_Python)
+      - [Python 绑定开发：暴露新 API、GIL 与引用语义、类型存根](/1834_OpenCV_Binding_PythonDev)
+      - [其他语言绑定：Java 与 Android JNI、JavaScript 与 WebAssembly、C API](/1835_OpenCV_Binding_Others)
+      - [文档开发：Doxygen 注释规范与教程示例编写](/1836_OpenCV_Doc_Writing)
+    - 参与社区贡献
+      - [贡献流程：issue、PR、性能优化 PR 与许可证](/1837_OpenCV_Contrib_Process)
+      - [社区路线：5.x 方向、跟踪上游与入门贡献点](/1838_OpenCV_Contrib_Roadmap)
+    - [Debug OpenCV](/0434_OpenCV_Debug)
+      - [用 gdb 与 lldb 调试 OpenCV 内部](/1797_OpenCV_Build_Debug)
+    - [OpenCV js](/0339_OpenCV_js)
 - [视觉任务 Image Tasks](/0420_ML_Tasks_Image)
   - [视觉任务对照与选型](/1628_ML_Tasks_Image_TaskTable)
   - [状态空间模型用于视觉](/1675_ML_Tasks_Image_Vision_Mamba)
@@ -1937,4 +1928,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1729141209</sub></kbd>
+<kbd><sub>@1729531209</sub></kbd>

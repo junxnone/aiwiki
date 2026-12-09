@@ -1809,7 +1809,10 @@
 
 #### **Updated**
 
+- 2026-12-09 17:29&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
+- 2026-12-09 17:28&nbsp;&nbsp; [C++ 惯例：标准、内联、Ptr 与错误处理](/1839_OpenCV_Prerequisite_CPP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:CPP
 - 2026-12-09 17:28&nbsp;&nbsp; [社区路线：5.x 方向、跟踪上游与入门贡献点](/1838_OpenCV_Contrib_Roadmap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Roadmap
+- 2026-12-09 17:28&nbsp;&nbsp; [贡献流程：issue、PR、性能优化 PR 与许可证](/1837_OpenCV_Contrib_Process)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Process
 - 2026-12-09 17:28&nbsp;&nbsp; [文档开发：Doxygen 注释规范与教程示例编写](/1836_OpenCV_Doc_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Doc :bookmark:Writing
 - 2026-12-09 17:28&nbsp;&nbsp; [其他语言绑定：Java 与 Android JNI、JavaScript 与 WebAssembly、C API](/1835_OpenCV_Binding_Others)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:Others
 - 2026-12-09 17:28&nbsp;&nbsp; [Python 绑定开发：暴露新 API、GIL 与引用语义、类型存根](/1834_OpenCV_Binding_PythonDev)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:PythonDev
@@ -1860,10 +1863,7 @@
 - 2026-12-09 17:23&nbsp;&nbsp; [版本演进与仓库分工](/1789_OpenCV_Overview_Versions)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Overview :bookmark:Versions
 - 2026-12-09 17:22&nbsp;&nbsp; [工程工具：CMake、Git 与调试入门](/1788_OpenCV_Prerequisite_Tools)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Tools
 - 2026-12-09 17:22&nbsp;&nbsp; [体系结构：cache、对齐、伪共享与多线程可见性](/1786_OpenCV_Prerequisite_Arch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Arch
-- 2026-12-09 17:22&nbsp;&nbsp; [C++ 惯例：标准、内联、Ptr 与错误处理](/1839_OpenCV_Prerequisite_CPP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:CPP
-- 2026-12-08 18:50&nbsp;&nbsp; [贡献流程：issue、PR、性能优化 PR 与许可证](/1837_OpenCV_Contrib_Process)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Process
 - 2026-12-08 18:44&nbsp;&nbsp; [数值与精度：浮点、定点、饱和与 bit-exact](/1787_OpenCV_Prerequisite_Numeric)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Numeric
-- 2026-12-08 16:12&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
 - 2026-12-08 16:12&nbsp;&nbsp; [质量保障：Sanitizer、覆盖率、fuzz 与 CI](/1785_OpenCV_Test_Quality)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Quality
 - 2026-12-08 16:12&nbsp;&nbsp; [多后端测试](/1784_OpenCV_Test_MultiBackend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:MultiBackend
 - 2026-12-08 16:11&nbsp;&nbsp; [性能测试写法](/1783_OpenCV_PerfTest_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:PerfTest :bookmark:Writing
