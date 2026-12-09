@@ -2007,6 +2007,7 @@
 
 #### **Updated**
 
+- 2026-12-09 19:10&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
 - 2026-12-09 19:09&nbsp;&nbsp; [Windows ML 后端](/2003_Tools_OV_WindowsML)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WindowsML
 - 2026-12-09 19:09&nbsp;&nbsp; [长上下文与内存](/1978_Tools_OV_LongContext)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LongContext
 - 2026-12-09 19:09&nbsp;&nbsp; [连续批处理](/1972_Tools_OV_ContinuousBatching)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ContinuousBatching
@@ -2192,7 +2193,6 @@
 - 2026-12-09 18:43&nbsp;&nbsp; [大模型转换的内存问题](/1855_Tools_OV_ConvertMemory)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertMemory
 - 2026-12-09 18:43&nbsp;&nbsp; [转换结果数值校验](/1854_Tools_OV_ConvertValidate)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertValidate
 - 2026-12-09 18:43&nbsp;&nbsp; [转换常见报错](/1853_Tools_OV_ConvertErrors)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertErrors
-- 2026-12-09 17:42&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
 - 2026-12-09 17:41&nbsp;&nbsp; [HuggingFace 上的 OpenVINO 模型库](/1852_Tools_OV_HFModels)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:HFModels
 - 2026-12-09 17:41&nbsp;&nbsp; [官方示例总览](/1851_Tools_OV_Samples)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Samples
 - 2026-12-09 17:41&nbsp;&nbsp; [常见安装报错](/1850_Tools_OV_InstallErrors)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:InstallErrors
