@@ -2007,6 +2007,19 @@
 
 #### **Updated**
 
+- 2026-12-09 19:09&nbsp;&nbsp; [Windows ML 后端](/2003_Tools_OV_WindowsML)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WindowsML
+- 2026-12-09 19:09&nbsp;&nbsp; [长上下文与内存](/1978_Tools_OV_LongContext)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LongContext
+- 2026-12-09 19:09&nbsp;&nbsp; [连续批处理](/1972_Tools_OV_ContinuousBatching)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ContinuousBatching
+- 2026-12-09 19:09&nbsp;&nbsp; [嵌入与重排](/1967_Tools_OV_EmbedRerank)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EmbedRerank
+- 2026-12-09 19:09&nbsp;&nbsp; [语音识别](/1965_Tools_OV_ASR)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ASR
+- 2026-12-09 19:09&nbsp;&nbsp; [流式输出与对话历史](/1958_Tools_OV_StreamChat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:StreamChat
+- 2026-12-09 19:09&nbsp;&nbsp; [LLMPipeline 详解](/1956_Tools_OV_LLMPipeline)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMPipeline
+- 2026-12-09 19:09&nbsp;&nbsp; [NPU 批处理](/1892_Tools_OV_NPUBatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUBatch
+- 2026-12-09 19:09&nbsp;&nbsp; [ARM 与 Apple 芯片](/1885_Tools_OV_ARMApple)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ARMApple
+- 2026-12-09 19:09&nbsp;&nbsp; [多 GPU 使用](/1884_Tools_OV_MultiGPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MultiGPU
+- 2026-12-09 19:09&nbsp;&nbsp; [NPU 设备详解](/1881_Tools_OV_NPUDevice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUDevice
+- 2026-12-09 19:09&nbsp;&nbsp; [CPU 设备详解](/1879_Tools_OV_CPUDevice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CPUDevice
+- 2026-12-09 19:09&nbsp;&nbsp; [Opset 算子集](/1869_Tools_OV_Opset)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Opset
 - 2026-12-09 19:08&nbsp;&nbsp; [已移除功能速查](/2037_Tools_OV_RemovedFeatures)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RemovedFeatures
 - 2026-12-09 19:08&nbsp;&nbsp; [从 Open Model Zoo 迁移](/2036_Tools_OV_MigrateOMZ)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateOMZ
 - 2026-12-09 19:08&nbsp;&nbsp; [从 MULTI 迁移到 AUTO](/2035_Tools_OV_MigrateMulti)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateMulti
@@ -2041,7 +2054,6 @@
 - 2026-12-09 19:04&nbsp;&nbsp; [AI Playground](/2006_Tools_OV_AIPlayground)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AIPlayground
 - 2026-12-09 19:04&nbsp;&nbsp; [Intel Geti](/2005_Tools_OV_Geti)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Geti
 - 2026-12-09 19:04&nbsp;&nbsp; [ExecuTorch 后端](/2004_Tools_OV_ExecuTorchBackend)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ExecuTorchBackend
-- 2026-12-09 19:04&nbsp;&nbsp; [Windows ML 后端](/2003_Tools_OV_WindowsML)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WindowsML
 - 2026-12-09 19:04&nbsp;&nbsp; [ONNX Runtime 执行提供者](/2002_Tools_OV_ORTEP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ORTEP
 - 2026-12-09 19:04&nbsp;&nbsp; [torch.compile 后端](/2001_Tools_OV_TorchCompile)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TorchCompile
 - 2026-12-09 19:02&nbsp;&nbsp; [云存储模型仓库](/2000_Tools_OV_OVMSCloudStorage)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSCloudStorage
@@ -2066,29 +2078,23 @@
 - 2026-12-09 19:00&nbsp;&nbsp; [genai-cli 导出](/1981_Tools_OV_GenAICLI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenAICLI
 - 2026-12-09 19:00&nbsp;&nbsp; [加密模型部署](/1980_Tools_OV_EncryptedDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EncryptedDeploy
 - 2026-12-09 18:59&nbsp;&nbsp; [GGUF 模型支持](/1979_Tools_OV_GGUF)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GGUF
-- 2026-12-09 18:59&nbsp;&nbsp; [长上下文与内存](/1978_Tools_OV_LongContext)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LongContext
 - 2026-12-09 18:59&nbsp;&nbsp; [NPU 上跑 LLM](/1977_Tools_OV_LLMOnNPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMOnNPU
 - 2026-12-09 18:59&nbsp;&nbsp; [GPU 上跑 LLM](/1976_Tools_OV_LLMOnGPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMOnGPU
 - 2026-12-09 18:59&nbsp;&nbsp; [动态 LoRA](/1975_Tools_OV_DynamicLoRA)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DynamicLoRA
 - 2026-12-09 18:59&nbsp;&nbsp; [稀疏注意力](/1974_Tools_OV_SparseAttention)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SparseAttention
 - 2026-12-09 18:59&nbsp;&nbsp; [KV 缓存淘汰](/1973_Tools_OV_KVEviction)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:KVEviction
-- 2026-12-09 18:59&nbsp;&nbsp; [连续批处理](/1972_Tools_OV_ContinuousBatching)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ContinuousBatching
 - 2026-12-09 18:59&nbsp;&nbsp; [前缀缓存](/1971_Tools_OV_PrefixCache)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PrefixCache
 - 2026-12-09 18:59&nbsp;&nbsp; [EAGLE 与 MTP](/1970_Tools_OV_EagleMTP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EagleMTP
 - 2026-12-09 18:59&nbsp;&nbsp; [提示词查找解码](/1969_Tools_OV_PromptLookup)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PromptLookup
 - 2026-12-09 18:59&nbsp;&nbsp; [投机解码](/1968_Tools_OV_SpecDecoding)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SpecDecoding
-- 2026-12-09 18:58&nbsp;&nbsp; [嵌入与重排](/1967_Tools_OV_EmbedRerank)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EmbedRerank
 - 2026-12-09 18:57&nbsp;&nbsp; [语音合成](/1966_Tools_OV_TTS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TTS
-- 2026-12-09 18:57&nbsp;&nbsp; [语音识别](/1965_Tools_OV_ASR)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ASR
 - 2026-12-09 18:57&nbsp;&nbsp; [文生视频](/1964_Tools_OV_Text2Video)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Text2Video
 - 2026-12-09 18:57&nbsp;&nbsp; [图生图与重绘](/1963_Tools_OV_Image2Image)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Image2Image
 - 2026-12-09 18:57&nbsp;&nbsp; [文生图](/1962_Tools_OV_Text2Image)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Text2Image
 - 2026-12-09 18:57&nbsp;&nbsp; [VLM 视觉语言](/1961_Tools_OV_VLM)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:VLM
 - 2026-12-09 18:57&nbsp;&nbsp; [Optimum Intel 推理](/1960_Tools_OV_OptimumInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OptimumInfer
 - 2026-12-09 18:57&nbsp;&nbsp; [分词器 tokenizers](/1959_Tools_OV_Tokenizers)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Tokenizers
-- 2026-12-09 18:57&nbsp;&nbsp; [流式输出与对话历史](/1958_Tools_OV_StreamChat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:StreamChat
 - 2026-12-09 18:57&nbsp;&nbsp; [生成配置与采样](/1957_Tools_OV_GenConfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenConfig
-- 2026-12-09 18:57&nbsp;&nbsp; [LLMPipeline 详解](/1956_Tools_OV_LLMPipeline)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMPipeline
 - 2026-12-09 18:57&nbsp;&nbsp; [模型准备与导出](/1955_Tools_OV_GenAIExport)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenAIExport
 - 2026-12-09 18:56&nbsp;&nbsp; [扩展库打包](/1954_Tools_OV_ExtLibPack)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ExtLibPack
 - 2026-12-09 18:56&nbsp;&nbsp; [GPU 自定义内核](/1953_Tools_OV_GPUCustomKernel)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUCustomKernel
@@ -2152,20 +2158,15 @@
 - 2026-12-09 18:46&nbsp;&nbsp; [本地分发与最小体积](/1895_Tools_OV_MinFootprint)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MinFootprint
 - 2026-12-09 18:46&nbsp;&nbsp; [Node.js 绑定](/1894_Tools_OV_NodeJS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NodeJS
 - 2026-12-09 18:46&nbsp;&nbsp; [C++ 应用集成](/1893_Tools_OV_CppIntegration)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CppIntegration
-- 2026-12-09 18:46&nbsp;&nbsp; [NPU 批处理](/1892_Tools_OV_NPUBatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUBatch
 - 2026-12-09 18:46&nbsp;&nbsp; [NPU Remote Tensor](/1891_Tools_OV_NPURemoteTensor)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPURemoteTensor
 - 2026-12-09 18:46&nbsp;&nbsp; [GPU Remote Tensor](/1890_Tools_OV_GPURemoteTensor)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPURemoteTensor
 - 2026-12-09 18:46&nbsp;&nbsp; [torchvision 预处理转换](/1889_Tools_OV_TVPreprocess)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TVPreprocess
 - 2026-12-09 18:46&nbsp;&nbsp; [NV12 输入](/1888_Tools_OV_NV12)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NV12
 - 2026-12-09 18:46&nbsp;&nbsp; [颜色空间转换](/1887_Tools_OV_ColorConvert)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ColorConvert
 - 2026-12-09 18:46&nbsp;&nbsp; [预处理 API 详解](/1886_Tools_OV_PrePostAPI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PrePostAPI
-- 2026-12-09 18:46&nbsp;&nbsp; [ARM 与 Apple 芯片](/1885_Tools_OV_ARMApple)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ARMApple
-- 2026-12-09 18:46&nbsp;&nbsp; [多 GPU 使用](/1884_Tools_OV_MultiGPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MultiGPU
 - 2026-12-09 18:46&nbsp;&nbsp; [精度提示](/1883_Tools_OV_PrecisionHint)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PrecisionHint
 - 2026-12-09 18:46&nbsp;&nbsp; [自动批处理](/1882_Tools_OV_AutoBatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AutoBatch
-- 2026-12-09 18:46&nbsp;&nbsp; [NPU 设备详解](/1881_Tools_OV_NPUDevice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUDevice
 - 2026-12-09 18:46&nbsp;&nbsp; [GPU 设备详解](/1880_Tools_OV_GPUDevice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUDevice
-- 2026-12-09 18:46&nbsp;&nbsp; [CPU 设备详解](/1879_Tools_OV_CPUDevice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CPUDevice
 - 2026-12-09 18:46&nbsp;&nbsp; [日志与错误处理](/1878_Tools_OV_Logging)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Logging
 - 2026-12-09 18:46&nbsp;&nbsp; [属性查询与设置](/1877_Tools_OV_Properties)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Properties
 - 2026-12-09 18:46&nbsp;&nbsp; [有状态模型](/1876_Tools_OV_Stateful)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Stateful
@@ -2175,7 +2176,6 @@
 - 2026-12-09 18:43&nbsp;&nbsp; [Optimum Intel 导出](/1872_Tools_OV_OptimumExport)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OptimumExport
 - 2026-12-09 18:43&nbsp;&nbsp; [HuggingFace 模型获取](/1871_Tools_OV_HFDownload)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:HFDownload
 - 2026-12-09 18:43&nbsp;&nbsp; [权重共享与序列化](/1870_Tools_OV_Serialization)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Serialization
-- 2026-12-09 18:43&nbsp;&nbsp; [Opset 算子集](/1869_Tools_OV_Opset)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Opset
 - 2026-12-09 18:43&nbsp;&nbsp; [IR 格式详解](/1868_Tools_OV_IRFormat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:IRFormat
 - 2026-12-09 18:43&nbsp;&nbsp; [字符串张量](/1867_Tools_OV_StringTensor)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:StringTensor
 - 2026-12-09 18:43&nbsp;&nbsp; [Layout API](/1866_Tools_OV_LayoutAPI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LayoutAPI
