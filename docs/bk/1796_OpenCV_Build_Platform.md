@@ -3,7 +3,7 @@
 | Title     | OpenCV Build Platform                                  |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:45:28Z`                                 |
-| Updated @ | `2026-12-08T10:45:28Z`                                 |
+| Updated @ | `2026-12-09T09:23:49Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1796) |
 
@@ -13,8 +13,9 @@
 
 OpenCV 的发布覆盖桌面、移动、浏览器与嵌入式，它们的构建方式差别很大：有的用 CMake 工具链文件交叉编译，有的用
 `platforms/` 下的 Python 脚本封装。本文按平台说明入口、关键选项与常见坑。源码为 4.15-dev 的
-`platforms/` 目录；通用构建流程见 [CMake 构建：流程、选项、依赖与排查](@C1)，路线见 [OpenCV
-RoadMap](1758_OpenCV_RoadMap.md)。
+`platforms/` 目录；通用构建流程见 [CMake
+构建：流程、选项、依赖与排查](1793_OpenCV_Build_CMake.md)，路线见
+[OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
 
 ## 交叉编译的共同点
 
@@ -69,7 +70,8 @@ cmake --build build-aarch64
   - 构建产物是 Android SDK 包（含 Java 绑定、native 库、`aar` 打包脚本
     `build_aar.sh`、`build_static_aar.py` 等）。
   - **JNI**：Java 绑定由 `modules/java` 的生成器根据头文件里 `CV_EXPORTS_W` 等标记生成 Java
-    类与 JNI 胶水（C++ 侧的 `*_jni.cpp`），见 [Java 与 Android 绑定 JNI 的生成机制](@N2)。
+    类与 JNI 胶水（C++ 侧的 `*_jni.cpp`），见 [Java 与 Android 绑定 JNI
+    的生成机制](1835_OpenCV_Binding_Others.md)。
   - Android 上默认关闭 OpenCL（`WITH_OPENCL` 默认非 Android），`BUILD_SHARED_LIBS`
     默认关闭（静态库），这些是 `CMakeLists.txt` 里的默认值。
 
@@ -115,7 +117,7 @@ emcmake python <opencv_src_dir>/platforms/js/build_js.py <build_dir> --build_was
   - Universal Intrinsics 有 WASM 后端，`BUILD_WASM_INTRIN_TESTS` 控制对应测试，见
     [各指令集的特性与坑](1763_OpenCV_SIMD_ISA.md)；
   - 使用介绍见 [OpenCV.js](0339_OpenCV_js.md)，绑定机制见 [JavaScript 绑定与
-    WebAssembly](@N2)。
+    WebAssembly](1835_OpenCV_Binding_Others.md)。
 
 ## RISC-V 平台构建与优化
 

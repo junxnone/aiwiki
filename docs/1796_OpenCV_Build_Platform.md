@@ -2,14 +2,14 @@
 Title | OpenCV Build Platform
 -- | --
 Created @ | `2026-12-08T10:45:28Z`
-Updated @| `2026-12-08T10:45:28Z`
+Updated @| `2026-12-09T09:23:49Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1796)
 
 ---
 # 跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V
 
-OpenCV 的发布覆盖桌面、移动、浏览器与嵌入式，它们的构建方式差别很大：有的用 CMake 工具链文件交叉编译，有的用 `platforms/` 下的 Python 脚本封装。本文按平台说明入口、关键选项与常见坑。源码为 4.15-dev 的 `platforms/` 目录；通用构建流程见 [CMake 构建：流程、选项、依赖与排查](@C1)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
+OpenCV 的发布覆盖桌面、移动、浏览器与嵌入式，它们的构建方式差别很大：有的用 CMake 工具链文件交叉编译，有的用 `platforms/` 下的 Python 脚本封装。本文按平台说明入口、关键选项与常见坑。源码为 4.15-dev 的 `platforms/` 目录；通用构建流程见 [CMake 构建：流程、选项、依赖与排查](1793_OpenCV_Build_CMake.md)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
 
 ## 交叉编译的共同点
 
@@ -50,7 +50,7 @@ cmake --build build-aarch64
 - 入口：`platforms/android/build_sdk.py`，并配合配置文件（`--config`，默认 `ndk-18-api-level-21.config.py`，另有 `ndk-25.config.py` 等），指定 `--sdk_path`、`--ndk_path`，或设置 `ANDROID_SDK`、`ANDROID_NDK` 环境变量。
 - `default.config.py` 里列出了要构建的 ABI：`armeabi-v7a`（带 NEON）、`arm64-v8a`、`x86_64`、`x86`，每个 ABI 对应一个 `ABI(...)` 对象，用 `ANDROID_ABI`、`ANDROID_PLATFORM_ID` 等变量驱动 CMake。
 - 构建产物是 Android SDK 包（含 Java 绑定、native 库、`aar` 打包脚本 `build_aar.sh`、`build_static_aar.py` 等）。
-- **JNI**：Java 绑定由 `modules/java` 的生成器根据头文件里 `CV_EXPORTS_W` 等标记生成 Java 类与 JNI 胶水（C++ 侧的 `*_jni.cpp`），见 [Java 与 Android 绑定 JNI 的生成机制](@N2)。
+- **JNI**：Java 绑定由 `modules/java` 的生成器根据头文件里 `CV_EXPORTS_W` 等标记生成 Java 类与 JNI 胶水（C++ 侧的 `*_jni.cpp`），见 [Java 与 Android 绑定 JNI 的生成机制](1835_OpenCV_Binding_Others.md)。
 - Android 上默认关闭 OpenCL（`WITH_OPENCL` 默认非 Android），`BUILD_SHARED_LIBS` 默认关闭（静态库），这些是 `CMakeLists.txt` 里的默认值。
 
 常见坑：NDK 版本与配置文件不匹配（选对应的 `ndk-*.config.py`）；STL 选择（脚本里 `ANDROID_STL` 在不同配置下是 `gnustl_static` 或 `c++_shared`）；16 KB 页大小对齐在较新的 ABI 配置里用 `ANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON` 打开。
@@ -76,7 +76,7 @@ emcmake python <opencv_src_dir>/platforms/js/build_js.py <build_dir> --build_was
 - 关键参数：`--build_wasm`（WebAssembly 格式）、`--disable_wasm`（asm.js 格式）、`--simd`（WASM SIMD 优化）、`--threads`（多线程，需要浏览器支持 SharedArrayBuffer）、`--build_test`、`--build_wasm_intrin_test`；
 - 导出的 API 由 `platforms/js/opencv_js.config.py` 里的白名单决定，哪些模块与函数进入 JS 绑定，在这里增删；
 - Universal Intrinsics 有 WASM 后端，`BUILD_WASM_INTRIN_TESTS` 控制对应测试，见 [各指令集的特性与坑](1763_OpenCV_SIMD_ISA.md)；
-- 使用介绍见 [OpenCV.js](0339_OpenCV_js.md)，绑定机制见 [JavaScript 绑定与 WebAssembly](@N2)。
+- 使用介绍见 [OpenCV.js](0339_OpenCV_js.md)，绑定机制见 [JavaScript 绑定与 WebAssembly](1835_OpenCV_Binding_Others.md)。
 
 ## RISC-V 平台构建与优化
 
