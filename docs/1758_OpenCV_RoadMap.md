@@ -2,7 +2,7 @@
 Title | OpenCV RoadMap
 -- | --
 Created @ | `2026-12-08T02:06:29Z`
-Updated @| `2026-12-08T08:12:42Z`
+Updated @| `2026-12-09T09:29:05Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1758)
 
@@ -14,95 +14,95 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1758)
 ## 1 前置知识
 
 - C++ 与代码风格
-  - [ ] 现代 C++ 11 14 17 在 OpenCV 中的使用边界（待补充）
-  - [ ] 模板 内联 与 CV_INLINE 宏的设计动机（待补充）
-  - [ ] RAII 智能指针 Ptr 与 引用计数（待补充）
-  - [ ] 异常 断言与错误处理惯例（待补充）
+  - [x] [现代 C++ 11 14 17 在 OpenCV 中的使用边界](/1839_OpenCV_Prerequisite_CPP)
+  - [x] [模板 内联 与 CV_INLINE 宏的设计动机](/1839_OpenCV_Prerequisite_CPP)
+  - [x] [RAII 智能指针 Ptr 与 引用计数](/1839_OpenCV_Prerequisite_CPP)
+  - [x] [异常 断言与错误处理惯例](/1839_OpenCV_Prerequisite_CPP)
 - 体系结构
   - [x] [SIMD 原理](https://junxnone.github.io/xwiki/#/0007_Hardware_SIMD)
   - [x] [GPU 与 CPU 的区别](https://junxnone.github.io/xwiki/#/0389_Hardware_GPU_VsCPU)
   - [x] [Roofline 模型](https://junxnone.github.io/xwiki/#/0406_Hardware_Perf_Roofline)
-  - [ ] cache 层次 对齐 与 伪共享（待补充）
-  - [ ] 内存模型 与 多线程可见性（待补充）
+  - [x] [cache 层次 对齐 与 伪共享](/1786_OpenCV_Prerequisite_Arch)
+  - [x] [内存模型 与 多线程可见性](/1786_OpenCV_Prerequisite_Arch)
 - 数值与精度
-  - [ ] 浮点误差 定点运算 与 饱和运算 saturate_cast（待补充）
-  - [ ] 位精确 bit-exact 的含义与代价（待补充）
+  - [x] [浮点误差 定点运算 与 饱和运算 saturate_cast](/1787_OpenCV_Prerequisite_Numeric)
+  - [x] [位精确 bit-exact 的含义与代价](/1787_OpenCV_Prerequisite_Numeric)
 - 工程工具
-  - [ ] CMake 基础（待补充）
-  - [ ] Git 工作流与 patch 管理（待补充）
-  - [ ] gdb lldb 与 sanitizer 使用入门（待补充）
+  - [x] [CMake 基础](/1788_OpenCV_Prerequisite_Tools)
+  - [x] [Git 工作流与 patch 管理](/1788_OpenCV_Prerequisite_Tools)
+  - [x] [gdb lldb 与 sanitizer 使用入门](/1788_OpenCV_Prerequisite_Tools)
 
 ## 2 全景与源码结构
 
 - 总览
   - [x] [OpenCV 总览](/0105_OpenCV)
   - [x] [OpenCV 数据结构](/0364_OpenCV_data)
-  - [ ] 3.x 4.x 5.x 版本演进与不兼容变化（待补充）
-  - [ ] opencv opencv_contrib opencv_extra 仓库分工（待补充）
+  - [x] [3.x 4.x 5.x 版本演进与不兼容变化](/1789_OpenCV_Overview_Versions)
+  - [x] [opencv opencv_contrib opencv_extra 仓库分工](/1789_OpenCV_Overview_Versions)
 - 模块架构
-  - [ ] 模块依赖图与 core 的地位（待补充）
-  - [ ] 源码目录结构与阅读顺序（待补充）
-  - [ ] 公共 API 与内部 API 的边界 CV_EXPORTS（待补充）
-  - [ ] ABI 兼容 命名空间 与 弃用策略（待补充）
+  - [x] [模块依赖图与 core 的地位](/1790_OpenCV_Architecture_Modules)
+  - [x] [源码目录结构与阅读顺序](/1790_OpenCV_Architecture_Modules)
+  - [x] [公共 API 与内部 API 的边界 CV_EXPORTS](/1791_OpenCV_Architecture_API)
+  - [x] [ABI 兼容 命名空间 与 弃用策略](/1791_OpenCV_Architecture_API)
 - 配置与诊断
-  - [ ] 环境变量与运行时配置 OPENCV_ 系列（待补充）
-  - [ ] 日志系统 与 cv::utils::logging（待补充）
-  - [ ] getBuildInformation 与 构建信息排查（待补充）
+  - [x] [环境变量与运行时配置 OPENCV_ 系列](/1792_OpenCV_Config_Runtime)
+  - [x] [日志系统 与 cv::utils::logging](/1792_OpenCV_Config_Runtime)
+  - [x] [getBuildInformation 与 构建信息排查](/1792_OpenCV_Config_Runtime)
 
 ## 3 构建系统与发行
 
 - CMake
-  - [ ] OpenCV 的 CMake 构建流程与关键选项（待补充）
-  - [ ] 模块选择 BUILD_LIST 与 opencv_contrib 外置模块（待补充）
-  - [ ] 依赖探测 与 3rdparty 内置库（待补充）
-  - [ ] 编译加速 Ninja ccache 与增量构建（待补充）
-  - [ ] 构建问题排查 cmake 日志与缓存（待补充）
+  - [x] [OpenCV 的 CMake 构建流程与关键选项](/1793_OpenCV_Build_CMake)
+  - [x] [模块选择 BUILD_LIST 与 opencv_contrib 外置模块](/1793_OpenCV_Build_CMake)
+  - [x] [依赖探测 与 3rdparty 内置库](/1793_OpenCV_Build_CMake)
+  - [x] [编译加速 Ninja ccache 与增量构建](/1793_OpenCV_Build_CMake)
+  - [x] [构建问题排查 cmake 日志与缓存](/1793_OpenCV_Build_CMake)
 - 模块系统
-  - [ ] 模块目录规范 include src test perf misc 与 opencv_ 前缀（待补充）
-  - [ ] ocv_define_module 与 OpenCV 自带 CMake 函数（待补充）
-  - [ ] 新增一个模块的完整流程 与 外部 contrib 模块（待补充）
-  - [ ] 模块的可选依赖 与 条件编译 HAVE_ 宏（待补充）
+  - [x] [模块目录规范 include src test perf misc 与 opencv_ 前缀](/1794_OpenCV_Build_Module)
+  - [x] [ocv_define_module 与 OpenCV 自带 CMake 函数](/1794_OpenCV_Build_Module)
+  - [x] [新增一个模块的完整流程 与 外部 contrib 模块](/1794_OpenCV_Build_Module)
+  - [x] [模块的可选依赖 与 条件编译 HAVE_ 宏](/1794_OpenCV_Build_Module)
 - 后端编译
-  - [ ] 开启 CUDA 的编译与架构选择（待补充）
-  - [ ] 开启 OpenVINO IPP MKL 的编译配置（待补充）
-  - [ ] 开启 OpenCL 与 Vulkan 的编译配置（待补充）
+  - [x] [开启 CUDA 的编译与架构选择](/1795_OpenCV_Build_Backend)
+  - [x] [开启 OpenVINO IPP MKL 的编译配置](/1795_OpenCV_Build_Backend)
+  - [x] [开启 OpenCL 与 Vulkan 的编译配置](/1795_OpenCV_Build_Backend)
 - 跨平台
-  - [ ] ARM Linux 交叉编译（待补充）
-  - [ ] Android NDK 构建与 JNI（待补充）
-  - [ ] iOS 与 Apple Silicon 构建（待补充）
-  - [ ] WebAssembly 编译 opencv.js（待补充）
+  - [x] [ARM Linux 交叉编译](/1796_OpenCV_Build_Platform)
+  - [x] [Android NDK 构建与 JNI](/1796_OpenCV_Build_Platform)
+  - [x] [iOS 与 Apple Silicon 构建](/1796_OpenCV_Build_Platform)
+  - [x] [WebAssembly 编译 opencv.js](/1796_OpenCV_Build_Platform)
   - [x] [OpenCV.js](/0339_OpenCV_js)
-  - [ ] RISC-V 平台构建与优化（待补充）
+  - [x] [RISC-V 平台构建与优化](/1796_OpenCV_Build_Platform)
 - 调试
   - [x] [Debug OpenCV](/0434_OpenCV_Debug)
-  - [ ] 用 gdb lldb 调试 OpenCV 内部（待补充）
+  - [x] [用 gdb lldb 调试 OpenCV 内部](/1797_OpenCV_Build_Debug)
 - 发行与分发
-  - [ ] opencv-python wheel 的构建与 manylinux（待补充）
-  - [ ] 静态库 动态库 与 许可证合规（待补充）
+  - [x] [opencv-python wheel 的构建与 manylinux](/1798_OpenCV_Build_Release)
+  - [x] [静态库 动态库 与 许可证合规](/1798_OpenCV_Build_Release)
 
 ## 4 core 核心模块
 
 - Mat 与内存
   - [x] [Mat](/0473_OpenCV_IO_Mat)
-  - [ ] Mat 头与数据分离 引用计数与 UMatData（待补充）
-  - [ ] step 对齐 连续性与子矩阵 ROI 的内存布局（待补充）
-  - [ ] MatAllocator 与自定义内存分配器（待补充）
-  - [ ] fastMalloc 对齐与 线程局部存储 TLS（待补充）
+  - [x] [Mat 头与数据分离 引用计数与 UMatData](/1799_OpenCV_Core_Mat)
+  - [x] [step 对齐 连续性与子矩阵 ROI 的内存布局](/1799_OpenCV_Core_Mat)
+  - [x] [MatAllocator 与自定义内存分配器](/1799_OpenCV_Core_Mat)
+  - [x] [fastMalloc 对齐与 线程局部存储 TLS](/1799_OpenCV_Core_Mat)
 - 接口抽象
-  - [ ] InputArray OutputArray 代理类机制（待补充）
-  - [ ] 类型系统 depth channels 与 CV_MAKETYPE（待补充）
-  - [ ] MatExpr 表达式模板与惰性求值（待补充）
+  - [x] [InputArray OutputArray 代理类机制](/1800_OpenCV_Core_InputArray)
+  - [x] [类型系统 depth channels 与 CV_MAKETYPE](/1800_OpenCV_Core_InputArray)
+  - [x] [MatExpr 表达式模板与惰性求值](/1800_OpenCV_Core_InputArray)
 - 通用设施
-  - [ ] Algorithm 基类 与 参数序列化（待补充）
-  - [ ] FileStorage 与 持久化格式（待补充）
-  - [ ] TickMeter 与 计时 工具（待补充）
+  - [x] [Algorithm 基类 与 参数序列化](/1801_OpenCV_Core_Utility)
+  - [x] [FileStorage 与 持久化格式](/1801_OpenCV_Core_Utility)
+  - [x] [TickMeter 与 计时 工具](/1801_OpenCV_Core_Utility)
 - 数值算法
-  - [ ] 矩阵运算 gemm solve SVD 的实现（待补充）
-  - [ ] DFT DCT 的实现与 FFT 优化（待补充）
-  - [ ] kmeans PCA 与 随机数生成（待补充）
+  - [x] [矩阵运算 gemm solve SVD 的实现](/1802_OpenCV_Core_Numeric)
+  - [x] [DFT DCT 的实现与 FFT 优化](/1802_OpenCV_Core_Numeric)
+  - [x] [kmeans PCA 与 随机数生成](/1802_OpenCV_Core_Numeric)
 - 与外部框架互通
   - [x] [Mat 与 ndarray 以及 BGR 与 RGB](/1665_OpenCV_Python_NumPy)
-  - [ ] 与 PyTorch Eigen 的零拷贝互操作（待补充）
+  - [x] [与 PyTorch Eigen 的零拷贝互操作](/1803_OpenCV_Core_Interop)
 
 ## 5 SIMD 与 Universal Intrinsics 框架
 
@@ -121,6 +121,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1758)
 - 实战
   - [x] [从标量到 SIMD 的算子改写](/1764_OpenCV_SIMD_Practice)
   - [x] [多 ISA 一致性验证](/1765_OpenCV_SIMD_Verification)
+
 ## 6 并行 框架 第三方加速与访存优化
 
 - 并行框架
@@ -137,17 +138,19 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1758)
 - 访存优化
   - [x] [访存优化：对齐、分块、滑动窗口与定点](/1771_OpenCV_CPUOpt_Memory)
 - 精度与定点
+  - [x] [数值与精度：浮点、定点、饱和与 bit-exact](/1787_OpenCV_Prerequisite_Numeric)
+
 ## 7 性能分析方法
 
 - 分析工具
-  - [ ] perf 与火焰图 定位热点（待补充）
-  - [ ] VTune 与 微架构分析（待补充）
-  - [ ] Valgrind cachegrind 与 访存分析（待补充）
-  - [ ] OpenCV 内置 trace 与 ITT 集成（待补充）
+  - [x] [perf 与火焰图 定位热点](/1804_OpenCV_Profile_Tools)
+  - [x] [VTune 与 微架构分析](/1804_OpenCV_Profile_Tools)
+  - [x] [Valgrind cachegrind 与 访存分析](/1804_OpenCV_Profile_Tools)
+  - [x] [OpenCV 内置 trace 与 ITT 集成](/1804_OpenCV_Profile_Tools)
 - 分析方法
-  - [ ] 从 Roofline 判断算子是计算还是访存受限（待补充）
-  - [ ] 微基准 与 噪声控制 CPU 频率 绑核（待补充）
-  - [ ] 优化前后的收益验证与回归（待补充）
+  - [x] [从 Roofline 判断算子是计算还是访存受限](/1805_OpenCV_Profile_Method)
+  - [x] [微基准 与 噪声控制 CPU 频率 绑核](/1805_OpenCV_Profile_Method)
+  - [x] [优化前后的收益验证与回归](/1805_OpenCV_Profile_Method)
 - 对照学习
   - [x] [OpenVINO 优化](/0509_Tools_OV_Optimizations)
   - [x] [benchmark_app](/0937_Tools_OV_BenchmarkApp)
@@ -162,34 +165,34 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1758)
   - [x] [medianBlur](/0442_OpenCV_IP_Filter_medianBlur)
   - [x] [bilateralFilter](/0317_OpenCV_IP_Filter_bilateralFilter)
   - [x] [卷积与互相关 可分离性](/1634_CV_Math_Convolution)
-  - [ ] 滤波引擎 FilterEngine 与行列分离实现（待补充）
-  - [ ] filter2D 与 大核的 DFT 实现（待补充）
-  - [ ] 边界处理 BorderInterpolate 的实现（待补充）
+  - [x] [滤波引擎 FilterEngine 与行列分离实现](/1806_OpenCV_ImgProc_Filter)
+  - [x] [filter2D 与 大核的 DFT 实现](/1806_OpenCV_ImgProc_Filter)
+  - [x] [边界处理 BorderInterpolate 的实现](/1806_OpenCV_ImgProc_Filter)
 - 变换
   - [x] [图像插值](/1640_Media_Image_Interpolation)
-  - [ ] resize 源码解析与优化（待补充）
-  - [ ] warpAffine 与 remap 的实现与向量化（待补充）
-  - [ ] 几何变换的 定点坐标 与 插值表（待补充）
+  - [x] [resize 源码解析与优化](/1807_OpenCV_ImgProc_Warp)
+  - [x] [warpAffine 与 remap 的实现与向量化](/1807_OpenCV_ImgProc_Warp)
+  - [x] [几何变换的 定点坐标 与 插值表](/1807_OpenCV_ImgProc_Warp)
   - [x] [图像金字塔](/1641_Media_Image_Pyramid)
 - 颜色与点运算
-  - [ ] cvtColor 的实现与 SIMD 优化（待补充）
+  - [x] [cvtColor 的实现与 SIMD 优化](/1808_OpenCV_ImgProc_ColorLUT)
   - [x] [二值化](/0330_OpenCV_IP_misc_BIN)
-  - [ ] LUT 与 convertScaleAbs 的优化（待补充）
+  - [x] [LUT 与 convertScaleAbs 的优化](/1808_OpenCV_ImgProc_ColorLUT)
   - [x] [CLAHE](/0341_OpenCV_CLAHE)
 - 形态学与统计
   - [x] [膨胀腐蚀](/0344_OpenCV_IP_Filter_morphology)
-  - [ ] 形态学的 van Herk 与 分解优化（待补充）
-  - [ ] 直方图 与 calcHist 的并行化（待补充）
-  - [ ] 积分图与 box 类算子的优化（待补充）
+  - [x] [形态学的 van Herk 与 分解优化](/1809_OpenCV_ImgProc_Morph)
+  - [x] [直方图 与 calcHist 的并行化](/1809_OpenCV_ImgProc_Morph)
+  - [x] [积分图与 box 类算子的优化](/1809_OpenCV_ImgProc_Morph)
   - [x] [distanceTransform](/0346_OpenCV_IP_misc_distanceTransform)
 - 形状与分析
   - [x] [Contours](/0343_OpenCV_IP_shape_Contours)
   - [x] [连通域分析](/1650_CV_ConnectedComponents)
-  - [ ] findContours 的实现 与 拓扑结构（待补充）
-  - [ ] 矩 凸包 与 轮廓特征 的实现（待补充）
+  - [x] [findContours 的实现 与 拓扑结构](/1810_OpenCV_ImgProc_Shape)
+  - [x] [矩 凸包 与 轮廓特征 的实现](/1810_OpenCV_ImgProc_Shape)
 - 频域
   - [x] [频域滤波器](/1651_CV_FrequencyFilter)
-  - [ ] cv::dft 的实现 与 最优尺寸（待补充）
+  - [x] [cv::dft 的实现 与 最优尺寸](/1802_OpenCV_Core_Numeric)
 
 ## 9 特征 匹配与几何
 
@@ -198,19 +201,19 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1758)
   - [x] [SIFT](/0069_CV_Feature_SIFT)
   - [x] [FAST BRIEF 与 ORB](/1654_CV_Feature_ORB)
   - [x] [BRISK](/0348_OpenCV_Brisk)
-  - [ ] FAST 与 ORB 的 OpenCV 实现与优化（待补充）
-  - [ ] SIFT 的实现 与 加速（待补充）
-  - [ ] 新增一个 Feature2D 算法的接口规范（待补充）
+  - [x] [FAST 与 ORB 的 OpenCV 实现与优化](/1811_OpenCV_Features_Detector)
+  - [x] [SIFT 的实现 与 加速](/1811_OpenCV_Features_Detector)
+  - [x] [新增一个 Feature2D 算法的接口规范](/1811_OpenCV_Features_Detector)
 - 匹配
   - [x] [特征匹配](/1656_CV_Matching)
-  - [ ] BFMatcher 与 FLANN 的实现（待补充）
+  - [x] [BFMatcher 与 FLANN 的实现](/1812_OpenCV_Features_Matcher)
   - [x] [模板匹配](/0433_OpenCV_IP_MatchTemplate)
-  - [ ] matchTemplate 的 FFT 实现（待补充）
+  - [x] [matchTemplate 的 FFT 实现](/1812_OpenCV_Features_Matcher)
 - 几何估计
   - [x] [单应性估计与分解](/1657_CV_Geometry_Homography)
-  - [ ] RANSAC 与 USAC 框架实现（待补充）
+  - [x] [RANSAC 与 USAC 框架实现](/1813_OpenCV_Geometry_RANSAC)
   - [x] [对极几何与三角化](/1658_CV_Geometry_Epipolar)
-  - [ ] 非线性优化 Levenberg-Marquardt 在 calib3d 中的实现（待补充）
+  - [x] [非线性优化 Levenberg-Marquardt 在 calib3d 中的实现](/1813_OpenCV_Geometry_RANSAC)
 - 精度
   - [x] [亚像素角点](/1721_CV_Subpixel)
 
@@ -220,17 +223,17 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1758)
   - [x] [Calibration 标定](/0787_Media_Image_Camera_Calibration)
   - [x] [镜头畸变与去畸变](/1644_Media_Image_Camera_Distortion)
   - [x] [标定精度评估](/1646_Media_Image_Camera_Calibration_Accuracy)
-  - [ ] calibrateCamera 的实现 与 初值估计（待补充）
-  - [ ] 角点检测 findChessboardCorners 的实现（待补充）
-  - [ ] 鱼眼 fisheye 标定模块（待补充）
+  - [x] [calibrateCamera 的实现 与 初值估计](/1814_OpenCV_Calib_Camera)
+  - [x] [角点检测 findChessboardCorners 的实现](/1814_OpenCV_Calib_Camera)
+  - [x] [鱼眼 fisheye 标定模块](/1814_OpenCV_Calib_Camera)
 - 位姿
-  - [ ] solvePnP 各算法 EPnP IPPE 与 迭代（待补充）
-  - [ ] PnP 的 RANSAC 与 重投影误差（待补充）
+  - [x] [solvePnP 各算法 EPnP IPPE 与 迭代](/1815_OpenCV_Calib_PnP)
+  - [x] [PnP 的 RANSAC 与 重投影误差](/1815_OpenCV_Calib_PnP)
   - [x] [手眼标定](/1645_Media_Image_Camera_HandEye)
 - 立体
   - [x] [双目视差与 SGM](/1725_3D_Camera_Stereo_Disparity)
-  - [ ] StereoBM 与 StereoSGBM 的实现与优化（待补充）
-  - [ ] 立体校正 stereoRectify 的实现（待补充）
+  - [x] [StereoBM 与 StereoSGBM 的实现与优化](/1816_OpenCV_Calib_Stereo)
+  - [x] [立体校正 stereoRectify 的实现](/1816_OpenCV_Calib_Stereo)
 - 测量
   - [x] [视觉测量 像素当量与不确定度](/1722_CV_Measurement)
 
@@ -238,20 +241,20 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1758)
 
 - video 模块
   - [x] [光流](/0559_CV_OpticalFlow)
-  - [ ] calcOpticalFlowPyrLK 的实现与 金字塔（待补充）
-  - [ ] Farneback 稠密光流的实现（待补充）
+  - [x] [calcOpticalFlowPyrLK 的实现与 金字塔](/1817_OpenCV_Video_OpticalFlow)
+  - [x] [Farneback 稠密光流的实现](/1817_OpenCV_Video_OpticalFlow)
   - [x] [背景建模与运动检测](/1660_CV_Motion_Background)
   - [x] [相关滤波跟踪 KCF 与 CSRT](/1661_CV_Tracking_Correlation)
 - objdetect 模块
-  - [ ] Haar 与 LBP 级联检测器 的实现（待补充）
-  - [ ] HOGDescriptor 的实现与优化（待补充）
-  - [ ] QRCodeDetector 与 ArUco 标记检测（待补充）
-  - [ ] FaceDetectorYN 与 FaceRecognizerSF（待补充）
+  - [x] [Haar 与 LBP 级联检测器 的实现](/1818_OpenCV_ObjDetect_Cascade)
+  - [x] [HOGDescriptor 的实现与优化](/1818_OpenCV_ObjDetect_Cascade)
+  - [x] [QRCodeDetector 与 ArUco 标记检测](/1819_OpenCV_ObjDetect_Marker)
+  - [x] [FaceDetectorYN 与 FaceRecognizerSF](/1819_OpenCV_ObjDetect_Marker)
 - photo 模块
-  - [ ] 去噪 inpaint 与 HDR 的实现（待补充）
+  - [x] [去噪 inpaint 与 HDR 的实现](/1820_OpenCV_Photo_Stitching)
 - stitching 模块
   - [x] [图像拼接](/1659_CV_Stitching)
-  - [ ] Stitcher 流水线 与 各阶段可替换设计（待补充）
+  - [x] [Stitcher 流水线 与 各阶段可替换设计](/1820_OpenCV_Photo_Stitching)
 - 分割
   - [x] [分水岭](/1662_CV_Segmentation_Watershed)
   - [x] [GrabCut](/1663_CV_Segmentation_GrabCut)
@@ -263,24 +266,24 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1758)
   - [x] [Image Format](/0782_Media_Image_Format)
   - [x] [JPEG 压缩](/1637_Media_Image_Compression_JPEG)
   - [x] [PNG 压缩](/1638_Media_Image_Compression_PNG)
-  - [ ] 编解码器的选择 libjpeg-turbo libpng WebP AVIF（待补充）
-  - [ ] imread imwrite 的参数与 EXIF 方向（待补充）
-  - [ ] 新增一种图像格式解码器的方法（待补充）
-  - [ ] 解码器的安全性 与 fuzz（待补充）
+  - [x] [编解码器的选择 libjpeg-turbo libpng WebP AVIF](/1821_OpenCV_ImgCodecs_Codec)
+  - [x] [imread imwrite 的参数与 EXIF 方向](/1821_OpenCV_ImgCodecs_Codec)
+  - [x] [新增一种图像格式解码器的方法](/1821_OpenCV_ImgCodecs_Codec)
+  - [x] [解码器的安全性 与 fuzz](/1821_OpenCV_ImgCodecs_Codec)
 - videoio
   - [x] [Video](/0352_OpenCV_IO_Video)
   - [x] [RTSP Camera](/0351_OpenCV_IO_RTSPCamera)
-  - [ ] VideoCapture 后端 FFmpeg GStreamer MSMF V4L2 的选择与优先级（待补充）
-  - [ ] videoio 插件机制 与 动态加载后端（待补充）
-  - [ ] VideoCapture 属性 与 相机参数设置（待补充）
-  - [ ] VideoWriter 编码器与封装格式（待补充）
-  - [ ] 硬件解码 加速 与 零拷贝（待补充）
+  - [x] [VideoCapture 后端 FFmpeg GStreamer MSMF V4L2 的选择与优先级](/1822_OpenCV_VideoIO_Backend)
+  - [x] [videoio 插件机制 与 动态加载后端](/1822_OpenCV_VideoIO_Backend)
+  - [x] [VideoCapture 属性 与 相机参数设置](/1823_OpenCV_VideoIO_Property)
+  - [x] [VideoWriter 编码器与封装格式](/1823_OpenCV_VideoIO_Property)
+  - [x] [硬件解码 加速 与 零拷贝](/1823_OpenCV_VideoIO_Property)
   - [x] [硬件编解码](/0772_Media_Video_HWCodec)
   - [x] [FFmpeg](/0774_Media_Tools_FFmpeg)
   - [x] [GStreamer](/0109_Media_Tools_GStreamer)
-  - [ ] 新增一个相机或视频后端的开发流程（待补充）
+  - [x] [新增一个相机或视频后端的开发流程](/1822_OpenCV_VideoIO_Backend)
 - highgui
-  - [ ] highgui 窗口后端 GTK Qt Win32 与 无头环境（待补充）
+  - [x] [highgui 窗口后端 GTK Qt Win32 与 无头环境](/1824_OpenCV_HighGUI_Backend)
 
 ## 13 OpenCL 加速框架
 
@@ -301,33 +304,35 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1758)
   - [x] [性能剖析、调试与精度对齐](/1778_OpenCV_OpenCL_DebugVerify)
 - 实战
   - [x] [把 CPU 算子改写成 OpenCL 算子](/1779_OpenCV_OpenCL_PortOperator)
+
 ## 14 CUDA 与其他加速后端
 
 - CUDA
-  - [ ] cv::cuda 模块组成 与 与主模块的关系（待补充）
-  - [ ] GpuMat 与 Stream 与 Event 的封装（待补充）
-  - [ ] cudev 模板工具库 与 算子编写模式（待补充）
-  - [ ] 一个 CUDA 算子的实现 解析（待补充）
-  - [ ] 多流 异步 与 统一内存（待补充）
-  - [ ] CUDA 算子的优化 访存合并 与 共享内存（待补充）
-  - [ ] cv::cuda 与 PyTorch 互操作（待补充）
+  - [x] [cv::cuda 模块组成 与 与主模块的关系](/1825_OpenCV_CUDA_Module)
+  - [x] [GpuMat 与 Stream 与 Event 的封装](/1825_OpenCV_CUDA_Module)
+  - [x] [cudev 模板工具库 与 算子编写模式](/1825_OpenCV_CUDA_Module)
+  - [x] [一个 CUDA 算子的实现 解析](/1826_OpenCV_CUDA_Kernel)
+  - [x] [多流 异步 与 统一内存](/1826_OpenCV_CUDA_Kernel)
+  - [x] [CUDA 算子的优化 访存合并 与 共享内存](/1826_OpenCV_CUDA_Kernel)
+  - [x] [cv::cuda 与 PyTorch 互操作](/1826_OpenCV_CUDA_Kernel)
 - 其他后端
-  - [ ] Vulkan 后端的现状 与 接入方式（待补充）
-  - [ ] CANN 与 TIM-VX NPU 后端的接入（待补充）
-  - [ ] 加速后端选择的通用原则（待补充）
+  - [x] [Vulkan 后端的现状 与 接入方式](/1827_OpenCV_Accel_Backend)
+  - [x] [CANN 与 TIM-VX NPU 后端的接入](/1827_OpenCV_Accel_Backend)
+  - [x] [加速后端选择的通用原则](/1827_OpenCV_Accel_Backend)
+
 ## 15 G-API 图执行框架
 
 - 入门
   - [x] [G-API](/0439_OpenCV_GAPI)
-  - [ ] G-API 的图表达 GMat 与 GComputation（待补充）
+  - [x] [G-API 的图表达 GMat 与 GComputation](/1828_OpenCV_GAPI_Graph)
 - 编译与执行
-  - [ ] 图编译 子图划分 与 后端选择（待补充）
-  - [ ] 后端 CPU Fluid OpenCL 与 OpenVINO（待补充）
-  - [ ] Fluid 后端的 tile 融合优化（待补充）
+  - [x] [图编译 子图划分 与 后端选择](/1828_OpenCV_GAPI_Graph)
+  - [x] [后端 CPU Fluid OpenCL 与 OpenVINO](/1828_OpenCV_GAPI_Graph)
+  - [x] [Fluid 后端的 tile 融合优化](/1828_OpenCV_GAPI_Graph)
 - 扩展
-  - [ ] 自定义 kernel 与 自定义操作（待补充）
-  - [ ] 自定义后端的开发（待补充）
-  - [ ] 流水线并行 与 视频流处理优化（待补充）
+  - [x] [自定义 kernel 与 自定义操作](/1829_OpenCV_GAPI_Extend)
+  - [x] [自定义后端的开发](/1829_OpenCV_GAPI_Extend)
+  - [x] [流水线并行 与 视频流处理优化](/1829_OpenCV_GAPI_Extend)
 
 ## 16 DNN 引擎
 
@@ -335,19 +340,19 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1758)
   - [x] [OpenCV DNN 模块](/1755_OpenCV_DNN)
   - [x] [NMS Soft-NMS 与 WBF](/1692_ML_Tasks_Image_Detection_NMS)
 - 引擎架构
-  - [ ] Net Layer Blob 的架构（待补充）
-  - [ ] 新旧引擎的差异 与 切换（待补充）
-  - [ ] 模型加载 读取 ONNX Caffe TensorFlow 的 importer（待补充）
+  - [x] [Net Layer Blob 的架构](/1830_OpenCV_DNN_Architecture)
+  - [x] [新旧引擎的差异 与 切换](/1830_OpenCV_DNN_Architecture)
+  - [x] [模型加载 读取 ONNX Caffe TensorFlow 的 importer](/1830_OpenCV_DNN_Architecture)
 - 算子与图优化
-  - [ ] ONNX 解析器的实现 与 新增算子支持（待补充）
-  - [ ] 新增一个 DNN 层的完整流程（待补充）
-  - [ ] 层融合 内存复用 与 图优化（待补充）
-  - [ ] 卷积层的实现 与 优化 Winograd im2col（待补充）
-  - [ ] 动态形状的支持（待补充）
+  - [x] [ONNX 解析器的实现 与 新增算子支持](/1831_OpenCV_DNN_Layer)
+  - [x] [新增一个 DNN 层的完整流程](/1831_OpenCV_DNN_Layer)
+  - [x] [层融合 内存复用 与 图优化](/1831_OpenCV_DNN_Layer)
+  - [x] [卷积层的实现 与 优化 Winograd im2col](/1831_OpenCV_DNN_Layer)
+  - [x] [动态形状的支持](/1831_OpenCV_DNN_Layer)
 - 后端
-  - [ ] DNN 后端 OpenCV CPU OpenCL CUDA 的接入（待补充）
-  - [ ] OpenVINO 后端的接入与 子图转换（待补充）
-  - [ ] DNN 的 INT8 量化推理（待补充）
+  - [x] [DNN 后端 OpenCV CPU OpenCL CUDA 的接入](/1832_OpenCV_DNN_Backend)
+  - [x] [OpenVINO 后端的接入与 子图转换](/1832_OpenCV_DNN_Backend)
+  - [x] [DNN 的 INT8 量化推理](/1832_OpenCV_DNN_Backend)
   - [x] [量化总览](/0312_MO_Quantization)
 - 对照学习
   - [x] [OpenVINO CPU 算子实现](/0534_Tools_OV_OPs_CPUImpl)
@@ -370,33 +375,35 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1758)
   - [x] [多后端测试](/1784_OpenCV_Test_MultiBackend)
 - 质量保障
   - [x] [质量保障：Sanitizer、覆盖率、fuzz 与 CI](/1785_OpenCV_Test_Quality)
+
 ## 18 语言绑定与文档
 
 - Python 绑定
-  - [ ] Python 绑定的整体架构 与 生成流程 gen2（待补充）
-  - [ ] hdr_parser 解析头文件 与 CV_WRAP CV_EXPORTS_W 宏（待补充）
-  - [ ] 参数 类型转换 pyopencv_to pyopencv_from 与 numpy 共享内存（待补充）
-  - [ ] 新增 API 如何暴露给 Python（待补充）
-  - [ ] GIL 释放 与 引用语义 的坑（待补充）
-  - [ ] Python 类型存根 与 IDE 补全（待补充）
+  - [x] [Python 绑定的整体架构 与 生成流程 gen2](/1833_OpenCV_Binding_Python)
+  - [x] [hdr_parser 解析头文件 与 CV_WRAP CV_EXPORTS_W 宏](/1833_OpenCV_Binding_Python)
+  - [x] [参数 类型转换 pyopencv_to pyopencv_from 与 numpy 共享内存](/1833_OpenCV_Binding_Python)
+  - [x] [新增 API 如何暴露给 Python](/1834_OpenCV_Binding_PythonDev)
+  - [x] [GIL 释放 与 引用语义 的坑](/1834_OpenCV_Binding_PythonDev)
+  - [x] [Python 类型存根 与 IDE 补全](/1834_OpenCV_Binding_PythonDev)
 - 其他语言
-  - [ ] Java 与 Android 绑定 JNI 的生成机制（待补充）
-  - [ ] JavaScript 绑定 与 WebAssembly（待补充）
-  - [ ] C API 与 其他语言封装 的现状（待补充）
+  - [x] [Java 与 Android 绑定 JNI 的生成机制](/1835_OpenCV_Binding_Others)
+  - [x] [JavaScript 绑定 与 WebAssembly](/1835_OpenCV_Binding_Others)
+  - [x] [C API 与 其他语言封装 的现状](/1835_OpenCV_Binding_Others)
 - 文档
-  - [ ] Doxygen 文档注释规范（待补充）
-  - [ ] 教程与示例的编写规范（待补充）
+  - [x] [Doxygen 文档注释规范](/1836_OpenCV_Doc_Writing)
+  - [x] [教程与示例的编写规范](/1836_OpenCV_Doc_Writing)
+
 ## 19 参与社区贡献
 
 - 贡献流程
-  - [ ] 提交 issue 与最小复现（待补充）
-  - [ ] PR 流程 代码风格 与 review 要求（待补充）
-  - [ ] 提交性能优化 PR 的规范 数据与测试要求（待补充）
-  - [ ] 许可证与 CLA 相关事项（待补充）
+  - [x] [提交 issue 与最小复现](/1837_OpenCV_Contrib_Process)
+  - [x] [PR 流程 代码风格 与 review 要求](/1837_OpenCV_Contrib_Process)
+  - [x] [提交性能优化 PR 的规范 数据与测试要求](/1837_OpenCV_Contrib_Process)
+  - [x] [许可证与 CLA 相关事项](/1837_OpenCV_Contrib_Process)
 - 路线
-  - [ ] 5.x 路线 与 重要的重构方向（待补充）
-  - [ ] 阅读 release notes 与 跟踪上游变化（待补充）
-  - [ ] 选择好的入门贡献点（待补充）
+  - [x] [5.x 路线 与 重要的重构方向](/1838_OpenCV_Contrib_Roadmap)
+  - [x] [阅读 release notes 与 跟踪上游变化](/1838_OpenCV_Contrib_Roadmap)
+  - [x] [选择好的入门贡献点](/1838_OpenCV_Contrib_Roadmap)
 
 ## 20 相关路线
 
@@ -407,5 +414,6 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1758)
   - [x] [C++ RoadMap](https://junxnone.github.io/xwiki/#/0335_Programing_CPP_RoadMap)
   - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
   - [x] [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
+
 
 
