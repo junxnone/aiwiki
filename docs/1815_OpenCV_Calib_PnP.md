@@ -2,7 +2,7 @@
 Title | OpenCV Calib PnP
 -- | --
 Created @ | `2026-12-08T10:47:47Z`
-Updated @| `2026-12-08T10:47:47Z`
+Updated @| `2026-12-09T09:25:56Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1815)
 
@@ -38,7 +38,7 @@ $$ \min_{R, t} \sum_{i} \left\lVert m_i - \pi\left(K, d, R M_i + t\right) \right
 4. RANSAC 内核：P3P 或 AP3P（最小样本）；
 5. 需要不确定性或多解：用 `solvePnPGeneric`（返回所有解及每个解的重投影误差）。
 
-**精修函数**：`solvePnPRefineLM`（LM，`SOLVEPNP_REFINE_LM`）与 `solvePnPRefineVVS`（虚拟视觉伺服，`SOLVEPNP_REFINE_VVS`）在一个已有位姿上继续最小化重投影误差，LM 的实现见 [RANSAC 与 USAC 框架实现](@G3) 的「Levenberg-Marquardt 在 calib3d 中的实现」一节。
+**精修函数**：`solvePnPRefineLM`（LM，`SOLVEPNP_REFINE_LM`）与 `solvePnPRefineVVS`（虚拟视觉伺服，`SOLVEPNP_REFINE_VVS`）在一个已有位姿上继续最小化重投影误差，LM 的实现见 [RANSAC 与 USAC 框架实现](1813_OpenCV_Geometry_RANSAC.md) 的「Levenberg-Marquardt 在 calib3d 中的实现」一节。
 
 **精度要点**：
 
@@ -51,7 +51,7 @@ $$ \min_{R, t} \sum_{i} \left\lVert m_i - \pi\left(K, d, R M_i + t\right) \right
 
 `solvePnPRansac`（`solvepnp.cpp`）在含外点的 2D-3D 对应里估计位姿。参数：`iterationsCount`（默认 100）、`reprojectionError`（内点阈值，像素，默认 8.0）、`confidence`（默认 0.99）、`flags`、`inliers` 输出。
 
-**流程**（经典路径，基于 `PnPRansacCallback`，继承自 `PointSetRegistrator::Callback`，见 [RANSAC 与 USAC 框架实现](@G3)）：
+**流程**（经典路径，基于 `PnPRansacCallback`，继承自 `PointSetRegistrator::Callback`，见 [RANSAC 与 USAC 框架实现](1813_OpenCV_Geometry_RANSAC.md)）：
 
 1. **选内核算法**：源码里默认内核是 `SOLVEPNP_EPNP`（`ransac_kernel_method`）；若 `flags` 是 `P3P` 或 `AP3P`，最小样本数为 4，内核用对应算法；否则最小样本数为 5（`SOLVEPNP_EPNP` 的样本）；点数刚好等于最小样本数时直接 `solvePnP`，不做 RANSAC；
 2. **采样与求解**：每次随机取一个最小子集，用内核算法算出候选位姿；
@@ -71,7 +71,7 @@ $$ e_i = \left\lVert m_i - \hat{m}_i \right\rVert_2^2 $$
 | 参数 | 影响 | 建议 |
 |---|---|---|
 | `reprojectionError` | 阈值太小，内点太少；太大，外点混入 | 取检测噪声的 2 到 3 倍，常用 2 到 8 像素；高精度场景用 1 到 3 |
-| `iterationsCount` | 外点多时需要更多迭代 | 外点比例 50% 时，4 点最小样本约需 70 次，见 [RANSAC 与 USAC 框架实现](@G3) |
+| `iterationsCount` | 外点多时需要更多迭代 | 外点比例 50% 时，4 点最小样本约需 70 次，见 [RANSAC 与 USAC 框架实现](1813_OpenCV_Geometry_RANSAC.md) |
 | `confidence` | 越高越稳也越慢 | 0.99 到 0.999 |
 | `flags` | 内核与最终精修算法 | 内核用 `P3P`/`AP3P`，最终用 `ITERATIVE` 或 `SQPNP` |
 

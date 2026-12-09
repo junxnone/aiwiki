@@ -3,7 +3,7 @@
 | Title     | OpenCV Calib PnP                                       |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:47:47Z`                                 |
-| Updated @ | `2026-12-08T10:47:47Z`                                 |
+| Updated @ | `2026-12-09T09:25:56Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1815) |
 
@@ -51,8 +51,8 @@ $$ \\min\_{R, t} \\sum\_{i} \\left\\lVert m\_i - \\pi\\left(K, d, R M\_i
 
 **精修函数**：`solvePnPRefineLM`（LM，`SOLVEPNP_REFINE_LM`）与
 `solvePnPRefineVVS`（虚拟视觉伺服，`SOLVEPNP_REFINE_VVS`）在一个已有位姿上继续最小化重投影误差，LM
-的实现见 [RANSAC 与 USAC 框架实现](@G3) 的「Levenberg-Marquardt 在 calib3d
-中的实现」一节。
+的实现见 [RANSAC 与 USAC 框架实现](1813_OpenCV_Geometry_RANSAC.md)
+的「Levenberg-Marquardt 在 calib3d 中的实现」一节。
 
 **精度要点**：
 
@@ -70,7 +70,7 @@ $$ \\min\_{R, t} \\sum\_{i} \\left\\lVert m\_i - \\pi\\left(K, d, R M\_i
 0.99）、`flags`、`inliers` 输出。
 
 **流程**（经典路径，基于 `PnPRansacCallback`，继承自 `PointSetRegistrator::Callback`，见
-[RANSAC 与 USAC 框架实现](@G3)）：
+[RANSAC 与 USAC 框架实现](1813_OpenCV_Geometry_RANSAC.md)）：
 
 1.  **选内核算法**：源码里默认内核是 `SOLVEPNP_EPNP`（`ransac_kernel_method`）；若 `flags`
     是 `P3P` 或 `AP3P`，最小样本数为 4，内核用对应算法；否则最小样本数为 5（`SOLVEPNP_EPNP`
@@ -94,12 +94,12 @@ $$ e\_i = \\left\\lVert m\_i - \\hat{m}\_i \\right\\rVert\_2^2 $$
 
 **调参与实践**：
 
-| 参数                  | 影响                | 建议                                                    |
-| ------------------- | ----------------- | ----------------------------------------------------- |
-| `reprojectionError` | 阈值太小，内点太少；太大，外点混入 | 取检测噪声的 2 到 3 倍，常用 2 到 8 像素；高精度场景用 1 到 3               |
-| `iterationsCount`   | 外点多时需要更多迭代        | 外点比例 50% 时，4 点最小样本约需 70 次，见 [RANSAC 与 USAC 框架实现](@G3) |
-| `confidence`        | 越高越稳也越慢           | 0.99 到 0.999                                          |
-| `flags`             | 内核与最终精修算法         | 内核用 `P3P`/`AP3P`，最终用 `ITERATIVE` 或 `SQPNP`            |
+| 参数                  | 影响                | 建议                                                                               |
+| ------------------- | ----------------- | -------------------------------------------------------------------------------- |
+| `reprojectionError` | 阈值太小，内点太少；太大，外点混入 | 取检测噪声的 2 到 3 倍，常用 2 到 8 像素；高精度场景用 1 到 3                                          |
+| `iterationsCount`   | 外点多时需要更多迭代        | 外点比例 50% 时，4 点最小样本约需 70 次，见 [RANSAC 与 USAC 框架实现](1813_OpenCV_Geometry_RANSAC.md) |
+| `confidence`        | 越高越稳也越慢           | 0.99 到 0.999                                                                     |
+| `flags`             | 内核与最终精修算法         | 内核用 `P3P`/`AP3P`，最终用 `ITERATIVE` 或 `SQPNP`                                       |
 
 **常见问题**：
 
