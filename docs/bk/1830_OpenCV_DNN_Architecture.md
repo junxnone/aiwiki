@@ -3,7 +3,7 @@
 | Title     | OpenCV DNN Architecture                                |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:49:42Z`                                 |
-| Updated @ | `2026-12-08T10:49:42Z`                                 |
+| Updated @ | `2026-12-09T09:27:43Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1830) |
 
@@ -22,24 +22,24 @@ RoadMap](1758_OpenCV_RoadMap.md)。
 
 ### 三个核心概念
 
-| 概念        | 对应的类型                                                                            | 说明                                                                   |
-| --------- | -------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| **Net**   | `cv::dnn::Net`（`dnn.hpp`，内部是 `Net::Impl`，pimpl 模式）                               | 整个网络：层的集合与连接、输入输出、后端与目标的设置                                           |
-| **Layer** | `cv::dnn::Layer`（继承 `Algorithm`，见 [通用设施：Algorithm、FileStorage 与 TickMeter](@D3)） | 一个运算节点，带参数（`blobs`，即权重）；子类在 `src/layers/` 下，如 `ConvolutionLayerImpl` |
-| **Blob**  | 就是 `cv::Mat`（多维 `Mat`，内部按 NCHW 等布局解释）                                            | 层之间传递的数据；权重也是 `Mat`                                                  |
+| 概念        | 对应的类型                                                                                                    | 说明                                                                   |
+| --------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| **Net**   | `cv::dnn::Net`（`dnn.hpp`，内部是 `Net::Impl`，pimpl 模式）                                                       | 整个网络：层的集合与连接、输入输出、后端与目标的设置                                           |
+| **Layer** | `cv::dnn::Layer`（继承 `Algorithm`，见 [通用设施：Algorithm、FileStorage 与 TickMeter](1801_OpenCV_Core_Utility.md)） | 一个运算节点，带参数（`blobs`，即权重）；子类在 `src/layers/` 下，如 `ConvolutionLayerImpl` |
+| **Blob**  | 就是 `cv::Mat`（多维 `Mat`，内部按 NCHW 等布局解释）                                                                    | 层之间传递的数据；权重也是 `Mat`                                                  |
 
 `Layer` 的主要虚函数（`dnn.hpp`）：
 
-| 方法                                                             | 作用                                                  |
-| -------------------------------------------------------------- | --------------------------------------------------- |
-| `getMemoryShapes(inputs, requiredOutputs, outputs, internals)` | 由输入形状推导输出与内部缓冲的形状（建图与内存规划用）                         |
-| `finalize(inputs, outputs)`                                    | 形状确定后做一次性准备（预算权重变换、分配 scratch、选算法）                  |
-| `forward(inputs, outputs, internals)`                          | 执行；有 `Mat` 指针向量与 `InputArrayOfArrays` 两种签名          |
-| `supportBackend(backendId)`                                    | 是否支持某个后端，见 [其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则](@K3) |
-| `initCUDA`、`initNgraph`、`initVkCom`、`initCann`、`initTimVX`     | 为各后端创建对应的节点对象                                       |
-| `tryFuse(top)`、`setActivation(layer)`                          | 与上一层或下一层融合，见 [层融合 内存复用 与 图优化](@M2)                  |
-| `getFLOPS(inputs, outputs)`                                    | 估计计算量（用于性能统计）                                       |
-| `dynamicOutputShapes()`（5.x 里可见）                               | 输出形状是否依赖输入数据的值，见动态形状一节                              |
+| 方法                                                             | 作用                                                                           |
+| -------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| `getMemoryShapes(inputs, requiredOutputs, outputs, internals)` | 由输入形状推导输出与内部缓冲的形状（建图与内存规划用）                                                  |
+| `finalize(inputs, outputs)`                                    | 形状确定后做一次性准备（预算权重变换、分配 scratch、选算法）                                           |
+| `forward(inputs, outputs, internals)`                          | 执行；有 `Mat` 指针向量与 `InputArrayOfArrays` 两种签名                                   |
+| `supportBackend(backendId)`                                    | 是否支持某个后端，见 [其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则](1827_OpenCV_Accel_Backend.md) |
+| `initCUDA`、`initNgraph`、`initVkCom`、`initCann`、`initTimVX`     | 为各后端创建对应的节点对象                                                                |
+| `tryFuse(top)`、`setActivation(layer)`                          | 与上一层或下一层融合，见 [层融合 内存复用 与 图优化](1831_OpenCV_DNN_Layer.md)                      |
+| `getFLOPS(inputs, outputs)`                                    | 估计计算量（用于性能统计）                                                                |
+| `dynamicOutputShapes()`（5.x 里可见）                               | 输出形状是否依赖输入数据的值，见动态形状一节                                                       |
 
 层的注册：`init.cpp` 里一长串 `CV_DNN_REGISTER_LAYER_CLASS(Slice, SliceLayer)`
 一类宏把层类型字符串（如
@@ -74,8 +74,8 @@ flowchart LR
 `blobManager.allocateBlobsForLayer(...)` 分配输出与内部缓冲，层用完后调用
 `releaseReferences` 释放引用，使后面的层可以**重用同一块内存**。这是 DNN 内存占用小的原因，开关是环境变量
 `OPENCV_DNN_DISABLE_MEMORY_OPTIMIZATIONS`（调试时可关），见
-[运行时配置、日志与构建信息](@B4)。`forwardLayer` 按
-`preferableBackend` 与 `preferableTarget` 调不同的执行路径（CPU 的
+[运行时配置、日志与构建信息](1792_OpenCV_Config_Runtime.md)。`forwardLayer`
+按 `preferableBackend` 与 `preferableTarget` 调不同的执行路径（CPU 的
 `Layer::forward`，CUDA、OpenVINO、CANN 等的各自 `forward`）。
 
 ## 新旧引擎的差异与切换
@@ -109,7 +109,7 @@ flowchart LR
   - 迁移建议：新项目面向 5.x 与新引擎；旧项目留在 4.x，用 `getAvailableBackends()`
     与测试确认模型在两个版本上都能跑，精度用
     [多后端测试](1784_OpenCV_Test_MultiBackend.md) 的方法对比，见
-    [版本演进与仓库分工](@B1)。
+    [版本演进与仓库分工](1789_OpenCV_Overview_Versions.md)。
 
 ## 模型加载 读取 ONNX Caffe TensorFlow 的 importer
 
@@ -149,8 +149,9 @@ importer：
 `parseXxx` 函数（如卷积、Gemm、Reshape），每个函数把 ONNX 属性映射到 OpenCV
 层参数；不支持的算子在日志里报告并生成占位层（`not_implemented_layer.cpp`），首次
 `forward` 时才失败。ONNX 对 opset 版本敏感，所以模型导出时建议用较稳妥的 opset，并先用
-`onnx-simplifier` 化简。新增算子的步骤见 [ONNX 解析器的实现与新增算子支持](@M2) 与 [新增一个 DNN
-层的完整流程](@M2)。
+`onnx-simplifier` 化简。新增算子的步骤见 [ONNX
+解析器的实现与新增算子支持](1831_OpenCV_DNN_Layer.md) 与
+[新增一个 DNN 层的完整流程](1831_OpenCV_DNN_Layer.md)。
 
 **从自己的流程里排错**：模型读取失败时，用 `OPENCV_LOG_LEVEL=DEBUG` 看 importer
 打印的节点信息；`net.getLayerNames()`、`net.getUnconnectedOutLayersNames()`、`net.dump()`
