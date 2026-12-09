@@ -3,7 +3,7 @@
 | Title     | OpenCV ImgProc Filter                                  |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:46:42Z`                                 |
-| Updated @ | `2026-12-08T10:46:42Z`                                 |
+| Updated @ | `2026-12-09T09:24:56Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1806) |
 
@@ -51,7 +51,7 @@ RoadMap](1758_OpenCV_RoadMap.md)。
 3.  `apply(src, dst, wholeSize, ofs)`：把整幅图（或 ROI）循环送入
     `proceed`，是上层调用的入口；`wholeSize` 与 `ofs` 让 ROI
     能读到它周围「在整图内」的真实像素而不是做边界补全，这就用到了 `Mat::locateROI`，见 [Mat
-    内存模型：头与数据分离、step、分配器与 TLS](@D1)。
+    内存模型：头与数据分离、step、分配器与 TLS](1799_OpenCV_Core_Mat.md)。
 
 **为什么这样设计**：
 
@@ -72,7 +72,7 @@ RoadMap](1758_OpenCV_RoadMap.md)。
 `CV_LOG_DEBUG` 记录「bit-exact row-kernel can't be
 applied」并退回浮点路径；这解释了为什么同一个
 `GaussianBlur` 对 8 位输入的结果在不同核尺寸下的数值行为不同，见 [数值与精度：浮点、定点、饱和与
-bit-exact](@P3)。
+bit-exact](1787_OpenCV_Prerequisite_Numeric.md)。
 
 ## filter2D 与大核的 DFT 实现
 
@@ -99,7 +99,8 @@ bit-exact](@P3)。
 理由：空间域直接计算的代价约为 $N \\cdot k\_w k\_h$，而频域方法约为 $O(N \\log N)$
 加上变换开销，核面积越大频域越划算；阈值是工程折中（与硬件和实现相关，所以有两个值）。`dftFilter2D`
 内部调用 `crossCorr`，并且当 `delta` 非零且多通道时有特殊处理（源码注释写明 `crossCorr` 不接受多通道非零
-`delta`，所以先算再单独加）。DFT 的实现与尺寸补齐见 [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](@D4)。
+`delta`，所以先算再单独加）。DFT 的实现与尺寸补齐见 [数值算法：矩阵运算、DFT 与 kmeans PCA
+RNG](1802_OpenCV_Core_Numeric.md)。
 
 实践含义：
 
