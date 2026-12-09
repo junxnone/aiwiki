@@ -3,7 +3,7 @@
 | Title     | OpenCV Prerequisite CPP                                |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-09T09:22:22Z`                                 |
-| Updated @ | `2026-12-09T09:22:22Z`                                 |
+| Updated @ | `2026-12-09T09:28:44Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1839) |
 
@@ -86,7 +86,8 @@ template <typename _Tp> using Ptr = std::shared_ptr<_Tp>;
 
   - 不要手动 `delete`；所有权由 `Ptr` 管理，用 `Ptr<T> p = T::create();` 获取。
   - `Mat` 不用 `Ptr`，而是自带引用计数：`Mat` 头和数据块分离，拷贝构造只复制头并给
-    `UMatData`/数据块的引用计数加 1，细节见 [Mat 头与数据分离](@D1)。
+    `UMatData`/数据块的引用计数加 1，细节见 [Mat
+    头与数据分离](1799_OpenCV_Core_Mat.md)。
   - 线程里传递对象：`Ptr` 的引用计数是原子的，可以安全地跨线程拷贝指针，但被指向对象本身的读写不会因此线程安全。
 
 RAII 的其他例子：`AutoBuffer<_Tp, fixed_size>` 在栈上预留一块固定大小的缓冲，不够再退化为
@@ -134,4 +135,4 @@ OpenCV 用**异常**报错，类型是 `cv::Exception`，字段有
   - OpenCV
     源码：`modules/core/include/opencv2/core/cvdef.h`、`cvstd_wrapper.hpp`、`base.hpp`、`check.hpp`、`private.hpp`
   - `cmake/OpenCVDetectCXXCompiler.cmake`
-  - [Mat 头与数据分离](@D1)
+  - [Mat 头与数据分离](1799_OpenCV_Core_Mat.md)

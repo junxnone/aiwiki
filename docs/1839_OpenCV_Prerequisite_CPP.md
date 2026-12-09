@@ -2,7 +2,7 @@
 Title | OpenCV Prerequisite CPP
 -- | --
 Created @ | `2026-12-09T09:22:22Z`
-Updated @| `2026-12-09T09:22:22Z`
+Updated @| `2026-12-09T09:28:44Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1839)
 
@@ -64,7 +64,7 @@ template <typename _Tp> using Ptr = std::shared_ptr<_Tp>;
 实际代码里对部分编译器还有一个继承 `std::shared_ptr` 的兼容版本，用来处理历史上 `Ptr<T>` 的构造方式。工厂函数返回 `Ptr<Algorithm 子类>`：`cv::ORB::create()`、`cv::StereoSGBM::create()`、`cv::dnn` 里的各类 `create`。用法的约束：
 
 - 不要手动 `delete`；所有权由 `Ptr` 管理，用 `Ptr<T> p = T::create();` 获取。
-- `Mat` 不用 `Ptr`，而是自带引用计数：`Mat` 头和数据块分离，拷贝构造只复制头并给 `UMatData`/数据块的引用计数加 1，细节见 [Mat 头与数据分离](@D1)。
+- `Mat` 不用 `Ptr`，而是自带引用计数：`Mat` 头和数据块分离，拷贝构造只复制头并给 `UMatData`/数据块的引用计数加 1，细节见 [Mat 头与数据分离](1799_OpenCV_Core_Mat.md)。
 - 线程里传递对象：`Ptr` 的引用计数是原子的，可以安全地跨线程拷贝指针，但被指向对象本身的读写不会因此线程安全。
 
 RAII 的其他例子：`AutoBuffer<_Tp, fixed_size>` 在栈上预留一块固定大小的缓冲，不够再退化为 `fastMalloc`，析构时自动释放；`Mutex` + `AutoLock` 管锁；`TLSData<T>` 管线程局部数据。写算子时的临时缓冲区优先用 `AutoBuffer`，避免热路径上反复分配。
@@ -101,5 +101,5 @@ OpenCV 用**异常**报错，类型是 `cv::Exception`，字段有 `code`、`err
 
 - OpenCV 源码：`modules/core/include/opencv2/core/cvdef.h`、`cvstd_wrapper.hpp`、`base.hpp`、`check.hpp`、`private.hpp`
 - `cmake/OpenCVDetectCXXCompiler.cmake`
-- [Mat 头与数据分离](@D1)
+- [Mat 头与数据分离](1799_OpenCV_Core_Mat.md)
 
