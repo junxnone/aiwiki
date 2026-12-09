@@ -1930,8 +1930,13 @@
     - [NV12 输入](/1888_Tools_OV_NV12)
     - [Node.js 绑定](/1894_Tools_OV_NodeJS)
     - [Open Model Zoo 迁移](/1873_Tools_OV_OMZ)
+    - [访问控制](/1995_Tools_OV_OVMSAuth)
+    - [Docker 部署](/1996_Tools_OV_OVMSDocker)
     - [嵌入与重排服务](/1991_Tools_OV_OVMSEmbed)
     - [图像与语音服务](/1992_Tools_OV_OVMSImageAudio)
+    - [Kubernetes 部署](/1997_Tools_OV_OVMSK8s)
+    - [MediaPipe 图](/1993_Tools_OV_OVMSMediaPipe)
+    - [监控指标](/1994_Tools_OV_OVMSMetrics)
     - [多模型与版本管理](/1990_Tools_OV_OVMSVersions)
     - [视觉模型部署](/1988_Tools_OV_OVMSVision)
     - [算子支持查询](/1931_Tools_OV_OpSupport)
@@ -2081,4 +2086,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1904361209</sub></kbd>
+<kbd><sub>@1905181209</sub></kbd>

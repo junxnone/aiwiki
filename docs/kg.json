@@ -10000,6 +10000,51 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools OV OVMSMediaPipe",
+      "group": 3,
+      "title": "MediaPipe 图",
+      "url": "https://junxnone.github.io/aiwiki/#/1993_Tools_OV_OVMSMediaPipe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV OVMSMetrics",
+      "group": 3,
+      "title": "监控指标",
+      "url": "https://junxnone.github.io/aiwiki/#/1994_Tools_OV_OVMSMetrics",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV OVMSAuth",
+      "group": 3,
+      "title": "访问控制",
+      "url": "https://junxnone.github.io/aiwiki/#/1995_Tools_OV_OVMSAuth",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV OVMSDocker",
+      "group": 3,
+      "title": "Docker 部署",
+      "url": "https://junxnone.github.io/aiwiki/#/1996_Tools_OV_OVMSDocker",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV OVMSK8s",
+      "group": 3,
+      "title": "Kubernetes 部署",
+      "url": "https://junxnone.github.io/aiwiki/#/1997_Tools_OV_OVMSK8s",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -20871,6 +20916,41 @@
     {
       "source": "aiwiki Tools OV",
       "target": "aiwiki Tools OV OVMSImageAudio",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OVMSMediaPipe",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OVMSMetrics",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OVMSAuth",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OVMSDocker",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OVMSK8s",
       "value": 3,
       "visible": true,
       "expand": true

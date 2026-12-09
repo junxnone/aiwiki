@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-12-09 19:02&nbsp;&nbsp; [Kubernetes 部署](/1997_Tools_OV_OVMSK8s)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSK8s
+- 2026-12-09 19:02&nbsp;&nbsp; [Docker 部署](/1996_Tools_OV_OVMSDocker)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSDocker
+- 2026-12-09 19:02&nbsp;&nbsp; [访问控制](/1995_Tools_OV_OVMSAuth)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSAuth
+- 2026-12-09 19:02&nbsp;&nbsp; [监控指标](/1994_Tools_OV_OVMSMetrics)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSMetrics
+- 2026-12-09 19:02&nbsp;&nbsp; [MediaPipe 图](/1993_Tools_OV_OVMSMediaPipe)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSMediaPipe
 - 2026-12-09 19:02&nbsp;&nbsp; [图像与语音服务](/1992_Tools_OV_OVMSImageAudio)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSImageAudio
 - 2026-12-09 19:02&nbsp;&nbsp; [嵌入与重排服务](/1991_Tools_OV_OVMSEmbed)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSEmbed
 - 2026-12-09 19:02&nbsp;&nbsp; [多模型与版本管理](/1990_Tools_OV_OVMSVersions)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSVersions
@@ -1962,6 +1967,11 @@
 
 #### **Updated**
 
+- 2026-12-09 19:02&nbsp;&nbsp; [Kubernetes 部署](/1997_Tools_OV_OVMSK8s)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSK8s
+- 2026-12-09 19:02&nbsp;&nbsp; [Docker 部署](/1996_Tools_OV_OVMSDocker)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSDocker
+- 2026-12-09 19:02&nbsp;&nbsp; [访问控制](/1995_Tools_OV_OVMSAuth)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSAuth
+- 2026-12-09 19:02&nbsp;&nbsp; [监控指标](/1994_Tools_OV_OVMSMetrics)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSMetrics
+- 2026-12-09 19:02&nbsp;&nbsp; [MediaPipe 图](/1993_Tools_OV_OVMSMediaPipe)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSMediaPipe
 - 2026-12-09 19:02&nbsp;&nbsp; [图像与语音服务](/1992_Tools_OV_OVMSImageAudio)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSImageAudio
 - 2026-12-09 19:02&nbsp;&nbsp; [嵌入与重排服务](/1991_Tools_OV_OVMSEmbed)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSEmbed
 - 2026-12-09 19:02&nbsp;&nbsp; [多模型与版本管理](/1990_Tools_OV_OVMSVersions)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSVersions
