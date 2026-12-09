@@ -2,14 +2,14 @@
 Title | OpenCV Binding Others
 -- | --
 Created @ | `2026-12-08T10:50:19Z`
-Updated @| `2026-12-08T10:50:19Z`
+Updated @| `2026-12-09T09:28:17Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1835)
 
 ---
 # 其他语言绑定：Java 与 Android JNI、JavaScript 与 WebAssembly、C API
 
-除了 Python，OpenCV 还为 Java（含 Android）、JavaScript（opencv.js）、Objective-C 与 Swift 生成绑定，并且还保留了一套历史上的 C API。它们和 Python 绑定一样**由生成器读 C++ 头文件产生**，只是输出的目标语言和白名单机制不同。本文基于 4.15-dev 源码（`modules/java/generator/gen_java.py`、`templates/`、`src/cpp/`、`modules/js/generator/embindgen.py`、`platforms/js/opencv_js.config.py`、`modules/core/include/opencv2/core/core_c.h` 等），讲 Java 与 JNI 的生成机制、JS 绑定与 WebAssembly、C API 的现状。Python 部分见 [Python 绑定：架构、gen2、hdr_parser 与 numpy 共享内存](@N1a)，Android 与 WebAssembly 的构建见 [跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V](@C4)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
+除了 Python，OpenCV 还为 Java（含 Android）、JavaScript（opencv.js）、Objective-C 与 Swift 生成绑定，并且还保留了一套历史上的 C API。它们和 Python 绑定一样**由生成器读 C++ 头文件产生**，只是输出的目标语言和白名单机制不同。本文基于 4.15-dev 源码（`modules/java/generator/gen_java.py`、`templates/`、`src/cpp/`、`modules/js/generator/embindgen.py`、`platforms/js/opencv_js.config.py`、`modules/core/include/opencv2/core/core_c.h` 等），讲 Java 与 JNI 的生成机制、JS 绑定与 WebAssembly、C API 的现状。Python 部分见 [Python 绑定：架构、gen2、hdr_parser 与 numpy 共享内存](1833_OpenCV_Binding_Python.md)，Android 与 WebAssembly 的构建见 [跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V](1796_OpenCV_Build_Platform.md)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
 
 ## Java 与 Android 绑定 JNI 的生成机制
 
@@ -24,7 +24,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1835)
 | `modules/java/generator/android*` | Android 平台相关的文件 |
 | `modules/java/jni/`、`jar/`、`android_sdk/` | JNI 库的构建、jar 打包、Android SDK 打包 |
 
-标记宏与 Python 共用：`CV_EXPORTS_W`、`CV_WRAP`、`CV_OUT`、`CV_PROP` 等，所以**同一个头文件的标记同时服务于 Python、Java、JS**，见 [Python 绑定：架构、gen2、hdr_parser 与 numpy 共享内存](@N1a)；模块要在 `ocv_define_module(... WRAP java)` 里声明，见 [模块系统：目录规范、CMake 函数与新增模块](@C2)。
+标记宏与 Python 共用：`CV_EXPORTS_W`、`CV_WRAP`、`CV_OUT`、`CV_PROP` 等，所以**同一个头文件的标记同时服务于 Python、Java、JS**，见 [Python 绑定：架构、gen2、hdr_parser 与 numpy 共享内存](1833_OpenCV_Binding_Python.md)；模块要在 `ocv_define_module(... WRAP java)` 里声明，见 [模块系统：目录规范、CMake 函数与新增模块](1794_OpenCV_Build_Module.md)。
 
 ### 生成的 Java 与 JNI 代码
 
@@ -56,13 +56,13 @@ public class Net {
 
 ### Android 与 JNI 的使用要点
 
-- 用 `platforms/android/build_sdk.py` 构建 Android SDK（得到 `OpenCV.aar` 或 `opencv-android-sdk`，里面是 `libopencv_java4.so` 与 Java jar），构建选项见 [跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V](@C4)；
+- 用 `platforms/android/build_sdk.py` 构建 Android SDK（得到 `OpenCV.aar` 或 `opencv-android-sdk`，里面是 `libopencv_java4.so` 与 Java jar），构建选项见 [跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V](1796_OpenCV_Build_Platform.md)；
 - Java 侧 `System.loadLibrary("opencv_java4")`（`OpenCVLoader.initLocal()`）；
 - 内存：大量创建 `Mat` 时要显式 `release()`，避免等待 GC；用 `Mat.release()` 与 try-finally；
 - 线程：JNI 调用默认在调用线程上同步执行，耗时 OpenCV 调用不要放在 UI 线程；
-- 与相机：`JavaCameraView` 用 Android Camera API 取帧再包成 `Mat`；原生相机用 videoio 的 `CAP_ANDROID`（`MediaNDK` 与 `NDK Camera`），见 [videoio 后端：选择、优先级、插件与新增后端](@J2a)；
+- 与相机：`JavaCameraView` 用 Android Camera API 取帧再包成 `Mat`；原生相机用 videoio 的 `CAP_ANDROID`（`MediaNDK` 与 `NDK Camera`），见 [videoio 后端：选择、优先级、插件与新增后端](1822_OpenCV_VideoIO_Backend.md)；
 - 新增一个 API：在头文件里标注后，重新构建 Java 绑定即可；若需要特殊处理，在模块的 `misc/java/gen_dict.json` 里加配置，或在 `misc/java/src/` 下写手写 Java/JNI，并加测试（`misc/java/test/`）；
-- 5.x 的 Java 绑定生成同样在 `modules/java`，模块名随新结构变化，见 [版本演进与仓库分工](@B1)。
+- 5.x 的 Java 绑定生成同样在 `modules/java`，模块名随新结构变化，见 [版本演进与仓库分工](1789_OpenCV_Overview_Versions.md)。
 
 ## JavaScript 绑定与 WebAssembly
 
@@ -87,7 +87,7 @@ opencv.js 用 **Emscripten** 把 OpenCV 编译成 WebAssembly（或 asm.js），
 - **`cv.Mat` 与 JS 数组**：`cv.matFromArray(rows, cols, type, array)`、`cv.matFromImageData(imageData)`，`mat.data`（`Uint8Array` 视图指向 WASM 堆）、`mat.data32F` 等；视图在 WASM 堆增长后可能失效，要重新获取；
 - **异步加载**：`cv = await cv`（或 `cv.onRuntimeInitialized` 回调），WASM 模块加载完才能用；
 - **输入输出**：浏览器里读图用 `<canvas>` 的 `ImageData` 转 `Mat`，结果用 `cv.imshow(canvasId, mat)` 画回；没有文件系统（需要时用 Emscripten 的虚拟文件系统 `cv.FS_createDataFile`）；
-- **性能**：WASM SIMD（`--simd`）与多线程（`--threads`，需要 `SharedArrayBuffer` 与跨域隔离头）能显著提速；构建选项见 [跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V](@C4)，Universal Intrinsics 有 WASM 后端，见 [各指令集的特性与坑](1763_OpenCV_SIMD_ISA.md)；
+- **性能**：WASM SIMD（`--simd`）与多线程（`--threads`，需要 `SharedArrayBuffer` 与跨域隔离头）能显著提速；构建选项见 [跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V](1796_OpenCV_Build_Platform.md)，Universal Intrinsics 有 WASM 后端，见 [各指令集的特性与坑](1763_OpenCV_SIMD_ISA.md)；
 - 使用介绍见 [OpenCV.js](0339_OpenCV_js.md)。
 
 ## C API 与 其他语言封装 的现状
@@ -101,7 +101,7 @@ opencv.js 用 **Emscripten** 把 OpenCV 编译成 WebAssembly（或 asm.js），
 | `highgui/include/opencv2/highgui/highgui_c.h`、`imgcodecs/imgcodecs_c.h`、`videoio/videoio_c.h`、`calib3d/calib3d_c.h` | 对应模块的 C 函数 |
 | 各模块 `legacy/constants_c.h` | 旧的 `CV_` 前缀常量（如 `CV_BGR2GRAY`）的兼容定义 |
 
-这些是**兼容层**：内部大多是 C++ 实现的薄封装（如 `CV_IMPL` 宏标记的 `cvXxx`，在 `.cpp` 里能看到 `#ifndef OPENCV_EXCLUDE_C_API` 包裹的 C 入口，见 [Mat 内存模型：头与数据分离、step、分配器与 TLS](@D1) 里引用的源码中的 `cvResize` 等）；构建时可以用 `OPENCV_EXCLUDE_C_API` 去掉。**新代码不应该使用 C API**；老代码应迁移到 C++（`IplImage*` 到 `cv::Mat`，`cvCvtColor` 到 `cv::cvtColor`）。
+这些是**兼容层**：内部大多是 C++ 实现的薄封装（如 `CV_IMPL` 宏标记的 `cvXxx`，在 `.cpp` 里能看到 `#ifndef OPENCV_EXCLUDE_C_API` 包裹的 C 入口，见 [Mat 内存模型：头与数据分离、step、分配器与 TLS](1799_OpenCV_Core_Mat.md) 里引用的源码中的 `cvResize` 等）；构建时可以用 `OPENCV_EXCLUDE_C_API` 去掉。**新代码不应该使用 C API**；老代码应迁移到 C++（`IplImage*` 到 `cv::Mat`，`cvCvtColor` 到 `cv::cvtColor`）。
 
 **其他语言的封装**：
 
