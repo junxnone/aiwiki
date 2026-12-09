@@ -2,14 +2,14 @@
 Title | OpenCV Build CMake
 -- | --
 Created @ | `2026-12-08T10:45:06Z`
-Updated @| `2026-12-08T10:45:06Z`
+Updated @| `2026-12-09T09:23:29Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1793)
 
 ---
 # CMake 构建：流程、选项、依赖与排查
 
-要改 OpenCV、跑它的测试，首先得能稳定地把它编出来。本文覆盖构建的五件事：配置流程与关键选项、模块选择（`BUILD_LIST` 与 contrib）、依赖探测与内置 3rdparty、编译加速、构建问题排查。源码为 4.15-dev，路径均相对仓库根目录。CMake 本身的入门见 [工程工具：CMake、Git 与调试入门](@P4)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
+要改 OpenCV、跑它的测试，首先得能稳定地把它编出来。本文覆盖构建的五件事：配置流程与关键选项、模块选择（`BUILD_LIST` 与 contrib）、依赖探测与内置 3rdparty、编译加速、构建问题排查。源码为 4.15-dev，路径均相对仓库根目录。CMake 本身的入门见 [工程工具：CMake、Git 与调试入门](1788_OpenCV_Prerequisite_Tools.md)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
 
 ## 配置流程
 
@@ -56,7 +56,7 @@ cmake -S opencv -B build -G Ninja -DBUILD_LIST=core,imgproc,imgcodecs,ts \
 ```
 
 - 单个模块的开关：`-DBUILD_opencv_<name>=OFF`（例如关闭 `python3`、`java`、`dnn`）。
-- **外部模块**：`-DOPENCV_EXTRA_MODULES_PATH=/path/to/opencv_contrib/modules`，OpenCV 会在 `modules/` 之外多扫描这些目录（`ocv_glob_modules(${OPENCV_MODULES_PATH} ${OPENCV_EXTRA_MODULES_PATH})`），contrib 里的模块和主仓库模块走同一套规则。开发 CUDA 模块通常需要这一步，见 [开启 CUDA 的编译与架构选择](@C3)。
+- **外部模块**：`-DOPENCV_EXTRA_MODULES_PATH=/path/to/opencv_contrib/modules`，OpenCV 会在 `modules/` 之外多扫描这些目录（`ocv_glob_modules(${OPENCV_MODULES_PATH} ${OPENCV_EXTRA_MODULES_PATH})`），contrib 里的模块和主仓库模块走同一套规则。开发 CUDA 模块通常需要这一步，见 [开启 CUDA 的编译与架构选择](1795_OpenCV_Build_Backend.md)。
 - 版本匹配：contrib 的分支要和主仓库一致（4.x 对 4.x）；否则容易出现头文件接口不一致的编译错误。
 
 ## 依赖探测与 3rdparty
@@ -65,7 +65,7 @@ OpenCV 对多数第三方库采用「**先找系统库，找不到或被要求�
 
 - 图像编解码库（zlib、libjpeg-turbo、libpng、libtiff、libwebp、OpenJPEG、OpenEXR 等）有对应的 `BUILD_<LIB>` 选项：`ON` 表示用 `3rdparty/` 里的源码，`OFF` 表示用系统库。默认值在 Windows、Android、Apple 上为 ON，Linux 上为 OFF（除非设了 `OPENCV_FORCE_3RDPARTY_BUILD`，它会把大部分内置库都强制打开）。`3rdparty/readme.txt` 里写明了每个库的许可证与用法。
 - 探测脚本命名规律：`OpenCVFindLibs*.cmake` 负责一类（Grfmt 图像格式、GUI、Video、Perf 性能库），`OpenCVDetect*.cmake` 负责一个后端（CUDA、OpenCL、TBB、Vulkan、Halide、InferenceEngine 等），`OpenCVFind<Lib>.cmake` 负责单个库（IPP、MKL、LAPACK、WebP 等）。
-- 探测结果会变成 `HAVE_XXX` 宏，写入生成的 `cvconfig.h`，代码里用 `#ifdef HAVE_XXX` 条件编译，见 [模块的可选依赖与条件编译 HAVE_ 宏](@C2)。
+- 探测结果会变成 `HAVE_XXX` 宏，写入生成的 `cvconfig.h`，代码里用 `#ifdef HAVE_XXX` 条件编译，见 [模块的可选依赖与条件编译 HAVE_ 宏](1794_OpenCV_Build_Module.md)。
 - 需要下载的预编译包（如 ippicv）放在 `OPENCV_DOWNLOAD_PATH`（默认 `<源码>/.cache`），下载记录在构建目录的 `CMakeDownloadLog.txt`。离线或网络受限时，提前把包放进这个缓存目录，或把 `OPENCV_DOWNLOAD_PATH` 指向一个已有的缓存。
 - 用 `-D<VAR>_DIR=...`、`-DCMAKE_PREFIX_PATH=...` 指定自装库的位置，而不是修改探测脚本。
 
@@ -90,7 +90,7 @@ OpenCV 对多数第三方库采用「**先找系统库，找不到或被要求�
 3. **探测日志**：构建目录里的 `CMakeFiles/CMakeOutput.log` 与 `CMakeError.log` 记录试编译的过程与失败原因（例如某个编译选项或头文件探测失败）。
 4. **看实际命令**：Ninja 用 `ninja -v`，Makefile 用 `make VERBOSE=1`，确认真正的编译命令与 `-m`、`-O`、`-D` 选项。
 5. **模块没有被构建**：配置输出里的「Disabled」「Unavailable」列表会说明原因（被用户关闭、缺必需依赖、平台不支持）。
-6. **运行时与构建不一致**：运行时用 `cv::getBuildInformation()` 或 `OPENCV_DUMP_CONFIG=1`，见 [运行时配置、日志与构建信息](@B4)。
+6. **运行时与构建不一致**：运行时用 `cv::getBuildInformation()` 或 `OPENCV_DUMP_CONFIG=1`，见 [运行时配置、日志与构建信息](1792_OpenCV_Config_Runtime.md)。
 7. **链接或头文件找不到**：多半是用了多份 OpenCV，检查 `OpenCV_DIR`、`LD_LIBRARY_PATH`（Windows 是 `PATH`）与安装前缀。
 
 ## Reference
