@@ -3,7 +3,7 @@
 | Title     | OpenCV CUDA Module                                     |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:49:07Z`                                 |
-| Updated @ | `2026-12-08T10:49:07Z`                                 |
+| Updated @ | `2026-12-09T09:27:02Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1825) |
 
@@ -18,7 +18,8 @@ OpenCV 的 CUDA 支持分成两层：**基础设施**在主仓库的 `core`
 等）。要读懂或扩展 CUDA 算子，先要知道这三者怎么分工。本文基于 4.15-dev 主仓库与对应的
 opencv\_contrib 源码，讲 `cv::cuda` 的模块组成与和主模块的关系、`GpuMat`、`Stream`、`Event`
 的封装、`cudev` 模板工具库与算子编写模式。构建开关见 [后端编译：CUDA、IPP MKL OpenVINO、OpenCL
-Vulkan](@C3)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
+Vulkan](1795_OpenCV_Build_Backend.md)，路线见 [OpenCV
+RoadMap](1758_OpenCV_RoadMap.md)。
 
 ## cv::cuda 模块组成与主模块的关系
 
@@ -26,8 +27,8 @@ Vulkan](@C3)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
 | -------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |
 | 主仓库 `core`                                                                                   | `GpuMat`、`GpuMatND`、`Stream`、`Event`、`HostMem`、`BufferPool`、设备信息（`DeviceInfo`、`TargetArchs`、`getCudaEnabledDeviceCount`、`setDevice`） | 声明在 `core/cuda.hpp`，实现在 `core/src/cuda_*.cpp` 与 `core/src/cuda/*.cu`；没开 CUDA 的构建里这些函数仍然存在，但调用会走 `throw_no_cuda()` 抛出「未启用 CUDA」的异常，保证 API 一致 |
 | 主仓库 `core/include/opencv2/core/cuda/`                                                        | 一组设备端的头文件与工具（`cuda/common.hpp`、`vec_math.hpp`、`reduce.hpp`、`warp.hpp` 等，老风格的 CUDA 工具库）                                               | 供各模块的 `.cu` 文件包含                                                                                                                            |
-| 主仓库 `dnn`                                                                                    | `dnn/src/cuda4dnn`、`dnn/src/cuda`                                                                                                    | DNN 的 CUDA 后端，自成一体使用 cuDNN 与 cuBLAS，见 [DNN 后端 OpenCV CPU OpenCL CUDA 的接入](@M3)                                                              |
-| 主仓库其他模块的 `src/cuda/*.cu`                                                                     | 各模块内的可选 GPU 实现（`photo` 的去噪、`core` 的 `gpu_mat.cu`）                                                                                    | 在 `HAVE_CUDA` 时由 `ocv_glob_module_sources` 收集，见 [模块系统：目录规范、CMake 函数与新增模块](@C2)                                                              |
+| 主仓库 `dnn`                                                                                    | `dnn/src/cuda4dnn`、`dnn/src/cuda`                                                                                                    | DNN 的 CUDA 后端，自成一体使用 cuDNN 与 cuBLAS，见 [DNN 后端 OpenCV CPU OpenCL CUDA 的接入](1832_OpenCV_DNN_Backend.md)                                       |
+| 主仓库其他模块的 `src/cuda/*.cu`                                                                     | 各模块内的可选 GPU 实现（`photo` 的去噪、`core` 的 `gpu_mat.cu`）                                                                                    | 在 `HAVE_CUDA` 时由 `ocv_glob_module_sources` 收集，见 [模块系统：目录规范、CMake 函数与新增模块](1794_OpenCV_Build_Module.md)                                      |
 | contrib `cudev`                                                                              | **模板化的设备端工具库**：指针适配器、函数对象、网格级算法（`gridTransform`、`gridReduce`）、warp 与 block 原语                                                        | 纯头文件为主，是写新算子的基础                                                                                                                             |
 | contrib `cudaarithm`                                                                         | 算术、逻辑、规约、变换（`add`、`multiply`、`minMax`、`sum`、`norm`、`dft`、`transpose`、`gemm` 等）                                                       | 基于 `cudev`                                                                                                                                  |
 | contrib `cudaimgproc`、`cudafilters`、`cudawarping`                                            | 颜色转换、直方图、滤波、`resize`、`warpAffine`、`remap` 等                                                                                          | 依赖 `cudaarithm` 与 `cudev`                                                                                                                   |
@@ -55,7 +56,8 @@ Vulkan](@C3)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
 
 `cv::cuda::GpuMat`（`core/cuda.hpp`）是显存里的二维矩阵，接口与 `Mat`
 相似：`rows`、`cols`、`data`、`step`、`type()`、`create`、`clone`、`copyTo`、`convertTo`、`setTo`、`rowRange`、`colRange`、`operator()(Rect)`（ROI）等，**也带引用计数**：拷贝构造只复制头并增加计数，所以
-`GpuMat` 的值语义与 `Mat` 一致，见 [Mat 内存模型：头与数据分离、step、分配器与 TLS](@D1)。
+`GpuMat` 的值语义与 `Mat` 一致，见 [Mat 内存模型：头与数据分离、step、分配器与
+TLS](1799_OpenCV_Core_Mat.md)。
 
 **分配**（`core/src/cuda/gpu_mat.cu` 的 `DefaultAllocator`）：
 
@@ -104,7 +106,7 @@ Vulkan](@C3)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
   - **`StreamAccessor`**：`StreamAccessor::getStream(stream)` 取出原生
     `cudaStream_t`，`wrapStream(cudaStream_t)` 把外部（如 PyTorch 创建的）流包成
     `cv::cuda::Stream`，是与其他框架互操作的钥匙，见 [CUDA 算子实现、多流、优化与 PyTorch
-    互操作](@K2)。
+    互操作](1826_OpenCV_CUDA_Kernel.md)。
 
 ## cudev 模板工具库与算子编写模式
 
@@ -137,7 +139,8 @@ void addMat(const GpuMat& src1, const GpuMat& src2, GpuMat& dst, Stream& stream)
 
 好处：算子作者只写**一个仿函数**，网格划分、对齐检查、向量化加载、边界处理、流同步都由 `gridTransform`
 统一处理；增加新类型或新操作只是实例化模板。限制：复杂算子（有数据依赖、需要共享内存的卷积、直方图）仍要手写
-kernel，或使用 `block/`、`warp/` 原语，见 [CUDA 算子实现、多流、优化与 PyTorch 互操作](@K2)。
+kernel，或使用 `block/`、`warp/` 原语，见 [CUDA 算子实现、多流、优化与 PyTorch
+互操作](1826_OpenCV_CUDA_Kernel.md)。
 
 **源文件约定**：每个 `.cu` 文件开头要 `#include "opencv2/opencv_modules.hpp"`，并检查
 `HAVE_OPENCV_CUDEV`（`add_mat.cu` 里 `#ifndef HAVE_OPENCV_CUDEV
