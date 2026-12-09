@@ -2,7 +2,7 @@
 Title | OpenCV Architecture Modules
 -- | --
 Created @ | `2026-12-08T10:44:44Z`
-Updated @| `2026-12-08T10:44:44Z`
+Updated @| `2026-12-09T09:23:09Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1790)
 
@@ -28,7 +28,7 @@ ocv_add_module(highgui opencv_imgproc OPTIONAL opencv_imgcodecs opencv_videoio W
 |---|---|
 | `opencv_xxx` | 必需依赖，缺了该模块就不会被构建 |
 | `OPTIONAL opencv_xxx` | 可选依赖，缺了也能构建，代码里按 `HAVE_OPENCV_XXX` 宏判断 |
-| `WRAP python java ...` | 要生成哪些语言的绑定，见 [Python 绑定的整体架构与生成流程 gen2](@N1a) |
+| `WRAP python java ...` | 要生成哪些语言的绑定，见 [Python 绑定的整体架构与生成流程 gen2](1833_OpenCV_Binding_Python.md) |
 | `INTERNAL` / `BINDINGS` | 内部模块（如 `ts`）与绑定生成模块（`java`、`js`、`objc`） |
 
 主要模块（4.x）：
@@ -48,7 +48,7 @@ ocv_add_module(highgui opencv_imgproc OPTIONAL opencv_imgcodecs opencv_videoio W
 
 因此 `core` 在依赖图里处于最底层：改 `core` 的头文件会触发几乎全部模块重新编译，改 `core` 的接口则影响所有模块。这也是为什么 `core` 的评审最严格、`core` 里的变化要特别重视二进制与源码兼容性。
 
-5.x 的差别：快照里 `modules/` 下出现了 `calib`、`geometry`、`features`、`stereo`、`ptcloud` 等，依赖关系也随之变化（如 `imgproc` 依赖 `geometry`）；详见 [版本演进与仓库分工](@B1)。
+5.x 的差别：快照里 `modules/` 下出现了 `calib`、`geometry`、`features`、`stereo`、`ptcloud` 等，依赖关系也随之变化（如 `imgproc` 依赖 `geometry`）；详见 [版本演进与仓库分工](1789_OpenCV_Overview_Versions.md)。
 
 ## 源码目录结构
 
@@ -75,11 +75,11 @@ ocv_add_module(highgui opencv_imgproc OPTIONAL opencv_imgcodecs opencv_videoio W
 | `misc/` | 各语言绑定的辅助代码（`python`、`java`、`js`、`objc`） |
 | `CMakeLists.txt` | 模块声明与 SIMD 分派文件登记（`ocv_add_dispatched_file`） |
 
-模块目录规范的细节见 [模块目录规范 include src test perf misc 与 opencv_ 前缀](@C2)。
+模块目录规范的细节见 [模块目录规范 include src test perf misc 与 opencv_ 前缀](1794_OpenCV_Build_Module.md)。
 
 ## 阅读源码的建议顺序
 
-1. **`core` 的公共头文件**：`cvdef.h`、`base.hpp`、`types.hpp`、`mat.hpp`，理解类型系统与 `Mat`，见 [Mat 头与数据分离](@D1)。
+1. **`core` 的公共头文件**：`cvdef.h`、`base.hpp`、`types.hpp`、`mat.hpp`，理解类型系统与 `Mat`，见 [Mat 头与数据分离](1799_OpenCV_Core_Mat.md)。
 2. **`core` 的基础设施**：`parallel.cpp`、`system.cpp`（CPU 特性与配置）、`alloc.cpp`，对应 [parallel_for_ 的实现](1766_OpenCV_ParallelFor_Framework.md) 与 [CPU 特性检测与多版本分派](1762_OpenCV_SIMD_CPUDispatch.md)。
 3. **一个简单算子的全链路**：选 `imgproc` 里的 `boxFilter` 或 `resize`，从公共声明读到 `*.dispatch.cpp`、`*.simd.hpp`，再看 `test/` 与 `perf/` 里怎样测试它。
 4. **一个后端的接入**：OpenCL（`imgproc/src/opencl/*.cl`）或 HAL（`hal_replacement.hpp`），见 [算子如何走到 OpenCL](1774_OpenCV_OpenCL_Dispatch.md)、[HAL 函数级替换接口](1770_OpenCV_HAL_Replacement.md)。

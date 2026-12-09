@@ -3,7 +3,7 @@
 | Title     | OpenCV Architecture Modules                            |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:44:44Z`                                 |
-| Updated @ | `2026-12-08T10:44:44Z`                                 |
+| Updated @ | `2026-12-09T09:23:09Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1790) |
 
@@ -29,12 +29,12 @@ ocv_add_module(highgui opencv_imgproc OPTIONAL opencv_imgcodecs opencv_videoio W
 
 写法含义：
 
-| 部分                      | 含义                                            |
-| ----------------------- | --------------------------------------------- |
-| `opencv_xxx`            | 必需依赖，缺了该模块就不会被构建                              |
-| `OPTIONAL opencv_xxx`   | 可选依赖，缺了也能构建，代码里按 `HAVE_OPENCV_XXX` 宏判断        |
-| `WRAP python java ...`  | 要生成哪些语言的绑定，见 [Python 绑定的整体架构与生成流程 gen2](@N1a) |
-| `INTERNAL` / `BINDINGS` | 内部模块（如 `ts`）与绑定生成模块（`java`、`js`、`objc`）       |
+| 部分                      | 含义                                                                     |
+| ----------------------- | ---------------------------------------------------------------------- |
+| `opencv_xxx`            | 必需依赖，缺了该模块就不会被构建                                                       |
+| `OPTIONAL opencv_xxx`   | 可选依赖，缺了也能构建，代码里按 `HAVE_OPENCV_XXX` 宏判断                                 |
+| `WRAP python java ...`  | 要生成哪些语言的绑定，见 [Python 绑定的整体架构与生成流程 gen2](1833_OpenCV_Binding_Python.md) |
+| `INTERNAL` / `BINDINGS` | 内部模块（如 `ts`）与绑定生成模块（`java`、`js`、`objc`）                                |
 
 主要模块（4.x）：
 
@@ -57,7 +57,8 @@ ocv_add_module(highgui opencv_imgproc OPTIONAL opencv_imgcodecs opencv_videoio W
 
 5.x 的差别：快照里 `modules/` 下出现了
 `calib`、`geometry`、`features`、`stereo`、`ptcloud` 等，依赖关系也随之变化（如
-`imgproc` 依赖 `geometry`）；详见 [版本演进与仓库分工](@B1)。
+`imgproc` 依赖 `geometry`）；详见
+[版本演进与仓库分工](1789_OpenCV_Overview_Versions.md)。
 
 ## 源码目录结构
 
@@ -84,12 +85,13 @@ ocv_add_module(highgui opencv_imgproc OPTIONAL opencv_imgcodecs opencv_videoio W
 | `misc/`                                                 | 各语言绑定的辅助代码（`python`、`java`、`js`、`objc`）                                |
 | `CMakeLists.txt`                                        | 模块声明与 SIMD 分派文件登记（`ocv_add_dispatched_file`）                           |
 
-模块目录规范的细节见 [模块目录规范 include src test perf misc 与 opencv\_ 前缀](@C2)。
+模块目录规范的细节见 [模块目录规范 include src test perf misc 与 opencv\_
+前缀](1794_OpenCV_Build_Module.md)。
 
 ## 阅读源码的建议顺序
 
 1.  **`core` 的公共头文件**：`cvdef.h`、`base.hpp`、`types.hpp`、`mat.hpp`，理解类型系统与
-    `Mat`，见 [Mat 头与数据分离](@D1)。
+    `Mat`，见 [Mat 头与数据分离](1799_OpenCV_Core_Mat.md)。
 2.  **`core` 的基础设施**：`parallel.cpp`、`system.cpp`（CPU
     特性与配置）、`alloc.cpp`，对应 [parallel\_for\_
     的实现](1766_OpenCV_ParallelFor_Framework.md) 与 [CPU
