@@ -2,7 +2,7 @@
 Title | Tools OV ContinuousBatching
 -- | --
 Created @ | `2026-12-09T10:59:37Z`
-Updated @| `2026-12-09T10:59:37Z`
+Updated @| `2026-12-09T11:09:42Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1972)
 
@@ -52,7 +52,7 @@ results = pipe.generate(prompts, max_new_tokens=100)
 
 ## 适用
 
-服务端多用户并发场景收益明显；单用户单请求没有区别。服务化部署见 [LLM 服务部署](1976_Tools_OV_LLMServing.md)，前缀复用见 [前缀缓存](1971_Tools_OV_PrefixCache.md)。
+服务端多用户并发场景收益明显；单用户单请求没有区别。服务化部署见 [LLM 服务部署](1989_Tools_OV_LLMServing.md)，前缀复用见 [前缀缓存](1971_Tools_OV_PrefixCache.md)。
 
 ## Reference
 
