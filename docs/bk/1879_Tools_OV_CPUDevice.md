@@ -3,7 +3,7 @@
 | Title     | Tools OV CPUDevice                                     |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-09T10:46:22Z`                                 |
-| Updated @ | `2026-12-09T10:46:22Z`                                 |
+| Updated @ | `2026-12-09T11:09:15Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1879) |
 
@@ -37,7 +37,7 @@ CPU 是 OpenVINO 最成熟的设备，几乎支持所有算子和精度。理解
 
   - 先用性能提示，再考虑手动设置线程与流。
   - 容器或多进程部署时限制每个进程的线程数，避免争抢。
-  - 绑核策略与线程细节见 [CPU 线程调度](1912_Tools_OV_CPUThreading.md)。
+  - 绑核策略与线程细节见 [CPU 线程调度](1932_Tools_OV_CPUThreading.md)。
   - 精度选择见 [精度提示](1883_Tools_OV_PrecisionHint.md)。
 
 ## Reference
