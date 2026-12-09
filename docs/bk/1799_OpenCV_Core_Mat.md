@@ -3,7 +3,7 @@
 | Title     | OpenCV Core Mat                                        |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:45:50Z`                                 |
-| Updated @ | `2026-12-08T10:45:50Z`                                 |
+| Updated @ | `2026-12-09T09:24:09Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1799) |
 
@@ -62,7 +62,7 @@ flowchart LR
   - 返回一个局部 `Mat` 是廉价的（只拷贝头）。
   - 修改 `B` 的像素同时会改变 `A`；需要独立副本时必须 `clone()`。
   - 多线程里同时拷贝 `Mat` 头是安全的（引用计数是原子的），但同时写同一块像素是数据竞争，见
-    [体系结构：cache、对齐、伪共享与多线程可见性](@P2)。
+    [体系结构：cache、对齐、伪共享与多线程可见性](1786_OpenCV_Prerequisite_Arch.md)。
 
 `UMatData`（`mat.hpp`）里还有 `urefcount`（`UMat` 的引用计数）、`flags`（如
 `COPY_ON_MAP`、`HOST_COPY_OBSOLETE`、`DEVICE_COPY_OBSOLETE`、`USER_ALLOCATED`），`Mat`
@@ -99,7 +99,8 @@ if (src.isContinuous() && dst.isContinuous()) {
 保持原图的行步长，所以一般**不连续**，并且 `SUBMATRIX_FLAG`
 被置位。`Mat::locateROI(wholeSize, ofs)` 用 `data - datastart` 反推该
 ROI 在整幅图里的偏移与整图大小，`adjustROI` 则在整图范围内扩张或收缩 ROI。这两个函数是算子处理边界像素（滤波核超出 ROI
-但仍在整图内时可以直接读取邻域）的基础，见 [滤波引擎 FilterEngine 与行列分离实现](@F1)。
+但仍在整图内时可以直接读取邻域）的基础，见 [滤波引擎 FilterEngine
+与行列分离实现](1806_OpenCV_ImgProc_Filter.md)。
 
 写算子时的规则：
 
@@ -148,11 +149,11 @@ ROI 在整幅图里的偏移与整图大小，`adjustROI` 则在整图范围内�
     `isAlignedAllocationEnabled()` 决定：默认值在「glibc + Linux + 非内存 sanitizer
     + 非 oss-fuzz」的配置下为 `false`（参见源码里关联的 issue 15526 注释），其他情况为
     `true`；环境变量 `OPENCV_ENABLE_MEMALIGN` 可以覆盖，见
-    [运行时配置、日志与构建信息](@B4)。无论哪种，返回的地址都是 64
-    字节对齐的。
+    [运行时配置、日志与构建信息](1792_OpenCV_Config_Runtime.md)。无论哪种，返回的地址都是
+    64 字节对齐的。
   - 分配失败时抛 `StsNoMem` 的异常（`OutOfMemoryError`）。
   - 为了配合内存检查工具，`OPENCV_ENABLE_MEMORY_SANITIZER` 构建选项会改变一部分内部缓冲的行为，见
-    [工程工具：CMake、Git 与调试入门](@P4)。
+    [工程工具：CMake、Git 与调试入门](1788_OpenCV_Prerequisite_Tools.md)。
 
 **线程局部存储**（`core/utils/tls.hpp`、`system.cpp`）：
 
@@ -161,8 +162,9 @@ ROI 在整幅图里的偏移与整图大小，`adjustROI` 则在整图范围内�
     `pthread_key_create`（带析构回调），Windows 的 `TlsAlloc`。
   - `TLSDataAccumulator<T>`：在 TLS 基础上允许跨线程汇总每个线程的数据，用于并行规约。
   - 用途：每线程的临时缓冲、随机数生成器（`RNG`）、`cv::ocl` 的每线程队列，避免加锁；在 `parallel_for_`
-    里是消除伪共享、避免互相覆盖的标准办法，见 [体系结构：cache、对齐、伪共享与多线程可见性](@P2) 与
-    [parallel\_for\_ 的实现](1766_OpenCV_ParallelFor_Framework.md)。
+    里是消除伪共享、避免互相覆盖的标准办法，见
+    [体系结构：cache、对齐、伪共享与多线程可见性](1786_OpenCV_Prerequisite_Arch.md)
+    与 [parallel\_for\_ 的实现](1766_OpenCV_ParallelFor_Framework.md)。
   - 注意：TLS 对象的生命周期跟线程绑定，线程池线程结束前不会销毁，所以不要在里面放占用巨大的缓冲而不释放。
 
 ## Reference
