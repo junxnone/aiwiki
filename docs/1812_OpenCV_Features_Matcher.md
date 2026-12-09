@@ -2,7 +2,7 @@
 Title | OpenCV Features Matcher
 -- | --
 Created @ | `2026-12-08T10:47:25Z`
-Updated @| `2026-12-08T10:47:25Z`
+Updated @| `2026-12-09T09:25:37Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1812)
 
@@ -21,7 +21,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1812)
 
 `BFMatcher(normType, crossCheck)`：
 
-- `normType` 选距离：浮点描述子（SIFT）用 `NORM_L2`；二进制描述子（ORB、BRISK）用 `NORM_HAMMING`（`NORM_HAMMING2` 用于 `WTA_K=3 或 4` 的 ORB）。必须与描述子的 `defaultNorm()` 一致，见 [特征点内部：FAST、ORB、SIFT 与 Feature2D 接口](@G1)；
+- `normType` 选距离：浮点描述子（SIFT）用 `NORM_L2`；二进制描述子（ORB、BRISK）用 `NORM_HAMMING`（`NORM_HAMMING2` 用于 `WTA_K=3 或 4` 的 ORB）。必须与描述子的 `defaultNorm()` 一致，见 [特征点内部：FAST、ORB、SIFT 与 Feature2D 接口](1811_OpenCV_Features_Detector.md)；
 - `crossCheck=true`：只保留「互为最近邻」的匹配（A 的最近邻是 B，B 的最近邻也是 A），以更高计算量换更少误匹配，此时 `knn` 只能为 1；
 - **实现**：`knnMatchImpl` 的核心是 `batchDistance(queryDescriptors, trainDescriptors, dist, dtype, nidx, normType, knn, mask, update, crossCheck)`（`core` 里的批量距离函数）：一次计算整批查询点到整批训练点的距离，并就地维护前 $k$ 小的候选（`nidx` 保存下标），避免先生成完整的 $N \times M$ 距离矩阵再排序；
 - 距离内核：L2 平方距离、L1、Hamming 都有 SIMD 实现（Hamming 用按字节的 `popcount` 或查表，近几代 CPU 的专用指令更快），见 [基础 API：类型、加载存储、运算与规约](1760_OpenCV_SIMD_API_Basic.md)；
@@ -49,7 +49,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1812)
 ### 匹配后处理
 
 - **Lowe 比率检验**：对 `knnMatch(k=2)` 的结果，若 `m.distance < ratio * n.distance`（常取 0.7 到 0.8）才保留，是最常用的筛选，OpenCV 不内置，由用户代码完成；
-- **几何验证**：用 RANSAC 估计单应或基础矩阵剔除外点，见 [RANSAC 与 USAC 框架实现](@G3)；
+- **几何验证**：用 RANSAC 估计单应或基础矩阵剔除外点，见 [RANSAC 与 USAC 框架实现](1813_OpenCV_Geometry_RANSAC.md)；
 - 位置先验与掩码：`mask` 参数限制候选集合，能有效降低计算量。
 
 ## matchTemplate 的 FFT 实现
@@ -62,14 +62,14 @@ $$ R_{\text{CCORR}}(x, y) = \sum_{x', y'} T(x', y') \cdot I(x + x', y + y') $$
 
 | 方法 | 在互相关之外还需要 |
 |---|---|
-| `TM_SQDIFF` | $\sum (T - I)^2 = \sum T^2 - 2\sum T I + \sum I^2$，需要窗口内 $\sum I^2$（用**积分图**，见 [形态学、直方图与积分图的优化](@F4)）与固定的 $\sum T^2$ |
+| `TM_SQDIFF` | $\sum (T - I)^2 = \sum T^2 - 2\sum T I + \sum I^2$，需要窗口内 $\sum I^2$（用**积分图**，见 [形态学、直方图与积分图的优化](1809_OpenCV_ImgProc_Morph.md)）与固定的 $\sum T^2$ |
 | `TM_CCORR_NORMED`、`TM_SQDIFF_NORMED` | 除以 $\sqrt{\sum T^2 \cdot \sum I^2}$ |
 | `TM_CCOEFF`、`TM_CCOEFF_NORMED` | 先减去均值，需要窗口内 $\sum I$ 与 $\sum I^2$ |
 
 **互相关的计算**：`crossCorr`（`templmatch.cpp`）用**分块的 FFT**：
 
 1. 选块大小：`blockScale = 4.5`，`minBlockSize = 256`，先取模板尺寸的 4.5 倍，不足 256 就补到 256，再不超过结果尺寸；
-2. 补到最优 DFT 尺寸：`dftsize = getOptimalDFTSize(block + templ - 1)`，宽度至少为 2，见 [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](@D4)；然后**重新**计算每块能产出的结果大小（`dftsize - templ + 1`）；
+2. 补到最优 DFT 尺寸：`dftsize = getOptimalDFTSize(block + templ - 1)`，宽度至少为 2，见 [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](1802_OpenCV_Core_Numeric.md)；然后**重新**计算每块能产出的结果大小（`dftsize - templ + 1`）；
 3. 对模板做一次 `dft`，得到模板频谱；
 4. 对图像逐块：取块 → `dft` → 与模板频谱做 `mulSpectrums`（**共轭乘**，相关而非卷积）→ 逆 `dft`（`DFT_INVERSE | DFT_REAL_OUTPUT | DFT_SCALE`）→ 取有效区域写入结果；
 5. 多通道图像对每个通道分别算再累加。
