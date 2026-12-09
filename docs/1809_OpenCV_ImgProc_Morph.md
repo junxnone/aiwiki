@@ -2,7 +2,7 @@
 Title | OpenCV ImgProc Morph
 -- | --
 Created @ | `2026-12-08T10:47:03Z`
-Updated @| `2026-12-08T10:47:03Z`
+Updated @| `2026-12-09T09:25:17Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1809)
 
@@ -15,7 +15,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1809)
 
 **OpenCV 实际怎么做**（`morph.dispatch.cpp`）：
 
-- 形态学滤波仍建立在 `FilterEngine` 上，见 [滤波内部：FilterEngine、filter2D 与边界处理](@F1)。`createMorphologyFilter` 判断结构元素：
+- 形态学滤波仍建立在 `FilterEngine` 上，见 [滤波内部：FilterEngine、filter2D 与边界处理](1806_OpenCV_ImgProc_Filter.md)。`createMorphologyFilter` 判断结构元素：
   - **矩形核**（`MORPH_RECT`，也含被识别为全 1 矩形的自定义核）：拆成**行滤波器**（宽 `kernel.cols`）与**列滤波器**（高 `kernel.rows`），即 `getMorphologyRowFilter` 与 `getMorphologyColumnFilter`，每个都是取 `min` 或 `max`；
   - **其他形状**（十字、椭圆、菱形或自定义）：用二维滤波器 `getMorphologyFilter`，逐个核位置比较，复杂度与核内非零点数成正比。
 - 行、列滤波器的 SIMD 向量化在 `morph.simd.hpp`：`MorphRowVec`、`MorphColumnVec`、`MorphVec` 用 `v_min`、`v_max` 并行处理一个向量宽度的像素；`MorphRowFilter`、`MorphColumnFilter`、`MorphFilter` 负责循环骨架与尾部处理。
@@ -30,7 +30,7 @@ $$ y_i = \max\left( S_i,\ P_{i+k-1} \right) $$
 
 其中：$y_i$ 为位置 $i$ 开始的窗口最大值，$S_i$ 为块内从 $i$ 到块尾的后缀最大，$P_{i+k-1}$ 为块内从块首到 $i+k-1$ 的前缀最大，$k$ 为窗口长度。
 
-在 4.x 的主线源码里，行列滤波器采用的是**对窗口逐个元素比较的直接做法**（`MorphRowFilter` 的内层循环按 `ksize` 遍历），并没有实现 van Herk；窗口很大（几十像素以上）时，van Herk 的收益才明显，这也是对 OpenCV 做算子级优化的一个可选方向（实现时要同时处理边界、不同数据类型与 SIMD 化，向量化后每像素约 3 次 `v_max` 加两次缓冲读写，需要用 perf 数据证明收益，见 [性能分析方法](@E2)）。
+在 4.x 的主线源码里，行列滤波器采用的是**对窗口逐个元素比较的直接做法**（`MorphRowFilter` 的内层循环按 `ksize` 遍历），并没有实现 van Herk；窗口很大（几十像素以上）时，van Herk 的收益才明显，这也是对 OpenCV 做算子级优化的一个可选方向（实现时要同时处理边界、不同数据类型与 SIMD 化，向量化后每像素约 3 次 `v_max` 加两次缓冲读写，需要用 perf 数据证明收益，见 [性能分析方法](1805_OpenCV_Profile_Method.md)）。
 
 **其他分解思路**：
 
@@ -40,7 +40,7 @@ $$ y_i = \max\left( S_i,\ P_{i+k-1} \right) $$
 
 ## 直方图与 calcHist 的并行化
 
-直方图 $H[b] = \#\{ p : \text{bin}(I_p) = b \}$ 的难点是**多个线程会同时更新同一个计数器**，直接并行要么加锁（慢）要么用原子操作（也慢），而且还有伪共享问题，见 [体系结构：cache、对齐、伪共享与多线程可见性](@P2)。
+直方图 $H[b] = \#\{ p : \text{bin}(I_p) = b \}$ 的难点是**多个线程会同时更新同一个计数器**，直接并行要么加锁（慢）要么用原子操作（也慢），而且还有伪共享问题，见 [体系结构：cache、对齐、伪共享与多线程可见性](1786_OpenCV_Prerequisite_Arch.md)。
 
 `histogram.cpp` 的 `calcHistRunParallel` 用**每线程局部直方图再合并**解决：
 
@@ -70,7 +70,7 @@ $$ S(x, y) = \sum_{i \le x,\ j \le y} I(i, j) $$
 
 $$ \sum_{\text{rect}} I = S(x_2, y_2) - S(x_1-1, y_2) - S(x_2, y_1-1) + S(x_1-1, y_1-1) $$
 
-其中：$(x_1, y_1)$ 与 $(x_2, y_2)$ 为矩形的左上与右下角。所以窗口求和的代价与窗口大小无关，这是 Haar 级联（见 [Haar 与 LBP 级联检测器 的实现](@I2a)）、局部自适应阈值、SURF 的箱式滤波的基础。
+其中：$(x_1, y_1)$ 与 $(x_2, y_2)$ 为矩形的左上与右下角。所以窗口求和的代价与窗口大小无关，这是 Haar 级联（见 [Haar 与 LBP 级联检测器 的实现](1818_OpenCV_ObjDetect_Cascade.md)）、局部自适应阈值、SURF 的箱式滤波的基础。
 
 **`cv::integral` 的实现**（`sumpixels.dispatch.cpp`）：
 
