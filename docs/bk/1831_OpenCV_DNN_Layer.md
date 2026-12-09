@@ -3,7 +3,7 @@
 | Title     | OpenCV DNN Layer                                       |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:49:50Z`                                 |
-| Updated @ | `2026-12-08T10:49:50Z`                                 |
+| Updated @ | `2026-12-09T09:27:50Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1831) |
 
@@ -14,7 +14,8 @@
 要给 OpenCV 的 DNN 加一个新模型能力，通常就是这五件事：让 ONNX importer 认识一个新算子、写一个新的
 `Layer`、让它参与融合与内存复用、把热点层（卷积）做到够快、处理动态形状。本文基于 4.15-dev 与 5.2-dev
 源码（`modules/dnn/src/onnx/onnx_importer.cpp`、`layers/`、`layers/cpu_kernels/`、`net_impl_fuse.cpp`、`net_impl.cpp`、`init.cpp`），按实际开发的顺序讲。引擎整体结构见
-[DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](@M1)，路线见 [OpenCV
+[DNN 引擎架构：Net Layer Blob、新旧引擎与
+importer](1830_OpenCV_DNN_Architecture.md)，路线见 [OpenCV
 RoadMap](1758_OpenCV_RoadMap.md)。
 
 ## ONNX 解析器的实现与新增算子支持
@@ -60,7 +61,8 @@ RoadMap](1758_OpenCV_RoadMap.md)。
     `layerParams.type` 区分；
 6.  **处理图简化**：如果这个算子常以多个小算子的**分解形式**出现（如 GELU、LayerNorm 被导出成一串基本算子），在
     `onnx_graph_simplifier.cpp` 里写**模式匹配**，把整串合并成单个算子，这比逐个映射小算子高效得多，见
-    [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](@M1) 的「图简化」；
+    [DNN 引擎架构：Net Layer Blob、新旧引擎与
+    importer](1830_OpenCV_DNN_Architecture.md) 的「图简化」；
 7.  **测试**：在 `modules/dnn/test/test_onnx_importer.cpp`
     里加用例（`opencv_extra/testdata/dnn/onnx` 放模型、输入、期望输出），断言结果与
     ONNX Runtime 或 PyTorch 导出的参考输出一致，用 `normAssert` 控制容差，见
@@ -103,7 +105,8 @@ RoadMap](1758_OpenCV_RoadMap.md)。
 
 5.  **各后端**：可选
     `initCUDA`（`dnn/src/cuda4dnn/primitives/`）、`initNgraph`（OpenVINO）、`initVkCom`
-    等；不实现则该后端下回退 CPU，见 [DNN 后端 OpenCV CPU OpenCL CUDA 的接入](@M3)；
+    等；不实现则该后端下回退 CPU，见 [DNN 后端 OpenCV CPU OpenCL CUDA
+    的接入](1832_OpenCV_DNN_Backend.md)；
 
 6.  **ONNX 或其他 importer 对接**：见上一节；
 
@@ -152,7 +155,8 @@ ReLU）的输出可以与输入共享同一块缓冲（原地），具体由内�
 `adjacency_graph.cpp` 做**模式匹配与替换**，再用 `graph_buffer_allocator.cpp`
 规划缓冲、`graph_block_layout.cpp`
 决定内存块布局。这与编译器的图优化同构；新增一个融合就是**写一个模式、一个替换**并加测试，对
-Transformer 类模型收益最大，见 [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](@M1)。
+Transformer 类模型收益最大，见 [DNN 引擎架构：Net Layer Blob、新旧引擎与
+importer](1830_OpenCV_DNN_Architecture.md)。
 
 ## 卷积层的实现 与 优化 Winograd im2col
 
@@ -198,11 +202,12 @@ FP16）、需要预先变换权重（`weightsWinoBuf`）、变换域的 GEMM
 
 **其他后端的卷积**：OpenCL 用 `ocl4dnn`（`OCL4DNNConvSpatial`，自动调优多种 kernel
 配置并缓存结果），CUDA 用 cuDNN（`cuda4dnn`），OpenVINO 用 oneDNN，见 [DNN
-后端 OpenCV CPU OpenCL CUDA 的接入](@M3)、[OpenVINO CPU
+后端 OpenCV CPU OpenCL CUDA 的接入](1832_OpenCV_DNN_Backend.md)、[OpenVINO CPU
 算子实现](0534_Tools_OV_OPs_CPUImpl.md)。
 
 **优化方向**：FP16 路径（ARM `__fp16`，`CONV_ARM_FP16`）、INT8 卷积（`int8layers/`）、更多
-ISA 的微内核（RVV、LASX）、通道最后的布局（NHWC）。每次改动都要对比基线的精度与速度，见 [性能分析方法](@E2)。
+ISA 的微内核（RVV、LASX）、通道最后的布局（NHWC）。每次改动都要对比基线的精度与速度，见
+[性能分析方法](1805_OpenCV_Profile_Method.md)。
 
 ## 动态形状的支持
 
@@ -232,7 +237,7 @@ ISA 的微内核（RVV、LASX）、通道最后的布局（NHWC）。每次改�
 
 **对使用者的建议**：能固定输入尺寸就固定；必须动态时，在 5.x 的新引擎上跑；对 Transformer 的变长序列，KV cache
 与注意力融合在新引擎里有专门支持（`kv_cache_manager.cpp`）；动态形状会带来额外的形状推导与内存分配成本，用
-[性能分析工具](@E1) 确认它不是瓶颈。
+[性能分析工具](1804_OpenCV_Profile_Tools.md) 确认它不是瓶颈。
 
 ## Reference
 
