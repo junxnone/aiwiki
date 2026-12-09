@@ -3,7 +3,7 @@
 | Title     | Tools OV MultiGPU                                      |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-09T10:46:32Z`                                 |
-| Updated @ | `2026-12-09T10:46:32Z`                                 |
+| Updated @ | `2026-12-09T11:09:21Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1884) |
 
@@ -39,7 +39,7 @@ compiled = core.compile_model("model.xml", "GPU.1")
   - 吞吐要靠足够多的并行请求喂满每块卡，请求数参考 `OPTIMAL_NUMBER_OF_INFER_REQUESTS`，见
     [属性查询与设置](1877_Tools_OV_Properties.md)。
   - 集成显卡与独立显卡性能差异大，均分负载未必最优。
-  - 多卡的内存管理与多 tile 见 [多 tile 与多卡](1933_Tools_OV_MultiTile.md)。
+  - 多卡的内存管理与多 tile 见 [多 tile 与多卡](1940_Tools_OV_MultiTile.md)。
 
 ## Reference
 
