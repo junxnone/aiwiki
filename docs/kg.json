@@ -10045,6 +10045,33 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools OV KServe",
+      "group": 3,
+      "title": "KServe 集成",
+      "url": "https://junxnone.github.io/aiwiki/#/1998_Tools_OV_KServe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV OVMSWindows",
+      "group": 3,
+      "title": "Windows 服务",
+      "url": "https://junxnone.github.io/aiwiki/#/1999_Tools_OV_OVMSWindows",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV OVMSCloudStorage",
+      "group": 3,
+      "title": "云存储模型仓库",
+      "url": "https://junxnone.github.io/aiwiki/#/2000_Tools_OV_OVMSCloudStorage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -20951,6 +20978,27 @@
     {
       "source": "aiwiki Tools OV",
       "target": "aiwiki Tools OV OVMSK8s",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV KServe",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OVMSWindows",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OVMSCloudStorage",
       "value": 3,
       "visible": true,
       "expand": true

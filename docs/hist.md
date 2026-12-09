@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-09 19:02&nbsp;&nbsp; [云存储模型仓库](/2000_Tools_OV_OVMSCloudStorage)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSCloudStorage
+- 2026-12-09 19:02&nbsp;&nbsp; [Windows 服务](/1999_Tools_OV_OVMSWindows)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSWindows
+- 2026-12-09 19:02&nbsp;&nbsp; [KServe 集成](/1998_Tools_OV_KServe)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:KServe
 - 2026-12-09 19:02&nbsp;&nbsp; [Kubernetes 部署](/1997_Tools_OV_OVMSK8s)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSK8s
 - 2026-12-09 19:02&nbsp;&nbsp; [Docker 部署](/1996_Tools_OV_OVMSDocker)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSDocker
 - 2026-12-09 19:02&nbsp;&nbsp; [访问控制](/1995_Tools_OV_OVMSAuth)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSAuth
@@ -1967,6 +1970,9 @@
 
 #### **Updated**
 
+- 2026-12-09 19:02&nbsp;&nbsp; [云存储模型仓库](/2000_Tools_OV_OVMSCloudStorage)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSCloudStorage
+- 2026-12-09 19:02&nbsp;&nbsp; [Windows 服务](/1999_Tools_OV_OVMSWindows)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSWindows
+- 2026-12-09 19:02&nbsp;&nbsp; [KServe 集成](/1998_Tools_OV_KServe)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:KServe
 - 2026-12-09 19:02&nbsp;&nbsp; [Kubernetes 部署](/1997_Tools_OV_OVMSK8s)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSK8s
 - 2026-12-09 19:02&nbsp;&nbsp; [Docker 部署](/1996_Tools_OV_OVMSDocker)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSDocker
 - 2026-12-09 19:02&nbsp;&nbsp; [访问控制](/1995_Tools_OV_OVMSAuth)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSAuth

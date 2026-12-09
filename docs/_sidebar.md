@@ -1898,6 +1898,7 @@
     - [图生图与重绘](/1963_Tools_OV_Image2Image)
     - [InferRequest 详解](/1874_Tools_OV_InferRequest)
     - [4 比特权重压缩](/1905_Tools_OV_Int4)
+    - [KServe 集成](/1998_Tools_OV_KServe)
     - [KV 缓存压缩](/1911_Tools_OV_KVCacheCompress)
     - [KV 缓存淘汰](/1973_Tools_OV_KVEviction)
     - [内核选择问题](/1928_Tools_OV_KernelSelection)
@@ -1931,6 +1932,7 @@
     - [Node.js 绑定](/1894_Tools_OV_NodeJS)
     - [Open Model Zoo 迁移](/1873_Tools_OV_OMZ)
     - [访问控制](/1995_Tools_OV_OVMSAuth)
+    - [云存储模型仓库](/2000_Tools_OV_OVMSCloudStorage)
     - [Docker 部署](/1996_Tools_OV_OVMSDocker)
     - [嵌入与重排服务](/1991_Tools_OV_OVMSEmbed)
     - [图像与语音服务](/1992_Tools_OV_OVMSImageAudio)
@@ -1939,6 +1941,7 @@
     - [监控指标](/1994_Tools_OV_OVMSMetrics)
     - [多模型与版本管理](/1990_Tools_OV_OVMSVersions)
     - [视觉模型部署](/1988_Tools_OV_OVMSVision)
+    - [Windows 服务](/1999_Tools_OV_OVMSWindows)
     - [算子支持查询](/1931_Tools_OV_OpSupport)
     - [Opset 算子集](/1869_Tools_OV_Opset)
     - [Opset 版本演进](/1929_Tools_OV_OpsetEvolution)
@@ -2086,4 +2089,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1905181209</sub></kbd>
+<kbd><sub>@1905511209</sub></kbd>
