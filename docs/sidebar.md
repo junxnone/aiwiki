@@ -1496,9 +1496,22 @@ mode: tree
   - @0185  # OpenVINO
     - @1750  # 同步与异步推理
     - @0859  # OpenVINO RoadMap
+    - @1840  # 与其他推理框架对比
+    - @1841  # 版本与发布节奏
+    - @1842  # 术语表
     - @0933  # 安装与环境配置
+      - @1843  # Docker 镜像
+      - @1844  # conda 与 brew 安装
+      - @1845  # GPU 驱动配置
+      - @1846  # NPU 驱动配置
+      - @1847  # WSL2 使用
+      - @1848  # 从源码编译
+      - @1849  # C 与 C++ 工程搭建
+      - @1850  # 常见安装报错
     - @0935  # 第一个推理程序
     - @0936  # OpenVINO Notebooks
+    - @1851  # 官方示例总览
+    - @1852  # HuggingFace 上的 OpenVINO 模型库
     - @0181  # Model Optimizer (Converter)
       - @0940  # ovc 与 convert_model
       - @0564  # OpenVINO BatchNorm 折叠（BN Folding）
