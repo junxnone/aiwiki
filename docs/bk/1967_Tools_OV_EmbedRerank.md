@@ -3,7 +3,7 @@
 | Title     | Tools OV EmbedRerank                                   |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-09T10:58:01Z`                                 |
-| Updated @ | `2026-12-09T10:58:01Z`                                 |
+| Updated @ | `2026-12-09T11:09:39Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1967) |
 
@@ -59,7 +59,7 @@ flowchart LR
   - 管线类名与参数随 GenAI 版本变化，可退回 Optimum Intel 的
     `OVModelForFeatureExtraction`，见 [Optimum Intel
     推理](1960_Tools_OV_OptimumInfer.md)。
-  - 应用见 [RAG 应用](1971_Tools_OV_RAG.md)；服务化见 [Model
+  - 应用见 [RAG 应用](1982_Tools_OV_RAG.md)；服务化见 [Model
     Server](0945_Tools_OV_OVMS.md)。
 
 ## Reference
