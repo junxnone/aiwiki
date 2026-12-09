@@ -3,7 +3,7 @@
 | Title     | OpenCV GAPI Graph                                      |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:49:28Z`                                 |
-| Updated @ | `2026-12-08T10:49:28Z`                                 |
+| Updated @ | `2026-12-09T09:27:30Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1828) |
 
@@ -17,7 +17,7 @@ CPU 参考后端、缓存友好的 Fluid 后端、OpenCL、OpenVINO 上执行，
 源码（`modules/gapi/include/opencv2/gapi/`、`src/compiler/`、`src/backends/`、`src/executor/`、`doc/10-hld-overview.md`、`doc/30-implementation.markdown`），讲图表达、图编译与后端选择、各后端、Fluid
 的 tile 融合优化。入门见 [G-API](0439_OpenCV_GAPI.md)，路线见 [OpenCV
 RoadMap](1758_OpenCV_RoadMap.md)。注：5.x 的 `modules/` 里不再包含 `gapi`（见
-[版本演进与仓库分工](@B1)），本文以 4.x 为准。
+[版本演进与仓库分工](1789_OpenCV_Overview_Versions.md)），本文以 4.x 为准。
 
 ## G-API 的图表达：GMat 与 GComputation
 
@@ -57,7 +57,7 @@ Data（数据）与 Operation（操作）两类，图总是以 Data 节点开始
   - `compile(descr_of(in), args)`：**显式**编译，返回 `GCompiled`，之后
     `compiled(in, out)` 直接执行，不再检查编译条件；适合部署，输入格式固定时更快；
   - `compileStreaming(...)`：返回 `GStreamingCompiled`，用于视频流，见 [G-API
-    扩展：自定义 kernel 与后端、流水线并行](@L2)。
+    扩展：自定义 kernel 与后端、流水线并行](1829_OpenCV_GAPI_Extend.md)。
 
 **与 Mat 的区别**：`cv::Mat` 是即时执行，每次调用一个函数；`GMat`
 是**延迟**的，整个图在编译时才被看见，所以能做**全局优化**（算子融合、内存复用、子图下放给不同后端），这是
@@ -133,7 +133,8 @@ TBB 的版本）；`gasync.cpp` 提供异步 API（`cv::gapi::wip::async`）。
 
 后端提供的内容（`doc/30-implementation.markdown` 的 Backends
 一章）：**后端的工作范围**是实现图中被分配给它的岛的执行，以及（可选）注入后端专属的编译遍。统一的**内部后端
-API**使第三方可以增加新后端，见 [G-API 扩展：自定义 kernel 与后端、流水线并行](@L2)。
+API**使第三方可以增加新后端，见 [G-API 扩展：自定义 kernel
+与后端、流水线并行](1829_OpenCV_GAPI_Extend.md)。
 
 后端的选择原则：
 
@@ -148,7 +149,8 @@ API**使第三方可以增加新后端，见 [G-API 扩展：自定义 kernel �
 ## Fluid 后端的 tile 融合优化
 
 **问题**：传统流水线（OpenCV 逐函数调用）每个函数处理完整幅图，中间结果都要写回内存：对一张 1080p 的灰度图，一个 5
-步的流水线读写整图 10 次，内存带宽成为瓶颈，见 [性能分析方法](@E2) 的 Roofline 一节。
+步的流水线读写整图 10 次，内存带宽成为瓶颈，见
+[性能分析方法](1805_OpenCV_Profile_Method.md) 的 Roofline 一节。
 
 **Fluid 的做法**（`src/backends/fluid/`）：**不按「整幅图 × 算子」，而按「输出的一小块（行）×
 整条流水线」处理**，使中间结果始终留在缓存里：
@@ -180,8 +182,8 @@ API**使第三方可以增加新后端，见 [G-API 扩展：自定义 kernel �
 \\text{宽度})$，既**降低内存占用**，也**提高缓存命中率**；对「多个简单逐像素或小窗口操作串联」的流水线收益最大。在这类流水线上，和逐函数调用相比能得到明显提速（数值取决于流水线、尺寸与机器，需要自己测）。
 
 **这个设计与手写优化的关系**：`FilterEngine`（见 [滤波内部：FilterEngine、filter2D
-与边界处理](@F1)）的环形行缓冲是同样的思路，但只在单个滤波算子内部；Fluid 把它推广到整个流水线，见
-[访存优化：对齐、分块、滑动窗口与定点](1771_OpenCV_CPUOpt_Memory.md)。
+与边界处理](1806_OpenCV_ImgProc_Filter.md)）的环形行缓冲是同样的思路，但只在单个滤波算子内部；Fluid
+把它推广到整个流水线，见 [访存优化：对齐、分块、滑动窗口与定点](1771_OpenCV_CPUOpt_Memory.md)。
 
 ## Reference
 
