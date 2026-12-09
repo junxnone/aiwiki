@@ -3,7 +3,7 @@
 | Title     | OpenCV Profile Method                                  |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:46:34Z`                                 |
-| Updated @ | `2026-12-08T10:46:34Z`                                 |
+| Updated @ | `2026-12-09T09:24:49Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1805) |
 
@@ -12,7 +12,7 @@
 # 性能分析方法：Roofline、微基准与收益验证
 
 有了工具（见
-[性能分析工具](@E1)），还需要方法：怎样判断一个算子的瓶颈类型、怎样测得可信的数字、怎样证明优化真的有效并且没有引入回归。本文给出一套可以直接套用的流程。路线见
+[性能分析工具](1804_OpenCV_Profile_Tools.md)），还需要方法：怎样判断一个算子的瓶颈类型、怎样测得可信的数字、怎样证明优化真的有效并且没有引入回归。本文给出一套可以直接套用的流程。路线见
 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
 
 ## 用 Roofline 判断计算受限还是访存受限
@@ -46,7 +46,8 @@ $$ P = \\min\\left(P\_{\\text{peak}},; I \\cdot B\\right), \\qquad I =
 
 OpenCV 中的体现：`add`、`cvtColor`、`convertTo`
 这类算子在多线程之后很快就撞到内存带宽，所以并行加速比常常达不到核数；需要**算子融合**（如
-G-API 的 Fluid 后端把相邻算子按 tile 融合），见 [G-API 图执行框架](@L1)。
+G-API 的 Fluid 后端把相邻算子按 tile 融合），见 [G-API
+图执行框架](1828_OpenCV_GAPI_Graph.md)。
 
 ## 微基准与噪声控制
 
@@ -82,7 +83,8 @@ OpenCV 的做法见 [性能测试写法](1783_OpenCV_PerfTest_Writing.md)：`PER
     5%，先解决噪声问题；
 2.  **改动**：一次只改一件事，便于归因；
 3.  **功能正确**：先过精度测试，再测性能。位精确算子要求结果完全一致，见 [数值与精度：浮点、定点、饱和与
-    bit-exact](@P3) 与 [多 ISA 一致性验证](1765_OpenCV_SIMD_Verification.md)；
+    bit-exact](1787_OpenCV_Prerequisite_Numeric.md) 与 [多 ISA
+    一致性验证](1765_OpenCV_SIMD_Verification.md)；
 4.  **同环境对比**：交替运行改动前后的二进制（A B A B），避免温度与后台干扰；
 5.  **读懂差异**：用 `summary.py` 对比两个 XML：
 
@@ -99,7 +101,7 @@ python modules/ts/misc/summary.py baseline.xml new.xml -f 'Resize' --show-all
       - 不同硬件上是否有退化：Intel 与 AMD 的微架构差异、ARM 上的表现；
 7.  **用硬件计数器解释收益**：`perf stat` 看指令数、IPC、缓存缺失的变化，确认「为什么快了」，避免凭运气得到的数字；
 8.  **回归守卫**：在 perf 测试里保留该用例，并让评审者能复现你的数字。提交性能优化 PR 时需要附上数据，见 [提交性能优化 PR
-    的规范、数据与测试要求](@O1)。
+    的规范、数据与测试要求](1837_OpenCV_Contrib_Process.md)。
 
 **常见的自欺陷阱**：
 
@@ -136,4 +138,4 @@ flowchart LR
     Performance Model*
   - OpenCV
     源码：`modules/ts/include/opencv2/ts/ts_perf.hpp`、`modules/ts/misc/summary.py`、`modules/ts/misc/run.py`
-  - [性能分析工具](@E1)
+  - [性能分析工具](1804_OpenCV_Profile_Tools.md)
