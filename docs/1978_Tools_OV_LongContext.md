@@ -2,7 +2,7 @@
 Title | Tools OV LongContext
 -- | --
 Created @ | `2026-12-09T10:59:49Z`
-Updated @| `2026-12-09T10:59:49Z`
+Updated @| `2026-12-09T11:09:45Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1978)
 
@@ -35,7 +35,7 @@ $$M_{\mathrm{KV}} = 2 \cdot L_{\mathrm{layers}} \cdot n_{\mathrm{kv}} \cdot d_h 
 
 - 先算账：根据模型的层数、KV 头数（GQA 模型较少）估算 KV 大小，确认设备装得下。
 - 控制 `max_new_tokens` 与提示长度上限。
-- 检索增强场景只送入相关片段，而不是整个文档，见 [RAG 应用](1971_Tools_OV_RAG.md)。
+- 检索增强场景只送入相关片段，而不是整个文档，见 [RAG 应用](1982_Tools_OV_RAG.md)。
 - 评估长上下文质量时用针对性任务（如大海捞针式检索），而不只看困惑度。
 
 ## Reference
