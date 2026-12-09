@@ -2,7 +2,7 @@
 Title | OpenCV Build Release
 -- | --
 Created @ | `2026-12-08T10:45:43Z`
-Updated @| `2026-12-08T10:45:43Z`
+Updated @| `2026-12-09T09:24:02Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1798)
 
@@ -34,10 +34,10 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1798)
 
 1. 在主仓库用 `-DBUILD_opencv_python3=ON`、`-DPYTHON3_EXECUTABLE`、`-DPYTHON3_NUMPY_INCLUDE_DIRS` 等选项构建，得到 `lib/python3/cv2*.so`；
 2. 用 `opencv-python` 仓库的脚本把它打成 wheel，或者直接 `PYTHONPATH` 指向构建目录的 `lib/python3` 做开发测试；
-3. 用 `python -c "import cv2; print(cv2.getBuildInformation())"` 确认模块与后端，见 [运行时配置、日志与构建信息](@B4)；
+3. 用 `python -c "import cv2; print(cv2.getBuildInformation())"` 确认模块与后端，见 [运行时配置、日志与构建信息](1792_OpenCV_Config_Runtime.md)；
 4. 发布前在干净的虚拟环境里 `pip install` 并运行最小测试。
 
-开发 OpenCV 时通常不用打 wheel，而是用构建目录里的 `python_loader` 或直接设置 `PYTHONPATH`，见 [Python 绑定的整体架构与生成流程 gen2](@N1a)。
+开发 OpenCV 时通常不用打 wheel，而是用构建目录里的 `python_loader` 或直接设置 `PYTHONPATH`，见 [Python 绑定的整体架构与生成流程 gen2](1833_OpenCV_Binding_Python.md)。
 
 ## 静态库与动态库
 
@@ -47,14 +47,14 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1798)
 | 体积 | 应用小，多个应用共享 | 只链接用到的部分，但多个应用重复拷贝 |
 | 更新 | 替换库文件即可修复 | 需要重新链接 |
 | 链接顺序 | 简单 | 模块间有依赖，必须按顺序链接并带上 3rdparty 静态库 |
-| 符号冲突 | 受 `visibility=hidden` 保护，见 [API 边界、ABI 与弃用策略](@B3) | 与应用里同名的第三方库（如自带的 libpng）可能冲突 |
+| 符号冲突 | 受 `visibility=hidden` 保护，见 [API 边界、ABI 与弃用策略](1791_OpenCV_Architecture_API.md) | 与应用里同名的第三方库（如自带的 libpng）可能冲突 |
 | 许可证 | LGPL 类库动态链接的限制较松 | 静态链接 LGPL 库需要额外满足 |
 
 其他选项：
 
 - **`BUILD_opencv_world`**（`world` 模块）：把所有模块合并成一个库，简化部署，但改任何模块都要重新链接大库；
-- **`OPENCV_FORCE_3RDPARTY_BUILD`** 或 `BUILD_<LIB>=ON`：把 zlib、libpng、libjpeg-turbo 等编进去，减少对系统库的依赖，见 [CMake 构建：流程、选项、依赖与排查](@C1)；
-- **plugin 机制**：videoio 与部分后端可以以插件形式动态加载（FFmpeg、GStreamer），减小主库对依赖的硬绑定，见 [videoio 插件机制与动态加载后端](@J2a)。
+- **`OPENCV_FORCE_3RDPARTY_BUILD`** 或 `BUILD_<LIB>=ON`：把 zlib、libpng、libjpeg-turbo 等编进去，减少对系统库的依赖，见 [CMake 构建：流程、选项、依赖与排查](1793_OpenCV_Build_CMake.md)；
+- **plugin 机制**：videoio 与部分后端可以以插件形式动态加载（FFmpeg、GStreamer），减小主库对依赖的硬绑定，见 [videoio 插件机制与动态加载后端](1822_OpenCV_VideoIO_Backend.md)。
 
 ## 许可证合规
 
@@ -73,7 +73,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1798)
 2. **检查 GPL / LGPL 传染**：FFmpeg 若用 GPL 配置编译，会让整个发行物受 GPL 约束；GStreamer、GTK 的 LGPL 要求允许用户替换库，所以动态链接更安全；
 3. **附带许可证文本**：随包提供 `LICENSE`、第三方许可证清单（`3rdparty` 的说明与各库的 LICENSE）；`opencv-python` 的 wheel 里就带了第三方许可证汇总；
 4. **专利与非自由模块**：在不需要时保持 `OPENCV_ENABLE_NONFREE=OFF`；
-5. 贡献代码时的版权约定见 [许可证与 CLA 相关事项](@O1)。
+5. 贡献代码时的版权约定见 [许可证与 CLA 相关事项](1837_OpenCV_Contrib_Process.md)。
 
 本文不构成法律意见，商业发行请咨询法务。
 
