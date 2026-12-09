@@ -2,7 +2,7 @@
 Title | Tools OV RoadMap
 -- | --
 Created @ | `2026-12-02T09:59:07Z`
-Updated @| `2026-12-02T11:45:49Z`
+Updated @| `2026-12-09T09:42:40Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/859)
 
@@ -16,26 +16,26 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/859)
   - [x] [Tips](/0184_Tools_OV_Tips)
   - [x] [DevCloud 已退役](/0179_Tools_OV_DevCloud)
   - [x] [Workbench 已停止](/0178_Tools_OV_Workbench)
-  - [ ] 与其他推理框架对比
-  - [ ] 版本与发布节奏
-  - [ ] 术语表
+  - [x] [与其他推理框架对比](/1840_Tools_OV_Compare)
+  - [x] [版本与发布节奏](/1841_Tools_OV_Releases)
+  - [x] [术语表](/1842_Tools_OV_Glossary)
 - 安装与环境
   - [x] [安装与环境配置](/0933_Tools_OV_Install)
-  - [ ] Docker 镜像
-  - [ ] conda 与 brew 安装
-  - [ ] GPU 驱动配置
-  - [ ] NPU 驱动配置
-  - [ ] WSL2 使用
-  - [ ] 从源码编译
+  - [x] [Docker 镜像](/1843_Tools_OV_Docker)
+  - [x] [conda 与 brew 安装](/1844_Tools_OV_CondaBrew)
+  - [x] [GPU 驱动配置](/1845_Tools_OV_GPUDriver)
+  - [x] [NPU 驱动配置](/1846_Tools_OV_NPUDriver)
+  - [x] [WSL2 使用](/1847_Tools_OV_WSL2)
+  - [x] [从源码编译](/1848_Tools_OV_Build)
 - 第一步
   - [x] [第一个推理程序](/0935_Tools_OV_Quickstart)
-  - [ ] C 与 C++ 工程搭建
-  - [ ] 常见安装报错
+  - [x] [C 与 C++ 工程搭建](/1849_Tools_OV_CppProject)
+  - [x] [常见安装报错](/1850_Tools_OV_InstallErrors)
 - 生态与工具
   - [x] [Notebooks](/0936_Tools_OV_Notebooks)
   - [x] [benchmark_app](/0937_Tools_OV_BenchmarkApp)
-  - [ ] 官方示例总览
-  - [ ] HuggingFace 上的 OpenVINO 模型库
+  - [x] [官方示例总览](/1851_Tools_OV_Samples)
+  - [x] [HuggingFace 上的 OpenVINO 模型库](/1852_Tools_OV_HFModels)
 
 ## 2 模型转换
 
@@ -343,4 +343,5 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/859)
   - [x] [CV RoadMap](/0857_CV_RoadMap)
   - [x] [LM RoadMap](/0858_LM_RoadMap)
   - [x] [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
+
 
