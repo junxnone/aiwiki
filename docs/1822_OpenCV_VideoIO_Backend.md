@@ -2,7 +2,7 @@
 Title | OpenCV VideoIO Backend
 -- | --
 Created @ | `2026-12-08T10:48:46Z`
-Updated @| `2026-12-08T10:48:46Z`
+Updated @| `2026-12-09T09:26:42Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1822)
 
@@ -64,7 +64,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1822)
 大型的后端依赖（FFmpeg、GStreamer、MSMF）可以做成**插件**：主库 `opencv_videoio` 不直接链接它们，运行时按需用 `dlopen` 或 `LoadLibrary` 加载 `libopencv_videoio_ffmpeg.so`（Windows 上是 `opencv_videoio_ffmpeg*.dll`）之类的共享库。好处：
 
 - 主库体积小、启动快、不强制依赖这些库；
-- 带有 GPL 或 LGPL 的 FFmpeg 可以独立分发，规避静态链接的许可证问题，见 [发行与分发：Python wheel、静态库与许可证](@C6)；
+- 带有 GPL 或 LGPL 的 FFmpeg 可以独立分发，规避静态链接的许可证问题，见 [发行与分发：Python wheel、静态库与许可证](1798_OpenCV_Build_Release.md)；
 - 用户可以替换或升级插件而不重编 OpenCV。
 
 **实现**（`backend_plugin.cpp`）：
@@ -72,7 +72,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1822)
 - 插件导出初始化函数：`opencv_videoio_capture_plugin_init_v1`、`opencv_videoio_writer_plugin_init_v1`（现行）与旧的 `opencv_videoio_plugin_init_v0`，传入 ABI 版本与 API 版本，返回一个函数表（`plugin_capture_api.hpp`、`plugin_writer_api.hpp` 定义的 C 接口：创建、取帧、属性等）。**全 C 接口**是为了避免 C++ ABI 在不同编译器间不兼容；
 - `PluginBackendFactory` 在第一次需要时尝试加载：先在 `OPENCV_VIDEOIO_PLUGIN_PATH`（路径列表）里找，再在默认位置找，文件名模式默认是 `libopencv_videoio_<名称小写>*.so`（可用 `OPENCV_VIDEOIO_PLUGIN_<大写名称>` 覆盖）；FFmpeg 在 Windows 上还会参考 `OPENCV_FFMPEG_DLL_DIR`；
 - 加载后校验 ABI 版本与插件声明的 API 版本，不匹配就拒绝并记录日志（`CV_LOG_INFO` 的「plugin is ready to use」或错误信息）；
-- 构建开关：CMake 里 `VIDEOIO_PLUGIN_LIST`（取值如 `ffmpeg`、`gstreamer`、`mfx`、`msmf`，或特殊值 `all`）指定要做成插件的后端（见 `modules/videoio/CMakeLists.txt`），通用构建流程见 [CMake 构建：流程、选项、依赖与排查](@C1)。
+- 构建开关：CMake 里 `VIDEOIO_PLUGIN_LIST`（取值如 `ffmpeg`、`gstreamer`、`mfx`、`msmf`，或特殊值 `all`）指定要做成插件的后端（见 `modules/videoio/CMakeLists.txt`），通用构建流程见 [CMake 构建：流程、选项、依赖与排查](1793_OpenCV_Build_CMake.md)。
 
 **排查插件问题**：`OPENCV_LOG_LEVEL=DEBUG` 看加载日志；用 `ldd` 看插件依赖是否齐全；版本不匹配时重新构建与主库同版本的插件。
 
@@ -85,7 +85,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1822)
    | `grabFrame()` | 抓取下一帧到内部缓冲（纯虚） |
    | `retrieveFrame(int flag, OutputArray)` | 把抓到的帧解码并交给调用者，`flag` 是通道序号（纯虚） |
    | `isOpened()` | 是否已打开（纯虚） |
-   | `getProperty(int)`、`setProperty(int, double)` | 属性读写，参见 [VideoCapture 属性与相机参数设置](@J2b)，默认返回 0 或 false |
+   | `getProperty(int)`、`setProperty(int, double)` | 属性读写，参见 [VideoCapture 属性与相机参数设置](1823_OpenCV_VideoIO_Property.md)，默认返回 0 或 false |
    | `getCaptureDomain()` | 返回后端标识（如 `CAP_V4L2`） |
    | `IVideoWriter::write(InputArray)` | 写一帧 |
 
@@ -93,7 +93,7 @@ Edit @| [here](https://github.com/junxnone/aiwiki/issues/1822)
 2. **写实现类**：继承接口，在构造里按 `VideoCaptureParameters`（打开参数，如 `CAP_PROP_HW_ACCELERATION`）打开设备或文件，设置默认属性。`grabFrame` 与 `retrieveFrame` 分开，是为了多相机同步（先对所有相机 `grab`，再依次 `retrieve`）；
 3. **写工厂函数**：`createXxxCapture_file`、`createXxxCapture_cam`、`createXxxWriter`，返回 `Ptr<IVideoCapture>`（失败返回空指针）；
 4. **注册**：在 `videoio_registry.cpp` 里用 `DECLARE_STATIC_BACKEND(CAP_XXX, "XXX", MODE_..., ...)` 加入装配表，**位置决定默认优先级**；需要新增枚举值就加到 `VideoCaptureAPIs`（`videoio.hpp`），取一个未用的整数；
-5. **构建**：依赖探测放在 `modules/videoio/cmake/detect_<名称>.cmake`（参照 `detect_ffmpeg.cmake`、`detect_v4l.cmake` 等一组文件），并在顶层 `cmake/OpenCVFindLibsVideo.cmake` 与 `WITH_XXX` 选项里接入，生成 `HAVE_XXX`；`videoio/CMakeLists.txt` 里加源文件与链接，见 [模块系统：目录规范、CMake 函数与新增模块](@C2)；
+5. **构建**：依赖探测放在 `modules/videoio/cmake/detect_<名称>.cmake`（参照 `detect_ffmpeg.cmake`、`detect_v4l.cmake` 等一组文件），并在顶层 `cmake/OpenCVFindLibsVideo.cmake` 与 `WITH_XXX` 选项里接入，生成 `HAVE_XXX`；`videoio/CMakeLists.txt` 里加源文件与链接，见 [模块系统：目录规范、CMake 函数与新增模块](1794_OpenCV_Build_Module.md)；
 6. **插件化**（可选）：实现 `plugin_capture_api.hpp` 与 `plugin_writer_api.hpp` 的 C 接口，参照现有的 FFmpeg、GStreamer、MSMF 插件的构建写法，把后端编成单独的共享库，并把它加入 `VIDEOIO_PLUGIN_LIST` 的可选值；
 7. **测试**：`modules/videoio/test/` 里有通用的 `test_video_io.cpp`，会对每个后端做读写往返、属性测试，新后端加入后能自动参与（需要对应的测试数据在 `opencv_extra`）；相机类后端无法做自动化测试时，写手动测试程序并在 PR 里说明；
 8. **文档**：补 `videoio.hpp` 里该后端的注释、平台注意事项。

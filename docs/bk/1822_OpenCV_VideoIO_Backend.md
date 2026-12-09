@@ -3,7 +3,7 @@
 | Title     | OpenCV VideoIO Backend                                 |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:48:46Z`                                 |
-| Updated @ | `2026-12-08T10:48:46Z`                                 |
+| Updated @ | `2026-12-09T09:26:42Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1822) |
 
@@ -86,7 +86,7 @@ MJPEG。
 
   - 主库体积小、启动快、不强制依赖这些库；
   - 带有 GPL 或 LGPL 的 FFmpeg 可以独立分发，规避静态链接的许可证问题，见 [发行与分发：Python
-    wheel、静态库与许可证](@C6)；
+    wheel、静态库与许可证](1798_OpenCV_Build_Release.md)；
   - 用户可以替换或升级插件而不重编 OpenCV。
 
 **实现**（`backend_plugin.cpp`）：
@@ -104,7 +104,7 @@ MJPEG。
   - 构建开关：CMake 里 `VIDEOIO_PLUGIN_LIST`（取值如
     `ffmpeg`、`gstreamer`、`mfx`、`msmf`，或特殊值 `all`）指定要做成插件的后端（见
     `modules/videoio/CMakeLists.txt`），通用构建流程见 [CMake
-    构建：流程、选项、依赖与排查](@C1)。
+    构建：流程、选项、依赖与排查](1793_OpenCV_Build_CMake.md)。
 
 **排查插件问题**：`OPENCV_LOG_LEVEL=DEBUG` 看加载日志；用 `ldd`
 看插件依赖是否齐全；版本不匹配时重新构建与主库同版本的插件。
@@ -114,14 +114,14 @@ MJPEG。
 1.  **选接口**：现行的接口是 `IVideoCapture` 与
     `IVideoWriter`（`cap_interface.hpp`）：
     
-    | 方法                                            | 说明                                                    |
-    | --------------------------------------------- | ----------------------------------------------------- |
-    | `grabFrame()`                                 | 抓取下一帧到内部缓冲（纯虚）                                        |
-    | `retrieveFrame(int flag, OutputArray)`        | 把抓到的帧解码并交给调用者，`flag` 是通道序号（纯虚）                        |
-    | `isOpened()`                                  | 是否已打开（纯虚）                                             |
-    | `getProperty(int)`、`setProperty(int, double)` | 属性读写，参见 [VideoCapture 属性与相机参数设置](@J2b)，默认返回 0 或 false |
-    | `getCaptureDomain()`                          | 返回后端标识（如 `CAP_V4L2`）                                  |
-    | `IVideoWriter::write(InputArray)`             | 写一帧                                                   |
+    | 方法                                            | 说明                                                                               |
+    | --------------------------------------------- | -------------------------------------------------------------------------------- |
+    | `grabFrame()`                                 | 抓取下一帧到内部缓冲（纯虚）                                                                   |
+    | `retrieveFrame(int flag, OutputArray)`        | 把抓到的帧解码并交给调用者，`flag` 是通道序号（纯虚）                                                   |
+    | `isOpened()`                                  | 是否已打开（纯虚）                                                                        |
+    | `getProperty(int)`、`setProperty(int, double)` | 属性读写，参见 [VideoCapture 属性与相机参数设置](1823_OpenCV_VideoIO_Property.md)，默认返回 0 或 false |
+    | `getCaptureDomain()`                          | 返回后端标识（如 `CAP_V4L2`）                                                             |
+    | `IVideoWriter::write(InputArray)`             | 写一帧                                                                              |
     
 
     旧的 `CvCapture`、`CvVideoWriter`（C 风格）仍有历史后端使用，新后端应使用 `IVideoCapture`。
@@ -141,7 +141,7 @@ MJPEG。
     `detect_ffmpeg.cmake`、`detect_v4l.cmake` 等一组文件），并在顶层
     `cmake/OpenCVFindLibsVideo.cmake` 与 `WITH_XXX` 选项里接入，生成
     `HAVE_XXX`；`videoio/CMakeLists.txt` 里加源文件与链接，见 [模块系统：目录规范、CMake
-    函数与新增模块](@C2)；
+    函数与新增模块](1794_OpenCV_Build_Module.md)；
 
 6.  **插件化**（可选）：实现 `plugin_capture_api.hpp` 与 `plugin_writer_api.hpp` 的
     C 接口，参照现有的 FFmpeg、GStreamer、MSMF 插件的构建写法，把后端编成单独的共享库，并把它加入
