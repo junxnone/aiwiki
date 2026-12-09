@@ -2,14 +2,14 @@
 Title | OpenCV Calib Stereo
 -- | --
 Created @ | `2026-12-08T10:47:54Z`
-Updated @| `2026-12-08T10:47:54Z`
+Updated @| `2026-12-09T09:26:02Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1816)
 
 ---
 # 立体视觉内部：StereoBM、StereoSGBM 与 stereoRectify
 
-双目立体视觉的流水线是：标定得到两个相机的内外参 → **立体校正**（让两幅图的极线水平对齐）→ **视差计算**（在同一行上找匹配）→ 重投影成深度。本文基于 4.15-dev 源码（`modules/calib3d/src/stereobm.cpp`、`stereosgbm.cpp`、`stereo_geom.cpp`、`calibration.cpp`），讲 `StereoBM` 与 `StereoSGBM` 的实现与优化、`stereoRectify` 的实现。原理见 [双目视差与 SGM](1725_3D_Camera_Stereo_Disparity.md)、[对极几何与三角化](1658_CV_Geometry_Epipolar.md)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。5.x 里这部分被放进独立的 `stereo` 模块（快照里有 `stereobm.cpp`、`stereosgbm.cpp`、`stereo_geom.cpp`），见 [版本演进与仓库分工](@B1)。
+双目立体视觉的流水线是：标定得到两个相机的内外参 → **立体校正**（让两幅图的极线水平对齐）→ **视差计算**（在同一行上找匹配）→ 重投影成深度。本文基于 4.15-dev 源码（`modules/calib3d/src/stereobm.cpp`、`stereosgbm.cpp`、`stereo_geom.cpp`、`calibration.cpp`），讲 `StereoBM` 与 `StereoSGBM` 的实现与优化、`stereoRectify` 的实现。原理见 [双目视差与 SGM](1725_3D_Camera_Stereo_Disparity.md)、[对极几何与三角化](1658_CV_Geometry_Epipolar.md)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。5.x 里这部分被放进独立的 `stereo` 模块（快照里有 `stereobm.cpp`、`stereosgbm.cpp`、`stereo_geom.cpp`），见 [版本演进与仓库分工](1789_OpenCV_Overview_Versions.md)。
 
 ## StereoBM 与 StereoSGBM 的实现与优化
 
@@ -88,7 +88,7 @@ $$ \begin{bmatrix} X \\ Y \\ Z \\ W \end{bmatrix} = Q \begin{bmatrix} x \\ y \\ 
 
 其中：$(x, y)$ 为校正图上的像素，$d$ 为视差，$(X/W, Y/W, Z/W)$ 为相机坐标系的三维点。
 
-**之后**：用 `initUndistortRectifyMap(K, d, R1, P1, size, CV_16SC2, map1, map2)` 生成映射，再 `remap` 得到校正图（见 [几何变换内部：resize、warpAffine、remap 与定点插值表](@F2)），然后送进 `StereoBM` 或 `StereoSGBM`，输出视差再用 `reprojectImageTo3D(disp, xyz, Q)`。
+**之后**：用 `initUndistortRectifyMap(K, d, R1, P1, size, CV_16SC2, map1, map2)` 生成映射，再 `remap` 得到校正图（见 [几何变换内部：resize、warpAffine、remap 与定点插值表](1807_OpenCV_ImgProc_Warp.md)），然后送进 `StereoBM` 或 `StereoSGBM`，输出视差再用 `reprojectImageTo3D(disp, xyz, Q)`。
 
 **实践要点**：
 
