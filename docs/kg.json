@@ -9775,6 +9775,150 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools OV SpecDecoding",
+      "group": 3,
+      "title": "投机解码",
+      "url": "https://junxnone.github.io/aiwiki/#/1968_Tools_OV_SpecDecoding",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV PromptLookup",
+      "group": 3,
+      "title": "提示词查找解码",
+      "url": "https://junxnone.github.io/aiwiki/#/1969_Tools_OV_PromptLookup",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV EagleMTP",
+      "group": 3,
+      "title": "EAGLE 与 MTP",
+      "url": "https://junxnone.github.io/aiwiki/#/1970_Tools_OV_EagleMTP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV PrefixCache",
+      "group": 3,
+      "title": "前缀缓存",
+      "url": "https://junxnone.github.io/aiwiki/#/1971_Tools_OV_PrefixCache",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ContinuousBatching",
+      "group": 3,
+      "title": "连续批处理",
+      "url": "https://junxnone.github.io/aiwiki/#/1972_Tools_OV_ContinuousBatching",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV KVEviction",
+      "group": 3,
+      "title": "KV 缓存淘汰",
+      "url": "https://junxnone.github.io/aiwiki/#/1973_Tools_OV_KVEviction",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV SparseAttention",
+      "group": 3,
+      "title": "稀疏注意力",
+      "url": "https://junxnone.github.io/aiwiki/#/1974_Tools_OV_SparseAttention",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV DynamicLoRA",
+      "group": 3,
+      "title": "动态 LoRA",
+      "url": "https://junxnone.github.io/aiwiki/#/1975_Tools_OV_DynamicLoRA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV LLMOnGPU",
+      "group": 3,
+      "title": "GPU 上跑 LLM",
+      "url": "https://junxnone.github.io/aiwiki/#/1976_Tools_OV_LLMOnGPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV LLMOnNPU",
+      "group": 3,
+      "title": "NPU 上跑 LLM",
+      "url": "https://junxnone.github.io/aiwiki/#/1977_Tools_OV_LLMOnNPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV LongContext",
+      "group": 3,
+      "title": "长上下文与内存",
+      "url": "https://junxnone.github.io/aiwiki/#/1978_Tools_OV_LongContext",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV GGUF",
+      "group": 3,
+      "title": "GGUF 模型支持",
+      "url": "https://junxnone.github.io/aiwiki/#/1979_Tools_OV_GGUF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV EncryptedDeploy",
+      "group": 3,
+      "title": "加密模型部署",
+      "url": "https://junxnone.github.io/aiwiki/#/1980_Tools_OV_EncryptedDeploy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV GenAICLI",
+      "group": 3,
+      "title": "genai-cli 导出",
+      "url": "https://junxnone.github.io/aiwiki/#/1981_Tools_OV_GenAICLI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Chatbot",
+      "group": 3,
+      "title": "聊天机器人",
+      "url": "https://junxnone.github.io/aiwiki/#/1985_Tools_OV_Chatbot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV OVMSVision",
+      "group": 3,
+      "title": "视觉模型部署",
+      "url": "https://junxnone.github.io/aiwiki/#/1988_Tools_OV_OVMSVision",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -20471,6 +20615,118 @@
     {
       "source": "aiwiki Tools OV",
       "target": "aiwiki Tools OV EmbedRerank",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV SpecDecoding",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV PromptLookup",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV EagleMTP",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV PrefixCache",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ContinuousBatching",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV KVEviction",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV SparseAttention",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV DynamicLoRA",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV LLMOnGPU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV LLMOnNPU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV LongContext",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV GGUF",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV EncryptedDeploy",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV GenAICLI",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Chatbot",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OVMSVision",
       "value": 3,
       "visible": true,
       "expand": true

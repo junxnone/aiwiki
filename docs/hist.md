@@ -4,6 +4,22 @@
 
 #### **Created**
 
+- 2026-12-09 19:02&nbsp;&nbsp; [视觉模型部署](/1988_Tools_OV_OVMSVision)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSVision
+- 2026-12-09 19:02&nbsp;&nbsp; [聊天机器人](/1985_Tools_OV_Chatbot)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Chatbot
+- 2026-12-09 19:00&nbsp;&nbsp; [genai-cli 导出](/1981_Tools_OV_GenAICLI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenAICLI
+- 2026-12-09 19:00&nbsp;&nbsp; [加密模型部署](/1980_Tools_OV_EncryptedDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EncryptedDeploy
+- 2026-12-09 18:59&nbsp;&nbsp; [GGUF 模型支持](/1979_Tools_OV_GGUF)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GGUF
+- 2026-12-09 18:59&nbsp;&nbsp; [长上下文与内存](/1978_Tools_OV_LongContext)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LongContext
+- 2026-12-09 18:59&nbsp;&nbsp; [NPU 上跑 LLM](/1977_Tools_OV_LLMOnNPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMOnNPU
+- 2026-12-09 18:59&nbsp;&nbsp; [GPU 上跑 LLM](/1976_Tools_OV_LLMOnGPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMOnGPU
+- 2026-12-09 18:59&nbsp;&nbsp; [动态 LoRA](/1975_Tools_OV_DynamicLoRA)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DynamicLoRA
+- 2026-12-09 18:59&nbsp;&nbsp; [稀疏注意力](/1974_Tools_OV_SparseAttention)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SparseAttention
+- 2026-12-09 18:59&nbsp;&nbsp; [KV 缓存淘汰](/1973_Tools_OV_KVEviction)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:KVEviction
+- 2026-12-09 18:59&nbsp;&nbsp; [连续批处理](/1972_Tools_OV_ContinuousBatching)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ContinuousBatching
+- 2026-12-09 18:59&nbsp;&nbsp; [前缀缓存](/1971_Tools_OV_PrefixCache)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PrefixCache
+- 2026-12-09 18:59&nbsp;&nbsp; [EAGLE 与 MTP](/1970_Tools_OV_EagleMTP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EagleMTP
+- 2026-12-09 18:59&nbsp;&nbsp; [提示词查找解码](/1969_Tools_OV_PromptLookup)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PromptLookup
+- 2026-12-09 18:59&nbsp;&nbsp; [投机解码](/1968_Tools_OV_SpecDecoding)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SpecDecoding
 - 2026-12-09 18:58&nbsp;&nbsp; [嵌入与重排](/1967_Tools_OV_EmbedRerank)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EmbedRerank
 - 2026-12-09 18:57&nbsp;&nbsp; [语音合成](/1966_Tools_OV_TTS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TTS
 - 2026-12-09 18:57&nbsp;&nbsp; [语音识别](/1965_Tools_OV_ASR)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ASR
@@ -1937,6 +1953,22 @@
 
 #### **Updated**
 
+- 2026-12-09 19:02&nbsp;&nbsp; [视觉模型部署](/1988_Tools_OV_OVMSVision)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSVision
+- 2026-12-09 19:02&nbsp;&nbsp; [聊天机器人](/1985_Tools_OV_Chatbot)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Chatbot
+- 2026-12-09 19:00&nbsp;&nbsp; [genai-cli 导出](/1981_Tools_OV_GenAICLI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenAICLI
+- 2026-12-09 19:00&nbsp;&nbsp; [加密模型部署](/1980_Tools_OV_EncryptedDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EncryptedDeploy
+- 2026-12-09 18:59&nbsp;&nbsp; [GGUF 模型支持](/1979_Tools_OV_GGUF)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GGUF
+- 2026-12-09 18:59&nbsp;&nbsp; [长上下文与内存](/1978_Tools_OV_LongContext)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LongContext
+- 2026-12-09 18:59&nbsp;&nbsp; [NPU 上跑 LLM](/1977_Tools_OV_LLMOnNPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMOnNPU
+- 2026-12-09 18:59&nbsp;&nbsp; [GPU 上跑 LLM](/1976_Tools_OV_LLMOnGPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMOnGPU
+- 2026-12-09 18:59&nbsp;&nbsp; [动态 LoRA](/1975_Tools_OV_DynamicLoRA)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DynamicLoRA
+- 2026-12-09 18:59&nbsp;&nbsp; [稀疏注意力](/1974_Tools_OV_SparseAttention)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SparseAttention
+- 2026-12-09 18:59&nbsp;&nbsp; [KV 缓存淘汰](/1973_Tools_OV_KVEviction)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:KVEviction
+- 2026-12-09 18:59&nbsp;&nbsp; [连续批处理](/1972_Tools_OV_ContinuousBatching)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ContinuousBatching
+- 2026-12-09 18:59&nbsp;&nbsp; [前缀缓存](/1971_Tools_OV_PrefixCache)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PrefixCache
+- 2026-12-09 18:59&nbsp;&nbsp; [EAGLE 与 MTP](/1970_Tools_OV_EagleMTP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EagleMTP
+- 2026-12-09 18:59&nbsp;&nbsp; [提示词查找解码](/1969_Tools_OV_PromptLookup)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PromptLookup
+- 2026-12-09 18:59&nbsp;&nbsp; [投机解码](/1968_Tools_OV_SpecDecoding)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SpecDecoding
 - 2026-12-09 18:58&nbsp;&nbsp; [嵌入与重排](/1967_Tools_OV_EmbedRerank)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EmbedRerank
 - 2026-12-09 18:57&nbsp;&nbsp; [语音合成](/1966_Tools_OV_TTS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TTS
 - 2026-12-09 18:57&nbsp;&nbsp; [语音识别](/1965_Tools_OV_ASR)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ASR
