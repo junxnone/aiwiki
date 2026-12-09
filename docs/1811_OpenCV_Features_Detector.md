@@ -2,14 +2,14 @@
 Title | OpenCV Features Detector
 -- | --
 Created @ | `2026-12-08T10:47:18Z`
-Updated @| `2026-12-08T10:47:18Z`
+Updated @| `2026-12-09T09:25:30Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1811)
 
 ---
 # 特征点内部：FAST、ORB、SIFT 与 Feature2D 接口
 
-`features2d` 里的检测器与描述子（FAST、ORB、SIFT、AKAZE、BRISK 等）共用一个基类 `Feature2D`，各自又有一套为速度做的实现技巧：FAST 的查表加 SIMD、ORB 的金字塔与定点旋转模式、SIFT 的尺度空间与多 ISA 极值检测。本文基于 4.15-dev 源码（`modules/features2d/src/fast.cpp`、`orb.cpp`、`sift.dispatch.cpp`、`sift.simd.hpp`、`include/opencv2/features2d.hpp`），讲 FAST 与 ORB 的实现与优化、SIFT 的实现与加速、新增一个 `Feature2D` 算法的接口规范。原理见 [Harris Corner](0067_CV_Feature_Harris.md)、[SIFT](0069_CV_Feature_SIFT.md)、[FAST BRIEF 与 ORB](1654_CV_Feature_ORB.md)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。5.x 里这些算法被移到 `features` 模块，见 [版本演进与仓库分工](@B1)。
+`features2d` 里的检测器与描述子（FAST、ORB、SIFT、AKAZE、BRISK 等）共用一个基类 `Feature2D`，各自又有一套为速度做的实现技巧：FAST 的查表加 SIMD、ORB 的金字塔与定点旋转模式、SIFT 的尺度空间与多 ISA 极值检测。本文基于 4.15-dev 源码（`modules/features2d/src/fast.cpp`、`orb.cpp`、`sift.dispatch.cpp`、`sift.simd.hpp`、`include/opencv2/features2d.hpp`），讲 FAST 与 ORB 的实现与优化、SIFT 的实现与加速、新增一个 `Feature2D` 算法的接口规范。原理见 [Harris Corner](0067_CV_Feature_Harris.md)、[SIFT](0069_CV_Feature_SIFT.md)、[FAST BRIEF 与 ORB](1654_CV_Feature_ORB.md)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。5.x 里这些算法被移到 `features` 模块，见 [版本演进与仓库分工](1789_OpenCV_Overview_Versions.md)。
 
 ## FAST 与 ORB 的 OpenCV 实现与优化
 
@@ -43,7 +43,7 @@ ORB 的计算量集中在三处：金字塔构建（`resize`）、Harris 打分�
 
 - 打分、方向、描述子三步都有 **OpenCL 版本**（`ocl_HarrisResponses`、`ocl_ICAngles`、`ocl_computeOrbDescriptors`，kernel 在 `orb.cl`，名字 `ORB_HarrisResponses`、`ORB_ICAngle`），输入为 `UMat` 时走 GPU；
 - 旋转模式的采样用 `cos`、`sin` 乘以点对坐标得到旋转后的偏移，然后**取整**，用预算好的角度表避免逐点三角函数调用；
-- 描述子比较的结果按位打包（每 8 个比较组一个字节），匹配时用 Hamming 距离，见 [BFMatcher 与 FLANN 的实现](@G2)（距离函数用 `popcount` 或查表，可 SIMD）；
+- 描述子比较的结果按位打包（每 8 个比较组一个字节），匹配时用 Hamming 距离，见 [BFMatcher 与 FLANN 的实现](1812_OpenCV_Features_Matcher.md)（距离函数用 `popcount` 或查表，可 SIMD）；
 
 调参影响：`nlevels` 与 `scaleFactor` 决定尺度覆盖与耗时；`fastThreshold` 低则关键点多、慢；`nfeatures` 限制最终数量。
 
@@ -70,11 +70,11 @@ SIFT（`sift.dispatch.cpp`、`sift.simd.hpp`）按 Lowe 的流程分五步，Ope
 | `detectAndCompute(image, mask, keypoints, descriptors, useProvidedKeypoints)` | 一次完成检测与描述，**多数算法最该重点实现的函数** |
 | `descriptorSize()`、`descriptorType()`、`defaultNorm()` | 描述子维数、数据类型、默认距离度量（`NORM_L2` 或 `NORM_HAMMING`），匹配器靠它们选距离 |
 | `empty()` | 对象是否为空 |
-| `write(FileStorage&)`、`read(const FileNode&)`、`getDefaultName()` | 来自 `Algorithm`，用于持久化，见 [通用设施：Algorithm、FileStorage 与 TickMeter](@D3) |
+| `write(FileStorage&)`、`read(const FileNode&)`、`getDefaultName()` | 来自 `Algorithm`，用于持久化，见 [通用设施：Algorithm、FileStorage 与 TickMeter](1801_OpenCV_Core_Utility.md) |
 
 实现步骤：
 
-1. **头文件**：在 `features2d.hpp` 里声明继承 `Feature2D` 的抽象类，写 `CV_WRAP` 的参数 getter 与 setter，以及 `CV_WRAP static Ptr<MyFeat> create(...)`；用 `CV_EXPORTS_W` 暴露，绑定自动生成，见 [hdr_parser 解析头文件与 CV_WRAP CV_EXPORTS_W 宏](@N1a)；
+1. **头文件**：在 `features2d.hpp` 里声明继承 `Feature2D` 的抽象类，写 `CV_WRAP` 的参数 getter 与 setter，以及 `CV_WRAP static Ptr<MyFeat> create(...)`；用 `CV_EXPORTS_W` 暴露，绑定自动生成，见 [hdr_parser 解析头文件与 CV_WRAP CV_EXPORTS_W 宏](1833_OpenCV_Binding_Python.md)；
 2. **实现类**：在 `src/` 里写 `MyFeat_Impl`，实现 `detectAndCompute`（让 `detect`、`compute` 复用它，基类默认会转调）、`descriptorSize` 等；
 3. **约定**：
    - 关键点是 `KeyPoint`（位置 `pt`、尺度 `size`、方向 `angle`、响应 `response`、金字塔层 `octave`、`class_id`）；方向用度，$[0, 360)$，未知为 -1；
@@ -83,7 +83,7 @@ SIFT（`sift.dispatch.cpp`、`sift.simd.hpp`）按 Lowe 的流程分五步，Ope
    - `useProvidedKeypoints == true` 时，不再检测，直接对输入关键点计算描述子，并可能删除不能计算的点（如太靠近边界）；
 4. **性能路径**：热点函数走 `CV_CPU_DISPATCH` 与 `parallel_for_`，输入是 `UMat` 时可选 OpenCL 路径，见 [OpenCL 加速架构](1772_OpenCV_OpenCL_Architecture.md)；
 5. **测试**：写精度测试（在标准图像上检测到的点数、重复率，`evaluation.cpp` 里有评估工具）与 perf 测试，见 [精度测试写法](1782_OpenCV_Test_Accuracy.md)、[性能测试写法](1783_OpenCV_PerfTest_Writing.md)；
-6. **放哪个仓库**：专利有争议或依赖大模型的放 contrib，通用成熟的放主仓库，见 [版本演进与仓库分工](@B1)。
+6. **放哪个仓库**：专利有争议或依赖大模型的放 contrib，通用成熟的放主仓库，见 [版本演进与仓库分工](1789_OpenCV_Overview_Versions.md)。
 
 ## Reference
 
