@@ -3,7 +3,7 @@
 | Title     | OpenCV Core Interop                                    |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:46:20Z`                                 |
-| Updated @ | `2026-12-08T10:46:20Z`                                 |
+| Updated @ | `2026-12-09T09:24:36Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1803) |
 
@@ -21,7 +21,8 @@ Eigen（C++）、PyTorch（C++ 的 libtorch 与 Python 的 DLPack / NumPy）。�
 
 `Mat` 可以用外部数据构造：`Mat(rows, cols, type, void* data, size_t
 step)`，此时它只是一个「视图」（`USER_ALLOCATED`），不拥有内存，见 [Mat
-内存模型：头与数据分离、step、分配器与 TLS](@D1)。所有零拷贝互操作都建立在这个能力上，需要满足四个条件：
+内存模型：头与数据分离、step、分配器与
+TLS](1799_OpenCV_Core_Mat.md)。所有零拷贝互操作都建立在这个能力上，需要满足四个条件：
 
 | 条件     | 说明                                                                         |
 | ------ | -------------------------------------------------------------------------- |
@@ -92,7 +93,7 @@ cv::Mat view(out.size(0), out.size(1), CV_32FC3, out.data_ptr<float>());
     ndarray 以及 BGR 与 RGB](1665_OpenCV_Python_NumPy.md)；
 5.  **GPU**：`cv::cuda::GpuMat` 也支持外部设备指针构造（`GpuMat(rows, cols, type,
     void* data, size_t step)`），与 CUDA 张量共享显存时，保证设备与流同步，见 [cv::cuda 与
-    PyTorch 互操作](@K2)。
+    PyTorch 互操作](1826_OpenCV_CUDA_Kernel.md)。
 
 ## Python 里的零拷贝
 
@@ -100,8 +101,8 @@ cv::Mat view(out.size(0), out.size(1), CV_32FC3, out.data_ptr<float>());
     返回的就是一个包着 `Mat` 数据的数组），反向传入 `ndarray`
     时只在满足连续性、类型对应的前提下零拷贝，否则会先拷贝，见
     [参数 类型转换 pyopencv\_to pyopencv\_from 与 numpy
-    共享内存](@N1a)。`torch.from_numpy(arr)` 也共享内存，所以 `cv2` →
-    `numpy` → `torch` 在 CPU 上可以全程零拷贝；
+    共享内存](1833_OpenCV_Binding_Python.md)。`torch.from_numpy(arr)`
+    也共享内存，所以 `cv2` → `numpy` → `torch` 在 CPU 上可以全程零拷贝；
   - **DLPack**：4.x 的 Python 绑定里有 DLPack
     的实现（`modules/core/misc/python/pyopencv_core.hpp`，引用了
     `dlpack/dlpack.h`）：提供 `__dlpack__` 导出与 `cv2.from_dlpack` 导入，能在
@@ -115,13 +116,13 @@ cv::Mat view(out.size(0), out.size(1), CV_32FC3, out.data_ptr<float>());
 
 ## 常见陷阱
 
-| 问题               | 原因                                                                                    |
-| ---------------- | ------------------------------------------------------------------------------------- |
-| 修改一边另一边也变了       | 零拷贝的正常现象，需要独立副本时显式 `clone()`                                                          |
-| 偶发崩溃或乱码          | 原数据先被释放，视图悬空                                                                          |
-| 结果被转置或通道错乱       | 行主序与列主序、HWC 与 CHW 没对上                                                                 |
-| 看起来零拷贝，但性能没提升    | 中间的 `contiguous()`、`convertTo`、`cvtColor` 悄悄拷贝了；用 profiler 看 `memcpy`，见 [性能分析工具](@E1) |
-| 带 ROI 的图像送入框架后越界 | 外部框架假设紧凑内存，却收到了带行间距的数据，需要先 `clone()` 或传 `step`                                        |
+| 问题               | 原因                                                                                                             |
+| ---------------- | -------------------------------------------------------------------------------------------------------------- |
+| 修改一边另一边也变了       | 零拷贝的正常现象，需要独立副本时显式 `clone()`                                                                                   |
+| 偶发崩溃或乱码          | 原数据先被释放，视图悬空                                                                                                   |
+| 结果被转置或通道错乱       | 行主序与列主序、HWC 与 CHW 没对上                                                                                          |
+| 看起来零拷贝，但性能没提升    | 中间的 `contiguous()`、`convertTo`、`cvtColor` 悄悄拷贝了；用 profiler 看 `memcpy`，见 [性能分析工具](1804_OpenCV_Profile_Tools.md) |
+| 带 ROI 的图像送入框架后越界 | 外部框架假设紧凑内存，却收到了带行间距的数据，需要先 `clone()` 或传 `step`                                                                 |
 
 ## Reference
 
