@@ -3,7 +3,7 @@
 | Title     | Tools OV Opset                                         |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-09T10:43:50Z`                                 |
-| Updated @ | `2026-12-09T10:43:50Z`                                 |
+| Updated @ | `2026-12-09T11:09:12Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1869) |
 
@@ -39,7 +39,7 @@ model = ov.Model([y], [x], "relu_model")
 
   - 官方的“Operation Sets”文档列出每个 opset 的算子清单。
   - 设备实际支持哪些算子，见 [Ops](0528_Tools_OV_OPs.md) 与
-    [算子支持查询](1895_Tools_OV_OpSupport.md)。
+    [算子支持查询](1931_Tools_OV_OpSupport.md)。
   - IR 里的版本字段见 [IR 格式详解](1868_Tools_OV_IRFormat.md)。
 
 ## Reference
