@@ -10072,6 +10072,132 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools OV TorchCompile",
+      "group": 3,
+      "title": "torch.compile 后端",
+      "url": "https://junxnone.github.io/aiwiki/#/2001_Tools_OV_TorchCompile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ORTEP",
+      "group": 3,
+      "title": "ONNX Runtime 执行提供者",
+      "url": "https://junxnone.github.io/aiwiki/#/2002_Tools_OV_ORTEP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV WindowsML",
+      "group": 3,
+      "title": "Windows ML 后端",
+      "url": "https://junxnone.github.io/aiwiki/#/2003_Tools_OV_WindowsML",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ExecuTorchBackend",
+      "group": 3,
+      "title": "ExecuTorch 后端",
+      "url": "https://junxnone.github.io/aiwiki/#/2004_Tools_OV_ExecuTorchBackend",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Geti",
+      "group": 3,
+      "title": "Intel Geti",
+      "url": "https://junxnone.github.io/aiwiki/#/2005_Tools_OV_Geti",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV AIPlayground",
+      "group": 3,
+      "title": "AI Playground",
+      "url": "https://junxnone.github.io/aiwiki/#/2006_Tools_OV_AIPlayground",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Datumaro",
+      "group": 3,
+      "title": "Datumaro",
+      "url": "https://junxnone.github.io/aiwiki/#/2007_Tools_OV_Datumaro",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV OTX",
+      "group": 3,
+      "title": "Training Extensions",
+      "url": "https://junxnone.github.io/aiwiki/#/2008_Tools_OV_OTX",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV TestDrive",
+      "group": 3,
+      "title": "Test Drive",
+      "url": "https://junxnone.github.io/aiwiki/#/2009_Tools_OV_TestDrive",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV SampleQueryDevice",
+      "group": 3,
+      "title": "查询设备示例",
+      "url": "https://junxnone.github.io/aiwiki/#/2010_Tools_OV_SampleQueryDevice",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV SampleReshapeSSD",
+      "group": 3,
+      "title": "SSD 改形状示例",
+      "url": "https://junxnone.github.io/aiwiki/#/2011_Tools_OV_SampleReshapeSSD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV SampleAsyncClassify",
+      "group": 3,
+      "title": "异步分类示例",
+      "url": "https://junxnone.github.io/aiwiki/#/2012_Tools_OV_SampleAsyncClassify",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV SampleRemoteTensor",
+      "group": 3,
+      "title": "远程张量示例",
+      "url": "https://junxnone.github.io/aiwiki/#/2013_Tools_OV_SampleRemoteTensor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV SampleThroughput",
+      "group": 3,
+      "title": "吞吐量基准示例",
+      "url": "https://junxnone.github.io/aiwiki/#/2014_Tools_OV_SampleThroughput",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -20999,6 +21125,104 @@
     {
       "source": "aiwiki Tools OV",
       "target": "aiwiki Tools OV OVMSCloudStorage",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV TorchCompile",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ORTEP",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV WindowsML",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ExecuTorchBackend",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Geti",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV AIPlayground",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Datumaro",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OTX",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV TestDrive",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV SampleQueryDevice",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV SampleReshapeSSD",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV SampleAsyncClassify",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV SampleRemoteTensor",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV SampleThroughput",
       "value": 3,
       "visible": true,
       "expand": true
