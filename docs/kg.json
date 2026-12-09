@@ -8614,6 +8614,15 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki OpenCV Prerequisite CPP",
+      "group": 3,
+      "title": "C++ 惯例：标准、内联、Ptr 与错误处理",
+      "url": "https://junxnone.github.io/aiwiki/#/1839_OpenCV_Prerequisite_CPP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",

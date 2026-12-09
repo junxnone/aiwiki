@@ -487,6 +487,7 @@
       - [计算摄影与拼接：photo 模块与 Stitcher 流水线](/1820_OpenCV_Photo_Stitching)
     - Prerequisite
       - [体系结构：cache、对齐、伪共享与多线程可见性](/1786_OpenCV_Prerequisite_Arch)
+      - [C++ 惯例：标准、内联、Ptr 与错误处理](/1839_OpenCV_Prerequisite_CPP)
       - [数值与精度：浮点、定点、饱和与 bit-exact](/1787_OpenCV_Prerequisite_Numeric)
       - [工程工具：CMake、Git 与调试入门](/1788_OpenCV_Prerequisite_Tools)
     - Profile
@@ -1936,4 +1937,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1851181208</sub></kbd>
+<kbd><sub>@1724251209</sub></kbd>
