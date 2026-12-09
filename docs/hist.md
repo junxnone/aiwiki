@@ -4,7 +4,26 @@
 
 #### **Created**
 
+- 2026-12-09 18:49&nbsp;&nbsp; [精度与性能取舍](/1917_Tools_OV_AccPerfTradeoff)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AccPerfTradeoff
+- 2026-12-09 18:49&nbsp;&nbsp; [LLM INT4 实战](/1916_Tools_OV_LLMInt4)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMInt4
+- 2026-12-09 18:49&nbsp;&nbsp; [语音模型量化](/1915_Tools_OV_QuantSpeech)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantSpeech
+- 2026-12-09 18:49&nbsp;&nbsp; [BERT 量化](/1914_Tools_OV_QuantBERT)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantBERT
+- 2026-12-09 18:49&nbsp;&nbsp; [YOLO 检测量化](/1913_Tools_OV_QuantYOLO)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantYOLO
+- 2026-12-09 18:49&nbsp;&nbsp; [图像分类量化](/1912_Tools_OV_QuantClassify)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantClassify
+- 2026-12-09 18:49&nbsp;&nbsp; [KV 缓存压缩](/1911_Tools_OV_KVCacheCompress)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:KVCacheCompress
+- 2026-12-09 18:49&nbsp;&nbsp; [FP8 与查找表量化](/1910_Tools_OV_FP8LUT)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:FP8LUT
+- 2026-12-09 18:49&nbsp;&nbsp; [LoRA 修正](/1909_Tools_OV_LoraCorrection)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LoraCorrection
+- 2026-12-09 18:49&nbsp;&nbsp; [缩放估计与 AWQ](/1908_Tools_OV_AWQ)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AWQ
+- 2026-12-09 18:49&nbsp;&nbsp; [数据感知压缩](/1907_Tools_OV_DataAwareWC)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DataAwareWC
+- 2026-12-09 18:49&nbsp;&nbsp; [微缩格式 MX 量化](/1906_Tools_OV_MXFormat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MXFormat
+- 2026-12-09 18:49&nbsp;&nbsp; [4 比特权重压缩](/1905_Tools_OV_Int4)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Int4
+- 2026-12-09 18:48&nbsp;&nbsp; [剪枝实战](/1904_Tools_OV_Pruning)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Pruning
+- 2026-12-09 18:48&nbsp;&nbsp; [量化感知训练实战](/1903_Tools_OV_QATPractice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QATPractice
+- 2026-12-09 18:48&nbsp;&nbsp; [带精度控制的量化](/1902_Tools_OV_AccuracyAware)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AccuracyAware
+- 2026-12-09 18:48&nbsp;&nbsp; [量化精度评估](/1901_Tools_OV_QuantEval)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantEval
+- 2026-12-09 18:48&nbsp;&nbsp; [校准数据集选择](/1900_Tools_OV_Calibration)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Calibration
 - 2026-12-09 18:48&nbsp;&nbsp; [量化粒度](/1899_Tools_OV_Granularity)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Granularity
+- 2026-12-09 18:48&nbsp;&nbsp; [对称与非对称量化](/1898_Tools_OV_SymAsym)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SymAsym
 - 2026-12-09 18:46&nbsp;&nbsp; [Ubuntu Snap 集成](/1897_Tools_OV_Snap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Snap
 - 2026-12-09 18:46&nbsp;&nbsp; [条件编译裁剪](/1896_Tools_OV_SelectiveBuild)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SelectiveBuild
 - 2026-12-09 18:46&nbsp;&nbsp; [本地分发与最小体积](/1895_Tools_OV_MinFootprint)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MinFootprint
@@ -1868,7 +1887,26 @@
 
 #### **Updated**
 
+- 2026-12-09 18:49&nbsp;&nbsp; [精度与性能取舍](/1917_Tools_OV_AccPerfTradeoff)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AccPerfTradeoff
+- 2026-12-09 18:49&nbsp;&nbsp; [LLM INT4 实战](/1916_Tools_OV_LLMInt4)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMInt4
+- 2026-12-09 18:49&nbsp;&nbsp; [语音模型量化](/1915_Tools_OV_QuantSpeech)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantSpeech
+- 2026-12-09 18:49&nbsp;&nbsp; [BERT 量化](/1914_Tools_OV_QuantBERT)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantBERT
+- 2026-12-09 18:49&nbsp;&nbsp; [YOLO 检测量化](/1913_Tools_OV_QuantYOLO)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantYOLO
+- 2026-12-09 18:49&nbsp;&nbsp; [图像分类量化](/1912_Tools_OV_QuantClassify)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantClassify
+- 2026-12-09 18:49&nbsp;&nbsp; [KV 缓存压缩](/1911_Tools_OV_KVCacheCompress)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:KVCacheCompress
+- 2026-12-09 18:49&nbsp;&nbsp; [FP8 与查找表量化](/1910_Tools_OV_FP8LUT)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:FP8LUT
+- 2026-12-09 18:49&nbsp;&nbsp; [LoRA 修正](/1909_Tools_OV_LoraCorrection)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LoraCorrection
+- 2026-12-09 18:49&nbsp;&nbsp; [缩放估计与 AWQ](/1908_Tools_OV_AWQ)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AWQ
+- 2026-12-09 18:49&nbsp;&nbsp; [数据感知压缩](/1907_Tools_OV_DataAwareWC)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DataAwareWC
+- 2026-12-09 18:49&nbsp;&nbsp; [微缩格式 MX 量化](/1906_Tools_OV_MXFormat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MXFormat
+- 2026-12-09 18:49&nbsp;&nbsp; [4 比特权重压缩](/1905_Tools_OV_Int4)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Int4
+- 2026-12-09 18:48&nbsp;&nbsp; [剪枝实战](/1904_Tools_OV_Pruning)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Pruning
+- 2026-12-09 18:48&nbsp;&nbsp; [量化感知训练实战](/1903_Tools_OV_QATPractice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QATPractice
+- 2026-12-09 18:48&nbsp;&nbsp; [带精度控制的量化](/1902_Tools_OV_AccuracyAware)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AccuracyAware
+- 2026-12-09 18:48&nbsp;&nbsp; [量化精度评估](/1901_Tools_OV_QuantEval)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantEval
+- 2026-12-09 18:48&nbsp;&nbsp; [校准数据集选择](/1900_Tools_OV_Calibration)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Calibration
 - 2026-12-09 18:48&nbsp;&nbsp; [量化粒度](/1899_Tools_OV_Granularity)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Granularity
+- 2026-12-09 18:48&nbsp;&nbsp; [对称与非对称量化](/1898_Tools_OV_SymAsym)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SymAsym
 - 2026-12-09 18:46&nbsp;&nbsp; [Ubuntu Snap 集成](/1897_Tools_OV_Snap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Snap
 - 2026-12-09 18:46&nbsp;&nbsp; [条件编译裁剪](/1896_Tools_OV_SelectiveBuild)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SelectiveBuild
 - 2026-12-09 18:46&nbsp;&nbsp; [本地分发与最小体积](/1895_Tools_OV_MinFootprint)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MinFootprint

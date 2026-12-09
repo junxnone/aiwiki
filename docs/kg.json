@@ -9145,10 +9145,181 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools OV SymAsym",
+      "group": 3,
+      "title": "对称与非对称量化",
+      "url": "https://junxnone.github.io/aiwiki/#/1898_Tools_OV_SymAsym",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki Tools OV Granularity",
       "group": 3,
       "title": "量化粒度",
       "url": "https://junxnone.github.io/aiwiki/#/1899_Tools_OV_Granularity",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Calibration",
+      "group": 3,
+      "title": "校准数据集选择",
+      "url": "https://junxnone.github.io/aiwiki/#/1900_Tools_OV_Calibration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV QuantEval",
+      "group": 3,
+      "title": "量化精度评估",
+      "url": "https://junxnone.github.io/aiwiki/#/1901_Tools_OV_QuantEval",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV AccuracyAware",
+      "group": 3,
+      "title": "带精度控制的量化",
+      "url": "https://junxnone.github.io/aiwiki/#/1902_Tools_OV_AccuracyAware",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV QATPractice",
+      "group": 3,
+      "title": "量化感知训练实战",
+      "url": "https://junxnone.github.io/aiwiki/#/1903_Tools_OV_QATPractice",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Pruning",
+      "group": 3,
+      "title": "剪枝实战",
+      "url": "https://junxnone.github.io/aiwiki/#/1904_Tools_OV_Pruning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Int4",
+      "group": 3,
+      "title": "4 比特权重压缩",
+      "url": "https://junxnone.github.io/aiwiki/#/1905_Tools_OV_Int4",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV MXFormat",
+      "group": 3,
+      "title": "微缩格式 MX 量化",
+      "url": "https://junxnone.github.io/aiwiki/#/1906_Tools_OV_MXFormat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV DataAwareWC",
+      "group": 3,
+      "title": "数据感知压缩",
+      "url": "https://junxnone.github.io/aiwiki/#/1907_Tools_OV_DataAwareWC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV AWQ",
+      "group": 3,
+      "title": "缩放估计与 AWQ",
+      "url": "https://junxnone.github.io/aiwiki/#/1908_Tools_OV_AWQ",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV LoraCorrection",
+      "group": 3,
+      "title": "LoRA 修正",
+      "url": "https://junxnone.github.io/aiwiki/#/1909_Tools_OV_LoraCorrection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV FP8LUT",
+      "group": 3,
+      "title": "FP8 与查找表量化",
+      "url": "https://junxnone.github.io/aiwiki/#/1910_Tools_OV_FP8LUT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV KVCacheCompress",
+      "group": 3,
+      "title": "KV 缓存压缩",
+      "url": "https://junxnone.github.io/aiwiki/#/1911_Tools_OV_KVCacheCompress",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV QuantClassify",
+      "group": 3,
+      "title": "图像分类量化",
+      "url": "https://junxnone.github.io/aiwiki/#/1912_Tools_OV_QuantClassify",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV QuantYOLO",
+      "group": 3,
+      "title": "YOLO 检测量化",
+      "url": "https://junxnone.github.io/aiwiki/#/1913_Tools_OV_QuantYOLO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV QuantBERT",
+      "group": 3,
+      "title": "BERT 量化",
+      "url": "https://junxnone.github.io/aiwiki/#/1914_Tools_OV_QuantBERT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV QuantSpeech",
+      "group": 3,
+      "title": "语音模型量化",
+      "url": "https://junxnone.github.io/aiwiki/#/1915_Tools_OV_QuantSpeech",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV LLMInt4",
+      "group": 3,
+      "title": "LLM INT4 实战",
+      "url": "https://junxnone.github.io/aiwiki/#/1916_Tools_OV_LLMInt4",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV AccPerfTradeoff",
+      "group": 3,
+      "title": "精度与性能取舍",
+      "url": "https://junxnone.github.io/aiwiki/#/1917_Tools_OV_AccPerfTradeoff",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -19366,7 +19537,140 @@
     },
     {
       "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV SymAsym",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
       "target": "aiwiki Tools OV Granularity",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Calibration",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV QuantEval",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV AccuracyAware",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV QATPractice",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Pruning",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Int4",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV MXFormat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV DataAwareWC",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV AWQ",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV LoraCorrection",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV FP8LUT",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV KVCacheCompress",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV QuantClassify",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV QuantYOLO",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV QuantBERT",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV QuantSpeech",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV LLMInt4",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV AccPerfTradeoff",
       "value": 3,
       "visible": true,
       "expand": true
