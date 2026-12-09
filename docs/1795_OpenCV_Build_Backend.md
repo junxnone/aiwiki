@@ -2,14 +2,14 @@
 Title | OpenCV Build Backend
 -- | --
 Created @ | `2026-12-08T10:45:21Z`
-Updated @| `2026-12-08T10:45:21Z`
+Updated @| `2026-12-09T09:23:42Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1795)
 
 ---
 # 后端编译：CUDA、IPP MKL OpenVINO、OpenCL Vulkan
 
-OpenCV 的加速后端大多是**编译期可选**的：选项没开或依赖没找到，对应的代码根本不会被编进库里。所以在开发某个后端之前，必须知道怎么让它编译进来。本文汇总三类后端的 CMake 配置：CUDA 与架构选择；Intel 的 IPP、MKL 与 OpenVINO；OpenCL 与 Vulkan。源码为 4.15-dev；各选项的默认值与可见条件以 `CMakeLists.txt` 里的 `OCV_OPTION` 行为准。构建总流程见 [CMake 构建：流程、选项、依赖与排查](@C1)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
+OpenCV 的加速后端大多是**编译期可选**的：选项没开或依赖没找到，对应的代码根本不会被编进库里。所以在开发某个后端之前，必须知道怎么让它编译进来。本文汇总三类后端的 CMake 配置：CUDA 与架构选择；Intel 的 IPP、MKL 与 OpenVINO；OpenCL 与 Vulkan。源码为 4.15-dev；各选项的默认值与可见条件以 `CMakeLists.txt` 里的 `OCV_OPTION` 行为准。构建总流程见 [CMake 构建：流程、选项、依赖与排查](1793_OpenCV_Build_CMake.md)，路线见 [OpenCV RoadMap](1758_OpenCV_RoadMap.md)。
 
 ## 开启 CUDA 的编译与架构选择
 
@@ -35,7 +35,7 @@ OpenCV 的加速后端大多是**编译期可选**的：选项没开或依赖没
 2. **发布**：同时包含多个 `ARCH_BIN` 与一个较高的 `ARCH_PTX`，以覆盖不同显卡并给未来的 GPU 留 JIT 路径；
 3. 架构过旧或过新都会被工具链拒绝，具体取决于 CUDA Toolkit 版本，配置输出里会打印「NVIDIA GPU arch」与「NVIDIA PTX archs」，用它确认。
 
-**CUDA 算子在哪里**：在 4.x 里，`cv::cuda` 的各模块（`cudev`、`cudaarithm`、`cudaimgproc`、`cudafilters` 等）位于 **opencv_contrib**，要同时指定 `OPENCV_EXTRA_MODULES_PATH`；主仓库里只有 `core` 里的 `cuda.hpp` 与 `GpuMat` 基础设施、`dnn` 的 CUDA 后端（`dnn/src/cuda4dnn`）以及各模块里 `src/cuda/*.cu` 的可选实现，见 [cv::cuda 模块组成与主模块的关系](@K1)。
+**CUDA 算子在哪里**：在 4.x 里，`cv::cuda` 的各模块（`cudev`、`cudaarithm`、`cudaimgproc`、`cudafilters` 等）位于 **opencv_contrib**，要同时指定 `OPENCV_EXTRA_MODULES_PATH`；主仓库里只有 `core` 里的 `cuda.hpp` 与 `GpuMat` 基础设施、`dnn` 的 CUDA 后端（`dnn/src/cuda4dnn`）以及各模块里 `src/cuda/*.cu` 的可选实现，见 [cv::cuda 模块组成与主模块的关系](1825_OpenCV_CUDA_Module.md)。
 
 ```bash
 cmake -S opencv -B build -G Ninja -DCMAKE_BUILD_TYPE=Release \
@@ -64,7 +64,7 @@ cmake -S opencv -B build -G Ninja -DCMAKE_BUILD_TYPE=Release \
 **OpenVINO**：
 
 - `WITH_OPENVINO`（默认由 `WITH_INF_ENGINE` 决定），探测用 `find_package(OpenVINO)`，所以先 `source setupvars.sh` 或设置 `OpenVINO_DIR`；
-- 找到后会给 `dnn` 加上 `HAVE_INF_ENGINE`、`HAVE_NGRAPH`、`HAVE_DNN_NGRAPH` 与 `INF_ENGINE_RELEASE` 版本宏，作用是启用 DNN 的 OpenVINO 后端，见 [OpenVINO 后端的接入与子图转换](@M3)；
+- 找到后会给 `dnn` 加上 `HAVE_INF_ENGINE`、`HAVE_NGRAPH`、`HAVE_DNN_NGRAPH` 与 `INF_ENGINE_RELEASE` 版本宏，作用是启用 DNN 的 OpenVINO 后端，见 [OpenVINO 后端的接入与子图转换](1832_OpenCV_DNN_Backend.md)；
 - OpenVINO 版本与 OpenCV 版本有配套关系，不匹配时优先看配置输出里 `INF_ENGINE_RELEASE`。
 
 **其他 HAL 类库**（一并列出，选项在 `CMakeLists.txt` 里）：`WITH_KLEIDICV`（Arm 的 KleidiCV）、`WITH_ARMPL`（Arm 性能库）、`WITH_FASTCV`（高通 FastCV）、`WITH_NDSRVP`（Andes RVP）、`WITH_OPENVX`，它们通过 HAL 接入，见 [HAL 函数级替换接口](1770_OpenCV_HAL_Replacement.md)。
@@ -86,7 +86,7 @@ OpenCV **不依赖 OpenCL 的 SDK 库来链接**：它自带一个轻量的头�
 **Vulkan**：
 
 - `WITH_VULKAN`，默认 OFF，打开后需要找到 Vulkan SDK（`FindVulkan.cmake`）；配置摘要里会显示 Vulkan 的 include 路径与链接方式（「Link libraries: Dynamic load」表示运行时动态加载）；
-- 4.x 的 Vulkan 后端主要在 DNN 里；现状见 [Vulkan 后端的现状与接入方式](@K3)。
+- 4.x 的 Vulkan 后端主要在 DNN 里；现状见 [Vulkan 后端的现状与接入方式](1827_OpenCV_Accel_Backend.md)。
 
 ## 常见配置组合
 

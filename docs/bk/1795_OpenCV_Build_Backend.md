@@ -3,7 +3,7 @@
 | Title     | OpenCV Build Backend                                   |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:45:21Z`                                 |
-| Updated @ | `2026-12-08T10:45:21Z`                                 |
+| Updated @ | `2026-12-09T09:23:42Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1795) |
 
@@ -15,7 +15,7 @@ OpenCV
 的加速后端大多是**编译期可选**的：选项没开或依赖没找到，对应的代码根本不会被编进库里。所以在开发某个后端之前，必须知道怎么让它编译进来。本文汇总三类后端的
 CMake 配置：CUDA 与架构选择；Intel 的 IPP、MKL 与 OpenVINO；OpenCL 与 Vulkan。源码为
 4.15-dev；各选项的默认值与可见条件以 `CMakeLists.txt` 里的 `OCV_OPTION` 行为准。构建总流程见
-[CMake 构建：流程、选项、依赖与排查](@C1)，路线见 [OpenCV
+[CMake 构建：流程、选项、依赖与排查](1793_OpenCV_Build_CMake.md)，路线见 [OpenCV
 RoadMap](1758_OpenCV_RoadMap.md)。
 
 ## 开启 CUDA 的编译与架构选择
@@ -51,7 +51,8 @@ cuDNN；`dnn` 的 CMake 在 `OPENCV_DNN_CUDA=ON` 但缺 CUDA、cuBLAS 或 cuDNN 
 的各模块（`cudev`、`cudaarithm`、`cudaimgproc`、`cudafilters` 等）位于
 **opencv\_contrib**，要同时指定 `OPENCV_EXTRA_MODULES_PATH`；主仓库里只有 `core` 里的
 `cuda.hpp` 与 `GpuMat` 基础设施、`dnn` 的 CUDA 后端（`dnn/src/cuda4dnn`）以及各模块里
-`src/cuda/*.cu` 的可选实现，见 [cv::cuda 模块组成与主模块的关系](@K1)。
+`src/cuda/*.cu` 的可选实现，见 [cv::cuda
+模块组成与主模块的关系](1825_OpenCV_CUDA_Module.md)。
 
 ``` bash
 cmake -S opencv -B build -G Ninja -DCMAKE_BUILD_TYPE=Release \
@@ -90,7 +91,7 @@ cmake -S opencv -B build -G Ninja -DCMAKE_BUILD_TYPE=Release \
     `OpenVINO_DIR`；
   - 找到后会给 `dnn` 加上 `HAVE_INF_ENGINE`、`HAVE_NGRAPH`、`HAVE_DNN_NGRAPH` 与
     `INF_ENGINE_RELEASE` 版本宏，作用是启用 DNN 的 OpenVINO 后端，见 [OpenVINO
-    后端的接入与子图转换](@M3)；
+    后端的接入与子图转换](1832_OpenCV_DNN_Backend.md)；
   - OpenVINO 版本与 OpenCV 版本有配套关系，不匹配时优先看配置输出里 `INF_ENGINE_RELEASE`。
 
 **其他 HAL 类库**（一并列出，选项在 `CMakeLists.txt` 里）：`WITH_KLEIDICV`（Arm 的
@@ -121,7 +122,8 @@ OpenCL 的版本；运行时找不到库只会回退到 CPU。构建时模块的
 
   - `WITH_VULKAN`，默认 OFF，打开后需要找到 Vulkan SDK（`FindVulkan.cmake`）；配置摘要里会显示
     Vulkan 的 include 路径与链接方式（「Link libraries: Dynamic load」表示运行时动态加载）；
-  - 4.x 的 Vulkan 后端主要在 DNN 里；现状见 [Vulkan 后端的现状与接入方式](@K3)。
+  - 4.x 的 Vulkan 后端主要在 DNN 里；现状见 [Vulkan
+    后端的现状与接入方式](1827_OpenCV_Accel_Backend.md)。
 
 ## 常见配置组合
 
