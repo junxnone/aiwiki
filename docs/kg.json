@@ -9658,10 +9658,118 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools OV GenAIExport",
+      "group": 3,
+      "title": "模型准备与导出",
+      "url": "https://junxnone.github.io/aiwiki/#/1955_Tools_OV_GenAIExport",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV LLMPipeline",
+      "group": 3,
+      "title": "LLMPipeline 详解",
+      "url": "https://junxnone.github.io/aiwiki/#/1956_Tools_OV_LLMPipeline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV GenConfig",
+      "group": 3,
+      "title": "生成配置与采样",
+      "url": "https://junxnone.github.io/aiwiki/#/1957_Tools_OV_GenConfig",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki Tools OV StreamChat",
       "group": 3,
       "title": "流式输出与对话历史",
       "url": "https://junxnone.github.io/aiwiki/#/1958_Tools_OV_StreamChat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Tokenizers",
+      "group": 3,
+      "title": "分词器 tokenizers",
+      "url": "https://junxnone.github.io/aiwiki/#/1959_Tools_OV_Tokenizers",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV OptimumInfer",
+      "group": 3,
+      "title": "Optimum Intel 推理",
+      "url": "https://junxnone.github.io/aiwiki/#/1960_Tools_OV_OptimumInfer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV VLM",
+      "group": 3,
+      "title": "VLM 视觉语言",
+      "url": "https://junxnone.github.io/aiwiki/#/1961_Tools_OV_VLM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Text2Image",
+      "group": 3,
+      "title": "文生图",
+      "url": "https://junxnone.github.io/aiwiki/#/1962_Tools_OV_Text2Image",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Image2Image",
+      "group": 3,
+      "title": "图生图与重绘",
+      "url": "https://junxnone.github.io/aiwiki/#/1963_Tools_OV_Image2Image",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Text2Video",
+      "group": 3,
+      "title": "文生视频",
+      "url": "https://junxnone.github.io/aiwiki/#/1964_Tools_OV_Text2Video",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ASR",
+      "group": 3,
+      "title": "语音识别",
+      "url": "https://junxnone.github.io/aiwiki/#/1965_Tools_OV_ASR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV TTS",
+      "group": 3,
+      "title": "语音合成",
+      "url": "https://junxnone.github.io/aiwiki/#/1966_Tools_OV_TTS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV EmbedRerank",
+      "group": 3,
+      "title": "嵌入与重排",
+      "url": "https://junxnone.github.io/aiwiki/#/1967_Tools_OV_EmbedRerank",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -20278,7 +20386,91 @@
     },
     {
       "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV GenAIExport",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV LLMPipeline",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV GenConfig",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
       "target": "aiwiki Tools OV StreamChat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Tokenizers",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OptimumInfer",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV VLM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Text2Image",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Image2Image",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Text2Video",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ASR",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV TTS",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV EmbedRerank",
       "value": 3,
       "visible": true,
       "expand": true

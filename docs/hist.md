@@ -4,7 +4,19 @@
 
 #### **Created**
 
+- 2026-12-09 18:58&nbsp;&nbsp; [嵌入与重排](/1967_Tools_OV_EmbedRerank)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EmbedRerank
+- 2026-12-09 18:57&nbsp;&nbsp; [语音合成](/1966_Tools_OV_TTS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TTS
+- 2026-12-09 18:57&nbsp;&nbsp; [语音识别](/1965_Tools_OV_ASR)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ASR
+- 2026-12-09 18:57&nbsp;&nbsp; [文生视频](/1964_Tools_OV_Text2Video)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Text2Video
+- 2026-12-09 18:57&nbsp;&nbsp; [图生图与重绘](/1963_Tools_OV_Image2Image)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Image2Image
+- 2026-12-09 18:57&nbsp;&nbsp; [文生图](/1962_Tools_OV_Text2Image)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Text2Image
+- 2026-12-09 18:57&nbsp;&nbsp; [VLM 视觉语言](/1961_Tools_OV_VLM)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:VLM
+- 2026-12-09 18:57&nbsp;&nbsp; [Optimum Intel 推理](/1960_Tools_OV_OptimumInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OptimumInfer
+- 2026-12-09 18:57&nbsp;&nbsp; [分词器 tokenizers](/1959_Tools_OV_Tokenizers)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Tokenizers
 - 2026-12-09 18:57&nbsp;&nbsp; [流式输出与对话历史](/1958_Tools_OV_StreamChat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:StreamChat
+- 2026-12-09 18:57&nbsp;&nbsp; [生成配置与采样](/1957_Tools_OV_GenConfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenConfig
+- 2026-12-09 18:57&nbsp;&nbsp; [LLMPipeline 详解](/1956_Tools_OV_LLMPipeline)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMPipeline
+- 2026-12-09 18:57&nbsp;&nbsp; [模型准备与导出](/1955_Tools_OV_GenAIExport)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenAIExport
 - 2026-12-09 18:56&nbsp;&nbsp; [扩展库打包](/1954_Tools_OV_ExtLibPack)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ExtLibPack
 - 2026-12-09 18:56&nbsp;&nbsp; [GPU 自定义内核](/1953_Tools_OV_GPUCustomKernel)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUCustomKernel
 - 2026-12-09 18:56&nbsp;&nbsp; [Python 自定义算子](/1952_Tools_OV_PyCustomOp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PyCustomOp
@@ -1925,7 +1937,19 @@
 
 #### **Updated**
 
+- 2026-12-09 18:58&nbsp;&nbsp; [嵌入与重排](/1967_Tools_OV_EmbedRerank)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EmbedRerank
+- 2026-12-09 18:57&nbsp;&nbsp; [语音合成](/1966_Tools_OV_TTS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TTS
+- 2026-12-09 18:57&nbsp;&nbsp; [语音识别](/1965_Tools_OV_ASR)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ASR
+- 2026-12-09 18:57&nbsp;&nbsp; [文生视频](/1964_Tools_OV_Text2Video)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Text2Video
+- 2026-12-09 18:57&nbsp;&nbsp; [图生图与重绘](/1963_Tools_OV_Image2Image)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Image2Image
+- 2026-12-09 18:57&nbsp;&nbsp; [文生图](/1962_Tools_OV_Text2Image)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Text2Image
+- 2026-12-09 18:57&nbsp;&nbsp; [VLM 视觉语言](/1961_Tools_OV_VLM)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:VLM
+- 2026-12-09 18:57&nbsp;&nbsp; [Optimum Intel 推理](/1960_Tools_OV_OptimumInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OptimumInfer
+- 2026-12-09 18:57&nbsp;&nbsp; [分词器 tokenizers](/1959_Tools_OV_Tokenizers)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Tokenizers
 - 2026-12-09 18:57&nbsp;&nbsp; [流式输出与对话历史](/1958_Tools_OV_StreamChat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:StreamChat
+- 2026-12-09 18:57&nbsp;&nbsp; [生成配置与采样](/1957_Tools_OV_GenConfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenConfig
+- 2026-12-09 18:57&nbsp;&nbsp; [LLMPipeline 详解](/1956_Tools_OV_LLMPipeline)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMPipeline
+- 2026-12-09 18:57&nbsp;&nbsp; [模型准备与导出](/1955_Tools_OV_GenAIExport)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenAIExport
 - 2026-12-09 18:56&nbsp;&nbsp; [扩展库打包](/1954_Tools_OV_ExtLibPack)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ExtLibPack
 - 2026-12-09 18:56&nbsp;&nbsp; [GPU 自定义内核](/1953_Tools_OV_GPUCustomKernel)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUCustomKernel
 - 2026-12-09 18:56&nbsp;&nbsp; [Python 自定义算子](/1952_Tools_OV_PyCustomOp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PyCustomOp
