@@ -2,7 +2,7 @@
 Title | OpenCV Core Numeric
 -- | --
 Created @ | `2026-12-08T10:46:13Z`
-Updated @| `2026-12-08T10:46:13Z`
+Updated @| `2026-12-09T09:24:29Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1802)
 
@@ -22,7 +22,7 @@ $$ D = \alpha \cdot \operatorname{op}(A) \cdot \operatorname{op}(B) + \beta \cdo
 1. **OpenCL**：当输出是 `UMat` 且维度不超过 2，先尝试 `CV_OCL_RUN`（有 AMD BLAS 时走 BLAS 路径，否则用 OpenCL kernel），见 [算子如何走到 OpenCL](1774_OpenCV_OpenCL_Dispatch.md)；
 2. **HAL**：`hal::gemm32f` / `gemm64f` / `gemm32fc` / `gemm64fc` 的入口先 `CALL_HAL(gemm32f, cv_hal_gemm32f, ...)`，外部硬件库接管则直接返回，见 [HAL 函数级替换接口](1770_OpenCV_HAL_Replacement.md)；
 3. **CPU 参考实现**：把矩阵分块，用 SIMD（`matmul.simd.hpp`，多 ISA 分派）的小块乘累加；编译时带 `HAVE_LAPACK` 或使用 Eigen 时会走相应的库；
-4. 表达式层：`A * B + C` 可被 `MatOp_GEMM` 融合成一次 `gemm`，见 [接口抽象：InputArray、类型系统与 MatExpr](@D2)。
+4. 表达式层：`A * B + C` 可被 `MatOp_GEMM` 融合成一次 `gemm`，见 [接口抽象：InputArray、类型系统与 MatExpr](1800_OpenCV_Core_InputArray.md)。
 
 **solve 与 invert**：`cv::solve(A, b, x, method)` 的 `method`：
 
@@ -60,13 +60,13 @@ cv::Mat padded;
 cv::copyMakeBorder(img, padded, 0, m - img.rows, 0, n - img.cols, cv::BORDER_CONSTANT);
 ```
 
-补零带来的额外计算远小于不规则尺寸的低效。表中的最优性来自「分解因子只有 2、3、5 的数最快」的经验，见 [频域滤波器](1651_CV_FrequencyFilter.md) 与 [matchTemplate 的 FFT 实现](@G2)。
+补零带来的额外计算远小于不规则尺寸的低效。表中的最优性来自「分解因子只有 2、3、5 的数最快」的经验，见 [频域滤波器](1651_CV_FrequencyFilter.md) 与 [matchTemplate 的 FFT 实现](1812_OpenCV_Features_Matcher.md)。
 
 **加速分派**（`dxt.cpp` 里可见）：
 
 - `CALL_HAL(dft, cv_hal_dft, ...)`：HAL 可整体接管一维 DFT；
 - IPP：在 `HAVE_IPP` 下直接调 `ippsDFTFwd_CToC`、`ippsDFTFwd_RToPack`、`ippsDFTInv_PackToR` 等；
-- OpenCL：`ocl_dft_rows`、`ocl_dft_cols`、`ocl_mulSpectrums`，在输出为 `UMat` 时使用，可选依赖 AMD 的 FFT 库（`WITH_OPENCLAMDFFT`），见 [后端编译：CUDA、IPP MKL OpenVINO、OpenCL Vulkan](@C3)；
+- OpenCL：`ocl_dft_rows`、`ocl_dft_cols`、`ocl_mulSpectrums`，在输出为 `UMat` 时使用，可选依赖 AMD 的 FFT 库（`WITH_OPENCLAMDFFT`），见 [后端编译：CUDA、IPP MKL OpenVINO、OpenCL Vulkan](1795_OpenCV_Build_Backend.md)；
 - 2D 变换是「先对行做一维变换，再对列做」，列方向通过转置式的缓冲区块来避免跨行访问的 cache 问题。
 
 DCT 基于 DFT 实现（先重排成对称序列再用 DFT，源码里是 `DCT` 函数及对应的初始化表）。`mulSpectrums` 做频域逐点复数乘（可选共轭），是卷积与相关的核心。
@@ -80,13 +80,13 @@ DCT 基于 DFT 实现（先重排成对称序列再用 DFT，源码里是 `DCT` 
 - 迭代：每轮「分配（每个样本找最近中心）→ 更新（重算均值）」，距离计算部分用 `parallel_for_` 并行，粒度按 `dims * N * K` 计算，见 [为串行算子加并行](1768_OpenCV_ParallelFor_Practice.md)；距离函数是 `hal::normL2Sqr_`；
 - 终止条件由 `TermCriteria` 的最大迭代次数与中心移动量（`epsilon`）决定。
 
-**PCA**（`pca.cpp`）：先算均值，再算协方差矩阵，用 `eigen()` 求特征值与特征向量，保留前 `maxComponents` 个或使累计方差达到 `retainedVariance` 的分量；协方差矩阵可以用 `gemm` 计算，投影也是 `gemm`。数据按行或按列放（`DATA_AS_ROW`、`DATA_AS_COL`），样本数小于维度时有一个转置技巧（对 $A A^T$ 而不是 $A^T A$ 做特征分解以降低规模，源码注释里有推导）。`PCA` 也继承了持久化的 `write`、`read`，见 [通用设施：Algorithm、FileStorage 与 TickMeter](@D3)。
+**PCA**（`pca.cpp`）：先算均值，再算协方差矩阵，用 `eigen()` 求特征值与特征向量，保留前 `maxComponents` 个或使累计方差达到 `retainedVariance` 的分量；协方差矩阵可以用 `gemm` 计算，投影也是 `gemm`。数据按行或按列放（`DATA_AS_ROW`、`DATA_AS_COL`），样本数小于维度时有一个转置技巧（对 $A A^T$ 而不是 $A^T A$ 做特征分解以降低规模，源码注释里有推导）。`PCA` 也继承了持久化的 `write`、`read`，见 [通用设施：Algorithm、FileStorage 与 TickMeter](1801_OpenCV_Core_Utility.md)。
 
 **RNG**：`cv::RNG` 是**乘加进位（multiply-with-carry）**随机数发生器：
 
 $$ s_{n+1} = (s_n \bmod 2^{32}) \cdot 4164903690 + \lfloor s_n / 2^{32} \rfloor $$
 
-其中：$s_n$ 是 64 位状态，`next()` 取 $s_{n+1}$ 的低 32 位作为输出（`operations.hpp` 里 `state = (uint64)(unsigned)state * 4164903690U + (unsigned)(state >> 32)`）。优点是极快、状态小；缺点是周期有限、不适合密码学。另有 `RNG_MT19937`（梅森旋转）。`theRNG()` 是**线程局部**的全局生成器（每线程一份，见 [Mat 内存模型：头与数据分离、step、分配器与 TLS](@D1)），所以多线程里随机序列互不干扰；`parallel_for_` 的实现还会为 body 重置或保存 RNG 状态以保证可复现，见 [parallel_for_ 的实现](1766_OpenCV_ParallelFor_Framework.md)。`rand.cpp` 里还有 `randu`（均匀）、`randn`（高斯）、`randShuffle`，它们按类型分派到 SIMD 友好的实现。
+其中：$s_n$ 是 64 位状态，`next()` 取 $s_{n+1}$ 的低 32 位作为输出（`operations.hpp` 里 `state = (uint64)(unsigned)state * 4164903690U + (unsigned)(state >> 32)`）。优点是极快、状态小；缺点是周期有限、不适合密码学。另有 `RNG_MT19937`（梅森旋转）。`theRNG()` 是**线程局部**的全局生成器（每线程一份，见 [Mat 内存模型：头与数据分离、step、分配器与 TLS](1799_OpenCV_Core_Mat.md)），所以多线程里随机序列互不干扰；`parallel_for_` 的实现还会为 body 重置或保存 RNG 状态以保证可复现，见 [parallel_for_ 的实现](1766_OpenCV_ParallelFor_Framework.md)。`rand.cpp` 里还有 `randu`（均匀）、`randn`（高斯）、`randShuffle`，它们按类型分派到 SIMD 友好的实现。
 
 ## Reference
 

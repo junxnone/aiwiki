@@ -3,7 +3,7 @@
 | Title     | OpenCV Core Numeric                                    |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:46:13Z`                                 |
-| Updated @ | `2026-12-08T10:46:13Z`                                 |
+| Updated @ | `2026-12-09T09:24:29Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1802) |
 
@@ -38,7 +38,8 @@ $$ D = \\alpha \\cdot \\operatorname{op}(A) \\cdot \\operatorname{op}(B)
 3.  **CPU 参考实现**：把矩阵分块，用 SIMD（`matmul.simd.hpp`，多 ISA 分派）的小块乘累加；编译时带
     `HAVE_LAPACK` 或使用 Eigen 时会走相应的库；
 4.  表达式层：`A * B + C` 可被 `MatOp_GEMM` 融合成一次 `gemm`，见
-    [接口抽象：InputArray、类型系统与 MatExpr](@D2)。
+    [接口抽象：InputArray、类型系统与
+    MatExpr](1800_OpenCV_Core_InputArray.md)。
 
 **solve 与 invert**：`cv::solve(A, b, x, method)` 的 `method`：
 
@@ -97,7 +98,7 @@ cv::copyMakeBorder(img, padded, 0, m - img.rows, 0, n - img.cols, cv::BORDER_CON
 
 补零带来的额外计算远小于不规则尺寸的低效。表中的最优性来自「分解因子只有 2、3、5 的数最快」的经验，见
 [频域滤波器](1651_CV_FrequencyFilter.md) 与 [matchTemplate 的 FFT
-实现](@G2)。
+实现](1812_OpenCV_Features_Matcher.md)。
 
 **加速分派**（`dxt.cpp` 里可见）：
 
@@ -106,7 +107,7 @@ cv::copyMakeBorder(img, padded, 0, m - img.rows, 0, n - img.cols, cv::BORDER_CON
     `ippsDFTFwd_CToC`、`ippsDFTFwd_RToPack`、`ippsDFTInv_PackToR` 等；
   - OpenCL：`ocl_dft_rows`、`ocl_dft_cols`、`ocl_mulSpectrums`，在输出为 `UMat`
     时使用，可选依赖 AMD 的 FFT 库（`WITH_OPENCLAMDFFT`），见 [后端编译：CUDA、IPP MKL
-    OpenVINO、OpenCL Vulkan](@C3)；
+    OpenVINO、OpenCL Vulkan](1795_OpenCV_Build_Backend.md)；
   - 2D 变换是「先对行做一维变换，再对列做」，列方向通过转置式的缓冲区块来避免跨行访问的 cache 问题。
 
 DCT 基于 DFT 实现（先重排成对称序列再用 DFT，源码里是 `DCT` 函数及对应的初始化表）。`mulSpectrums`
@@ -129,7 +130,8 @@ DCT 基于 DFT 实现（先重排成对称序列再用 DFT，源码里是 `DCT` 
 `maxComponents` 个或使累计方差达到 `retainedVariance` 的分量；协方差矩阵可以用 `gemm` 计算，投影也是
 `gemm`。数据按行或按列放（`DATA_AS_ROW`、`DATA_AS_COL`），样本数小于维度时有一个转置技巧（对 $A A^T$
 而不是 $A^T A$ 做特征分解以降低规模，源码注释里有推导）。`PCA` 也继承了持久化的 `write`、`read`，见
-[通用设施：Algorithm、FileStorage 与 TickMeter](@D3)。
+[通用设施：Algorithm、FileStorage 与
+TickMeter](1801_OpenCV_Core_Utility.md)。
 
 **RNG**：`cv::RNG` 是\*\*乘加进位（multiply-with-carry）\*\*随机数发生器：
 
@@ -140,8 +142,8 @@ $$ s\_{n+1} = (s\_n \\bmod 2^{32}) \\cdot 4164903690 + \\lfloor s\_n /
 `state = (uint64)(unsigned)state * 4164903690U + (unsigned)(state
 >> 32)`）。优点是极快、状态小；缺点是周期有限、不适合密码学。另有 `RNG_MT19937`（梅森旋转）。`theRNG()`
 是**线程局部**的全局生成器（每线程一份，见 [Mat 内存模型：头与数据分离、step、分配器与
-TLS](@D1)），所以多线程里随机序列互不干扰；`parallel_for_` 的实现还会为 body
-重置或保存 RNG 状态以保证可复现，见 [parallel\_for\_
+TLS](1799_OpenCV_Core_Mat.md)），所以多线程里随机序列互不干扰；`parallel_for_` 的实现还会为
+body 重置或保存 RNG 状态以保证可复现，见 [parallel\_for\_
 的实现](1766_OpenCV_ParallelFor_Framework.md)。`rand.cpp` 里还有
 `randu`（均匀）、`randn`（高斯）、`randShuffle`，它们按类型分派到 SIMD 友好的实现。
 
