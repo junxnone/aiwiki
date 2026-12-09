@@ -3,7 +3,7 @@
 | Title     | OpenCV CUDA Kernel                                     |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:49:14Z`                                 |
-| Updated @ | `2026-12-08T10:49:14Z`                                 |
+| Updated @ | `2026-12-09T09:27:09Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1826) |
 
@@ -11,7 +11,8 @@
 
 # CUDA 算子：实现解析、多流与统一内存、优化与 PyTorch 互操作
 
-上一篇 [CUDA 模块：cv::cuda 组成、GpuMat Stream Event 与 cudev](@K1)
+上一篇 [CUDA 模块：cv::cuda 组成、GpuMat Stream Event 与
+cudev](1825_OpenCV_CUDA_Module.md)
 讲了模块与基础设施。本文进入「怎样写、怎样快、怎样和别的框架配合」：拆解一个具体算子（`cuda::add`）从公共
 API 到 kernel 的全部环节；多流、异步与统一内存；访存合并与共享内存的优化；与 PyTorch 的零拷贝互操作。基于 4.15-dev
 主仓库与 opencv\_contrib 的 `cudev`、`cudaarithm`，路线见 [OpenCV
@@ -27,7 +28,8 @@ RoadMap](1758_OpenCV_RoadMap.md)。
     Stream& stream)`。没有 CUDA 的构建里，同文件的前半部分是一组 `throw_no_cuda()` 空实现，有
     CUDA 时是真实实现；
 2.  **参数整理**（`arithm_op`）：判断两个输入是 `GpuMat` 还是标量（`kind()`，见
-    [接口抽象：InputArray、类型系统与 MatExpr](@D2)）；推导输出深度
+    [接口抽象：InputArray、类型系统与
+    MatExpr](1800_OpenCV_Core_InputArray.md)）；推导输出深度
     `dtype`；`dst.create(size, type)`；取出 `GpuMat`
     视图；然后按「矩阵与矩阵」或「矩阵与标量」选择函数指针
     `mat_mat_func_t`、`mat_scalar_func_t`（两个函数指针类型在源码里 `typedef` 出来）；
@@ -108,8 +110,9 @@ for (int i = 0; i < N; ++i) {
     Python 里是 `cv.cuda_Stream(1)`），使它与默认流并发；
   - **临时缓冲**：算子内部需要的中间 `GpuMat` 用 `BufferPool`（栈式分配，按流记账），避免每次调用
     `cudaMalloc`（它会隐式同步整个设备），见 [CUDA 模块：cv::cuda 组成、GpuMat Stream Event
-    与 cudev](@K1)；
-  - 计时用 `Event::elapsedTime`，不要用 CPU 计时器对异步调用计时，也不要忘记同步，见 [性能分析方法](@E2)。
+    与 cudev](1825_OpenCV_CUDA_Module.md)；
+  - 计时用 `Event::elapsedTime`，不要用 CPU 计时器对异步调用计时，也不要忘记同步，见
+    [性能分析方法](1805_OpenCV_Profile_Method.md)。
 
 **统一内存与零拷贝**：
 
@@ -143,7 +146,8 @@ GPU 上的图像算子，性能首先取决于**访存**，其次才是算术。
 
 **分析工具**：`nvprof` 已被取代，用 **Nsight Systems**（时间线，看流重叠与传输）与 **Nsight
 Compute**（单个 kernel 的指标：访存吞吐占峰值比例、占用率、warp 停顿原因）；`compute-sanitizer`
-检查越界与竞争。判断瓶颈类型的方法同 CPU：先算算术强度，见 [性能分析方法](@E2)。
+检查越界与竞争。判断瓶颈类型的方法同 CPU：先算算术强度，见
+[性能分析方法](1805_OpenCV_Profile_Method.md)。
 
 **转置算子的典型优化**：朴素转置的读合并但写不合并（或反之），用 tile：整块读进共享内存（合并读），转置后再合并写；`[32][33]`
 的填充消除 bank 冲突。这是共享内存优化的教科书例子（`cudev` 里的 `gridTranspose` 是对应的网格级接口，具体实现请读
@@ -199,7 +203,7 @@ step)` 是外部指针构造函数，见 `cuda.hpp`。）
     维张量（形状 HWC），二维或多维用 `cuda_GpuMatND`（源码里对不满足条件的情况给出明确的错误信息，如「expects a
     tensor on CUDA device」）。这样 `torch.from_dlpack(gpumat)` 与
     `cv2.cuda_GpuMat.from_dlpack(tensor)` 能在 Python 里零拷贝互转，见 [与
-    PyTorch、Eigen 的零拷贝互操作](@D5)。
+    PyTorch、Eigen 的零拷贝互操作](1803_OpenCV_Core_Interop.md)。
 
 **常见陷阱**：
 
