@@ -3,7 +3,7 @@
 | Title     | OpenCV ObjDetect Cascade                               |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T10:48:18Z`                                 |
-| Updated @ | `2026-12-08T10:48:18Z`                                 |
+| Updated @ | `2026-12-09T09:26:15Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1818) |
 
@@ -46,7 +46,8 @@ stage.threshold) return -stageIdx` 提前返回。
 
   - **Haar 特征**（`HaarEvaluator`）：由 2 到 3
     个带权矩形组成，特征值是矩形内像素和的加权差；每个矩形和用**积分图**（见
-    [形态学、直方图与积分图的优化](@F4)）4 次查表得到，所以特征值计算与矩形大小无关。支持**倾斜**矩形（`tilted`
+    [形态学、直方图与积分图的优化](1809_OpenCV_ImgProc_Morph.md)）4
+    次查表得到，所以特征值计算与矩形大小无关。支持**倾斜**矩形（`tilted`
     积分图，4.x 中用 `integral(img, sum, sqsum, tilted,
     ...)`）。窗口内用平方积分图算方差做**光照归一化**（特征值除以窗口标准差）；
   - **LBP 特征**（`LBPEvaluator`）：把一个 3×3 的矩形块网格中，中心块与 8 个邻块的积分和比较，得到一个 8 位
@@ -85,7 +86,7 @@ stage.threshold) return -stageIdx` 提前返回。
 | `flags`             | 旧参数，现已忽略     | —                  |
 
 实战提示：先降采样、转灰度再检测；对视频用上一帧位置缩小搜索范围；人脸检测在现代场景下通常改用 DNN 方案（见 [FaceDetectorYN
-与 FaceRecognizerSF](@I2b)）。
+与 FaceRecognizerSF](1819_OpenCV_ObjDetect_Marker.md)）。
 
 ## HOGDescriptor 的实现与优化
 
