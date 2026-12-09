@@ -8740,6 +8740,195 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools OV ConvertErrors",
+      "group": 3,
+      "title": "转换常见报错",
+      "url": "https://junxnone.github.io/aiwiki/#/1853_Tools_OV_ConvertErrors",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ConvertValidate",
+      "group": 3,
+      "title": "转换结果数值校验",
+      "url": "https://junxnone.github.io/aiwiki/#/1854_Tools_OV_ConvertValidate",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ConvertMemory",
+      "group": 3,
+      "title": "大模型转换的内存问题",
+      "url": "https://junxnone.github.io/aiwiki/#/1855_Tools_OV_ConvertMemory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ConvertPyTorch",
+      "group": 3,
+      "title": "PyTorch 转换详解",
+      "url": "https://junxnone.github.io/aiwiki/#/1856_Tools_OV_ConvertPyTorch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ConvertONNX",
+      "group": 3,
+      "title": "ONNX 转换",
+      "url": "https://junxnone.github.io/aiwiki/#/1857_Tools_OV_ConvertONNX",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ConvertTF",
+      "group": 3,
+      "title": "TensorFlow 转换",
+      "url": "https://junxnone.github.io/aiwiki/#/1858_Tools_OV_ConvertTF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ConvertTFLite",
+      "group": 3,
+      "title": "TFLite 转换",
+      "url": "https://junxnone.github.io/aiwiki/#/1859_Tools_OV_ConvertTFLite",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ConvertPaddle",
+      "group": 3,
+      "title": "PaddlePaddle 转换",
+      "url": "https://junxnone.github.io/aiwiki/#/1860_Tools_OV_ConvertPaddle",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ConvertJAX",
+      "group": 3,
+      "title": "JAX 与 Flax 转换",
+      "url": "https://junxnone.github.io/aiwiki/#/1861_Tools_OV_ConvertJAX",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ConvertKeras",
+      "group": 3,
+      "title": "Keras 转换",
+      "url": "https://junxnone.github.io/aiwiki/#/1862_Tools_OV_ConvertKeras",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ConstFolding",
+      "group": 3,
+      "title": "常量折叠",
+      "url": "https://junxnone.github.io/aiwiki/#/1863_Tools_OV_ConstFolding",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV RedundantElim",
+      "group": 3,
+      "title": "冗余结构消除",
+      "url": "https://junxnone.github.io/aiwiki/#/1864_Tools_OV_RedundantElim",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV PruneOutputs",
+      "group": 3,
+      "title": "转换时裁剪输出",
+      "url": "https://junxnone.github.io/aiwiki/#/1865_Tools_OV_PruneOutputs",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV LayoutAPI",
+      "group": 3,
+      "title": "Layout API",
+      "url": "https://junxnone.github.io/aiwiki/#/1866_Tools_OV_LayoutAPI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV StringTensor",
+      "group": 3,
+      "title": "字符串张量",
+      "url": "https://junxnone.github.io/aiwiki/#/1867_Tools_OV_StringTensor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV IRFormat",
+      "group": 3,
+      "title": "IR 格式详解",
+      "url": "https://junxnone.github.io/aiwiki/#/1868_Tools_OV_IRFormat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Opset",
+      "group": 3,
+      "title": "Opset 算子集",
+      "url": "https://junxnone.github.io/aiwiki/#/1869_Tools_OV_Opset",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Serialization",
+      "group": 3,
+      "title": "权重共享与序列化",
+      "url": "https://junxnone.github.io/aiwiki/#/1870_Tools_OV_Serialization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV HFDownload",
+      "group": 3,
+      "title": "HuggingFace 模型获取",
+      "url": "https://junxnone.github.io/aiwiki/#/1871_Tools_OV_HFDownload",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV OptimumExport",
+      "group": 3,
+      "title": "Optimum Intel 导出",
+      "url": "https://junxnone.github.io/aiwiki/#/1872_Tools_OV_OptimumExport",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV OMZ",
+      "group": 3,
+      "title": "Open Model Zoo 迁移",
+      "url": "https://junxnone.github.io/aiwiki/#/1873_Tools_OV_OMZ",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -18631,6 +18820,153 @@
     {
       "source": "aiwiki Tools OV",
       "target": "aiwiki Tools OV HFModels",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ConvertErrors",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ConvertValidate",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ConvertMemory",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ConvertPyTorch",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ConvertONNX",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ConvertTF",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ConvertTFLite",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ConvertPaddle",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ConvertJAX",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ConvertKeras",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ConstFolding",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV RedundantElim",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV PruneOutputs",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV LayoutAPI",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV StringTensor",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV IRFormat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Opset",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Serialization",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV HFDownload",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OptimumExport",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OMZ",
       "value": 3,
       "visible": true,
       "expand": true

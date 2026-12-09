@@ -4,6 +4,27 @@
 
 #### **Created**
 
+- 2026-12-09 18:43&nbsp;&nbsp; [Open Model Zoo 迁移](/1873_Tools_OV_OMZ)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OMZ
+- 2026-12-09 18:43&nbsp;&nbsp; [Optimum Intel 导出](/1872_Tools_OV_OptimumExport)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OptimumExport
+- 2026-12-09 18:43&nbsp;&nbsp; [HuggingFace 模型获取](/1871_Tools_OV_HFDownload)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:HFDownload
+- 2026-12-09 18:43&nbsp;&nbsp; [权重共享与序列化](/1870_Tools_OV_Serialization)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Serialization
+- 2026-12-09 18:43&nbsp;&nbsp; [Opset 算子集](/1869_Tools_OV_Opset)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Opset
+- 2026-12-09 18:43&nbsp;&nbsp; [IR 格式详解](/1868_Tools_OV_IRFormat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:IRFormat
+- 2026-12-09 18:43&nbsp;&nbsp; [字符串张量](/1867_Tools_OV_StringTensor)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:StringTensor
+- 2026-12-09 18:43&nbsp;&nbsp; [Layout API](/1866_Tools_OV_LayoutAPI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LayoutAPI
+- 2026-12-09 18:43&nbsp;&nbsp; [转换时裁剪输出](/1865_Tools_OV_PruneOutputs)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PruneOutputs
+- 2026-12-09 18:43&nbsp;&nbsp; [冗余结构消除](/1864_Tools_OV_RedundantElim)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RedundantElim
+- 2026-12-09 18:43&nbsp;&nbsp; [常量折叠](/1863_Tools_OV_ConstFolding)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConstFolding
+- 2026-12-09 18:43&nbsp;&nbsp; [Keras 转换](/1862_Tools_OV_ConvertKeras)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertKeras
+- 2026-12-09 18:43&nbsp;&nbsp; [JAX 与 Flax 转换](/1861_Tools_OV_ConvertJAX)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertJAX
+- 2026-12-09 18:43&nbsp;&nbsp; [PaddlePaddle 转换](/1860_Tools_OV_ConvertPaddle)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertPaddle
+- 2026-12-09 18:43&nbsp;&nbsp; [TFLite 转换](/1859_Tools_OV_ConvertTFLite)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertTFLite
+- 2026-12-09 18:43&nbsp;&nbsp; [TensorFlow 转换](/1858_Tools_OV_ConvertTF)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertTF
+- 2026-12-09 18:43&nbsp;&nbsp; [ONNX 转换](/1857_Tools_OV_ConvertONNX)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertONNX
+- 2026-12-09 18:43&nbsp;&nbsp; [PyTorch 转换详解](/1856_Tools_OV_ConvertPyTorch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertPyTorch
+- 2026-12-09 18:43&nbsp;&nbsp; [大模型转换的内存问题](/1855_Tools_OV_ConvertMemory)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertMemory
+- 2026-12-09 18:43&nbsp;&nbsp; [转换结果数值校验](/1854_Tools_OV_ConvertValidate)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertValidate
+- 2026-12-09 18:43&nbsp;&nbsp; [转换常见报错](/1853_Tools_OV_ConvertErrors)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertErrors
 - 2026-12-09 17:41&nbsp;&nbsp; [HuggingFace 上的 OpenVINO 模型库](/1852_Tools_OV_HFModels)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:HFModels
 - 2026-12-09 17:41&nbsp;&nbsp; [官方示例总览](/1851_Tools_OV_Samples)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Samples
 - 2026-12-09 17:41&nbsp;&nbsp; [常见安装报错](/1850_Tools_OV_InstallErrors)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:InstallErrors
@@ -1822,6 +1843,27 @@
 
 #### **Updated**
 
+- 2026-12-09 18:43&nbsp;&nbsp; [Open Model Zoo 迁移](/1873_Tools_OV_OMZ)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OMZ
+- 2026-12-09 18:43&nbsp;&nbsp; [Optimum Intel 导出](/1872_Tools_OV_OptimumExport)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OptimumExport
+- 2026-12-09 18:43&nbsp;&nbsp; [HuggingFace 模型获取](/1871_Tools_OV_HFDownload)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:HFDownload
+- 2026-12-09 18:43&nbsp;&nbsp; [权重共享与序列化](/1870_Tools_OV_Serialization)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Serialization
+- 2026-12-09 18:43&nbsp;&nbsp; [Opset 算子集](/1869_Tools_OV_Opset)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Opset
+- 2026-12-09 18:43&nbsp;&nbsp; [IR 格式详解](/1868_Tools_OV_IRFormat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:IRFormat
+- 2026-12-09 18:43&nbsp;&nbsp; [字符串张量](/1867_Tools_OV_StringTensor)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:StringTensor
+- 2026-12-09 18:43&nbsp;&nbsp; [Layout API](/1866_Tools_OV_LayoutAPI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LayoutAPI
+- 2026-12-09 18:43&nbsp;&nbsp; [转换时裁剪输出](/1865_Tools_OV_PruneOutputs)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PruneOutputs
+- 2026-12-09 18:43&nbsp;&nbsp; [冗余结构消除](/1864_Tools_OV_RedundantElim)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RedundantElim
+- 2026-12-09 18:43&nbsp;&nbsp; [常量折叠](/1863_Tools_OV_ConstFolding)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConstFolding
+- 2026-12-09 18:43&nbsp;&nbsp; [Keras 转换](/1862_Tools_OV_ConvertKeras)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertKeras
+- 2026-12-09 18:43&nbsp;&nbsp; [JAX 与 Flax 转换](/1861_Tools_OV_ConvertJAX)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertJAX
+- 2026-12-09 18:43&nbsp;&nbsp; [PaddlePaddle 转换](/1860_Tools_OV_ConvertPaddle)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertPaddle
+- 2026-12-09 18:43&nbsp;&nbsp; [TFLite 转换](/1859_Tools_OV_ConvertTFLite)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertTFLite
+- 2026-12-09 18:43&nbsp;&nbsp; [TensorFlow 转换](/1858_Tools_OV_ConvertTF)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertTF
+- 2026-12-09 18:43&nbsp;&nbsp; [ONNX 转换](/1857_Tools_OV_ConvertONNX)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertONNX
+- 2026-12-09 18:43&nbsp;&nbsp; [PyTorch 转换详解](/1856_Tools_OV_ConvertPyTorch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertPyTorch
+- 2026-12-09 18:43&nbsp;&nbsp; [大模型转换的内存问题](/1855_Tools_OV_ConvertMemory)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertMemory
+- 2026-12-09 18:43&nbsp;&nbsp; [转换结果数值校验](/1854_Tools_OV_ConvertValidate)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertValidate
+- 2026-12-09 18:43&nbsp;&nbsp; [转换常见报错](/1853_Tools_OV_ConvertErrors)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertErrors
 - 2026-12-09 17:42&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
 - 2026-12-09 17:41&nbsp;&nbsp; [HuggingFace 上的 OpenVINO 模型库](/1852_Tools_OV_HFModels)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:HFModels
 - 2026-12-09 17:41&nbsp;&nbsp; [官方示例总览](/1851_Tools_OV_Samples)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Samples
