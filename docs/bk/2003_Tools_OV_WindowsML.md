@@ -3,7 +3,7 @@
 | Title     | Tools OV WindowsML                                     |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-09T11:04:20Z`                                 |
-| Updated @ | `2026-12-09T11:04:20Z`                                 |
+| Updated @ | `2026-12-09T11:09:48Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/2003) |
 
@@ -48,7 +48,7 @@ flowchart TD
   - 该路径的 API 与发行方式由微软主导，版本变化快，请以官方文档为准。
   - 追求对 OpenVINO 完整功能（量化工具、预处理 API 等）的使用时，直接集成 OpenVINO，见 [C++
     应用集成](1893_Tools_OV_CppIntegration.md)。
-  - Windows 应用打包见 [Windows 应用部署](2011_Tools_OV_WinAppDeploy.md)。
+  - Windows 应用打包见 [Windows 应用部署](2025_Tools_OV_WinAppDeploy.md)。
 
 ## Reference
 
