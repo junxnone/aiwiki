@@ -2007,7 +2007,7 @@
 
 #### **Updated**
 
-- 2026-12-10 17:02&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
+- 2026-12-10 17:05&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
 - 2026-12-09 19:10&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
 - 2026-12-09 19:09&nbsp;&nbsp; [Windows ML 后端](/2003_Tools_OV_WindowsML)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WindowsML
 - 2026-12-09 19:09&nbsp;&nbsp; [长上下文与内存](/1978_Tools_OV_LongContext)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LongContext
