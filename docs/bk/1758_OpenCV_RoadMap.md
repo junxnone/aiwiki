@@ -3,7 +3,7 @@
 | Title     | OpenCV RoadMap                                         |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T02:06:29Z`                                 |
-| Updated @ | `2026-12-10T09:02:56Z`                                 |
+| Updated @ | `2026-12-10T09:05:29Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1758) |
 
@@ -44,8 +44,7 @@
       - [x] [CMake 基础](/1788_OpenCV_Prerequisite_Tools)
       - [x] [Git 工作流与 patch
         管理](https://junxnone.github.io/xwiki/#/0111_Tools_Git)
-      - [x] [gdb lldb 与 sanitizer
-        使用入门](https://junxnone.github.io/xwiki/#/0528_Programing_Debug_GDB_Breakpoint)
+      - [x] [gdb lldb 与 sanitizer 使用入门](/1797_OpenCV_Build_Debug)
 
 ## 2 全景与源码结构
 
@@ -97,7 +96,7 @@
       - [ ] RISC-V 平台构建与优化（待补充）
   - 调试
       - [x] [Debug OpenCV](/0434_OpenCV_Debug)
-      - [x] [用 gdb lldb 调试 OpenCV 内部](/1797_OpenCV_Build_Debug)
+      - [ ] 用 gdb lldb 调试 OpenCV 内部（待补充）
   - 发行与分发
       - [x] [opencv-python wheel 的构建与
         manylinux](/1798_OpenCV_Build_Release)
