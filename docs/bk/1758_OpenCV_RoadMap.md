@@ -3,7 +3,7 @@
 | Title     | OpenCV RoadMap                                         |
 | --------- | ------------------------------------------------------ |
 | Created @ | `2026-12-08T02:06:29Z`                                 |
-| Updated @ | `2026-12-10T09:34:20Z`                                 |
+| Updated @ | `2026-12-10T09:41:48Z`                                 |
 | Labels    | \`\`                                                   |
 | Edit @    | [here](https://github.com/junxnone/aiwiki/issues/1758) |
 
