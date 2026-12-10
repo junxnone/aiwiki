@@ -2007,6 +2007,7 @@
 
 #### **Updated**
 
+- 2026-12-10 17:02&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
 - 2026-12-09 19:10&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
 - 2026-12-09 19:09&nbsp;&nbsp; [Windows ML 后端](/2003_Tools_OV_WindowsML)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WindowsML
 - 2026-12-09 19:09&nbsp;&nbsp; [长上下文与内存](/1978_Tools_OV_LongContext)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LongContext
@@ -2206,7 +2207,6 @@
 - 2026-12-09 17:41&nbsp;&nbsp; [术语表](/1842_Tools_OV_Glossary)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Glossary
 - 2026-12-09 17:41&nbsp;&nbsp; [版本与发布节奏](/1841_Tools_OV_Releases)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Releases
 - 2026-12-09 17:41&nbsp;&nbsp; [与其他推理框架对比](/1840_Tools_OV_Compare)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Compare
-- 2026-12-09 17:29&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
 - 2026-12-09 17:28&nbsp;&nbsp; [C++ 惯例：标准、内联、Ptr 与错误处理](/1839_OpenCV_Prerequisite_CPP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:CPP
 - 2026-12-09 17:28&nbsp;&nbsp; [社区路线：5.x 方向、跟踪上游与入门贡献点](/1838_OpenCV_Contrib_Roadmap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Roadmap
 - 2026-12-09 17:28&nbsp;&nbsp; [贡献流程：issue、PR、性能优化 PR 与许可证](/1837_OpenCV_Contrib_Process)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Process
