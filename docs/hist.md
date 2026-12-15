@@ -203,7 +203,7 @@
 - 2026-12-09 17:41&nbsp;&nbsp; [版本与发布节奏](/1841_Tools_OV_Releases)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Releases
 - 2026-12-09 17:41&nbsp;&nbsp; [与其他推理框架对比](/1840_Tools_OV_Compare)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Compare
 - 2026-12-09 17:22&nbsp;&nbsp; [C++ 惯例：标准、内联、Ptr 与错误处理](/1839_OpenCV_Prerequisite_CPP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:CPP
-- 2026-12-08 18:50&nbsp;&nbsp; [社区路线：5.x 方向、跟踪上游与入门贡献点](/1838_OpenCV_Contrib_Roadmap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Roadmap
+- 2026-12-08 18:50&nbsp;&nbsp; [社区路线：5.x 方向、跟踪上游与入门贡献点](/1838_OpenCV_Contrib_RM)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:RM
 - 2026-12-08 18:50&nbsp;&nbsp; [贡献流程：issue、PR、性能优化 PR 与许可证](/1837_OpenCV_Contrib_Process)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Process
 - 2026-12-08 18:50&nbsp;&nbsp; [文档开发：Doxygen 注释规范与教程示例编写](/1836_OpenCV_Doc_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Doc :bookmark:Writing
 - 2026-12-08 18:50&nbsp;&nbsp; [其他语言绑定：Java 与 Android JNI、JavaScript 与 WebAssembly、C API](/1835_OpenCV_Binding_Others)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:Others
@@ -2007,6 +2007,7 @@
 
 #### **Updated**
 
+- 2026-12-15 16:43&nbsp;&nbsp; [社区路线：5.x 方向、跟踪上游与入门贡献点](/1838_OpenCV_Contrib_RM)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:RM
 - 2026-12-10 17:41&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
 - 2026-12-09 19:10&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
 - 2026-12-09 19:09&nbsp;&nbsp; [Windows ML 后端](/2003_Tools_OV_WindowsML)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WindowsML
@@ -2208,7 +2209,6 @@
 - 2026-12-09 17:41&nbsp;&nbsp; [版本与发布节奏](/1841_Tools_OV_Releases)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Releases
 - 2026-12-09 17:41&nbsp;&nbsp; [与其他推理框架对比](/1840_Tools_OV_Compare)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Compare
 - 2026-12-09 17:28&nbsp;&nbsp; [C++ 惯例：标准、内联、Ptr 与错误处理](/1839_OpenCV_Prerequisite_CPP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:CPP
-- 2026-12-09 17:28&nbsp;&nbsp; [社区路线：5.x 方向、跟踪上游与入门贡献点](/1838_OpenCV_Contrib_Roadmap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Roadmap
 - 2026-12-09 17:28&nbsp;&nbsp; [贡献流程：issue、PR、性能优化 PR 与许可证](/1837_OpenCV_Contrib_Process)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Process
 - 2026-12-09 17:28&nbsp;&nbsp; [文档开发：Doxygen 注释规范与教程示例编写](/1836_OpenCV_Doc_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Doc :bookmark:Writing
 - 2026-12-09 17:28&nbsp;&nbsp; [其他语言绑定：Java 与 Android JNI、JavaScript 与 WebAssembly、C API](/1835_OpenCV_Binding_Others)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:Others

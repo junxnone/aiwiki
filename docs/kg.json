@@ -8605,10 +8605,10 @@
       "childLinks": []
     },
     {
-      "id": "aiwiki OpenCV Contrib Roadmap",
+      "id": "aiwiki OpenCV Contrib RM",
       "group": 3,
       "title": "社区路线：5.x 方向、跟踪上游与入门贡献点",
-      "url": "https://junxnone.github.io/aiwiki/#/1838_OpenCV_Contrib_Roadmap",
+      "url": "https://junxnone.github.io/aiwiki/#/1838_OpenCV_Contrib_RM",
       "visible": true,
       "expand": true,
       "childLinks": []
