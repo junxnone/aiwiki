@@ -1,8 +1,8 @@
 ---
-Title | OpenCV Contrib Roadmap
+Title | OpenCV Contrib RM
 -- | --
 Created @ | `2026-12-08T10:50:41Z`
-Updated @| `2026-12-09T09:28:38Z`
+Updated @| `2026-12-15T08:43:50Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1838)
 
