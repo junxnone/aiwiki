@@ -635,7 +635,7 @@
     - [SfM 与 COLMAP](/1727_3D_Algos_SfM)
     - [视觉 SLAM：视觉里程计、回环检测与 ORB-SLAM](/1728_3D_Algos_SLAM)
     - [NeRF：体渲染原理与加速](/1729_3D_Algos_NeRF)
-    - [3D Gaussian Splatting](/1730_3D_Algos_3DGS)
+    - [3D 高斯泼溅](/1730_3D_Algos_3DGS)
     - [Registration 配准](/0235_3D_Algos_Registration)
       - [RANSAC - Random Sample Consensus](/0595_3D_Algos_Registration_RANSAC)
       - [SAC-IA](/0300_3D_Algos_Registration_SACIA)
@@ -2177,4 +2177,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1644471215</sub></kbd>
+<kbd><sub>@1724471216</sub></kbd>

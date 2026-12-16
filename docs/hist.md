@@ -311,7 +311,7 @@
 - 2026-12-07 22:40&nbsp;&nbsp; [RTSP 与 RTP 协议](/1733_Media_Video_RTSP)&nbsp;&nbsp; :bookmark:Media :bookmark:Video :bookmark:RTSP
 - 2026-12-07 22:39&nbsp;&nbsp; [Open3D：基础操作、配准与重建](/1732_3D_Tools_Open3D)&nbsp;&nbsp; :bookmark:3D :bookmark:Tools :bookmark:Open3D
 - 2026-12-07 22:39&nbsp;&nbsp; [3D 目标检测：体素、PointPillars 与 BEV](/1731_3D_DL_PointPillars)&nbsp;&nbsp; :bookmark:3D :bookmark:DL :bookmark:PointPillars
-- 2026-12-07 22:39&nbsp;&nbsp; [3D Gaussian Splatting](/1730_3D_Algos_3DGS)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:3DGS
+- 2026-12-07 22:39&nbsp;&nbsp; [3D 高斯泼溅](/1730_3D_Algos_3DGS)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:3DGS
 - 2026-12-07 22:39&nbsp;&nbsp; [NeRF：体渲染原理与加速](/1729_3D_Algos_NeRF)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:NeRF
 - 2026-12-07 22:39&nbsp;&nbsp; [视觉 SLAM：视觉里程计、回环检测与 ORB-SLAM](/1728_3D_Algos_SLAM)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:SLAM
 - 2026-12-07 22:39&nbsp;&nbsp; [SfM 与 COLMAP](/1727_3D_Algos_SfM)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:SfM
@@ -2007,6 +2007,7 @@
 
 #### **Updated**
 
+- 2026-12-16 17:23&nbsp;&nbsp; [3D 高斯泼溅](/1730_3D_Algos_3DGS)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:3DGS
 - 2026-12-15 16:43&nbsp;&nbsp; [社区路线：5.x 方向、跟踪上游与入门贡献点](/1838_OpenCV_Contrib_RM)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:RM
 - 2026-12-10 17:41&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
 - 2026-12-09 19:10&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
@@ -2314,7 +2315,6 @@
 - 2026-12-07 23:00&nbsp;&nbsp; [RTSP 与 RTP 协议](/1733_Media_Video_RTSP)&nbsp;&nbsp; :bookmark:Media :bookmark:Video :bookmark:RTSP
 - 2026-12-07 23:00&nbsp;&nbsp; [Open3D：基础操作、配准与重建](/1732_3D_Tools_Open3D)&nbsp;&nbsp; :bookmark:3D :bookmark:Tools :bookmark:Open3D
 - 2026-12-07 23:00&nbsp;&nbsp; [3D 目标检测：体素、PointPillars 与 BEV](/1731_3D_DL_PointPillars)&nbsp;&nbsp; :bookmark:3D :bookmark:DL :bookmark:PointPillars
-- 2026-12-07 23:00&nbsp;&nbsp; [3D Gaussian Splatting](/1730_3D_Algos_3DGS)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:3DGS
 - 2026-12-07 23:00&nbsp;&nbsp; [NeRF：体渲染原理与加速](/1729_3D_Algos_NeRF)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:NeRF
 - 2026-12-07 23:00&nbsp;&nbsp; [视觉 SLAM：视觉里程计、回环检测与 ORB-SLAM](/1728_3D_Algos_SLAM)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:SLAM
 - 2026-12-07 23:00&nbsp;&nbsp; [SfM 与 COLMAP](/1727_3D_Algos_SfM)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:SfM
