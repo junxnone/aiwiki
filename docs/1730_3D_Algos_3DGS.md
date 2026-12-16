@@ -2,12 +2,14 @@
 Title | 3D Algos 3DGS
 -- | --
 Created @ | `2026-12-07T14:39:19Z`
-Updated @| `2026-12-07T15:00:37Z`
+Updated @| `2026-12-16T09:23:42Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/aiwiki/issues/1730)
 
 ---
-# 3D Gaussian Splatting
+# 3D 高斯泼溅
+ 
+- 高斯泼溅 Gaussian Splatting
 
 3DGS（Kerbl 等，SIGGRAPH 2023）用数百万个三维高斯椭球显式表示场景，通过可微的光栅化（splatting）渲染，既能达到 NeRF 级别的质量，又能做到 1080p 实时渲染（≥ 100 FPS），训练仅需几十分钟。对比隐式方法见 [NeRF](1729_3D_Algos_NeRF.md)。
 
